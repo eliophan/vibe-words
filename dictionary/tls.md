@@ -12,11 +12,14 @@ vague_phrases:
   - "see whether the browser trusts this certificate"
 ai_mistake: "An AI may inspect application login settings when the connection fails before the login page loads."
 related: ["https", "encryption"]
+confused_with:
+  - slug: https
+    difference: TLS is the transport security protocol that protects many kinds of network connections, while HTTPS is specifically HTTP running over TLS.
 sources:
   - title: "IETF RFC 8446, The Transport Layer Security (TLS) Protocol Version 1.3"
     url: "https://www.rfc-editor.org/rfc/rfc8446.html"
     supports: "Defines TLS 1.3 and the confidentiality, integrity, and authentication its channel is designed to provide."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

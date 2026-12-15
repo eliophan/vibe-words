@@ -16,7 +16,7 @@ sources:
   - title: "Atlassian, Product backlog"
     url: "https://www.atlassian.com/agile/scrum/backlogs"
     supports: "Explains ordering backlog work by factors such as needs and dependencies."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

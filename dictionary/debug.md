@@ -16,7 +16,7 @@ sources:
   - title: "MDN, What are browser developer tools?"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools"
     supports: "Describes browser tools for inspecting scripts and diagnosing problems."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

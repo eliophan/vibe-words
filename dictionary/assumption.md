@@ -16,7 +16,7 @@ sources:
   - title: "Wiktionary, Assumption"
     url: "https://en.wiktionary.org/wiki/assumption"
     supports: "Defines an assumption as something taken as true without proof."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

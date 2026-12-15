@@ -16,7 +16,7 @@ sources:
   - title: "Vercel, Environments"
     url: "https://vercel.com/docs/deployments/environments"
     supports: "Distinguishes production from preview and development environments."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

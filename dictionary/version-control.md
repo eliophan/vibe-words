@@ -16,7 +16,7 @@ sources:
   - title: "Pro Git, About Version Control"
     url: "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
     supports: "Defines version control as recording file changes so earlier versions can be recalled."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

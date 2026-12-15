@@ -16,7 +16,7 @@ sources:
   - title: "Wiktionary, Constraint"
     url: "https://en.wiktionary.org/wiki/constraint"
     supports: "Defines a constraint as a restriction."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

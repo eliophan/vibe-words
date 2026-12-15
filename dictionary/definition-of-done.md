@@ -16,7 +16,7 @@ sources:
   - title: "The Scrum Guide"
     url: "https://scrumguides.org/scrum-guide.html"
     supports: "Defines the Definition of Done as the quality measures required for an Increment."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

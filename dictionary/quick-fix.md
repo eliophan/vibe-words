@@ -16,7 +16,7 @@ sources:
   - title: "Wiktionary, Quick fix"
     url: "https://en.wiktionary.org/wiki/quick_fix"
     supports: "Defines a quick fix as a rapidly implemented solution to an immediate problem."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -16,7 +16,7 @@ sources:
   - title: "GOV.UK Service Manual, Making prototypes"
     url: "https://www.gov.uk/service-manual/design/making-prototypes"
     supports: "Explains using prototypes to explore and test designs before building a service."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

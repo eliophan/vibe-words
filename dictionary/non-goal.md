@@ -12,11 +12,14 @@ vague_phrases:
   - "say which outcome this release won't cover"
 ai_mistake: "An AI may add email scheduling because export sounds like the start of a reporting feature."
 related: ["out-of-scope", "scope-creep"]
+confused_with:
+  - slug: out-of-scope
+    difference: A non-goal is an explicit exclusion recorded in a design document or plan, while out of scope refers more broadly to any work excluded from a task.
 sources:
   - title: "Google, Design Docs at Google"
     url: "https://www.industrialempathy.com/posts/design-docs-at-google/"
     supports: "Describes non-goals as explicit exclusions in a design document."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

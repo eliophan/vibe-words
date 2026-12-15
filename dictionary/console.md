@@ -16,7 +16,7 @@ sources:
   - title: "Chrome DevTools, Console overview"
     url: "https://developer.chrome.com/docs/devtools/console/"
     supports: "Explains viewing messages and running JavaScript in the browser Console."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

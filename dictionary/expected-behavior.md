@@ -15,8 +15,8 @@ related: ["acceptance-criteria", "reproduce"]
 sources:
   - title: "Chromium, Reporting bugs"
     url: "https://www.chromium.org/for-testers/bug-reporting-guidelines/"
-    supports: "Asks bug reporters to provide expected and actual behavior."
-status: draft
+    supports: "Asks bug reporters to include the expected behavior along with steps to replicate the issue."
+status: reviewed
 updated: 2026-12-15
 ---
 

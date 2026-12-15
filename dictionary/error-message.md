@@ -16,7 +16,7 @@ sources:
   - title: "Nielsen Norman Group, Error Message Guidelines"
     url: "https://www.nngroup.com/articles/error-message-guidelines/"
     supports: "Describes clear error messages that identify a problem and help people recover."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

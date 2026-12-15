@@ -16,7 +16,7 @@ sources:
   - title: "Vite, Getting Started"
     url: "https://vite.dev/guide/"
     supports: "Shows starting Vite's development server and describes Vite's development features."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

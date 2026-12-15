@@ -16,7 +16,7 @@ sources:
   - title: "Vite, Getting Started"
     url: "https://vite.dev/guide/"
     supports: "Shows how to run a project with a development server on a local machine."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -12,11 +12,14 @@ vague_phrases:
   - "don't leave only half the update saved"
 ai_mistake: "An AI may save the balance before writing the ledger and leave the records inconsistent if the second write fails."
 related: ["transaction", "acid"]
+confused_with:
+  - slug: transaction
+    difference: Atomicity is the all-or-nothing property of an operation, while a transaction is the database mechanism that groups operations to provide it.
 sources:
   - title: "PostgreSQL, Transactions"
     url: "https://www.postgresql.org/docs/current/tutorial-transactions.html"
     supports: "Explains a transaction's all-or-nothing behavior and what rollback does."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -15,8 +15,8 @@ related: ["prompt-llm", "system-prompt"]
 sources:
   - title: "Google, Prompt design strategies"
     url: "https://ai.google.dev/gemini-api/docs/prompting-strategies"
-    supports: "Shows assigning a role to guide model behavior."
-status: draft
+    supports: "Recommends placing role definitions (persona) in system instructions or the start of a prompt, with role examples."
+status: reviewed
 updated: 2026-12-15
 ---
 

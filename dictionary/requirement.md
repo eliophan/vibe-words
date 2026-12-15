@@ -16,7 +16,7 @@ sources:
   - title: "NASA, How to Write a Good Requirement"
     url: "https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/"
     supports: "Explains writing clear and verifiable requirements and separating requirements from implementation."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

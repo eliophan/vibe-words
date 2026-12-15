@@ -16,7 +16,7 @@ sources:
   - title: "Wiktionary, Workaround"
     url: "https://en.wiktionary.org/wiki/workaround"
     supports: "Defines a workaround as a way around a problem."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

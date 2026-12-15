@@ -16,7 +16,7 @@ sources:
   - title: "Mockaroo, Random Data Generator"
     url: "https://www.mockaroo.com/"
     supports: "Shows generating artificial sample records with chosen types and formats."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

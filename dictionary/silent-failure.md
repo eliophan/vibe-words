@@ -16,7 +16,7 @@ sources:
   - title: "Python documentation, subprocess"
     url: "https://docs.python.org/3/library/subprocess.html#subprocess.run"
     supports: "Shows that subprocess.run can return a nonzero status without raising an exception unless check is enabled."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

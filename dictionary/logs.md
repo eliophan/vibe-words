@@ -12,11 +12,14 @@ vague_phrases:
   - "read the lines from when it failed"
 ai_mistake: "An AI may inspect the current UI state and miss evidence that an earlier request timed out."
 related: ["structured-logging", "console"]
+confused_with:
+  - slug: structured-logging
+    difference: Logs are any event records a system emits, while structured logging is the practice of formatting them as named fields so tools can query them.
 sources:
   - title: "OpenTelemetry, Logs"
     url: "https://opentelemetry.io/docs/concepts/signals/logs/"
     supports: "Defines an individual log as a record of an event and describes common fields."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

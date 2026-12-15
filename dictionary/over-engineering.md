@@ -16,7 +16,7 @@ sources:
   - title: "Wikipedia, Overengineering"
     url: "https://en.wikipedia.org/wiki/Overengineering"
     supports: "Describes solutions made more complex than necessary for their purpose."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

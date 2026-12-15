@@ -11,12 +11,12 @@ vague_phrases:
   - "try it and improve it based on what happens"
   - "use the result to decide the next change"
 ai_mistake: "An AI may make three edits from its first guess without checking which one changes the outcome."
-related: ["verify-empirically", "one-task-at-a-time"]
+related: ["verify-empirically", "debug"]
 sources:
-  - title: "Agile Alliance, The role of feedback in Scrum"
-    url: "https://agilealliance.org/glossary/scrum/"
-    supports: "Describes inspecting results and adapting work in Scrum."
-status: draft
+  - title: "Wikipedia, Feedback"
+    url: "https://en.wikipedia.org/wiki/Feedback"
+    supports: "Defines feedback as routing a system's outputs back as inputs in a chain of cause and effect that forms a loop."
+status: reviewed
 updated: 2026-12-15
 ---
 

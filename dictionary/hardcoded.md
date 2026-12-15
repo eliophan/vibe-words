@@ -19,7 +19,7 @@ sources:
   - title: "Wiktionary, Hard code"
     url: "https://en.wiktionary.org/wiki/hard_code"
     supports: "Defines the computing sense of hard code as putting fixed values in a program."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

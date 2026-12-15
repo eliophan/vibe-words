@@ -16,7 +16,7 @@ sources:
   - title: "Vercel, Environments"
     url: "https://vercel.com/docs/deployments/environments"
     supports: "Explains preview deployments used to share and test changes before production."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

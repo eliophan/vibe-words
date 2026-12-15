@@ -12,11 +12,18 @@ vague_phrases:
   - "expect this call without making a real payment"
 ai_mistake: "An AI may return a canned success value and miss that checkout calls charge twice."
 related: ["test-double", "stub-test", "spy-test"]
+confused_with:
+  - slug: test-double
+    difference: A mock is one kind of test double that checks expected calls, while test double is the umbrella term for any test stand-in.
+  - slug: stub-test
+    difference: A mock verifies expected calls, while a stub only returns canned answers without enforcing call expectations.
+  - slug: spy-test
+    difference: A mock enforces pre-programmed call expectations, while a spy records calls so the test can inspect them afterward.
 sources:
   - title: "Martin Fowler, Test Double"
     url: "https://martinfowler.com/bliki/TestDouble.html"
     supports: "Defines mocks as test doubles with expectations about calls."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +34,7 @@ A mock stands in for a dependency and checks expected interactions. It is like a
 The final result can look correct even after the code calls a dependency too often or with the wrong arguments. Real network calls can make those interaction checks slow, costly, or difficult to reproduce.
 
 ## Where the name comes from
-Mock means an imitation. Fowler uses the name for a double equipped with expectations and does not document the term's history.
+Mock means an imitation. Martin Fowler's 2006 summary of Gerard Meszaros's test-double vocabulary uses mock for a double pre-programmed with call expectations; the cited page does not document the earlier origin of the word.
 
 ## When prompting AI
 State the call, argument, and count that matter. Give the return value if the tested code also needs a response to continue.

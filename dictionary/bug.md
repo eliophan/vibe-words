@@ -16,7 +16,7 @@ sources:
   - title: "Wiktionary, Bug"
     url: "https://en.wiktionary.org/wiki/bug"
     supports: "Records the computing sense of bug as a fault in software or hardware."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -11,12 +11,15 @@ vague_phrases:
   - "write down what the feature should do"
   - "make a product plan for this feature"
 ai_mistake: "An AI may jump to database design before deciding who can export data."
-related: ["requirement", "user-story"]
+related: ["requirement", "user-story", "specification"]
+confused_with:
+  - slug: specification
+    difference: A PRD focuses on product goals, users, and success criteria for a feature, while a specification describes concrete system or change behavior.
 sources:
   - title: "Atlassian, Product requirements"
     url: "https://www.atlassian.com/agile/product-management/requirements"
     supports: "Describes what a PRD covers and how teams use it."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

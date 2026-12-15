@@ -16,7 +16,7 @@ sources:
   - title: "Wiktionary, Slop"
     url: "https://en.wiktionary.org/wiki/slop"
     supports: "Records the AI sense of slop as low-quality generated content."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

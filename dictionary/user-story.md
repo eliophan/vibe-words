@@ -16,7 +16,7 @@ sources:
   - title: "Atlassian, User stories"
     url: "https://www.atlassian.com/agile/project-management/user-stories"
     supports: "Defines user stories and describes the role, goal, and benefit format."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -16,7 +16,7 @@ sources:
   - title: "OpenAI, Model Spec"
     url: "https://model-spec.openai.com/2025-12-18.html"
     supports: "Discusses when to ask the user to clarify an ambiguous request."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

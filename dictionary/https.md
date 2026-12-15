@@ -12,7 +12,10 @@ vague_phrases:
   - make the site secure
   - fix the SSL certificate error
 ai_mistake: An AI often enables HTTPS for the main page but leaves http:// links, mixed content or a disabled certificate check in code, which removes most of the protection.
-related: [encryption, authentication]
+related: [encryption, authentication, tls]
+confused_with:
+  - slug: tls
+    difference: HTTPS is web traffic (HTTP) carried over a secure tunnel, while TLS is the underlying protocol that secures that tunnel and other network protocols too.
 english_example: "The login form was sent over plain HTTP, so anyone on the same Wi-Fi could read it."
 sources:
   - title: "Wikipedia: Transport Layer Security"

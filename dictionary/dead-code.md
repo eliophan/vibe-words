@@ -15,8 +15,8 @@ related: ["refactoring", "technical-debt"]
 sources:
   - title: "Refactoring.Guru, Dead Code"
     url: "https://refactoring.guru/smells/dead-code"
-    supports: "Describes obsolete or unused code and checking that deletion is safe."
-status: draft
+    supports: "Defines dead code as unused or obsolete code and recommends deleting unused code and unneeded files."
+status: reviewed
 updated: 2026-12-15
 ---
 

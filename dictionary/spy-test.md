@@ -12,11 +12,18 @@ vague_phrases:
   - "check which values were passed to this dependency"
 ai_mistake: "An AI may assert the retry succeeded without checking whether the retry event was emitted."
 related: ["test-double", "mock-test", "stub-test"]
+confused_with:
+  - slug: test-double
+    difference: A spy is one kind of test double that records calls, while test double is the umbrella term for any test stand-in.
+  - slug: mock-test
+    difference: A spy records calls for inspection after the fact, while a mock enforces pre-programmed call expectations.
+  - slug: stub-test
+    difference: A spy records information about how it was called, while a stub only returns canned answers.
 sources:
   - title: "Martin Fowler, Test Double"
     url: "https://martinfowler.com/bliki/TestDouble.html"
     supports: "Describes test spies as doubles that record information about how they were called."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +34,7 @@ A spy records interactions for a test to inspect after the action. It is like a 
 A return value alone cannot reveal every effect of a piece of code. Recording interactions shows whether it sent a message, wrote a metric, or passed data to the next step.
 
 ## Where the name comes from
-Spy describes observing and recording activity. Fowler uses the term for a double that keeps information about its calls. The cited source does not document the term's history.
+Spy describes observing and recording activity. Martin Fowler's 2006 summary of Gerard Meszaros's test-double vocabulary uses spies for stubs that record how they were called; the cited page does not document the earlier origin of the term.
 
 ## When prompting AI
 State which interactions are part of the behavior you want to verify. Say whether the original function may run, especially if it writes data or makes a request.
