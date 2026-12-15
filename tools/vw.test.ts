@@ -1,0 +1,336 @@
+import assert from 'node:assert/strict';
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { describe, test } from 'node:test';
+import { renderIndex, renderLlmsTxt, selectCollections, selectEntries } from './build.ts';
+import { checkCollections, loadCollections, parseCollection, type CollectionFile } from './collections.ts';
+import { checkEntries, loadDictionary, parseEntry, type Entry } from './dictionary.ts';
+import { coverage, parseNotebook } from './seed.ts';
+import { hitsExpected, inUserLanguage } from './eval.ts';
+import { checkEnglishProse, findNonEnglish } from './prose.ts';
+
+const root = join(import.meta.dirname, '..');
+
+const BODY = `
+## Explanation
+Plain words.
+
+## Why it exists
+A root problem.
+
+## Where the name comes from
+An origin.
+
+## When prompting AI
+Say the word.
+`;
+
+type Overrides = Record<string, unknown>;
+
+function yamlOf(fields: Overrides): string {
+  return Object.entries(fields)
+    .filter(([, v]) => v !== undefined)
+    .map(([k, v]) => `${k}: ${JSON.stringify(v)}`)
+    .join('\n');
+}
+
+function entryText(overrides: Overrides = {}, body = BODY): string {
+  const fields: Overrides = {
+    term: 'retry storm',
+    slug: 'retry-storm',
+    fields: ['backend-database'],
+    topics: ['retries'],
+    level: 'intermediate',
+    short_definition: 'Many clients repeat failed requests at once and overload a server that was already struggling.',
+    example_prompt: 'Add jitter to our client retries so a brief outage cannot turn into a retry storm.',
+    ai_mistake: 'It adds fixed-delay retries to every client, which all fire together.',
+    sources: [{ title: 'Example source', url: 'https://example.com/source' }],
+    status: 'draft',
+    updated: '2026-12-15',
+    ...overrides,
+  };
+  return `---\n${yamlOf(fields)}\n---\n${body}`;
+}
+
+function entry(file: string, overrides: Overrides = {}, body = BODY): Entry {
+  const parsed = parseEntry(file, entryText(overrides, body));
+  assert.ok('entry' in parsed, `fixture should parse: ${JSON.stringify(parsed)}`);
+  return parsed.entry;
+}
+
+function problemsOf(entries: Entry[]): string[] {
+  return checkEntries(entries).map((p) => p.message);
+}
+
+function parseProblems(overrides: Overrides, body = BODY): string[] {
+  const parsed = parseEntry('retry-storm.md', entryText(overrides, body));
+  assert.ok('problems' in parsed, 'expected the entry to be rejected');
+  return parsed.problems.map((p) => p.message);
+}
+
+const FILE = 'retry-storm.md';
+
+describe('vw check', () => {
+  test('accepts a complete entry', () => {
+    assert.deepEqual(problemsOf([entry(FILE)]), []);
+  });
+
+  test('rejects an entry with no sources', () => {
+    assert.match(parseProblems({ sources: [] }).join('\n'), /at least one real source/);
+  });
+
+  test('rejects unknown frontmatter keys', () => {
+    assert.match(parseProblems({ colour: 'red' }).join('\n'), /colour/);
+  });
+
+  test('rejects an unknown body section', () => {
+    assert.match(parseProblems({}, `${BODY}\n## Trivia\nx`).join('\n'), /unknown section "## Trivia"/);
+  });
+
+  test('requires the root-cause and origin sections', () => {
+    const body = BODY.replace(/## Why it exists[\s\S]*?(?=## Where)/, '').replace(/## Where the name comes from[\s\S]*?(?=## When)/, '');
+    const messages = problemsOf([entry(FILE, {}, body)]).join('\n');
+    assert.match(messages, /missing section "## Why it exists"/);
+    assert.match(messages, /missing section "## Where the name comes from"/);
+  });
+
+  test('slug must match the filename', () => {
+    assert.match(problemsOf([entry('storm.md')]).join('\n'), /slug "retry-storm" must equal the filename "storm"/);
+  });
+
+  test('one entry can belong to several fields and topics', () => {
+    const multi = entry(FILE, { fields: ['backend-database', 'deploy-ops', 'vibe-coding'], topics: ['retries', 'outages'] });
+    assert.deepEqual(problemsOf([multi]), []);
+  });
+
+  test('an entry needs at least one field, from the known list', () => {
+    assert.match(parseProblems({ fields: [] }).join('\n'), /at least one field/);
+    assert.match(parseProblems({ fields: ['cooking'] }).join('\n'), /fields\.0/);
+  });
+
+  test('fields cannot repeat', () => {
+    assert.match(problemsOf([entry(FILE, { fields: ['security', 'security'] })]).join('\n'), /fields lists the same value twice/);
+  });
+
+  test('the dictionary folder is flat', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'vw-flat-'));
+    mkdirSync(join(dir, 'security'));
+    writeFileSync(join(dir, 'security', 'retry-storm.md'), entryText());
+    assert.match(loadDictionary(dir).problems.map((p) => p.message).join('\n'), /the dictionary is flat/);
+  });
+
+  test('links must point to existing entries', () => {
+    assert.match(problemsOf([entry(FILE, { related: ['thundering-herd'] })]).join('\n'), /related points to missing entry "thundering-herd"/);
+  });
+
+  test('confused_with must be listed on both entries', () => {
+    const a = entry(FILE, { confused_with: [{ slug: 'retry', difference: 'x' }] });
+    const b = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.' });
+    assert.match(problemsOf([a, b]).join('\n'), /confused_with "retry" must be listed on both entries/);
+  });
+
+  test('two entries cannot share a label', () => {
+    const a = entry(FILE, { aliases: ['request storm'] });
+    const b = entry('request-storms.md', { term: 'request storms', slug: 'request-storms', example_prompt: 'Stop the request storms.' });
+    assert.match(problemsOf([a, b]).join('\n'), /label "request storm" is also used by/);
+  });
+
+  const tokenLlm = { term: 'token', slug: 'token-llm', example_prompt: 'Count the token usage.', short_definition: 'A small piece of text a model reads.' };
+  const accessToken = { term: 'token', slug: 'access-token', example_prompt: 'Rotate the token.', short_definition: 'A string that proves a client may call an API.' };
+
+  test('the same word with two meanings needs a sense on each entry', () => {
+    const messages = problemsOf([entry('token-llm.md', tokenLlm), entry('access-token.md', { ...accessToken, sense: 'authentication' })]).join('\n');
+    assert.match(messages, /label "token" is also used by .*give each entry a distinct "sense"/);
+  });
+
+  test('distinct senses make a shared word legal', () => {
+    const a = entry('token-llm.md', { ...tokenLlm, sense: 'language models' });
+    const b = entry('access-token.md', { ...accessToken, sense: 'authentication' });
+    assert.deepEqual(problemsOf([a, b]), []);
+    const index = renderIndex([a, b], [], 'draft');
+    assert.match(index, /\*\*token \(language models\)\*\*/);
+    assert.match(index, /\*\*token \(authentication\)\*\*/);
+  });
+
+  test('example_prompt must use the term', () => {
+    assert.match(problemsOf([entry(FILE, { example_prompt: 'Make the retries nicer.' })]).join('\n'), /example_prompt must use the term/);
+  });
+
+  test('a definition cannot use the word it defines', () => {
+    assert.match(problemsOf([entry(FILE, { short_definition: 'A retry storm is a storm of retries.' })]).join('\n'), /uses the term "retry storm" to define itself/);
+  });
+
+  test('a definition stays short', () => {
+    const long = Array.from({ length: 30 }, () => 'word').join(' ');
+    assert.match(problemsOf([entry(FILE, { short_definition: long })]).join('\n'), /has 30 words/);
+  });
+
+  test('a verified entry cannot ship unverified IPA', () => {
+    const messages = problemsOf([entry(FILE, { status: 'verified', ipa: { value: '/x/', verified: false } })]);
+    assert.match(messages.join('\n'), /unverified IPA/);
+  });
+
+  test('broader chains cannot loop', () => {
+    const a = entry(FILE, { broader: 'retry' });
+    const b = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', broader: 'retry-storm' });
+    assert.match(problemsOf([a, b]).join('\n'), /broader chain loops/);
+  });
+});
+
+describe('the real dictionary', () => {
+  test('passes every check', () => {
+    const { entries, problems } = loadDictionary(join(root, 'dictionary'));
+    assert.deepEqual(problems, []);
+    assert.ok(entries.length > 0, 'dictionary should not be empty');
+  });
+});
+
+describe('vw build', () => {
+  const pathSet = (overrides: Overrides = {}) => collectionFile({ terms: ['retry', 'retry-storm'], status: 'verified', path: { track: 'core', step: 1 }, ...overrides });
+
+  test('a release build ships only verified entries', () => {
+    const draft = entry(FILE);
+    const verified = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'verified' });
+    assert.deepEqual(selectEntries([draft, verified], [pathSet()], 'verified').map((e) => e.concept.slug), ['retry']);
+  });
+
+  test('only entries on the learning path ship; the rest stay as reference', () => {
+    const onPath = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'verified' });
+    const reference = entry(FILE, { status: 'verified' });
+    const sets = [pathSet({ terms: ['retry', 'backoff'] }), collectionFile({ slug: 'extra', terms: ['retry-storm', 'retry'], status: 'verified' })];
+    assert.deepEqual(selectEntries([onPath, reference], sets, 'verified').map((e) => e.concept.slug), ['retry']);
+  });
+
+  test('learning-path collections ship core first, then by track and step; other collections do not ship', () => {
+    const a = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.' });
+    const b = entry(FILE);
+    const sets = [pathSet({ slug: 'web-first', path: { track: 'web', step: 1 } }), pathSet({ slug: 'second', path: { track: 'core', step: 2 } }), pathSet({ slug: 'first', path: { track: 'core', step: 1 } }), collectionFile({ slug: 'extra', terms: ['retry', 'retry-storm'] })];
+    assert.deepEqual(selectCollections(sets, [a, b], 'draft').map((c) => c.slug), ['first', 'second', 'web-first']);
+  });
+
+  test('a draft build warns readers in the index', () => {
+    assert.match(renderIndex([entry(FILE)], [], 'draft'), /includes unreviewed drafts/);
+    assert.doesNotMatch(renderIndex([], [], 'verified'), /unreviewed/);
+  });
+
+  test('llms.txt lists a multi-field entry under each of its fields', () => {
+    const txt = renderLlmsTxt([entry(FILE, { fields: ['backend-database', 'deploy-ops'] })], []);
+    assert.match(txt, /## backend-database\n\n- \[retry storm\]/);
+    assert.match(txt, /## deploy-ops\n\n- \[retry storm\]/);
+  });
+
+  test('a release build drops unshipped terms from collections, and drops collections left too small', () => {
+    const verified = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'verified' });
+    const draft = entry(FILE);
+    const set = pathSet();
+    const shipped = selectEntries([verified, draft], [set], 'verified');
+    assert.deepEqual(selectCollections([set], shipped, 'verified'), []);
+    assert.deepEqual(selectCollections([set], [verified, draft], 'draft')[0]?.terms, ['retry', 'retry-storm']);
+  });
+});
+
+describe('vw seed', () => {
+  const candidates = parseNotebook(readFileSync(join(root, 'seed', 'notebook-301.txt'), 'utf8'));
+
+  test('reads all 301 notebook items', () => {
+    assert.equal(candidates.length, 301);
+    assert.equal(candidates.filter((c) => c.target === 'prompt-pattern').length, 18);
+  });
+
+  test('drops page-break artifacts from glosses', () => {
+    const gloss = (term: string) => candidates.find((c) => c.term === term)?.gloss_vi;
+    assert.equal(gloss('mutation testing'), '(removed)');
+    assert.equal(gloss('silhouette readability'), '(removed)');
+  });
+
+  test('counts a notebook term as covered through an alias', () => {
+    const { done } = coverage(candidates, [entry('idempotent.md', { term: 'idempotent', slug: 'idempotent', aliases: ['idempotency'], example_prompt: 'Make it idempotent.' })]);
+    assert.deepEqual(done.map((c) => c.term), ['idempotency']);
+  });
+});
+
+describe('vw eval grader', () => {
+  test('detects an answer in the user\'s script', () => {
+    assert.equal(inUserLanguage('Nghĩa: một thao tác cho cùng kết quả dù chạy bao nhiêu lần. Giải thích dễ hiểu: bấm nút thang máy năm lần vẫn chỉ gọi một thang. Vì sao cần nó: mạng lỗi thì phải gửi lại, nguồn gốc tên gọi từ tiếng Latin.', 'vi'), true);
+    assert.equal(inUserLanguage('The term is coyote time. It is a short grace period after leaving a ledge.', 'vi'), false);
+    assert.equal(inUserLanguage('anything', 'pt'), undefined);
+  });
+
+  test('matches the expected term case-insensitively', () => {
+    assert.equal(hitsExpected('Use **Exponential Backoff** with jitter', ['exponential backoff']), true);
+    assert.equal(hitsExpected('retry a few times', ['exponential backoff']), false);
+  });
+});
+
+describe('english-only prose', () => {
+  test('flags a Vietnamese example in a skill', () => {
+    assert.deepEqual(findNonEnglish('## Example\n\nUser: `/word cái vụ gọi lại mà không bị trừ tiền 2 lần`'), [3]);
+  });
+
+  test('allows English with IPA and arrows', () => {
+    assert.deepEqual(findNonEnglish('ipa: /ˌaɪdəmˈpoʊtənt/ → see "café" and naïve'), []);
+  });
+
+  test('the repo prose is English', () => {
+    assert.deepEqual(checkEnglishProse(root), []);
+  });
+});
+
+function collectionFile(overrides: Overrides = {}, intro = 'Why these belong together.'): CollectionFile {
+  const fields: Overrides = {
+    title: 'Retries',
+    slug: 'retries',
+    summary: 'Retrying without harm.',
+    level: 'intermediate',
+    terms: ['retry-storm', 'retry'],
+    status: 'draft',
+    updated: '2026-12-15',
+    ...overrides,
+  };
+  const parsed = parseCollection('retries.md', `---\n${yamlOf(fields)}\n---\n${intro}\n`);
+  assert.ok('collection' in parsed, `collection fixture should parse: ${JSON.stringify(parsed)}`);
+  return parsed;
+}
+
+describe('collections', () => {
+  test('two collections cannot share a step in the same track', () => {
+    const real = loadDictionary(join(root, 'dictionary')).entries;
+    const terms = real.slice(0, 2).map((e) => e.concept.slug);
+    const problems = checkCollections([collectionFile({ slug: 'a', terms, path: { track: 'game', step: 3 } }), collectionFile({ slug: 'b', terms, path: { track: 'game', step: 3 } }), collectionFile({ slug: 'c', terms, path: { track: 'web', step: 3 } })], real);
+    assert.deepEqual(problems.map((p) => p.message).filter((m) => m.includes('step')), ['game step 3 is already used by "a"; each step in a track needs its own number']);
+  });
+
+  const entries = () => [entry(FILE), entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.' })];
+
+  test('accepts a complete collection', () => {
+    assert.deepEqual(checkCollections([collectionFile()], entries()), []);
+  });
+
+  test('one entry can sit in several collections', () => {
+    const other = collectionFile({ slug: 'outages', title: 'Outages', terms: ['retry-storm', 'retry'] });
+    const fixed = { ...other, file: 'outages.md' };
+    assert.deepEqual(checkCollections([collectionFile(), fixed], entries()), []);
+  });
+
+  test('terms must exist and appear once', () => {
+    const messages = checkCollections([collectionFile({ terms: ['retry', 'retry', 'thundering-herd'] })], entries()).map((p) => p.message).join('\n');
+    assert.match(messages, /same entry twice/);
+    assert.match(messages, /missing entry "thundering-herd"/);
+  });
+
+  test('a collection explains its order', () => {
+    assert.match(checkCollections([collectionFile({}, '')], entries()).map((p) => p.message).join('\n'), /add a short intro/);
+  });
+
+  test('a collection is small enough to learn in one sitting', () => {
+    const parsed = parseCollection('big.md', `---\n${yamlOf({ title: 'Big', slug: 'big', summary: 's', level: 'beginner', terms: Array.from({ length: 13 }, (_, i) => `t${i}`), status: 'draft', updated: '2026-12-15' })}\n---\nx`);
+    assert.ok('problems' in parsed && /terms/.test(parsed.problems[0]!.message));
+  });
+
+  test('the real collections pass every check', () => {
+    const { collections, problems } = loadCollections(join(root, 'collections'));
+    assert.deepEqual(problems, []);
+    assert.deepEqual(checkCollections(collections, loadDictionary(join(root, 'dictionary')).entries), []);
+  });
+});

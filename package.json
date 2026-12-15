@@ -1,0 +1,27 @@
+{
+  "name": "vibe-words",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "check": "node tools/vw.ts check",
+    "build": "node tools/vw.ts build",
+    "seed": "node tools/vw.ts seed",
+    "sources": "node tools/vw.ts sources",
+    "stats": "node tools/vw.ts stats",
+    "try": "node tools/vw.ts try",
+    "eval": "node tools/vw.ts eval",
+    "test": "node --test tools/*.test.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}
