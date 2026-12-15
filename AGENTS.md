@@ -1,3 +1,28 @@
+# vibe-words
+
+A dictionary of precise English words for working with AI, shipped as Markdown entries, seven skills and a website. Commands and folder layout are in `README.md`.
+
+## Entries
+
+- Before writing or editing an entry, read `docs/authoring.md`.
+- Every claim in an entry rests on a source you opened and read. Cite only those sources, and write only what they support. When no real source supports a claim, cut the claim.
+- An entry moves from `draft` to `reviewed` only after a different model or person has checked it against its sources. Only Elio promotes an entry to `verified`.
+- Prose in the repository is English. Other languages belong only in `evals/cases.json` and test fixtures; `npm run check` enforces this.
+
+## Generated files
+
+`skills/*/references/` is generated. Change `dictionary/`, `collections/` or `tools/build.ts`, then run `npm run build` and commit the result; `npm run check` fails while the bundle is out of date.
+
+## Website
+
+The site is open essay prose: every section visible on load, no auto-animation, no cards, no blue. Keep the Newsreader serif, the strike-through and the amber highlighter.
+
+## Done means
+
+`npm run check`, `npm test`, `npm run typecheck`, `npx tsc -p site --noEmit` and `npm run build --prefix site` all pass.
+
+Every push to `main` deploys vibe-words.com, and the repository is public.
+
 ## Agent skills
 
 ### Issue tracker

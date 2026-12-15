@@ -19,5 +19,5 @@ jobs:
       - run: npm test
       - run: npm run check
       - run: npm run build
-      - name: dist and fallback match the dictionary
-        run: git diff --exit-code -- dist fallback
+      - name: skill bundles match the dictionary
+        run: git diff --exit-code -- skills

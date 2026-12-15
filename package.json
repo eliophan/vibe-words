@@ -8,7 +8,6 @@
   "scripts": {
     "check": "node tools/vw.ts check",
     "build": "node tools/vw.ts build",
-    "seed": "node tools/vw.ts seed",
     "sources": "node tools/vw.ts sources",
     "stats": "node tools/vw.ts stats",
     "try": "node tools/vw.ts try",
