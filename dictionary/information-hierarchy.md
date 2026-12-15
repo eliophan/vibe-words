@@ -1,6 +1,7 @@
 ---
 term: "information hierarchy"
 slug: information-hierarchy
+aliases: ["visual hierarchy"]
 fields: ["frontend-ui"]
 topics: ["layout", "visual-design"]
 level: beginner
