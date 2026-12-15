@@ -1,9 +1,8 @@
 import { useEffect, useRef, useState } from "react"
-import { ChevronRight, Moon, PanelLeft, Search, Sun } from "lucide-react"
+import { ArrowRight, Menu, Moon, Search, Sun, Terminal } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Command, CommandDialog, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command"
 import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet"
-import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { PromptExample } from "@/components/prompt-example"
 import type { Page } from "@/lib/catalog"
 
@@ -18,9 +17,9 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
   const [theme, setTheme] = useState<Theme | undefined>()
   const [searchOpen, setSearchOpen] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
-  const [sidebarOpen, setSidebarOpen] = useState(true)
   const main = useRef<HTMLElement>(null)
   const searchTrigger = useRef<HTMLButtonElement>(null)
+  const menuTrigger = useRef<HTMLButtonElement>(null)
   const moveFocus = useRef(false)
   const [sectionId, entryId] = route.split("/")
   const selected = [...pages, ...lessons].find(page => page.id === sectionId) ?? pages[0]
@@ -87,64 +86,68 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
   }
 
   const navigation = (
-    <>
-      <a href="#core" className="wordmark" onClick={event => { event.preventDefault(); navigate("core") }}>vibe-words</a>
-      <nav aria-label="Library" className="library-nav">
-        {navigationGroups.map(({ label, links }) => (
-          <div className="nav-group" key={label}>
-            <p>{label}</p>
-            <ul role="list" aria-label={label}>
-              {links.map(page => (
-                <li key={page.id}>
-                  <a href={pageLink(page.id)} aria-current={selected.id === page.id ? "page" : undefined}
-                    onClick={event => { event.preventDefault(); navigate(page.id) }}>{page.label}</a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </nav>
-    </>
+    <nav aria-label="Library" className="library-nav">
+      {navigationGroups.map(({ label, links }) => (
+        <div className="nav-group" key={label}>
+          <p>{label}</p>
+          <ul role="list" aria-label={label}>
+            {links.map(page => (
+              <li key={page.id}>
+                <a href={pageLink(page.id)} aria-current={selected.id === page.id ? "page" : undefined}
+                  onClick={event => { event.preventDefault(); navigate(page.id) }}>{page.label}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </nav>
+  )
+
+  const themeButton = (
+    <Button variant="outline" size="icon-sm" className="header-control theme-switch" aria-label="Dark mode"
+      aria-pressed={theme === "dark"} title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+      onClick={() => chooseTheme(document.documentElement.classList.contains("dark") ? "light" : "dark")}>
+      <Moon className="theme-moon" aria-hidden="true" />
+      <Sun className="theme-sun" aria-hidden="true" />
+    </Button>
   )
 
   return (
-    <div className="docs-shell" data-collapsed={!sidebarOpen}>
+    <div className="docs-shell">
       <a className="skip-link" href="#main" onClick={event => {
         event.preventDefault()
         main.current?.focus()
       }}>Skip to content</a>
-      <aside className="desktop-sidebar">{navigation}</aside>
-      <div className="docs-main">
-        <header className="toolbar">
-          <div className="toolbar-context">
-            <Button variant="ghost" size="icon-sm" className="desktop-toggle" aria-label="Toggle sidebar"
-              aria-expanded={sidebarOpen} onClick={() => setSidebarOpen(value => !value)}>
-              <PanelLeft aria-hidden="true" />
-            </Button>
-            <Button variant="ghost" size="icon-sm" className="mobile-toggle" aria-label="Open navigation"
-              aria-expanded={mobileOpen} onClick={() => setMobileOpen(true)}>
-              <PanelLeft aria-hidden="true" />
-            </Button>
-            <span className="toolbar-label">{lessons.includes(selected) ? "Core" : selected.label}</span>
-            {lessons.includes(selected) && <ChevronRight className="breadcrumb-chevron" aria-hidden="true" />}
-            {lessons.includes(selected) && <span className="toolbar-label toolbar-section">{selected.label}</span>}
-          </div>
+      <header className="site-header">
+        <a className="header-announcement" href="#core" onClick={event => { event.preventDefault(); navigate("core") }}>
+          New to vibe coding? Start with Core <ArrowRight aria-hidden="true" />
+        </a>
+        <div className="toolbar">
+          <a href="#core" className="home-mark" aria-label="vibe-words home"
+            onClick={event => { event.preventDefault(); navigate("core") }}>
+            <Terminal aria-hidden="true" />
+          </a>
           <div className="toolbar-actions">
-            <Button ref={searchTrigger} variant="outline" size="sm" className="search-trigger" aria-label="Search dictionary"
+            {themeButton}
+            <Button ref={searchTrigger} variant="outline" size="sm" className="header-control search-trigger"
+              aria-label="Search dictionary" aria-keyshortcuts="Meta+K Control+K /"
               onClick={() => setSearchOpen(true)}>
               <Search data-icon="inline-start" aria-hidden="true" />
               <span>Search</span>
               <kbd aria-hidden="true">⌘ K</kbd>
             </Button>
-            <ToggleGroup aria-label="Color theme" value={theme ? [theme] : []} onValueChange={values => {
-              const [value] = values
-              if (value === "light" || value === "dark") chooseTheme(value)
-            }} className="theme-switch" size="sm">
-              <ToggleGroupItem value="light" aria-label="Light theme" title="Light theme"><Sun aria-hidden="true" /></ToggleGroupItem>
-              <ToggleGroupItem value="dark" aria-label="Dark theme" title="Dark theme"><Moon aria-hidden="true" /></ToggleGroupItem>
-            </ToggleGroup>
+            <a className="header-setup" href="#setup" onClick={event => { event.preventDefault(); navigate("setup") }}>
+              Setup
+            </a>
           </div>
-        </header>
+          <Button ref={menuTrigger} variant="ghost" size="icon-sm" className="header-control mobile-toggle" aria-label="Open navigation"
+            aria-haspopup="dialog" aria-expanded={mobileOpen} onClick={() => setMobileOpen(true)}>
+            <Menu aria-hidden="true" />
+          </Button>
+        </div>
+      </header>
+      <aside className="desktop-sidebar">{navigation}</aside>
+      <div className="docs-main">
         <main className="reading-column" id="main" ref={main} tabIndex={-1}>
           <h1>{selected.label}</h1>
           <p className="page-description">{selected.description}</p>
@@ -168,7 +171,19 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
       <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
         <SheetContent side="left" className="mobile-sidebar">
           <SheetTitle className="sr-only">Library navigation</SheetTitle>
+          <div className="drawer-heading">
+            <span className="home-mark" aria-hidden="true"><Terminal /></span>
+          </div>
           {navigation}
+          <div className="drawer-actions">
+            <Button variant="outline" className="header-control search-trigger" aria-label="Search dictionary" onClick={() => {
+              setMobileOpen(false)
+              setSearchOpen(true)
+            }}>
+              <Search aria-hidden="true" /> Search
+            </Button>
+            {themeButton}
+          </div>
         </SheetContent>
       </Sheet>
       <CommandDialog
@@ -177,7 +192,10 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
         open={searchOpen}
         onOpenChange={open => {
           setSearchOpen(open)
-          if (!open) searchTrigger.current?.focus()
+          if (!open) {
+            const trigger = searchTrigger.current?.getClientRects().length ? searchTrigger.current : menuTrigger.current
+            trigger?.focus()
+          }
         }}
       >
         <Command>
