@@ -5,7 +5,7 @@ fields: ["vibe-coding", "ai-agents"]
 topics: ["process", "automation"]
 level: beginner
 short_definition: "Use software or equipment to carry out a task with less direct human effort."
-example_prompt: "Automate the daily creation of sales-summary.csv from sales.csv. Validate both required columns and leave the prior report in place if validation fails."
+example_prompt: "Automate the daily creation of sales-summary.csv from sales.csv. Check that the date and amount columns exist and leave the prior report in place if validation fails."
 vague_phrases:
   - "make the script do this by itself"
   - "stop making me repeat these same steps"
@@ -14,8 +14,8 @@ related: ["workflow"]
 sources:
   - title: "Wiktionary, automate"
     url: "https://en.wiktionary.org/wiki/automate"
-    supports: "Gives the derivation from automation and defines changing a process so it works automatically."
-status: draft
+    supports: "Gives the verb as formed from automation and defines it as replacing or enhancing human labor with machines."
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +26,7 @@ Think of a timer that switches a porch light on each evening. When you automate 
 Recurring work takes time and depends on someone remembering when to act. If its inputs and rules are predictable, a system can repeat the steps consistently.
 
 ## Where the name comes from
-The source traces the verb to “automation.” The related word “automatic” describes something that acts on its own once set in motion.
+The source says the verb was formed from the noun “automation” by dropping its ending. The cited source does not document a fuller history.
 
 ## When prompting AI
 Give the trigger, inputs, and expected result. Say what requires approval and what the system should do if a run fails.

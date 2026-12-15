@@ -16,7 +16,7 @@ sources:
   - title: "Wikipedia, Action item"
     url: "https://en.wikipedia.org/wiki/Action_item"
     supports: "Describes a task recorded after discussion and typically assigned to an owner."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

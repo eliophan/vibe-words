@@ -15,7 +15,7 @@ sources:
   - title: "Wiktionary, headline"
     url: "https://en.wiktionary.org/wiki/headline"
     supports: "Gives head and line as the parts of the term and describes the prominent title above an article."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

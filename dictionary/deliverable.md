@@ -14,8 +14,8 @@ related: ["workflow"]
 sources:
   - title: "Wiktionary, deliverable"
     url: "https://en.wiktionary.org/wiki/deliverable"
-    supports: "Gives the formation from deliver and defines the noun as a tangible or intangible project product."
-status: draft
+    supports: "Gives the formation from deliver and defines the noun as the tangible end product, that which will be delivered."
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -16,7 +16,7 @@ sources:
   - title: "Wiktionary, bullet point"
     url: "https://en.wiktionary.org/wiki/bullet_point"
     supports: "Defines both the mark that starts a list line and the item marked by it."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

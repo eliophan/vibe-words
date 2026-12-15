@@ -16,8 +16,8 @@ related: ["lead-marketing", "conversion-rate"]
 sources:
   - title: "Amazon Ads, What is the marketing funnel?"
     url: "https://advertising.amazon.com/library/guides/marketing-funnel"
-    supports: "Describes stages from awareness through purchase and illustrates the model with a funnel."
-status: draft
+    supports: "Describes the marketing funnel as a framework for the journey customers take on their path to purchase, in stages."
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -11,11 +11,14 @@ vague_phrases:
   - "summarize the findings and the decision we need"
 ai_mistake: "An AI may shorten each section evenly and leave the actual decision near the end."
 related: ["stakeholder"]
+confused_with:
+  - slug: tldr
+    difference: "An executive summary is a short section that condenses a report for decision-makers, while a TL;DR is a one- or two-sentence summary line on any long message."
 sources:
   - title: "Wikipedia, Executive summary"
     url: "https://en.wikipedia.org/wiki/Executive_summary"
     supports: "Describes the short report overview, its decision-making readers, and common contents."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

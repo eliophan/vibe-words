@@ -15,7 +15,7 @@ sources:
   - title: "Atlassian, Meeting minutes template"
     url: "https://www.atlassian.com/software/confluence/templates/meeting-notes"
     supports: "Shows a meeting record with discussion points, decisions, and action items."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -15,8 +15,8 @@ related: ["standard-operating-procedure", "automate"]
 sources:
   - title: "Wikipedia, Workflow"
     url: "https://en.wikipedia.org/wiki/Workflow"
-    supports: "Defines an organized sequence of activity and documents the spelling work flow."
-status: draft
+    supports: "Defines workflow as orchestrated, repeatable patterns of activity organized into processes."
+status: reviewed
 updated: 2026-12-15
 ---
 

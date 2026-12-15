@@ -17,7 +17,7 @@ sources:
   - title: "Google Ads Help, About keywords"
     url: "https://support.google.com/google-ads/answer/6323?hl=en"
     supports: "Defines keywords as words or phrases used to match ads to search terms and related content."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

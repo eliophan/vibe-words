@@ -15,8 +15,8 @@ related: ["meeting-notes"]
 sources:
   - title: "Wiktionary, agenda"
     url: "https://en.wiktionary.org/wiki/agenda"
-    supports: "Gives the Latin derivation and the modern meaning of a list of matters to discuss."
-status: draft
+    supports: "Traces the word to Latin agenda, things that ought to be done, and defines it as a list of matters to be taken up, as at a meeting."
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +27,7 @@ An agenda is like a route for a day of errands. It shows which stops the group p
 Meeting time is limited and participants may have different goals. Without an order, an easy topic can use the time needed for a harder decision.
 
 ## Where the name comes from
-The source traces “agenda” to a Latin form meaning “things to be done.”
+The source traces “agenda” to Latin *agenda*, meaning “things that ought to be done,” from the verb *agō*, “to do.”
 
 ## When prompting AI
 Give the meeting length, audience, and decisions needed. Ask for time limits and name any material people should read before the meeting.

@@ -17,7 +17,7 @@ sources:
   - title: "Wikipedia, Lead generation"
     url: "https://en.wikipedia.org/wiki/Lead_generation"
     supports: "Describes leads through interest in an offer and contact information captured for follow-up."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

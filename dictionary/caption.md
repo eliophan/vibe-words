@@ -16,7 +16,7 @@ sources:
   - title: "Wiktionary, caption"
     url: "https://en.wiktionary.org/wiki/caption"
     supports: "Defines the noun as a short explanation attached to an illustration or picture."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

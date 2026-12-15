@@ -16,7 +16,7 @@ sources:
   - title: "Wikipedia, Standard operating procedure"
     url: "https://en.wikipedia.org/wiki/Standard_operating_procedure"
     supports: "Expands SOP and describes step-by-step instructions for routine operations."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

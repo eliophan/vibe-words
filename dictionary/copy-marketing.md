@@ -17,7 +17,7 @@ sources:
   - title: "Wikipedia, Copywriting"
     url: "https://en.wikipedia.org/wiki/Copywriting"
     supports: "Identifies copy as written content produced for advertising or other marketing."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

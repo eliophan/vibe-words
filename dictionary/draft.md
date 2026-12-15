@@ -11,12 +11,12 @@ vague_phrases:
   - "write a rough first version"
   - "give me something I can edit"
 ai_mistake: "An AI may invent a date to make a message read like it is ready to send."
-related: ["outline", "proofread"]
+related: ["outline", "proofread", "wip"]
 sources:
   - title: "Wiktionary, draft"
     url: "https://en.wiktionary.org/wiki/draft"
     supports: "Defines the noun as a preliminary written work."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

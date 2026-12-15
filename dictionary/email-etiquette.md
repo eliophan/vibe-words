@@ -15,7 +15,7 @@ sources:
   - title: "Wikipedia, Etiquette in technology"
     url: "https://en.wikipedia.org/wiki/Etiquette_in_technology"
     supports: "Describes email courtesy and different expectations for primary and copied recipients."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -17,7 +17,7 @@ sources:
   - title: "Buffer, What are Twitter threads?"
     url: "https://buffer.com/social-media-terms/twitter-threads"
     supports: "Defines a series of connected posts that can tell a longer story or develop an argument."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

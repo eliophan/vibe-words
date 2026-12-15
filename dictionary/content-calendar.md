@@ -16,7 +16,7 @@ sources:
   - title: "Buffer, How to create a social media content calendar"
     url: "https://buffer.com/resources/social-media-calendar/"
     supports: "Shows a publishing schedule that helps teams plan social posts in advance."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

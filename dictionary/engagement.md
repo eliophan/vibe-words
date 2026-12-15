@@ -17,7 +17,7 @@ sources:
   - title: "Buffer, Social media engagement guide"
     url: "https://buffer.com/resources/social-media-engagement-guide/"
     supports: "Defines social media engagement and lists interactions such as likes, comments, shares, and replies."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

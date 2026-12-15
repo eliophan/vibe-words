@@ -14,8 +14,8 @@ related: ["action-item", "email-etiquette"]
 sources:
   - title: "Wiktionary, follow-up"
     url: "https://en.wiktionary.org/wiki/follow-up"
-    supports: "Defines the noun as a continuation or later action."
-status: draft
+    supports: "Defines the noun as an action taken in response to an earlier event, and as a message posted in reply to an earlier one."
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +26,7 @@ A follow-up can be as simple as calling the repair shop after dropping off your 
 The next step may depend on an answer that nobody has yet. Without a later check, both sides can assume the other is handling it.
 
 ## Where the name comes from
-“Follow” points to something that comes later. The source uses the phrase for a continuation or a check on what happened afterward. The cited source does not document the history of this use.
+The noun comes from the verb phrase “follow up,” where “follow” means to come after. The cited source does not document the history of this use.
 
 ## When prompting AI
 Give the prior exchange, the open question, and any deadline. Ask the AI to use a detail the recipient will recognize.
