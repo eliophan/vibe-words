@@ -1,7 +1,7 @@
 ---
 term: Multi-factor authentication
 slug: multi-factor-authentication
-aliases: [MFA, 2FA, two-factor authentication]
+aliases: [MFA]
 fields: [security, backend-database]
 topics: [authentication, login]
 level: beginner
@@ -25,7 +25,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Credential Stuffing Prevention"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html"
     supports: "MFA is described as by far the best defense against most password-related attacks, citing analysis suggesting it would have stopped 99.9% of account compromises"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

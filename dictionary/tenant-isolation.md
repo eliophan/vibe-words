@@ -1,7 +1,7 @@
 ---
 term: Tenant isolation
 slug: tenant-isolation
-aliases: [multi-tenant security, cross-tenant data leak]
+aliases: [multi-tenant security]
 fields: [security, backend-database]
 topics: [multi-tenancy, access-control]
 level: advanced
@@ -19,7 +19,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Multi-Tenant Application Security"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html"
     supports: "multi-tenant applications serve multiple customers from shared infrastructure, code and often databases; one vulnerability can expose all tenants' data; sections on preventing cross-tenant data access, cache and session isolation, and file storage isolation"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

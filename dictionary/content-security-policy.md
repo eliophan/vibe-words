@@ -24,7 +24,7 @@ sources:
   - title: "web.dev: Security headers quick reference"
     url: "https://web.dev/articles/security-headers"
     supports: "CSP is listed among headers for sites that handle sensitive user data"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

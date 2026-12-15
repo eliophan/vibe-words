@@ -1,12 +1,12 @@
 ---
 term: Fail open
 slug: fail-open
-aliases: [failing open, not failing securely, fail closed]
+aliases: [failing open, not failing securely]
 fields: [security, backend-database]
 topics: [error-handling, access-control]
 level: intermediate
 short_definition: When a check or system breaks, it lets the request through instead of blocking it, which turns an error into a security hole.
-example_prompt: "In the authorization middleware, make the check fail closed: if the permission lookup throws or times out, return 403 and log the error. Never call next() inside a catch block. Add a test where the permission service is down and the route must be denied."
+example_prompt: "Make sure the authorization middleware does not fail open: if the permission lookup throws or times out, fail closed by returning 403 and logging the error. Never call next() inside a catch block. Add a test where the permission service is down and the route must be denied."
 vague_phrases:
   - if the auth service is down just let them in
   - what happens when the check throws an error
@@ -24,7 +24,7 @@ sources:
   - title: "OWASP Top 10:2025, A01 Broken Access Control"
     url: "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/"
     supports: "deny by default: access should be granted only for particular capabilities, roles or users"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

@@ -6,7 +6,7 @@ fields: [security, deploy-ops, backend-database]
 topics: [headers, transport-security]
 level: intermediate
 short_definition: A response header telling the browser to use only HTTPS for your site for a set time, even if someone uses an http link.
-example_prompt: "Send Strict-Transport-Security: max-age=31536000 on all HTTPS responses of the production site. Do not send it on http or localhost. First confirm every subdomain works on HTTPS, and tell me what happens if I need to go back."
+example_prompt: "Enable HSTS by sending Strict-Transport-Security: max-age=300 on all HTTPS responses of the production site, then plan raising max-age to 31536000 once verified. Do not send it on http or localhost. First confirm every subdomain works on HTTPS before adding includeSubDomains."
 vague_phrases:
   - force the site to always use https
   - redirect http to https permanently
@@ -19,7 +19,7 @@ sources:
   - title: "web.dev: Security headers quick reference"
     url: "https://web.dev/articles/security-headers"
     supports: "Strict-Transport-Security tells the browser it should never load the site over HTTP and use HTTPS instead, without a redirect, for the duration set in the header; example max-age=31536000"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

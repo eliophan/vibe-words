@@ -19,7 +19,7 @@ sources:
   - title: "MDN Web Docs: JavaScript prototype pollution"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/Prototype_pollution"
     supports: "attacker can add or modify properties on an object's prototype so malicious values unexpectedly appear on objects; can cause logic errors or XSS; explains the prototype chain up to Object.prototype"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

@@ -22,7 +22,7 @@ sources:
   - title: "MDN Web Docs: Subresource Integrity implementation"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/SRI"
     supports: "examples of script tags with integrity (sha384) and crossorigin=anonymous attributes; how to generate a hash with openssl"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

@@ -1,7 +1,7 @@
 ---
 term: Information disclosure
 slug: information-disclosure
-aliases: [information leak, data leakage, verbose errors]
+aliases: [information leak, data leakage]
 fields: [security, backend-database]
 topics: [error-handling, data-exposure]
 level: beginner
@@ -25,7 +25,7 @@ sources:
   - title: "OWASP Top 10:2025, A01 Broken Access Control"
     url: "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/"
     supports: "failures of access control typically lead to unauthorized information disclosure; CWE-200 Exposure of Sensitive Information to an Unauthorized Actor"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

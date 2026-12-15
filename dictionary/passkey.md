@@ -19,7 +19,7 @@ sources:
   - title: "MDN Web Docs: Passkeys"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Authentication/Passkeys"
     supports: "passkeys let users authenticate without entering passwords; a public/private key pair bound to a user's account on a site; the private key lives in an authenticator, the public key on the server; scope helps defend against phishing"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

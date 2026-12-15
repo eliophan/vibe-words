@@ -21,7 +21,7 @@ sources:
   - title: "OWASP GenAI: LLM07:2025 System Prompt Leakage"
     url: "https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/"
     supports: "system prompts can contain sensitive information not meant to be discovered; the system prompt should not be considered a secret or used as a security control; credentials and connection strings should not be in it; the real risk is the underlying elements such as guardrail bypass or improper separation of privileges; attackers can often infer guardrails by interacting with the app"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

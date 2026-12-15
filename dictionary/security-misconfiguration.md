@@ -1,7 +1,7 @@
 ---
 term: Security misconfiguration
 slug: security-misconfiguration
-aliases: [insecure defaults, misconfiguration]
+aliases: [misconfiguration]
 fields: [security, deploy-ops, backend-database]
 topics: [configuration, owasp]
 level: beginner
@@ -19,7 +19,7 @@ sources:
   - title: "OWASP Top 10:2025, A02 Security Misconfiguration"
     url: "https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/"
     supports: "second in the 2025 list; 100% of tested applications had some form; a system, application or cloud service set up incorrectly from a security perspective; examples: missing hardening, improper cloud permissions, unnecessary features enabled, default accounts and passwords unchanged, error handling that reveals stack traces"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

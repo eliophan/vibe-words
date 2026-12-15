@@ -1,12 +1,12 @@
 ---
 term: SameSite cookie
 slug: samesite-cookie
-aliases: [SameSite attribute, SameSite=Lax]
+aliases: [SameSite attribute]
 fields: [security, backend-database, frontend-ui]
 topics: [cookies, browser-security]
 level: intermediate
 short_definition: A cookie setting that tells the browser whether to send the cookie on requests that start from a different site.
-example_prompt: "Set the session cookie to SameSite=Lax. Use SameSite=Strict for the admin area cookie. Only use SameSite=None; Secure on the cookie for the embedded widget at /embed, and explain why."
+example_prompt: "Set the SameSite attribute on our cookies: use SameSite=Lax for the session cookie, SameSite=Strict for the admin area cookie, and only use SameSite=None; Secure on the cookie for the embedded widget at /embed, with a note explaining why."
 vague_phrases:
   - cookie not sent when coming from another site
   - the login cookie disappears on redirect
@@ -20,20 +20,20 @@ english_example: "The cookie was missing after the payment redirect because it w
 sources:
   - title: "web.dev: SameSite cookies explained"
     url: "https://web.dev/articles/samesite-cookies-explained"
-    supports: "Strict sends the cookie only in a first-party context; Lax also allows it on top-level navigations such as following a link; None sends it in all contexts and is for widgets, embeds and cross-site sign-in"
+    supports: "Strict sends the cookie only in a first-party context; Lax also allows it on top-level navigations such as following a link; None sends it in all contexts and requires Secure; modern browsers treat cookies without SameSite as Lax by default"
   - title: "web.dev: \"Same-site\" and \"same-origin\""
     url: "https://web.dev/articles/same-site-same-origin"
     supports: "explains what same-site and same-origin mean and how they differ"
   - title: "MDN Web Docs: Secure cookie configuration"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/Cookies"
     supports: "set SameSite to Strict or Lax to restrict sending cookies on requests from a different site; a partial defense against CSRF, clickjacking and some cross-site leaks"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 
 ## Explanation
-A cookie has a home site. SameSite says whether the browser may attach it when a request starts from some other site, such as a link in an email or a hidden form on a stranger's page.
-`Strict` means never from another site. `Lax` allows it when you click a link to the site. `None` means always.
+Think of a club wristband that only works when you walk through the club's own door, not when a stranger hands in a slip on your behalf. A cookie has a home site, and SameSite tells the browser whether to attach it when a request starts from another site, such as a link in an email or a hidden form on a stranger's page.
+`Strict` means never from another site. `Lax` allows it on top-level navigations such as clicking a link, and modern browsers default to `Lax` if you omit the attribute. `None` sends it in all contexts and requires `Secure`.
 
 ## Why it exists
 Browsers used to attach cookies to every request to a site, including ones started by other sites. That made it easy to trick a browser into acting as a logged-in user.

@@ -22,7 +22,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Clickjacking Defense"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Clickjacking_Defense_Cheat_Sheet.html"
     supports: "also known as UI redress attacks; three mechanisms: X-Frame-Options or CSP frame-ancestors headers, SameSite cookies, and JavaScript frame-busters"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

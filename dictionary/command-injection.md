@@ -6,7 +6,7 @@ fields: [security, backend-database]
 topics: [injection, input-handling]
 level: intermediate
 short_definition: A flaw where user input gets added to a command run by the operating system, so the user can run extra commands.
-example_prompt: "Remove command injection from the PDF export: do not build a shell string with the file name. Call the converter with child_process.execFile and an argument array, validate the name against ^[a-z0-9-]+$, and add a test with the value 'a; touch /tmp/pwned'."
+example_prompt: "Remove command injection from the PDF export: do not build a shell string with the file name. Call the converter with child_process.execFile and an argument array, validate the name against ^[a-z0-9-]+$, and add a test with the value 'a; echo test'."
 vague_phrases:
   - run a shell command with the user's input
   - user can run commands on my server
@@ -19,7 +19,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: OS Command Injection Defense"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html"
     supports: "command injection occurs when software builds a system command from externally influenced input without neutralizing special elements; example where a calc & echo value runs two commands; the page has Primary Defenses and Additional Defenses sections"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

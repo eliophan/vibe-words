@@ -19,7 +19,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Forgot Password"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html"
     supports: "the forgot-password flow is a common source of vulnerabilities such as user enumeration; return a consistent message for existent and non-existent accounts; keep response time uniform"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

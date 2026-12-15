@@ -27,7 +27,7 @@ sources:
   - title: "MDN Web Docs: Operational security"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Operational_security"
     supports: "defenses against supply chain attacks are about securing the development process, including development environment, dependency management and monitoring"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

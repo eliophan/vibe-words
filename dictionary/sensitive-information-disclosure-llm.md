@@ -22,7 +22,7 @@ sources:
   - title: "OWASP GenAI: LLM02:2025 Sensitive Information Disclosure"
     url: "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/"
     supports: "sensitive information includes personal identifiable information, financial details, health records, confidential business data, security credentials and legal documents; LLM apps risk exposing it through output; mitigations include data sanitization, input validation and clear terms of use"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

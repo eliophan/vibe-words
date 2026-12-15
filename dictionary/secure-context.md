@@ -1,7 +1,7 @@
 ---
 term: Secure context
 slug: secure-context
-aliases: [secure contexts, potentially trustworthy origin]
+aliases: [secure contexts]
 fields: [security, frontend-ui]
 topics: [browser-security, transport-security]
 level: intermediate
@@ -19,7 +19,7 @@ sources:
   - title: "MDN Web Docs: Secure contexts"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Secure_Contexts"
     supports: "a secure context meets a defined standard of authentication and confidentiality; many Web APIs and features are accessible only in a secure context; https, localhost and file URLs are secure, plain http on a normal host is not"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

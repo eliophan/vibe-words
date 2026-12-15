@@ -1,7 +1,7 @@
 ---
 term: Open redirect
 slug: open-redirect
-aliases: [unvalidated redirect, unvalidated redirects and forwards]
+aliases: [unvalidated redirect]
 fields: [security, backend-database, frontend-ui]
 topics: [phishing, input-handling]
 level: intermediate
@@ -19,7 +19,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Unvalidated Redirects and Forwards"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html"
     supports: "possible when an app accepts untrusted input that decides the redirect URL; attackers can launch phishing and steal credentials; the link looks trustworthy because the server name matches; an approved destination ID is preferable to accepting arbitrary URLs; refers to CWE-601 on open redirects"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

@@ -1,7 +1,7 @@
 ---
 term: Federated identity
 slug: federated-identity
-aliases: [identity provider login, login with Google]
+aliases: [federated sign-in]
 fields: [security, backend-database]
 topics: [authentication, login]
 level: intermediate
@@ -19,7 +19,7 @@ sources:
   - title: "MDN Web Docs: Federated identity"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Authentication/Federated_identity"
     supports: "the website delegates authentication to an Identity Provider (IdP); the website is the Relying Party (RP) and trusts the IdP; the IdP returns a token the site must check is valid; it is more an architecture than an authentication method"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

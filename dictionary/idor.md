@@ -24,7 +24,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Insecure Direct Object Reference Prevention"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html"
     supports: "IDOR arises when attackers access or modify objects by manipulating identifiers in URLs or parameters; it occurs due to missing access control checks; three ingredients start with an object and a reference to it"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

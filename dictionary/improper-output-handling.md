@@ -21,7 +21,7 @@ sources:
   - title: "OWASP GenAI: LLM05:2025 Improper Output Handling"
     url: "https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/"
     supports: "insufficient validation, sanitization and handling of LLM outputs before they are passed downstream; can result in XSS and CSRF in browsers and SSRF, privilege escalation or remote code execution on backends; treat the model as any other user with a zero-trust approach; use context-aware output encoding, parameterized queries and strict CSP"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

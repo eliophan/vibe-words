@@ -27,7 +27,7 @@ sources:
   - title: "OWASP Top 10:2025, A01 Broken Access Control"
     url: "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/"
     supports: "CWE-918 Server-Side Request Forgery is listed among the notable CWEs in this 2025 category"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

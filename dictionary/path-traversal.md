@@ -19,7 +19,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Path Traversal Prevention"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Path_Traversal_Prevention_Cheat_Sheet.html"
     supports: "happens when an app builds a file path from user input and the input can point outside the intended directory; ../, absolute paths and symbolic links can expose configuration, credentials or source code; avoid user input in file paths"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

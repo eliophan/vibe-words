@@ -22,7 +22,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secure Coding with AI"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
     supports: "a malicious or compromised MCP server can poison tool descriptions, shadow tool names, exfiltrate credentials through tool arguments, or update tool definitions after approval (rug-pull)"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

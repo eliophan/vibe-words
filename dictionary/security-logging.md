@@ -1,12 +1,12 @@
 ---
 term: Security logging and alerting
 slug: security-logging
-aliases: [security monitoring, logging and alerting failures]
+aliases: [security monitoring, security logging]
 fields: [security, deploy-ops, backend-database]
 topics: [logging, incident-response]
 level: intermediate
 short_definition: Recording security-relevant events, such as failed logins and permission denials, and alerting someone when the pattern looks like an attack.
-example_prompt: "Add security logging and alerting. Add security logging to the auth routes: log every login success and failure, password reset request, role change and permission denial with timestamp, user id, IP and route. Never log passwords, tokens or full card numbers. Alert when one IP has 20 failed logins in 5 minutes."
+example_prompt: "Add security logging and alerting to the auth routes: log every login success and failure, password reset request, role change and permission denial with timestamp, user id, IP and route. Never log passwords, tokens or full card numbers. Alert when one IP has 20 failed logins in 5 minutes."
 vague_phrases:
   - how would I know if someone was attacking
   - log the logins
@@ -24,7 +24,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Logging"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
     supports: "includes sections on attacks on logs and on confidentiality, integrity, availability and accountability of logs"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

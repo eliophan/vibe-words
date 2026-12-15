@@ -1,7 +1,7 @@
 ---
 term: Hallucinated dependency
 slug: hallucinated-dependency
-aliases: [package hallucination, AI-assisted typosquatting]
+aliases: [package hallucination]
 fields: [security, vibe-coding, ai-agents]
 topics: [supply-chain, dependencies, ai-coding-risk]
 level: intermediate
@@ -21,7 +21,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secure Coding with AI"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
     supports: "section 'Hallucinated Dependencies': AI assistants frequently suggest packages that do not exist; attackers monitor these names and register malicious packages (AI-assisted typosquatting); verify every suggested package, check download count, maintainer history and creation date; do not blindly run npm install, pip install or go get"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

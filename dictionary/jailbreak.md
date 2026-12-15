@@ -21,7 +21,7 @@ sources:
   - title: "OWASP GenAI: LLM01:2025 Prompt Injection"
     url: "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
     supports: "jailbreaking is a form of prompt injection in which the attacker provides inputs that cause the model to disregard its safety protocols entirely; the two terms are often used interchangeably; effective prevention requires ongoing updates to the model's training and safety mechanisms"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

@@ -19,7 +19,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secure Coding with AI"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
     supports: "section 'Prompt Context Leakage and Sensitive Code Exposure': AI coding assistants send code context (open files, project structure, terminal output) to the provider's API, which may contain credentials, personal data or proprietary logic; review what is sent; exclude .env, *.pem, *.key and similar via .cursorignore or .copilotignore"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

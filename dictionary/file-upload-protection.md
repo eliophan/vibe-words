@@ -19,7 +19,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: File Upload"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html"
     supports: "principles: list allowed extensions, validate the file type and do not trust the Content-Type header, change the filename to an application-generated one, set filename and size limits, allow only authorized users, store files on a different server or outside the webroot, scan with antivirus or sandbox"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

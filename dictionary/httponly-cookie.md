@@ -21,7 +21,7 @@ sources:
   - title: "MDN Web Docs: Secure cookie configuration"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/Cookies"
     supports: "set HttpOnly on cookies that do not need JavaScript access, especially session IDs, to help prevent XSS from stealing them; always set Secure so the cookie is sent only over HTTPS; __Host- and __Secure- name prefixes"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

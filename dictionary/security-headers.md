@@ -22,12 +22,12 @@ sources:
   - title: "OWASP Cheat Sheet Series: HTTP Headers"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html"
     supports: "lists security-relevant headers including Set-Cookie, Strict-Transport-Security, Content-Security-Policy, COOP, COEP, CORP, and Permissions-Policy, and shows how to test them"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 
 ## Explanation
-When your server replies, it can add small notes for the browser: "never frame this page", "only use HTTPS", "do not guess the file type". The browser obeys these notes.
+Like handling labels on a shipping box ("fragile", "keep dry"), your server can attach small notes to its reply for the browser: "never frame this page", "only use HTTPS", "do not guess the file type". The browser obeys these notes.
 Together they are called security headers. They cost one line each and close whole groups of attacks.
 
 ## Why it exists

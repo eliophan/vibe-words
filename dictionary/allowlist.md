@@ -25,7 +25,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Mass Assignment"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Mass_Assignment_Cheat_Sheet.html"
     supports: "explicitly allow-list fields when binding to an object; a block-list fails when a new or overlooked sensitive field remains bindable"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

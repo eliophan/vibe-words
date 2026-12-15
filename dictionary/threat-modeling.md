@@ -22,7 +22,7 @@ sources:
   - title: "OWASP Top 10:2025, A06 Insecure Design"
     url: "https://top10.owasp.org/2025/A06_2025-Insecure_Design/"
     supports: "calls for more use of threat modeling, secure design patterns and reference architectures; covers design and architectural flaws"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

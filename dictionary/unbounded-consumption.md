@@ -1,7 +1,7 @@
 ---
 term: Unbounded consumption
 slug: unbounded-consumption
-aliases: [denial of wallet, LLM resource exhaustion]
+aliases: [LLM resource exhaustion]
 fields: [security, ai-agents, backend-database]
 topics: [llm-security, cost-control]
 level: intermediate
@@ -19,7 +19,7 @@ sources:
   - title: "OWASP GenAI: LLM10:2025 Unbounded Consumption"
     url: "https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/"
     supports: "occurs when an LLM application allows excessive and uncontrolled inferences, leading to denial of service, economic losses, model theft and service degradation; examples include variable-length input flood and Denial of Wallet; mitigations include rate limiting and user quotas, resource allocation management, and timeouts and throttling"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

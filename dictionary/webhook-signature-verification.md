@@ -1,12 +1,12 @@
 ---
 term: Webhook signature verification
 slug: webhook-signature-verification
-aliases: [verify the webhook, webhook HMAC, webhook signing secret]
+aliases: [webhook HMAC, webhook verification]
 fields: [security, backend-database]
 topics: [api-security, webhooks]
 level: intermediate
 short_definition: Checking a cryptographic signature on each incoming webhook so you know it really came from the sender and was not changed.
-example_prompt: "Add webhook signature verification. In POST /webhooks/stripe, verify the signature header against the raw request body with the signing secret from an environment variable before parsing the JSON. Reject missing or wrong signatures with 400, reject timestamps older than 5 minutes, and ignore an event id we have already processed."
+example_prompt: "Add webhook signature verification. In POST /webhooks/stripe, verify the signature header against the raw request body with a constant-time check using the signing secret from an environment variable before parsing the JSON. Reject missing or wrong signatures with 401, reject timestamps older than 5 minutes, and ignore an event id we have already processed."
 vague_phrases:
   - how do I know the webhook is really from Stripe
   - anyone can post to my webhook url
@@ -19,7 +19,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Webhook Security"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Webhook_Security_Cheat_Sheet.html"
     supports: "a webhook endpoint is a public unauthenticated POST handler unless you add authentication; signature verification is the first control; HMAC-SHA256 on every delivery against forged events; timestamp with tolerance window and event-ID deduplication against replay; keep signing secrets in a secrets manager; require HTTPS"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

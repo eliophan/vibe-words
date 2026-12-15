@@ -24,7 +24,7 @@ sources:
   - title: "web.dev: 'Same-site' and 'same-origin'"
     url: "https://web.dev/articles/same-site-same-origin"
     supports: "origin is a combination of a scheme, a hostname and a port; the page explains how same-site differs from same-origin"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

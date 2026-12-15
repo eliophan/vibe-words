@@ -19,7 +19,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Mass Assignment"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Mass_Assignment_Cheat_Sheet.html"
     supports: "definition: frameworks automatically bind request parameters into objects, so attackers can create or overwrite fields the developer never intended; alternative names Mass Assignment, Autobinding, Object injection; prefer DTOs and explicit allowlists over blocklists; DTOs and allowlists do not replace authorization"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

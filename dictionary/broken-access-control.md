@@ -21,7 +21,7 @@ sources:
   - title: "OWASP Top 10:2025, A01 Broken Access Control"
     url: "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/"
     supports: "ranked first; 100% of tested applications had some form of it; access control enforces policy so users cannot act outside their intended permissions; examples include deny-by-default violations, URL parameter tampering or force browsing, and viewing another account by its identifier"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

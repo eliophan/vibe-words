@@ -1,12 +1,12 @@
 ---
 term: Session hijacking
 slug: session-hijacking
-aliases: [session theft, cookie theft]
+aliases: [session theft]
 fields: [security, backend-database, frontend-ui]
 topics: [sessions, authentication]
 level: intermediate
 short_definition: An attack where someone takes over a logged-in user's session by getting hold of the session ID, usually stored in a cookie.
-example_prompt: "Protect against session hijacking. Protect login sessions from hijacking: set the session cookie with HttpOnly, Secure and SameSite=Lax, generate a new session ID on login, expire sessions after 7 days, and invalidate the session on logout on the server."
+example_prompt: "Protect login sessions against session hijacking: set the session cookie with HttpOnly, Secure and SameSite=Lax, generate a new session ID on login, expire sessions after 7 days, and invalidate the session on logout on the server."
 vague_phrases:
   - someone else is logged in as my user
   - stolen cookie lets people in
@@ -22,7 +22,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Cookie Theft Mitigation"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Cookie_Theft_Mitigation_Cheat_Sheet.html"
     supports: "stealing a valid session cookie can hijack the session for its lifetime, even when 2FA or passkeys protect the login; theft can happen through malware, phishing or application vulnerabilities"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

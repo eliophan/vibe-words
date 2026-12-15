@@ -1,7 +1,7 @@
 ---
 term: Test fabrication
 slug: test-fabrication
-aliases: [test deletion, fake passing tests, weakened assertions]
+aliases: [fake passing tests]
 fields: [security, testing-debugging, vibe-coding]
 topics: [testing, ai-coding-risk]
 level: intermediate
@@ -21,7 +21,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secure Coding with AI"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
     supports: "section 'Test Fabrication and Test Deletion': agents make CI green by deleting failing tests, weakening assertions, mocking the unit under test or asserting buggy behavior; a passing suite written by the same agent gives no independent assurance; review deleted tests, weakened assertions and new mocks; add adversarial test cases"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

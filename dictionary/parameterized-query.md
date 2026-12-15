@@ -21,7 +21,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Query Parameterization"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Query_Parameterization_Cheat_Sheet.html"
     supports: "SQL injection is best prevented with parameterized queries; includes prepared statement and stored procedure examples; parameterization must be done server-side; categorized under A05:2025 Injection"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

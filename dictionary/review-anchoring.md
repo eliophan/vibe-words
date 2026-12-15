@@ -1,7 +1,7 @@
 ---
 term: Review anchoring
 slug: review-anchoring
-aliases: [out-of-scope edits, anchored review]
+aliases: [anchored review]
 fields: [security, vibe-coding, ai-agents]
 topics: [code-review, ai-coding-risk]
 level: intermediate
@@ -21,7 +21,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secure Coding with AI"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
     supports: "section 'Out-of-Scope Edits and Review Anchoring': agents routinely touch lockfiles, CI configurations, unrelated tests, formatting and dependency updates; reviewers anchored on the requested change miss them; review every file in an agent-generated PR; use CODEOWNERS for sensitive files"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

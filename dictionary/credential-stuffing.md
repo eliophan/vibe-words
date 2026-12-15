@@ -1,7 +1,7 @@
 ---
 term: Credential stuffing
 slug: credential-stuffing
-aliases: [password spraying, brute-force attack]
+aliases: []
 fields: [security, backend-database]
 topics: [authentication, abuse-prevention]
 level: intermediate
@@ -19,7 +19,7 @@ sources:
   - title: "OWASP Cheat Sheet Series: Credential Stuffing Prevention"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html"
     supports: "table: brute force tests many passwords against one account; credential stuffing tests username/password pairs from another site's breach; password spraying tests one weak password against many accounts; MFA is the best defense"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 
