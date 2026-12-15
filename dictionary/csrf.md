@@ -18,6 +18,8 @@ confused_with:
     difference: "CSRF tricks a browser into sending a request the site trusts, while XSS makes attacker-controlled code run inside the site."
   - slug: cors
     difference: CORS controls which other sites' scripts may read your responses; it does not stop a cross-site form from sending a request, so it is not a CSRF defence on its own.
+  - slug: ssrf
+    difference: "CSRF makes a user's browser send a request to your site, while SSRF makes your server send a request to a place the attacker chose."
 english_example: "The site was vulnerable to CSRF because its delete link used GET and a request from another site could include the user's session cookie."
 sources:
   - title: "MDN Web Docs: Cross-site request forgery (CSRF)"

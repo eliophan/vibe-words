@@ -16,6 +16,10 @@ related: [validate-at-the-boundary, xss, sql-injection]
 confused_with:
   - slug: validate-at-the-boundary
     difference: Validation accepts or rejects data against rules; sanitization changes data to remove dangerous parts, and is useful only for the specific place the data will be used.
+  - slug: parameterized-query
+    difference: "Sanitization cleans a value before use; a parameterized query keeps the value out of the SQL text, which is a stronger guarantee."
+  - slug: allowlist
+    difference: "Sanitization changes a value to make it safe, which can miss cases; an allowlist rejects anything not on the list."
 english_example: "We sanitize the HTML from the editor with a library, and everything else is shown as plain text."
 sources:
   - title: "MDN Web Docs: Cross-site scripting (XSS)"

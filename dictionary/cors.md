@@ -16,6 +16,10 @@ related: [csrf, authorization, https]
 confused_with:
   - slug: csrf
     difference: CORS lets a server allow other sites' scripts to read its responses; CSRF is an attack that sends unwanted requests, and CORS does not block simple cross-site requests from being sent.
+  - slug: same-origin-policy
+    difference: "CORS is how a server relaxes the browser's same-origin rule for chosen origins; the same-origin policy is the default rule that blocks cross-origin reads."
+  - slug: content-security-policy
+    difference: "CORS controls which other sites may read your server's responses, while CSP limits what your own page may load and run."
 english_example: "The call worked in curl but failed in the browser, because the server did not send the CORS header."
 sources:
   - title: "MDN Web Docs: Cross-Origin Resource Sharing (CORS)"

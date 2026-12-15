@@ -23,6 +23,11 @@ sources:
     supports: "LLM01 in the 2025 list, direct and indirect forms, and mitigation strategies"
 status: reviewed
 updated: 2026-12-15
+confused_with:
+  - slug: jailbreak
+    difference: "Prompt injection is the wider problem of input changing the model's behavior; a jailbreak is the form that makes the model drop its safety rules."
+  - slug: indirect-prompt-injection
+    difference: "Prompt injection covers any input that alters the model; the indirect kind comes from content the model reads, such as a web page or file, not from the person typing."
 ---
 
 ## Explanation

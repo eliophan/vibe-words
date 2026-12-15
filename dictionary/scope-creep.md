@@ -20,6 +20,9 @@ sources:
     supports: "definition as continuous or uncontrolled growth in project scope after a project begins; synonyms 'feature creep' and 'requirement creep'; link to schedule and cost overruns"
 status: reviewed
 updated: 2026-12-15
+confused_with:
+  - slug: review-anchoring
+    difference: "Scope creep is work growing beyond the plan; review anchoring is the reviewer's blind spot that lets unplanned edits through."
 ---
 
 ## Explanation

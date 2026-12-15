@@ -23,6 +23,9 @@ sources:
     supports: "which security events to log; when, where, who and what; what never to log; protecting log integrity"
 status: reviewed
 updated: 2026-12-15
+confused_with:
+  - slug: security-logging
+    difference: "An audit log records who did what for accountability; security logging and alerting is the wider habit of recording attack signals and acting on them."
 ---
 
 ## Explanation
