@@ -5,7 +5,7 @@ aliases: [text2img, txt2img, T2I]
 fields: [ai-image-video]
 topics: [image-generation, image-direction]
 level: beginner
-short_definition: Generating a new image from a written description alone, with no starting picture.
+short_definition: Generating a new image from a written description without needing a starting picture.
 example_prompt: "Add a text-to-image endpoint in api/generate.ts using Stable Diffusion XL: it takes a prompt, returns a 1024x1024 PNG, and accepts an optional seed."
 vague_phrases:
   - make a picture from my words
@@ -21,33 +21,34 @@ sources:
   - title: "OpenAI: Image generation guide"
     url: "https://developers.openai.com/api/docs/guides/image-generation"
     supports: "images can be created from text prompts through the Image API and the Responses API tool"
-status: draft
-updated: 2026-12-15
+status: reviewed
+updated: 2026-12-16
 ---
 
 ## Explanation
-Text-to-image means you give the model only words and it draws a new picture.
-Nothing else is needed: no photo, no sketch.
-It is like describing a room to a painter on the phone. The painter has never seen it, so every detail comes from your words.
+A written prompt can describe the subject, setting and look of a new image.
+Think of describing a room to a painter over the phone. The painter can fill in details you leave open.
 
 ## Why it exists
-Making images used to need a camera or drawing skill. People wanted to turn an idea into a picture directly.
-The root problem is that language and pictures are very different forms, so the model must learn how words map to visual features.
-A model trained on many image and text pairs can do this mapping.
-The same description can still give different pictures, because each run starts from different random noise.
+A written description specifies some visual details and leaves many others open.
+A text-guided image model learns how words relate to visual features, so it can render a plausible scene from that partial description.
+Different runs can fill in the gaps differently.
 
 ## Where the name comes from
-The name is a plain description with "to" in the middle: input type "text", output type "image".
-The same pattern gives names such as image-to-image and image-to-video.
-No source documents who first used the exact phrase, so its history is not documented here.
-The Diffusers guide uses the term for generating an image from a text description, also known as a prompt.
+"Text" names the input, and "image" names the output.
+The history of the phrase is undocumented in these sources.
 
 ## Example
-```py
-image = pipeline("Astronaut in a jungle, cold color palette, muted colors, detailed, 8k").images[0]
+With a loaded SDXL pipeline:
+
+```python
+image = pipeline(
+    "An astronaut in a jungle, with cool colors and soft light",
+    height=1024,
+    width=1024,
+).images[0]
 ```
 
 ## When prompting AI
-Say "text-to-image" when no input picture exists.
-Add the subject, style, size and a seed if you need to repeat the result.
-If you do have a starting picture, say image-to-image instead.
+Give the subject, style and output size. If you need to repeat a result, ask to save the seed and model settings.
+For a mode that starts from an existing picture, ask for image-to-image.

@@ -5,8 +5,8 @@ aliases: [diffusion-based model, denoising diffusion model]
 fields: [ai-image-video]
 topics: [image-generation, generative-models]
 level: beginner
-short_definition: A generative model that learns to turn random noise into an image or video by removing the noise step by step.
-example_prompt: "We use a diffusion model (Stable Diffusion XL) in generate.py. Expose the number of denoising steps as a setting, default 30, and log how long each step takes."
+short_definition: A generative model that learns to reverse a gradual noising process and can use that process to turn noise into new samples.
+example_prompt: "In the SDXL diffusion model pipeline in generate.py, make the denoising step count configurable with a default of 30. Log the selected count and total generation time."
 vague_phrases:
   - the AI that makes pictures from noise
   - the model behind Midjourney and Stable Diffusion
@@ -17,36 +17,30 @@ english_example: "A diffusion model starts from pure noise and cleans it up a li
 sources:
   - title: "Hugging Face Diffusers: Text-to-image"
     url: "https://huggingface.co/docs/diffusers/using-diffusers/conditional_image_generation"
-    supports: "a diffusion model takes a prompt and random initial noise and iteratively removes the noise to construct an image; denoising is guided by the prompt over a predetermined number of steps"
-  - title: "Wikipedia: Diffusion model"
-    url: "https://en.wikipedia.org/wiki/Diffusion_model"
-    supports: "definition as a latent variable generative model with a forward and reverse process; the name comes from non-equilibrium thermodynamics (diffusion); introduced in 2015; DDPM in 2020"
+    supports: "shows text-guided generation from random initial noise over a series of denoising steps"
   - title: "arXiv: Deep Unsupervised Learning using Nonequilibrium Thermodynamics"
     url: "https://arxiv.org/abs/1503.03585"
-    supports: "the method gradually destroys structure in data with a forward diffusion process and learns a reverse process; inspired by non-equilibrium statistical physics"
+    supports: "describes a forward diffusion process and learned reversal, inspired by nonequilibrium statistical physics"
   - title: "arXiv: Denoising Diffusion Probabilistic Models"
     url: "https://arxiv.org/abs/2006.11239"
-    supports: "diffusion probabilistic models drawing on nonequilibrium thermodynamics can produce high-quality images"
-status: draft
-updated: 2026-12-15
+    supports: "reports high-quality image generation with diffusion probabilistic models, including unconditional generation"
+status: reviewed
+updated: 2026-12-16
 ---
 
 ## Explanation
-A diffusion model makes an image by starting from random noise, like TV static, and cleaning it up in many small steps.
-At each step the model removes a little noise, guided by your prompt, until a picture appears.
-Think of a sculptor who starts with a rough block and takes off a little stone at a time until a figure is left.
+During training, a diffusion model learns to reverse a process that gradually adds noise to data.
+For a new text-guided image, the pipeline can start with random noise and repeatedly use the model to refine it under the prompt's guidance.
+Think of a sculptor shaping a rough block with a series of small cuts.
 
 ## Why it exists
-Making a whole realistic image in one jump is very hard for a model: there are millions of pixel values that must fit together.
-Diffusion splits the hard job into many easy ones. Each step only has to fix a small amount of noise.
-The cost is speed: many passes mean more time and GPU memory. That is why image tools have settings such as steps, seed and guidance.
+A generator needs to learn how details fit together across an entire image.
+Adding noise in stages breaks that learning problem into steps: the model learns how to recover structure at different noise levels.
+Generation then takes repeated model passes, which adds time.
 
 ## Where the name comes from
-The name borrows "diffusion" from physics, where things such as ink in water spread out until they are even.
-Wikipedia says these models were introduced in 2015 with ideas from non-equilibrium thermodynamics.
-The 2015 paper's title names "Nonequilibrium Thermodynamics", and it describes a forward process that slowly destroys structure in data and a learned reverse process that rebuilds it.
-The 2020 DDPM paper made the approach produce high-quality images.
-The "model" part just means a learned system.
+The 2015 paper describes an iterative forward diffusion process inspired by nonequilibrium statistical physics and a learned reverse process that restores structure.
+"Model" refers to the learned system that helps reverse the process.
 
 ## When prompting AI
 Say "diffusion model" when you want code or advice for image or video generation, so the AI thinks about steps, seeds, guidance scale and GPU memory.
