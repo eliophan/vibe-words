@@ -53,17 +53,12 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
     },
   },
   build: {
-    help: 'Build the learning path. --drafts includes drafts. --reference builds all eligible terms in a separate .cache directory.',
+    help: 'Build the skills and fallback files with every verified entry. --drafts includes drafts.',
     run(args) {
       const { entries, collections } = loadOrFail();
       const drafts = args.includes('--drafts');
-      const reference = args.includes('--reference');
       const minStatus = drafts ? 'draft' : 'verified';
-      const referenceDist = join(root, '.cache', drafts ? 'reference-drafts' : 'reference');
-      const output = reference
-        ? { ...paths, dist: referenceDist, fallback: join(referenceDist, 'fallback') }
-        : drafts ? draftPaths : paths;
-      const result = build(output, entries, collections, minStatus, reference ? 'reference' : 'learning-path');
+      const result = build(drafts ? draftPaths : paths, entries, collections, minStatus);
       console.log(`built ${result.skills.join(', ')} with ${result.entries} entries and ${result.collections} collections (${minStatus === 'verified' ? 'verified only' : 'drafts included'})`);
     },
   },
@@ -76,7 +71,7 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
     },
   },
   stats: {
-    help: 'Show the learning path per track (words, reviewed), and how many entries are reference only.',
+    help: 'Show the learning path per track (words, reviewed), and how many entries are on no path.',
     run() {
       const { entries, collections } = loadOrFail();
       const status = new Map(entries.map((e) => [e.concept.slug, e.concept.status]));
@@ -89,7 +84,7 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
         tracks[track] = { sets: sets.length, words: words.size, reviewed: [...words].filter((w) => status.get(w) !== 'draft').length };
       }
       console.table(tracks);
-      console.log(`learning path: ${onPath.size} words; reference only (not shipped): ${entries.length - onPath.size} entries`);
+      console.log(`learning path: ${onPath.size} words; on no path (still bundled in the skills): ${entries.length - onPath.size} entries`);
     },
   },
   sources: {

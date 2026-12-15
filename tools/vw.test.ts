@@ -192,14 +192,13 @@ describe('vw build', () => {
   test('a release build ships only verified entries', () => {
     const draft = entry(FILE);
     const verified = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'verified' });
-    assert.deepEqual(selectEntries([draft, verified], [pathSet()], 'verified').map((e) => e.concept.slug), ['retry']);
+    assert.deepEqual(selectEntries([draft, verified], 'verified').map((e) => e.concept.slug), ['retry']);
   });
 
-  test('only entries on the learning path ship; the rest stay as reference', () => {
+  test('entries on no learning path ship too', () => {
     const onPath = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'verified' });
-    const reference = entry(FILE, { status: 'verified' });
-    const sets = [pathSet({ terms: ['retry', 'backoff'] }), collectionFile({ slug: 'extra', terms: ['retry-storm', 'retry'], status: 'verified' })];
-    assert.deepEqual(selectEntries([onPath, reference], sets, 'verified').map((e) => e.concept.slug), ['retry']);
+    const offPath = entry(FILE, { status: 'verified' });
+    assert.deepEqual(selectEntries([onPath, offPath], 'verified').map((e) => e.concept.slug), ['retry-storm', 'retry']);
   });
 
   test('learning-path collections ship core first, then by track and step; other collections do not ship', () => {
@@ -216,13 +215,6 @@ describe('vw build', () => {
     assert.doesNotMatch(renderIndex([entry(FILE, { status: 'reviewed' })], [], 'draft'), /includes drafts/);
   });
 
-  test('a reference build includes off-path terms and respects the review threshold', () => {
-    const verified = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'verified' });
-    const draft = entry(FILE);
-    assert.deepEqual(selectEntries([verified, draft], [], 'draft', 'reference').map((e) => e.concept.slug), ['retry-storm', 'retry']);
-    assert.deepEqual(selectEntries([verified, draft], [], 'verified', 'reference').map((e) => e.concept.slug), ['retry']);
-  });
-
   test('llms.txt lists a multi-field entry under each of its fields', () => {
     const txt = renderLlmsTxt([entry(FILE, { fields: ['backend-database', 'deploy-ops'] })], []);
     assert.match(txt, /## backend-database\n\n- \[retry storm\]/);
@@ -233,7 +225,7 @@ describe('vw build', () => {
     const verified = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'verified' });
     const draft = entry(FILE);
     const set = pathSet();
-    const shipped = selectEntries([verified, draft], [set], 'verified');
+    const shipped = selectEntries([verified, draft], 'verified');
     assert.deepEqual(selectCollections([set], shipped, 'verified'), []);
     assert.deepEqual(selectCollections([set], [verified, draft], 'draft')[0]?.terms, ['retry', 'retry-storm']);
   });

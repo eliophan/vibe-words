@@ -11,7 +11,7 @@ A word belongs on the learning path only if a vibe coder would put it in a promp
 
 - Everyone starts with `core`. Learners give the AI context, define the change and permissions, check the patch, debug with evidence, then learn to work with agent tools, protect boundaries, and save their work.
 - Then each learner takes the track for what they build: `web`, `backend`, `app`, `game`, `ai-image-video`, `ai-writing-marketing`, `ai-data-analysis`.
-- A track is a few collections with `path: { track: <track>, step: <n> }`. The default build ships eligible entries from those collections. The reference build includes all eligible dictionary entries.
+- A track is a few collections with `path: { track: <track>, step: <n> }`. The learning path decides what the site teaches in order. The skills bundle every eligible entry, on a path or not.
 - Entries outside the path stay in `dictionary/` as reference. Move one onto the path by adding it to a path collection, not by copying it.
 - Keep the optional field tracks small, around 14 to 30 words. In Core, include a word when it helps the learner complete a step of the coding workflow.
 

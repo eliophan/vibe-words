@@ -7,18 +7,15 @@ import { COLLECTION_SIZE, FIELDS, STATUS_RANK, TRACKS, type Collection, type Sta
 const REPO_URL = 'https://github.com/eliophan/vibe-words/blob/main';
 
 export type BuildPaths = { root: string; dictionary: string; collections: string; skills: string; dist: string; fallback: string };
-export type BuildScope = 'learning-path' | 'reference';
 
 const trackOrder = (c: Collection) => (c.path ? TRACKS.indexOf(c.path.track) : TRACKS.length);
 
 const onPath = (collections: CollectionFile[]) => collections.filter((c) => c.collection.path !== undefined);
 
-export function selectEntries(
-  entries: Entry[], collections: CollectionFile[], minStatus: Status, scope: BuildScope = 'learning-path',
-): Entry[] {
-  const path = scope === 'learning-path' ? new Set(onPath(collections).flatMap((c) => c.collection.terms)) : undefined;
+// The skills bundle every entry that meets the review threshold, on a learning path or not.
+export function selectEntries(entries: Entry[], minStatus: Status): Entry[] {
   return entries
-    .filter((e) => (!path || path.has(e.concept.slug)) && STATUS_RANK[e.concept.status] >= STATUS_RANK[minStatus])
+    .filter((e) => STATUS_RANK[e.concept.status] >= STATUS_RANK[minStatus])
     .sort((a, b) => a.file.localeCompare(b.file));
 }
 
@@ -110,11 +107,8 @@ export function checkSkills(skillsDir: string): string[] {
   return problems;
 }
 
-export function build(
-  paths: BuildPaths, entries: Entry[], collectionFiles: CollectionFile[], minStatus: Status,
-  scope: BuildScope = 'learning-path',
-) {
-  const selected = selectEntries(entries, collectionFiles, minStatus, scope);
+export function build(paths: BuildPaths, entries: Entry[], collectionFiles: CollectionFile[], minStatus: Status) {
+  const selected = selectEntries(entries, minStatus);
   const collections = selectCollections(collectionFiles, selected, minStatus);
   const index = renderIndex(selected, collections, minStatus);
 

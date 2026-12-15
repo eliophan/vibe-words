@@ -39,10 +39,9 @@ Run `npm run check --prefix site` to type-check the site and `npm run build --pr
 | `npm test` | Run the tool tests. |
 | `npm run typecheck` | Type-check the tools. |
 | `npm run sources` | Open every source URL and report dead links. |
-| `npm run stats` | Show the learning path per track (sets, words, reviewed) and how many entries are reference only. |
-| `npm run build` | Regenerate `dist/` and `fallback/` from verified entries on the learning path. |
-| `npm run build -- --drafts --reference` | Preview the complete authored dictionary in `.cache/reference-drafts/`. |
-| `npm run try` | Install all four skills with the learning path, including drafts, into `.claude/skills/` inside this repo. |
+| `npm run stats` | Show the learning path per track (sets, words, reviewed) and how many entries are on no path. |
+| `npm run build` | Regenerate `dist/` and `fallback/` from every verified entry. |
+| `npm run try` | Install all seven skills with every entry, including drafts, into `.claude/skills/` inside this repo. |
 | `npm run eval` | Run every case in `evals/cases.json` through `claude -p`, once with the skills and once without. Results go to `evals/runs/`. Add `-- --model haiku` or `-- --only id1,id2`. |
 
 `check` and `sources` accept `-- --files slug1,slug2` to report only on those entries and collections, which lets several writers work in parallel.
