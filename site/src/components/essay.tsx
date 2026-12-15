@@ -66,14 +66,14 @@ export function Reveal({ label, className = "es-fig", children }: { label: React
 }
 
 // `view` shows the text differently (for example with parts that must not wrap); the copy is always `text`.
-// A shell command sits on one line with a "$" prompt and is cut with an ellipsis when it is too long;
+// A command sits on one line, with a "$" prompt unless it is an agent slash command, and is cut with an ellipsis when it is too long;
 // the copy button always copies the full text.
 export function CopyBlock({ text, command = false }: { text: string; command?: boolean }) {
   const [copied, setCopied] = useState(false)
   const copy = async () => { try { await navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 1400) } catch {} }
   return (
     <div className={command ? "es-code es-command" : "es-code"}>
-      <pre title={command ? text : undefined}>{command && <span className="es-prompt" aria-hidden="true">$ </span>}{text}</pre>
+      <pre title={command ? text : undefined}>{command && !text.startsWith("/") && <span className="es-prompt" aria-hidden="true">$ </span>}{text}</pre>
       <button type="button" onClick={copy} aria-label={copied ? "Copied" : "Copy"}>{copied ? <Check size={15} /> : <Copy size={15} />}</button>
       <span className="sr-only" role="status">{copied ? "Copied." : ""}</span>
     </div>

@@ -1,4 +1,3 @@
-import type { Word } from "@/lib/words"
 import type { Navigate } from "@/components/dictionary"
 import { CopyBlock, Emphasize, Reveal, linker } from "@/components/essay"
 
@@ -30,7 +29,6 @@ export function QuickStart({ onNavigate }: { onNavigate: Navigate }) {
         <h1>Quick start</h1>
         <p className="es-lead">Seven skills for building with an AI coding agent: plan the feature, sharpen each request, report what breaks, and understand the answers. Three more help any time.</p>
         <CopyBlock command text={INSTALL} />
-        <p className="es-note">Not available yet: the repository is private until the first release. Until then, build the skills from source.</p>
       </header>
 
       <section aria-labelledby="qs-chain">
@@ -65,50 +63,6 @@ export function QuickStart({ onNavigate }: { onNavigate: Navigate }) {
         <p><span aria-hidden="true">→</span> <a {...link("vocabulary/all")}>All words</a></p>
         <p><span aria-hidden="true">→</span> <a {...link("skills/vibe-brief")}>/vibe-brief</a></p>
       </nav>
-    </article>
-  )
-}
-
-export function HowChecked({ words }: { words: Word[] }) {
-  // Said only while it is true of every word in the dictionary.
-  const allRead = words.length > 0 && words.every(word => word.status !== "draft")
-  return (
-    <article className="es">
-      <header>
-        <h1>How words are checked</h1>
-        <p className="es-lead">Each entry is checked against real sources before it is marked reviewed.</p>
-      </header>
-      <p><strong>Automatic checks.</strong> Every entry must have a valid format, links between entries that resolve, and source URLs that answer.</p>
-      {allRead && <p><strong>A second reader.</strong> A different model or person read the sources for each of the {words.length} words here and agreed with the definition, the root cause, and where the name comes from.</p>}
-      <h2>Sources</h2>
-      <p>Every source is a real page that was opened, and it can name the claim it backs.</p>
-      <p>Where a name comes from needs a source. If none explains it, the entry says the history is not documented. A coiner or a date is never invented.</p>
-      <p>Pronunciation is shown only when it was checked.</p>
-    </article>
-  )
-}
-
-export function ForAiTools({ words }: { words: Word[] }) {
-  const sample = words[0]
-  const example = sample && JSON.stringify({
-    slug: sample.slug, term: sample.term, definition: sample.definition, track: sample.track, level: sample.level, topics: sample.topics,
-  }, null, 2)
-  return (
-    <article className="es">
-      <header>
-        <h1>For AI tools</h1>
-        <p className="es-lead">The same words, in forms an agent or a script can read.</p>
-      </header>
-
-      <h2><code>/vocabulary.json</code></h2>
-      <p>Every dictionary word with its definition, aliases, level, and topics. Words on a learning path also carry their track and step.</p>
-      {example && <CopyBlock text={example} />}
-
-      <h2><code>llms.txt</code> and <code>llms-full.txt</code></h2>
-      <p>For tools without skills. <code>llms.txt</code> is a short index, and <code>llms-full.txt</code> holds the whole dictionary in one file. Both are written by the build into <code>fallback/</code>, or <code>.cache/drafts/fallback/</code> for a <code>--drafts</code> build.</p>
-
-      <h2>Skills</h2>
-      <p>Each skill folder bundles the dictionary it needs under <code>references/</code>, so an agent can look words up without the network.</p>
     </article>
   )
 }

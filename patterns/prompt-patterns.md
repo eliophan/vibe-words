@@ -1,6 +1,6 @@
 # Prompt patterns
 
-Short sentences that steer an AI, or a teammate, in a useful direction. They are not dictionary terms, so they have no entry, no sources and no "where the name comes from". `/fix-prompt` and `/coach` may suggest them.
+Short sentences that steer an AI, or a teammate, in a useful direction. They are not dictionary terms, so they have no entry, no sources and no "where the name comes from". The site lists them under Prompt sentences.
 
 Source: the two seed word lists (the 673-term vibe-words list and the 301-term programmer notebook), rewritten in English.
 

@@ -13,6 +13,8 @@ export type Term = {
   status: Status
   level: string
   topics: string[]
+  // The entry's own fields, most common first. Not the same as a learning-path track.
+  areas: string[]
   aliases: string[]
   vague: string[]
   example: string
@@ -56,7 +58,7 @@ export function loadCatalog() {
   const names: Record<string, string> = Object.fromEntries(dictionary.entries.map(({ concept: c }) => [c.slug, c.term]))
   const toTerm = (slug: string): Term => {
     const e = bySlug.get(slug)!
-    return { slug, term: e.term, sense: e.sense, definition: e.short_definition, status: e.status, level: e.level, topics: e.topics, aliases: e.aliases, vague: e.vague_phrases, example: e.example_prompt, mistake: e.ai_mistake,
+    return { slug, term: e.term, sense: e.sense, definition: e.short_definition, status: e.status, level: e.level, topics: e.topics, areas: e.fields, aliases: e.aliases, vague: e.vague_phrases, example: e.example_prompt, mistake: e.ai_mistake,
       related: e.related, confused: e.confused_with, sources: e.sources, updated: e.updated, ipa: e.ipa?.verified ? e.ipa.value : undefined,
       sections: Object.entries(sections.get(slug) ?? {}).map(([title, body]) => ({ title, body: body ?? "" })) }
   }
@@ -88,7 +90,22 @@ export function loadCatalog() {
   try { showcase = JSON.parse(readFileSync(resolve(process.cwd(), "src/content/showcase.json"), "utf8")) } catch {}
   const skills: SkillPage[] = SKILLS.map(skill => ({ ...skill, showcase: showcase.find(s => s.skill === skill.name) }))
 
-  return { tracks, reference, skills, names }
+  return { tracks, reference, skills, names, sentences: loadSentences(resolve(repo, "patterns/prompt-patterns.md")) }
 }
 
 export type Catalog = ReturnType<typeof loadCatalog>
+
+export type SentenceGroup = { title: string; rows: { say: string; when: string }[] }
+
+// patterns/prompt-patterns.md: one "## group" heading per table of "| Say | Use it when |" rows.
+function loadSentences(file: string): SentenceGroup[] {
+  const groups: SentenceGroup[] = []
+  for (const line of readFileSync(file, "utf8").split("\n")) {
+    if (line.startsWith("## ")) groups.push({ title: line.slice(3).trim(), rows: [] })
+    else if (line.startsWith("|") && groups.length) {
+      const [say, when] = line.split("|").slice(1, 3).map(cell => cell.trim())
+      if (say && when && say !== "Say" && !/^-+$/.test(say)) groups.at(-1)!.rows.push({ say, when })
+    }
+  }
+  return groups.filter(group => group.rows.length)
+}

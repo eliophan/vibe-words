@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react"
-import { ArrowRight, Menu, Moon, Search, Sun } from "lucide-react"
+import { ArrowUp, Menu, Moon, Search, Sun } from "lucide-react"
 import { Logo } from "@/components/logo"
 import { Button } from "@/components/ui/button"
 import { Command, CommandDialog, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command"
@@ -8,31 +8,58 @@ import { Overview } from "@/components/overview"
 import { SkillPage } from "@/components/skill-page"
 import { VocabularyPage, topicLabel } from "@/components/vocabulary-page"
 import { WordPage } from "@/components/word-page"
-import { ForAiTools, HowChecked, QuickStart } from "@/components/guides"
+import { QuickStart } from "@/components/guides"
+import { MixedUp, Phrasebook, Sentences } from "@/components/phrasebook"
+import { Elsewhere } from "@/components/elsewhere"
+import { DemoPrototype } from "@/components/demo-prototype"
+
+// Shown once the reader has scrolled about a screen down.
+function ToTop() {
+  const [shown, setShown] = useState(false)
+  useEffect(() => {
+    const update = () => setShown(window.scrollY > window.innerHeight)
+    update()
+    window.addEventListener("scroll", update, { passive: true })
+    return () => window.removeEventListener("scroll", update)
+  }, [])
+  const top = () => {
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches
+    window.scrollTo({ top: 0, behavior: still ? "auto" : "smooth" })
+    document.getElementById("main")?.focus({ preventScroll: true })
+  }
+  return (
+    <button type="button" className="to-top" data-shown={shown || undefined} aria-hidden={!shown} tabIndex={shown ? 0 : -1} onClick={top}>
+      <ArrowUp aria-hidden="true" /> Top
+    </button>
+  )
+}
 import type { Catalog } from "@/lib/catalog"
 import { allWords, referenceWords, REFERENCE, trackWords } from "@/lib/words"
 
 type Theme = "light" | "dark"
 export type Navigate = (route: string) => void
 
-const PAGES = ["overview", "start", "reference/checking", "reference/ai"] as const
+const PAGES = ["overview", "start", "phrasebook", "mixed-up", "sentences", "elsewhere"] as const
 type Page = (typeof PAGES)[number]
 
 type View =
   | { kind: "page"; page: Page }
   | { kind: "skill"; name: string }
   | { kind: "vocabulary"; track: string; term?: string }
+  // PROTOTYPE: live demos on word pages. Not linked from the navigation.
+  | { kind: "prototype"; variant: string }
 
 function parse(route: string, catalog: Catalog): View {
   const [section, id, term] = route.split("/")
   if (section === "skills" && catalog.skills.some(s => s.name === id)) return { kind: "skill", name: id }
   if (section === "vocabulary" && (id === "all" || catalog.tracks.some(t => t.id === id))) return { kind: "vocabulary", track: id, term }
+  if (section === "prototype" && id === "demos") return { kind: "prototype", variant: term ?? "a" }
   const page = PAGES.find(p => p === route)
   return { kind: "page", page: page ?? "overview" }
 }
 
 const viewRoute = (view: View) =>
-  view.kind === "skill" ? `skills/${view.name}` : view.kind === "vocabulary" ? `vocabulary/${view.track}` : view.page
+  view.kind === "skill" ? `skills/${view.name}` : view.kind === "vocabulary" ? `vocabulary/${view.track}` : view.kind === "prototype" ? "prototype" : view.page
 
 export default function Dictionary(catalog: Catalog) {
   const { tracks, skills } = catalog
@@ -48,10 +75,10 @@ export default function Dictionary(catalog: Catalog) {
   const current = viewRoute(view)
 
   const navigationGroups = [
-    { label: "Get started", links: [{ route: "overview", label: "Overview" }, { route: "start", label: "Quick start" }] },
+    { label: "Get started", links: [{ route: "overview", label: "Overview" }, { route: "start", label: "Quick start" }, { route: "elsewhere", label: "Other skill sets" }] },
     { label: "Skills", links: skills.map(s => ({ route: `skills/${s.name}`, label: `/${s.name}` })) },
+    { label: "Say it right", links: [{ route: "phrasebook", label: "Phrasebook" }, { route: "mixed-up", label: "Mixed-up words" }, { route: "sentences", label: "Prompt sentences" }] },
     { label: "Vocabulary", links: [{ route: "vocabulary/all", label: "All words" }, ...tracks.map(t => ({ route: `vocabulary/${t.id}`, label: t.label }))] },
-    { label: "Reference", links: [{ route: "reference/checking", label: "How words are checked" }, { route: "reference/ai", label: "For AI tools" }] },
   ]
   const words = useMemo(() => allWords(tracks), [tracks])
   // All words also lists the entries that are on no learning path.
@@ -158,9 +185,6 @@ export default function Dictionary(catalog: Catalog) {
     <div className="docs-shell">
       <a className="skip-link" href="#main" onClick={event => { event.preventDefault(); main.current?.focus() }}>Skip to content</a>
       <header className="site-header">
-        <a className="header-announcement" {...link("vocabulary/core")}>
-          New to vibe coding? Start with Core <ArrowRight aria-hidden="true" />
-        </a>
         <div className="toolbar">
           <a className="home-mark" aria-label="vibe-words overview" {...link("overview")}>
             <Logo />
@@ -197,11 +221,15 @@ export default function Dictionary(catalog: Catalog) {
                 fields={[...tracks.map(t => ({ id: t.id, label: t.label })), REFERENCE]} />
             )
             : page === "start" ? <QuickStart onNavigate={navigate} />
-            : page === "reference/checking" ? <HowChecked words={everyWord} />
-            : page === "reference/ai" ? <ForAiTools words={words} />
+            : page === "phrasebook" ? <Phrasebook words={everyWord} onNavigate={navigate} />
+            : page === "mixed-up" ? <MixedUp words={everyWord} onNavigate={navigate} />
+            : page === "sentences" ? <Sentences groups={catalog.sentences} />
+            : page === "elsewhere" ? <Elsewhere onNavigate={navigate} />
+            : view.kind === "prototype" ? <DemoPrototype variant={view.variant} words={everyWord} onNavigate={navigate} />
             : <Overview tracks={tracks} skills={skills} total={everyWord.length} onNavigate={navigate} />}
         </main>
       </div>
+      <ToTop />
       <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
         <SheetContent side="left" className="mobile-sidebar">
           <SheetTitle className="sr-only">Navigation</SheetTitle>

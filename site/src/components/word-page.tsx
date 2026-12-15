@@ -75,7 +75,7 @@ export function WordPage({ word, list, listRoute, listLabel, words, names, onNav
             {source.supports && <span className="es-note-inline"> {source.supports}</span>}
           </p>
         ))}
-        <p className="es-note">Updated {updated}. <a {...link("reference/checking")}>How words are checked</a>.</p>
+        <p className="es-note">Updated {updated}.</p>
       </section>
 
       <nav className="es-end" aria-label="More words">

@@ -141,7 +141,7 @@
   --snippet: #f7f7f6;
   --docs-rule: #ebebea;
   --docs-sidebar-width: 218px;
-  --docs-announcement-height: 34px;
+  --docs-announcement-height: 0px;
   --docs-toolbar-height: 60px;
   --docs-header-height: calc(var(--docs-announcement-height) + var(--docs-toolbar-height));
   --docs-mono: "Geist Mono Variable", ui-monospace, monospace;
@@ -273,20 +273,6 @@
   z-index: 10;
 }
 
-.header-announcement {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
-  height: var(--docs-announcement-height);
-  border-bottom: 1px solid var(--docs-rule);
-  background: color-mix(in srgb, var(--muted) 76%, var(--background));
-  font-size: 12px;
-  font-weight: 500;
-}
-
-.header-announcement svg { width: 13px; height: 13px; }
-
 .toolbar {
   height: var(--docs-toolbar-height);
   display: flex;
@@ -338,7 +324,6 @@
   outline-offset: 2px;
 }
 
-.header-announcement:focus-visible { outline-offset: -2px; }
 .toolbar .mobile-toggle { display: none; }
 
 .toolbar .theme-switch,
@@ -355,7 +340,6 @@
 
 @media (hover: hover) and (pointer: fine) {
   .toolbar .header-control:hover { background: var(--muted); color: var(--foreground); }
-  .header-announcement:hover { text-decoration: underline; text-underline-offset: 3px; }
   .header-setup:hover { background: color-mix(in srgb, var(--foreground) 84%, var(--background)); }
 }
 
@@ -658,7 +642,7 @@ html[data-route-pending] #main { visibility: hidden; }
 @media (max-width: 700px) {
   :root { --docs-announcement-height: 0px; }
   .docs-shell { grid-template-columns: minmax(0, 1fr); }
-  .desktop-sidebar, .header-announcement, .toolbar-actions { display: none; }
+  .desktop-sidebar, .toolbar-actions { display: none; }
   .toolbar .mobile-toggle { display: inline-flex; }
   .toolbar { padding-inline: 12px 8px; }
   .toolbar .header-control { min-width: 44px; height: 44px; }
@@ -677,5 +661,70 @@ html[data-route-pending] #main { visibility: hidden; }
 
 
 /* The install command on a skill page wraps only at spaces, so the skill name is never split. */
-.skill-essay header .es-code { margin-top: 24px; }
-.skill-essay header .es-note { margin-bottom: 28px; }
+.skill-essay header .es-code { margin: 24px 0 28px; }
+
+/* Phrasebook: what you would say, struck through, then the word. */
+.phrasebook h2, .mixed-up h2, .sentences h2 { margin-top: 44px; }
+.pb-list { display: grid; gap: 10px; margin-top: 14px; }
+.pb-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.pb-said { color: var(--es-faint); text-decoration-thickness: 1px; text-decoration-color: color-mix(in oklch, var(--es-faint) 70%, transparent); }
+.es .pb-word { color: var(--foreground); font: italic 500 17px/1.5 var(--es-serif); text-decoration-color: transparent; }
+.es .pb-word::before { content: "→\00a0"; display: inline-block; margin-right: 4px; color: var(--es-faint); font: 13px var(--docs-mono); font-style: normal; }
+@media (hover: hover) and (pointer: fine) { .es .pb-word:hover { text-decoration-color: var(--es-faint); } }
+
+/* Mixed-up words: the pair on one line, the difference under it. */
+.mu-pair { margin-top: 22px; }
+.mu-pair p + p { margin-top: 4px !important; }
+.mu-names { color: var(--foreground); font: italic 500 18px/1.5 var(--es-serif); }
+.mu-names a { color: inherit; text-decoration-color: transparent; }
+@media (hover: hover) and (pointer: fine) { .mu-names a:hover { text-decoration-color: var(--es-faint); } }
+.mu-or { color: var(--es-faint); font: 13px var(--docs-mono); font-style: normal; padding-inline: 4px; }
+
+/* Prompt sentences: the sentence to copy, then when to say it. */
+.st-row { margin-top: 18px; }
+.st-row .es-code pre { font-size: 13.5px; }
+.st-when { margin-top: 6px !important; color: var(--es-faint); font-size: 14.5px; }
+
+/* PROTOTYPE: live demos. */
+.dp-section { margin-top: 44px; }
+.dp-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; margin-top: 18px; }
+.dp-cell figcaption, .dp-control label { margin-top: 8px; color: var(--es-faint); font: 12px var(--docs-mono); text-align: center; }
+.dp-stage { display: grid; place-items: center; min-height: 150px; padding: 20px; overflow: hidden; border-radius: 12px; background: var(--es-fill); }
+.dp-control { margin-top: 18px; }
+.dp-control label { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.dp-control input { width: min(260px, 50vw); accent-color: oklch(0.7 0.15 75); }
+.dp-control output { min-width: 44px; color: var(--foreground); text-align: left; }
+.dp-button { display: inline-block; color: var(--background); background: var(--foreground); border-radius: 8px; font: 500 14px/1.3 var(--font-sans, inherit); white-space: nowrap; }
+.dp-text { font-size: 17px; }
+.dp-stack { position: relative; display: block; width: 190px; height: 110px; }
+.dp-layer { position: absolute; display: grid; place-items: end start; width: 120px; height: 76px; padding: 8px 10px; border-radius: 10px; font: 11.5px var(--docs-mono); }
+.dp-light { top: 0; left: 0; color: var(--background); background: var(--foreground); }
+.dp-dark { right: 0; bottom: 0; color: var(--foreground); background: color-mix(in oklch, var(--foreground) 30%, var(--background)); }
+.dp-kern { color: var(--foreground); font: 400 40px/1.2 var(--es-serif); white-space: nowrap; }
+.dp-card { display: block; width: 120px; height: 84px; background: color-mix(in oklch, var(--foreground) 22%, var(--background)); }
+.dp-frame { display: block; height: 96px; background: color-mix(in oklch, var(--foreground) 22%, var(--background)); }
+.dp-bar { position: fixed; left: 50%; bottom: 20px; z-index: 20; display: flex; gap: 4px; padding: 4px; translate: -50% 0; border-radius: 999px; background: var(--foreground); font: 12.5px var(--docs-mono); }
+.dp-bar a { padding: 6px 12px; color: color-mix(in oklch, var(--background) 70%, var(--foreground)); border-radius: 999px; text-decoration: none; }
+.dp-bar a[aria-current] { color: var(--foreground); background: var(--background); }
+@media (max-width: 560px) { .dp-pair { grid-template-columns: 1fr; } }
+
+/* Other skill sets: one pick per block, like a short essay entry. */
+.elsewhere h2 { margin-top: 52px; }
+.elsewhere h3 { margin-top: 32px; color: var(--foreground); font: 500 19px/1.4 var(--es-serif); }
+.ew-pick h3 + p { margin-top: 6px; }
+.ew-pick .es-code { margin-top: 12px; }
+.ew-source { margin-top: 8px !important; color: var(--es-faint); font-size: 13.5px; }
+.ew-source a { color: inherit; }
+
+/* Go to top: appears after a screen of scrolling. */
+.to-top {
+  position: fixed; right: 20px; bottom: 20px; z-index: 15;
+  display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px 0 12px;
+  color: var(--foreground); background: var(--background); border: 1px solid var(--docs-rule); border-radius: 999px;
+  font-size: 13px; font-weight: 500; line-height: 1; opacity: 0; pointer-events: none; transition: opacity 150ms ease, transform 120ms ease;
+}
+.to-top svg { width: 15px; height: 15px; }
+.to-top[data-shown] { opacity: 1; pointer-events: auto; }
+.to-top:active { transform: scale(0.96); }
+@media (hover: hover) and (pointer: fine) { .to-top:hover { background: var(--muted); } }
+@media (prefers-reduced-motion: reduce) { .to-top { transition: none; } }
