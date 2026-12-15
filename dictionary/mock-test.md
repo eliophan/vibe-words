@@ -1,0 +1,33 @@
+---
+term: "mock"
+slug: mock-test
+aliases: ["mock object"]
+fields: ["testing-debugging"]
+topics: ["automated-testing", "test-isolation"]
+level: intermediate
+short_definition: "A test replacement with expectations about how the code under test should call it."
+example_prompt: "Use a mock payment client in checkout.test.ts. Require one call to charge with 2500 cents and the current order ID."
+vague_phrases:
+  - "replace the dependency and check how it's used"
+  - "expect this call without making a real payment"
+ai_mistake: "An AI may return a canned success value and miss that checkout calls charge twice."
+related: ["test-double", "stub-test", "spy-test"]
+sources:
+  - title: "Martin Fowler, Test Double"
+    url: "https://martinfowler.com/bliki/TestDouble.html"
+    supports: "Defines mocks as test doubles with expectations about calls."
+status: draft
+updated: 2026-12-15
+---
+
+## Explanation
+A mock stands in for a dependency and checks expected interactions. It is like a rehearsal partner who checks whether you gave the agreed cue at the right time. Testing libraries sometimes use the word more broadly for any replacement they create.
+
+## Why it exists
+The final result can look correct even after the code calls a dependency too often or with the wrong arguments. Real network calls can make those interaction checks slow, costly, or difficult to reproduce.
+
+## Where the name comes from
+Mock means an imitation. Fowler uses the name for a double equipped with expectations and does not document the term's history.
+
+## When prompting AI
+State the call, argument, and count that matter. Give the return value if the tested code also needs a response to continue.
