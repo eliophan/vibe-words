@@ -6,7 +6,7 @@ fields: [ai-image-video]
 topics: [image-editing, composition]
 level: intermediate
 short_definition: Generating new picture content beyond the original edges of an image so the canvas gets larger.
-example_prompt: "Add outpainting to editor.ts: extend hero.png 512px to the right and 256px up, using the existing sky and shadows as context, and save a 1536x1024 result."
+example_prompt: "Add outpainting to editor.ts. Starting from the 1024×768 hero.png, add 512 pixels to the right and 256 above. Keep the original pixels and save a 1536×1024 PNG with matching sky and shadows."
 vague_phrases:
   - make the picture wider
   - add more background around my image
@@ -15,33 +15,27 @@ ai_mistake: An AI resizes or stretches the image, or crops and pads it with blan
 related: [inpainting, image-mask, aspect-ratio, image-to-image]
 english_example: "I used outpainting to turn the square photo into a wide banner."
 sources:
-  - title: "Wikipedia: DALL-E"
-    url: "https://en.wikipedia.org/wiki/DALL-E"
-    supports: "inpainting and outpainting use context from the image to fill or extend areas following a prompt; outpainting extends an image past its original edges; cites OpenAI's 31 August 2022 post introducing outpainting"
-  - title: "Hugging Face Diffusers: Inpainting"
-    url: "https://huggingface.co/docs/diffusers/using-diffusers/inpaint"
-    supports: "inpainting uses a mask where white pixels are filled in by the prompt and black pixels are kept"
-status: draft
-updated: 2026-12-15
+  - title: "OpenAI: DALL·E: Introducing outpainting"
+    url: "https://openai.com/index/dall-e-introducing-outpainting/"
+    supports: "the 2022 announcement describes extending an image beyond its original borders using its existing visual elements as context"
+status: reviewed
+updated: 2026-12-16
 ---
 
 ## Explanation
-Outpainting makes an image bigger by inventing what lies outside its borders.
-The model looks at the shapes, colors and light near the edge and continues them.
-It is like a photo that someone tore a strip off: you draw the missing strip so it matches.
+Outpainting fills a new area outside the edges of a picture.
+The existing shapes, colors and light give the model clues for the extension.
+Imagine placing a landscape photo on a bigger sheet of paper and drawing the landscape into the blank margins.
 
 ## Why it exists
-Real images have a fixed frame, but people often need another shape: a wide banner from a square photo, or room above a head for a title.
-Stretching the picture distorts it, and cropping loses content.
-The root problem is that the missing area has no pixels at all, so something must create believable ones.
-A generative model can guess them from the visible context.
+A photo has a fixed frame, but a wide banner or a title can need space outside that frame.
+Outside the original edges, there are no pixels to resize or recover. The model uses the visible scene to generate a plausible continuation.
 
 ## Where the name comes from
-The name pairs "out" with "painting", the opposite of inpainting, which fills inside an image.
-Wikipedia's DALL-E article describes outpainting as extending an image past its original edges and cites an OpenAI post titled "DALL·E: Introducing Outpainting" dated 31 August 2022.
-That does not make OpenAI the proven coiner of the word, and no source here documents who first used it.
+"Out" describes where the new painting goes: outside the original frame.
+OpenAI used the name when it announced the DALL·E feature in August 2022. The first use of the word is undocumented in the source.
 
 ## When prompting AI
 Say how many pixels to add and on which sides, and the final size.
-Ask it to keep the original pixels unchanged and generate only the new border.
+If exact preservation matters, ask it to generate the border and composite the original pixels back into the result.
 Add a prompt for what should appear in the new area, for example "more of the same sky".

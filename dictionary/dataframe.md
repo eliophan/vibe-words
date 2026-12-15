@@ -1,12 +1,12 @@
 ---
 term: dataframe
 slug: dataframe
-aliases: [data frame, DataFrame, df]
+aliases: [data frame]
 fields: [ai-data-analysis, vibe-coding]
 topics: [tabular-data, pandas]
 level: beginner
-short_definition: An in-memory table with labeled rows and columns, where each column can hold its own type of value.
-example_prompt: "Load sales.csv into a pandas DataFrame, print df.dtypes and df.shape, and tell me which columns were read as text instead of numbers or dates before you do any analysis."
+short_definition: A table-like data structure with named columns whose values may have different types from column to column.
+example_prompt: "Load sales.csv into a pandas DataFrame. Report its row count, check amount for non-numeric values and order_date for invalid dates, and list the problem rows before calculating any totals."
 vague_phrases:
   - load my spreadsheet into python
   - put the csv into a table I can work with
@@ -17,30 +17,27 @@ english_example: "I loaded the export into a dataframe and found that the date c
 sources:
   - title: "pandas documentation: DataFrame"
     url: "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html"
-    supports: "definition as two-dimensional, size-mutable, potentially heterogeneous tabular data with labeled axes"
-  - title: "R documentation: Data Frames"
-    url: "https://stat.ethz.ch/R-manual/R-devel/library/base/html/data.frame.html"
-    supports: "R data frames are tightly coupled collections of variables, used as the fundamental data structure by most of R's modeling software"
-status: draft
-updated: 2026-12-15
+    supports: "defines a two-dimensional table with labeled axes and potentially different column types"
+  - title: "Apache Spark documentation: DataFrame"
+    url: "https://spark.apache.org/docs/latest/api/python/reference/pyspark.sql/api/pyspark.sql.DataFrame.html"
+    supports: "defines Spark DataFrame as a distributed collection grouped into named columns"
+status: reviewed
+updated: 2026-12-16
 ---
 
 ## Explanation
-A dataframe is a table that lives in your program's memory.
-Each column has a name and its own type, such as numbers, text or dates. Each row is one record.
-Think of one sheet of a spreadsheet, but one you can filter, join and calculate on with code instead of by hand.
+A dataframe holds records in rows and named fields in columns. In pandas the rows have labels too.
+One column might hold prices and another might hold dates.
+Think of a spreadsheet you can filter, join and calculate on with code.
 
 ## Why it exists
-Plain lists and dictionaries have no idea that a column of numbers belongs together.
-Without a table structure, every program that reads a CSV must rebuild the same loops, type checks and label matching by hand.
-A dataframe keeps the labels, the column types and the table operations in one object.
-This also means a wrong guess about a type, such as a date read as text, hides inside the object until a calculation breaks.
+When a CSV becomes a list of records, each operation has to know how to find and interpret the fields it needs.
+A dataframe provides a shared structure for selecting columns, matching labels and applying operations across rows.
+Check the types after loading because a date or number can still be read as text.
 
 ## Where the name comes from
-The name joins "data" and "frame", the idea of a frame that holds data in rows and columns.
-The R documentation describes a data frame as a tightly coupled collection of variables.
-The pandas documentation uses the name DataFrame for its main structure.
-No source I opened documents who first chose the name or when, so its history is not documented here.
+"Data" names the values and "frame" describes the structure that holds them in rows and columns.
+The history of the name is undocumented in these sources.
 
 ## Example
 ```python
@@ -52,6 +49,5 @@ print(df.dtypes)  # one type per column
 ```
 
 ## When prompting AI
-Say "dataframe" and name the library (pandas, polars) and the file.
-Ask the AI to print the shape and the column types first. Many silent errors begin with a column read as the wrong type.
-Add the check that shows you are done, such as "row count equals the number of lines in the CSV minus the header".
+Name the library and input file, then ask the AI to report the shape and check the expected column types.
+If the import has an expected record count, compare the parsed row count with it. A quoted CSV field can span several lines.

@@ -1,12 +1,12 @@
 ---
 term: guidance scale
 slug: guidance-scale
-aliases: [CFG, CFG scale, classifier-free guidance]
+aliases: [CFG scale]
 fields: [ai-image-video]
 topics: [image-generation, sampling]
 level: intermediate
-short_definition: A setting that controls how strongly an image or video model follows your prompt compared with generating freely.
-example_prompt: "Expose guidance_scale in generate.py with a default of 7.5, and render the same prompt and seed at 3, 7.5 and 12 so I can compare prompt adherence and artifacts."
+short_definition: A setting that controls the strength of prompt guidance during generation in models that support it.
+example_prompt: "In generate.py, expose guidance_scale for the Stable Diffusion 1.5 pipeline. Render the same prompt with a freshly initialized seed of 42 at 3, 7.5 and 12. Compare prompt match and visible artifacts."
 vague_phrases:
   - make it follow my prompt more
   - the image ignores what I wrote
@@ -21,27 +21,24 @@ sources:
   - title: "arXiv: Classifier-Free Diffusion Guidance"
     url: "https://arxiv.org/abs/2207.12598"
     supports: "classifier-free guidance combines a conditional and an unconditional diffusion model; trades sample quality against diversity, like low temperature sampling"
-status: draft
-updated: 2026-12-15
+status: reviewed
+updated: 2026-12-16
 ---
 
 ## Explanation
-Guidance scale is a dial between "follow my words closely" and "do what you like".
-A low value gives loose, varied pictures. A high value sticks to the prompt but can look harsh or over-processed.
-Think of a driver with a navigator: a low value means the driver mostly ignores directions, a very high value means the driver obeys every shout and drives badly.
+Guidance scale controls how strongly the prompt steers generation.
+A higher setting can make details from the prompt show up more often, but very high settings can cause visible artifacts.
+Think of turning up a singer in a mix. More volume makes the lyrics easier to hear, and too much can make the mix sound harsh.
 
 ## Why it exists
-A diffusion model removes noise, but nothing in that process forces the result to match your text.
-The model needs a way to push each step toward the prompt.
-Classifier-free guidance does this by comparing a prediction made with the prompt and one made without it, then pushing toward the difference.
-The scale says how hard to push. Pushing more raises prompt match but lowers diversity, so there is a trade-off.
+A prompt can fit many possible images, and a model can give some requested details less weight than the user wants.
+Classifier-free guidance compares a prediction made with the prompt with one made without it. The scale sets how strongly their difference steers sampling.
+This lets the user adjust prompt match and variety without retraining the model.
 
 ## Where the name comes from
-"Guidance" comes from the method that guides sampling toward a condition, and "scale" is the number that sets its strength.
-The 2022 paper "Classifier-Free Diffusion Guidance" describes the method and compares the trade-off to low-temperature sampling.
-It uses no name like "CFG scale" in the abstract, so who started that short form is not documented here.
+"Guidance" refers to steering generation toward a condition. The "scale" is the number that sets its strength.
+The 2022 paper describes classifier-free guidance. The history of the phrase "guidance scale" is undocumented in these sources.
 
 ## When prompting AI
-Say "guidance scale" or "CFG" and give a range to test, with the seed fixed.
-Different models have different good values, so ask the AI to read the model card.
-If the image has burnt colors or artifacts, lower the scale before rewriting the prompt.
+Name the model and guidance setting, since supported values vary.
+Ask for a few renders with the same prompt, seed and other settings. Compare which details survive and check for artifacts.

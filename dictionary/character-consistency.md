@@ -5,8 +5,8 @@ aliases: [consistent character, subject consistency, identity consistency]
 fields: [ai-image-video]
 topics: [image-direction, storytelling]
 level: intermediate
-short_definition: Keeping the same character or subject looking the same across many generated images or video shots.
-example_prompt: "For the 12-panel comic, keep character consistency for Mira: use mira-ref.png as the reference image in every panel, same hair, same red jacket, and flag any panel where the face differs."
+short_definition: Keeping a generated character or subject recognizable across images or video shots as its pose, setting or appearance changes.
+example_prompt: "Keep character consistency across the 12-panel comic. Use mira-ref.png as the character reference for each panel. Keep Mira’s face, short hair and red jacket, and list any panels that need a redraw."
 vague_phrases:
   - the character looks different in every picture
   - keep the same person across scenes
@@ -17,31 +17,28 @@ english_example: "Without a reference image, character consistency was poor: she
 sources:
   - title: "arXiv: Training-Free Consistent Text-to-Image Generation (ConsiStory)"
     url: "https://arxiv.org/abs/2402.03286"
-    supports: "portraying the same subject across different prompts is a hard problem; common fixes are per-subject fine-tuning or image conditioning; they can match prompts poorly and struggle with multiple subjects"
+    supports: "the same subject can drift across prompts; existing methods include per-subject fine-tuning and image conditioning, and ConsiStory shares model activations across images"
   - title: "Hugging Face Diffusers: Video generation"
     url: "https://huggingface.co/docs/diffusers/using-diffusers/text-img2vid"
-    supports: "keeping text, space and time consistent and aligned from frame to frame is a big challenge in video generation"
-status: draft
-updated: 2026-12-15
+    supports: "keeping text, space and time consistent and aligned across frames is a challenge in video generation"
+status: reviewed
+updated: 2026-12-16
 ---
 
 ## Explanation
-Character consistency means the same hero looks like the same hero in every image or shot.
-Same face, hair, clothes and body shape, even in new poses and places.
-It is like a casting director who must bring back the same actor for every scene.
+Character consistency lets viewers recognize the same person or figure across images or shots.
+A character can change clothes or pose while retaining distinctive features.
+Think of casting the same actor for scenes set years apart.
 
 ## Why it exists
-Each generation starts from new random noise and reads your text freshly.
-Words such as "a woman with short red hair" fit thousands of faces, so each image picks a different one.
-The model has no memory of the last picture unless you give it one.
-For comics, storyboards and video, viewers notice a changed face at once.
+A description such as "a woman with short red hair" fits many faces.
+Separate generations can fill in those unspecified details differently, so repeating the text alone can lead to drift.
+A shared reference or a method that shares information across generations can help preserve the character.
 
 ## Where the name comes from
-The name is a plain description: "character" is the person or figure, and "consistency" means staying the same.
-The ConsiStory paper names the problem as portraying the same subject across different prompts.
-No source here documents who first used the phrase "character consistency", so its history is not documented.
+A character is the person or figure in a story. Consistency means that recognizable traits stay stable across scenes.
+The history of the phrase is undocumented in these sources.
 
 ## When prompting AI
-Provide a reference image of the character, or a LoRA trained on them, and list fixed traits: hair, clothes, age, colors.
-Ask for a check across the whole set, and for the same seed or reference in each call.
-Expect small drift anyway, and ask the AI to flag outliers.
+Provide a character reference if the tool supports it. Name the traits that should stay fixed and what may change.
+Ask the AI to compare all panels with the reference and flag mismatches. A reused seed alone does not establish a shared identity.

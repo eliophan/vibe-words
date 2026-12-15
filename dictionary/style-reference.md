@@ -1,12 +1,12 @@
 ---
 term: style reference
 slug: style-reference
-aliases: [style image, image prompt for style, sref]
+aliases: [style image]
 fields: [ai-image-video]
 topics: [image-direction, style]
 level: intermediate
-short_definition: An example image supplied so a generator copies its look, such as color, texture and mood, rather than its subject.
-example_prompt: "Add a style reference input to generate.ts: send brand-moodboard.png with the prompt, and keep the new subject (a coffee cup) while matching the colors and brush texture."
+short_definition: An example image supplied to guide the colors, texture or overall look of a newly generated image.
+example_prompt: "In generate.py, add a style reference using SDXL with IP-Adapter and InstantStyle. Use brand-moodboard.png for the look and generate a blue coffee cup. Check the brush texture and whether any subjects from the moodboard appear."
 vague_phrases:
   - make it look like this picture
   - same vibe as my moodboard
@@ -15,33 +15,26 @@ ai_mistake: An AI describes the reference in words and pastes it into the prompt
 related: [reference-image, lora, text-to-image, character-consistency]
 english_example: "Use the poster as a style reference, but draw a fox instead of the city."
 sources:
-  - title: "arXiv: IP-Adapter"
-    url: "https://arxiv.org/abs/2308.06721"
-    supports: "an adapter lets text-to-image diffusion models take an image as a prompt, using separate cross-attention for image and text features; an image can replace elaborate prompt engineering"
-  - title: "OpenAI: Image generation guide"
-    url: "https://developers.openai.com/api/docs/guides/image-generation"
-    supports: "one or more input images can guide a new image through the API"
-status: draft
-updated: 2026-12-15
+  - title: "Hugging Face Diffusers: IP-Adapter, style and layout control"
+    url: "https://huggingface.co/docs/diffusers/using-diffusers/ip_adapter"
+    supports: "shows using a style image with InstantStyle to guide color, texture and overall feel while controlling content and layout separately"
+status: reviewed
+updated: 2026-12-16
 ---
 
 ## Explanation
-A style reference is a picture you show the model to say "make the new image look like this".
-You want the colors, line quality, lighting or mood, but not the same objects.
-It is like giving a tailor a fabric swatch: they copy the material, not the old jacket.
+A style reference shows a generator the look you want, such as a palette, brush texture or lighting.
+The new image can show a different subject. How much of the reference carries over depends on the tool and settings.
+Think of giving a tailor a fabric swatch for a new jacket design.
 
 ## Why it exists
-Style is hard to describe in words. "Soft, dusty, 70s film look" means different things to different models.
-A picture carries color, texture and mood in one go, so the model gets exact information.
-The root problem is that text prompts compress visual detail, and a reference image gives that detail back.
-The IP-Adapter paper says an image prompt avoids elaborate prompt engineering.
+A phrase such as "faded film look" leaves the colors and texture open to interpretation.
+An example image provides those visual details. A tool with style-specific controls can use them while giving the prompt room to define a new subject.
 
 ## Where the name comes from
-The name is a plain description: an image that serves as a reference for style.
-Different tools use their own names or flags for it, and no source I opened documents who first used "style reference".
-So its history is not documented here.
+A reference is an example to work from, and style names the visual qualities you want it to guide.
+The history of the phrase is undocumented in these sources.
 
 ## When prompting AI
-Say "style reference" for the look and keep your subject in the text prompt.
-Say "reference image" or character consistency instead if you want the same object or person.
-Ask for a strength setting, if the tool has one, and test a few values with the same seed.
+Name the reference file, the visual qualities to carry over and the subject to generate.
+If the tool offers a style strength, compare a few settings with the same prompt and seed. Check for unwanted objects or layout copied from the reference.

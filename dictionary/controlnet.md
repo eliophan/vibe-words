@@ -1,12 +1,12 @@
 ---
 term: ControlNet
 slug: controlnet
-aliases: [control net, conditioning image]
+aliases: [control net]
 fields: [ai-image-video]
 topics: [image-generation, composition]
 level: intermediate
-short_definition: An add-on network that makes an image model follow a control image, such as edges, depth or a pose, along with the prompt.
-example_prompt: "In generate.py, add a ControlNet with an OpenPose skeleton from pose.png, set controlnet_conditioning_scale to 0.7, and generate the character in that exact pose."
+short_definition: An add-on network that guides a pretrained image diffusion model with spatial cues such as edges, depth or a pose.
+example_prompt: "In generate.py, load an OpenPose ControlNet compatible with SDXL, pass pose.png as the OpenPose map, and render at controlnet_conditioning_scale=0.7. Check that both arms follow the reference pose."
 vague_phrases:
   - make the character stand in this pose
   - keep the layout of my sketch
@@ -17,33 +17,28 @@ english_example: "We used ControlNet with a depth map so the room's shape stayed
 sources:
   - title: "arXiv: Adding Conditional Control to Text-to-Image Diffusion Models"
     url: "https://arxiv.org/abs/2302.05543"
-    supports: "ControlNet adds spatial conditioning to pretrained text-to-image diffusion models, keeps the original model frozen, uses zero convolutions, and works with edges, depth, segmentation and pose"
+    supports: "presents ControlNet for spatial conditioning of pretrained diffusion models, with a frozen base and controls including edges, depth and poses"
   - title: "Hugging Face Diffusers: ControlNet"
     url: "https://huggingface.co/docs/diffusers/using-diffusers/controlnet"
-    supports: "ControlNet steers a pretrained diffusion model with a structural control image such as edges, depth or pose; controlnet_conditioning_scale sets control strength"
-  - title: "Hugging Face Diffusers: Text-to-image"
-    url: "https://huggingface.co/docs/diffusers/using-diffusers/conditional_image_generation"
-    supports: "a pose image given as conditioning input makes the model follow the pose"
-status: draft
-updated: 2026-12-15
+    supports: "shows how control images guide generation and how controlnet_conditioning_scale adjusts their influence"
+status: reviewed
+updated: 2026-12-16
 ---
 
 ## Explanation
-ControlNet lets you give the model a second picture that fixes the structure: outlines, a depth map or a stick-figure pose.
-The prompt still decides the content and style, but the layout follows your control image.
-It is like a stencil: the stencil sets the shape and the paint sets the look.
+ControlNet can steer a diffusion model with an edge map, depth map or stick-figure pose.
+The map guides the layout while a text prompt can describe the subject and style.
+Think of a loose stencil that guides where to paint while leaving room for variation.
 
 ## Why it exists
-Text is a poor tool for exact layout. Words like "arm raised, left leg back" are often ignored or mixed up.
-The model needs spatial information in a form it can read directly, which is an image.
-ControlNet adds that channel without retraining the whole model, so layout control is added to a model that was only trained to follow text.
+A text prompt can describe a pose without specifying the position of every joint.
+A control image supplies those spatial cues directly.
+ControlNet learns to use the cues while keeping the pretrained base model's weights fixed.
 
 ## Where the name comes from
-The name joins "control" and "net" (neural network): a network that adds control to a diffusion model.
-The 2023 paper is titled "Adding Conditional Control to Text-to-Image Diffusion Models".
-The abstract does not explain how the name was chosen, so that part is not documented here.
+"Control" describes the spatial steering, and "net" is short for neural network.
+The 2023 ControlNet paper uses the name. The history of how the authors chose it is undocumented in these sources.
 
 ## When prompting AI
-Name the control type (canny edges, depth, OpenPose), give the control image and a strength such as 0.5 to 1.0.
-Match the control image size to the output size.
-Keep the prompt for content and style, not for layout.
+Name the base model, the compatible ControlNet and the expected type of control map.
+Give the desired layout and a starting conditioning scale. Check the output against the map and adjust the scale if needed.

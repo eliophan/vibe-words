@@ -5,8 +5,8 @@ aliases: [img2img, I2I]
 fields: [ai-image-video]
 topics: [image-generation, image-editing]
 level: beginner
-short_definition: Generating a new image from a prompt plus an existing picture that serves as the starting point.
-example_prompt: "Add an image-to-image mode in api/restyle.ts: take the uploaded photo and a prompt, set strength to 0.4 so the layout stays, and return a PNG."
+short_definition: Generating a new image using an existing picture as the starting point, often with a prompt describing the desired changes.
+example_prompt: "Add image-to-image to api/restyle.ts with a Diffusers SDXL pipeline. Accept an uploaded photo and a prompt, start with strength 0.4, and return a PNG. Test with room.png and check whether the furniture stays in place."
 vague_phrases:
   - redraw my picture in another style
   - change this image but keep it similar
@@ -21,27 +21,24 @@ sources:
   - title: "arXiv: SDEdit"
     url: "https://arxiv.org/abs/2108.01073"
     supports: "adding noise to a guided input and then denoising with a diffusion model gives a more realistic result without task-specific training"
-status: draft
-updated: 2026-12-15
+status: reviewed
+updated: 2026-12-16
 ---
 
 ## Explanation
-Image-to-image starts from a picture you give, not from pure noise, and changes it using your prompt.
-A key setting, `strength`, says how far the result may move away from your picture.
-It is like tracing paper: a light touch keeps your lines, a heavy hand redraws almost everything.
+Image-to-image uses your starting picture to guide a new version.
+In a Diffusers pipeline, the strength setting affects how far the result can move from the input.
+Think of tracing over a sketch. You can keep most of the lines or redraw large parts of it.
 
 ## Why it exists
-Often you already have a layout, a sketch or a photo and only want a new style or more detail.
-Starting from random noise throws that information away, and the model may produce a very different composition.
-Image-to-image keeps the information by adding only some noise to your picture and then denoising it.
-Less noise means more of your original survives.
+A photo or sketch already describes where shapes sit and how they relate.
+Recreating that layout from words alone asks a model to guess the spatial details again.
+One diffusion approach adds noise to the input and then denoises it. A lower noise level generally keeps more of the original.
 
 ## Where the name comes from
-The name is a plain description: "image" as input, "to", "image" as output.
-No source documents who first used the exact phrase, so its history is not documented here.
-The SDEdit paper describes the idea of adding noise to a guide image and then denoising it.
+The first "image" names the input and the second names the output.
+The history of the phrase is undocumented in these sources.
 
 ## When prompting AI
-Say "image-to-image" and give the input file, the prompt and a `strength` value, such as 0.3 for small changes or 0.8 for big ones.
-Ask the AI to keep the same seed while you tune strength, so you compare fairly.
-For changing only one region, say inpainting instead.
+Give the input file and describe which parts can change.
+If your pipeline has a strength setting, try a few values while keeping the prompt and starting seed fixed. For edits limited to one region, ask for inpainting with a mask.
