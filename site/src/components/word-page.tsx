@@ -3,6 +3,7 @@ import type { Word } from "@/lib/words"
 import type { Navigate } from "@/components/dictionary"
 import { useRef } from "react"
 import { CopyBlock, Markdown, Swap, WordLink, linker, useSeen, wordRoute } from "@/components/essay"
+import { WordDemo } from "@/components/word-demos"
 
 type Props = { word: Word; list: Word[]; listRoute: string; listLabel: string; words: Word[]; names: Record<string, string>; onNavigate: Navigate }
 
@@ -38,6 +39,8 @@ export function WordPage({ word, list, listRoute, listLabel, words, names, onNav
       {word.vague.length > 0 && (
         <Swap label="you might say → the word" rows={word.vague.map((phrase, i) => ({ key: phrase, phrase, term: i === word.vague.length - 1 ? word.term : null }))} />
       )}
+
+      <WordDemo slug={word.slug} />
 
       <section aria-labelledby="wp-prompt">
         <h2 id="wp-prompt">In a prompt</h2>

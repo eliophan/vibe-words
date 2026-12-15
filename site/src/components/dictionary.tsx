@@ -11,7 +11,6 @@ import { WordPage } from "@/components/word-page"
 import { QuickStart } from "@/components/guides"
 import { MixedUp, Phrasebook, Sentences } from "@/components/phrasebook"
 import { Elsewhere } from "@/components/elsewhere"
-import { DemoPrototype } from "@/components/demo-prototype"
 
 // Shown once the reader has scrolled about a screen down.
 function ToTop() {
@@ -46,20 +45,17 @@ type View =
   | { kind: "page"; page: Page }
   | { kind: "skill"; name: string }
   | { kind: "vocabulary"; track: string; term?: string }
-  // PROTOTYPE: live demos on word pages. Not linked from the navigation.
-  | { kind: "prototype"; variant: string }
 
 function parse(route: string, catalog: Catalog): View {
   const [section, id, term] = route.split("/")
   if (section === "skills" && catalog.skills.some(s => s.name === id)) return { kind: "skill", name: id }
   if (section === "vocabulary" && (id === "all" || catalog.tracks.some(t => t.id === id))) return { kind: "vocabulary", track: id, term }
-  if (section === "prototype" && id === "demos") return { kind: "prototype", variant: term ?? "a" }
   const page = PAGES.find(p => p === route)
   return { kind: "page", page: page ?? "overview" }
 }
 
 const viewRoute = (view: View) =>
-  view.kind === "skill" ? `skills/${view.name}` : view.kind === "vocabulary" ? `vocabulary/${view.track}` : view.kind === "prototype" ? "prototype" : view.page
+  view.kind === "skill" ? `skills/${view.name}` : view.kind === "vocabulary" ? `vocabulary/${view.track}` : view.page
 
 export default function Dictionary(catalog: Catalog) {
   const { tracks, skills } = catalog
@@ -225,7 +221,6 @@ export default function Dictionary(catalog: Catalog) {
             : page === "mixed-up" ? <MixedUp words={everyWord} onNavigate={navigate} />
             : page === "sentences" ? <Sentences groups={catalog.sentences} />
             : page === "elsewhere" ? <Elsewhere onNavigate={navigate} />
-            : view.kind === "prototype" ? <DemoPrototype variant={view.variant} words={everyWord} onNavigate={navigate} />
             : <Overview tracks={tracks} skills={skills} total={everyWord.length} onNavigate={navigate} />}
         </main>
       </div>
