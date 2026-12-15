@@ -1,7 +1,7 @@
 ---
 term: vibe coding
 slug: vibe-coding
-aliases: [vibecoding]
+aliases: [vibecoding, vibe coder]
 fields: [dev-slang, vibe-coding, ai-agents]
 topics: [working-style, ai-coding]
 level: beginner
