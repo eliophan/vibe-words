@@ -1,8 +1,10 @@
 ---
 term: "minimal change"
 slug: minimal-change
-fields: [vibe-coding]
-topics: [coding-workflow]
+aliases: [smallest change]
+fields: [vibe-coding, testing-debugging]
+topics: [coding-workflow, scope]
+related: [out-of-scope, git-diff]
 level: beginner
 short_definition: "A change limited to what the requested behavior needs."
 example_prompt: "Make the minimal change that preserves saved drafts after refresh. Leave other settings behavior alone and add the regression check."

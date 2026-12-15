@@ -9,7 +9,7 @@ A word belongs on the learning path only if a vibe coder would put it in a promp
 
 ## The learning path
 
-- Everyone starts with `core`. Learners give the AI context, define the change, choose tools and permissions, check the patch, debug with evidence, protect boundaries, and save the work.
+- Everyone starts with `core`. Learners give the AI context, define the change and permissions, check the patch, debug with evidence, then learn to work with agent tools, protect boundaries, and save their work.
 - Then each learner takes the track for what they build: `web`, `backend`, `app`, `game`, `ai-image-video`, `ai-writing-marketing`, `ai-data-analysis`.
 - A track is a few collections with `path: { track: <track>, step: <n> }`. The default build ships eligible entries from those collections. The reference build includes all eligible dictionary entries.
 - Entries outside the path stay in `dictionary/` as reference. Move one onto the path by adding it to a path collection, not by copying it.

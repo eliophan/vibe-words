@@ -1,8 +1,9 @@
 ---
 term: "checkpoint"
 slug: checkpoint
-fields: [vibe-coding]
-topics: [coding-workflow]
+fields: [vibe-coding, ai-agents]
+topics: [coding-workflow, recovery]
+related: [commit-git, git-revert]
 level: beginner
 short_definition: "A saved point in a session or working state that you can return to."
 example_prompt: "Before migrating src/parser.ts, confirm we have a recoverable checkpoint (a clean Git commit or tool rewind point) and list the files you plan to edit."

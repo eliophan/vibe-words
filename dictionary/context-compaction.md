@@ -1,8 +1,10 @@
 ---
 term: "context compaction"
 slug: context-compaction
-fields: [vibe-coding]
-topics: [coding-workflow]
+aliases: [compaction]
+fields: [vibe-coding, ai-agents]
+topics: [coding-workflow, context-management]
+related: [context-window, token-llm, agents-md]
 level: beginner
 short_definition: "Reducing a conversation to a shorter summary so an AI can keep working within its context limit."
 example_prompt: "Before context compaction, record accepted decisions, current errors, and the exact command to rerun in notes.md."

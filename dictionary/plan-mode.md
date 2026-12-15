@@ -1,11 +1,12 @@
 ---
 term: "plan mode"
 slug: plan-mode
-fields: [vibe-coding]
-topics: [coding-workflow]
+fields: [vibe-coding, ai-agents]
+topics: [coding-workflow, permissions, planning]
+related: [tool-approval, specification]
 level: beginner
 short_definition: "A coding agent mode for inspecting a task and proposing changes before editing code."
-example_prompt: "Use plan mode to trace how the profile saves. List files to change, risks, and tests. Wait for approval before editing."
+example_prompt: "I selected plan mode in my coding tool. Inspect how the profile saves. List proposed files, risks, and tests. Wait for approval before editing."
 vague_phrases: ["think it through before coding","look around but don't change files"]
 ai_mistake: "The agent edits the first plausible file before finding the actual owner of the behavior."
 sources:
@@ -30,4 +31,4 @@ Plan means to decide how to do the work before acting. The source does not docum
 
 ## When prompting AI
 
-Tell the agent what to inspect and what the plan must include. Check the tool's permissions if read-only behavior matters.
+Select plan mode or the appropriate permission setting in the tool before sending the prompt. A request to plan can guide the agent, but it does not change the permissions the tool enforces. Name what the plan must include.

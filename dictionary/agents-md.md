@@ -1,8 +1,9 @@
 ---
 term: "AGENTS.md"
 slug: agents-md
-fields: [vibe-coding]
-topics: [coding-workflow]
+fields: [vibe-coding, ai-agents]
+topics: [coding-workflow, project-instructions]
+related: [system-prompt, context-window]
 level: beginner
 short_definition: "A Markdown file that gives coding agents project instructions such as build commands, tests, and conventions."
 example_prompt: "Read the closest AGENTS.md before editing the parser. Use its test command and report the result."

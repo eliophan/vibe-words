@@ -1,8 +1,10 @@
 ---
 term: "out of scope"
 slug: out-of-scope
+aliases: [out-of-scope]
 fields: [vibe-coding]
-topics: [coding-workflow]
+topics: [coding-workflow, scope]
+related: [scope-creep, minimal-change]
 level: beginner
 short_definition: "Work excluded from the current task."
 example_prompt: "Fix the filter reset. The table layout and API are out of scope. Tell me if either is required to fix the issue."

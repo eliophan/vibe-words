@@ -1,8 +1,10 @@
 ---
 term: "specification"
 slug: specification
+aliases: [spec]
 fields: [vibe-coding]
-topics: [coding-workflow]
+topics: [coding-workflow, requirements]
+related: [acceptance-criteria, out-of-scope]
 level: beginner
 short_definition: "A written description of what a system or change must do."
 example_prompt: "Draft a specification for CSV import that covers valid columns, duplicates, and how rejected rows are reported. Wait for my review before coding."

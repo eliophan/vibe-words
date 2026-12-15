@@ -1,8 +1,10 @@
 ---
 term: "diff"
 slug: git-diff
-fields: [vibe-coding]
-topics: [coding-workflow]
+aliases: [git diff]
+fields: [vibe-coding, deploy-ops]
+topics: [coding-workflow, git]
+related: [commit-git, git-revert]
 level: beginner
 short_definition: "A comparison that shows the lines added, removed, or changed between two versions."
 example_prompt: "Show the diff for the checkout change. Point out behavior changes and where the test covers them."

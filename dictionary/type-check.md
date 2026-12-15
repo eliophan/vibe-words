@@ -1,8 +1,10 @@
 ---
 term: "type check"
 slug: type-check
-fields: [vibe-coding]
-topics: [coding-workflow]
+aliases: [typecheck, type checking]
+fields: [vibe-coding, testing-debugging]
+topics: [coding-workflow, static-checks]
+related: [lint-check, unit-test]
 level: beginner
 short_definition: "Checking whether code uses values in ways allowed by their types."
 example_prompt: "Run the project type check after changing UserProfile. Fix the call sites that pass the old shape."

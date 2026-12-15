@@ -1,8 +1,10 @@
 ---
 term: "lint"
 slug: lint-check
-fields: [vibe-coding]
-topics: [coding-workflow]
+aliases: [linter, linting]
+fields: [vibe-coding, testing-debugging]
+topics: [coding-workflow, static-checks]
+related: [type-check, unit-test]
 level: beginner
 short_definition: "Checking source code against configured rules to catch common problems and enforce conventions."
 example_prompt: "Run lint on the changed files and fix the reported findings without reformatting other files."

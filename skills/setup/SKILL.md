@@ -12,6 +12,7 @@ Help the learner prepare one coding task in their own language. Keep technical t
 2. Read the nearest project instructions and the README. Locate the normal run, test, lint, and type-check commands in manifests or CI. Give file references for what you find.
 3. Identify the smallest confirmed entry point and a check for the desired behavior. If the implementation is missing, say what is missing and what to locate next. Inspect Git state when possible so the learner can protect existing edits.
 4. Return a short setup summary and a copyable first prompt. Include the goal, relevant context, scope, acceptance check, and the expected diff or test report. Leave unverified commands clearly marked.
+5. Check that each instruction in the prompt follows from the user's request or existing repo behavior. If a missing product decision would change the implementation, put it in an open question and make the prompt stop at inspection until it is answered. For example, an unspecified discount order stays open. Do not pick a tax order, add a customer tier, change the API, or mandate test-first development to fill the gap.
 
 When a term would help the learner understand the setup, open `references/index.md` and the matched entry. Mark a term as draft when its entry says `status: draft`.
 

@@ -1,11 +1,13 @@
 ---
 term: "tool approval"
 slug: tool-approval
-fields: [vibe-coding]
-topics: [coding-workflow]
+aliases: [permission prompt]
+fields: [vibe-coding, ai-agents]
+topics: [coding-workflow, permissions]
+related: [human-in-the-loop, guardrails]
 level: beginner
 short_definition: "An explicit permission decision about whether an AI agent may run a particular action."
-example_prompt: "Require tool approval before sending a deployment request. Show me the command and target environment first."
+example_prompt: "I set tool approval to Ask for deployment commands. Show me the command and target environment before requesting permission to run it."
 vague_phrases: ["ask before running that command","don't deploy unless I say yes"]
 ai_mistake: "The agent executes a command before the user sees which environment it targets."
 sources:

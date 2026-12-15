@@ -1,8 +1,10 @@
 ---
 term: "stack trace"
 slug: stack-trace
-fields: [vibe-coding]
-topics: [coding-workflow]
+aliases: [call stack trace]
+fields: [vibe-coding, testing-debugging]
+topics: [coding-workflow, diagnosis]
+related: [reproduce, root-cause]
 level: beginner
 short_definition: "A list of active function calls around an error, often with filenames and line numbers."
 example_prompt: "Use the stack trace below to find the first frame in our code. Explain the call chain before changing any files."

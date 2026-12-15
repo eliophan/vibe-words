@@ -1,8 +1,10 @@
 ---
 term: "acceptance criteria"
 slug: acceptance-criteria
-fields: [vibe-coding]
-topics: [coding-workflow]
+aliases: [acceptance conditions]
+fields: [vibe-coding, testing-debugging]
+topics: [coding-workflow, requirements]
+related: [specification, happy-path, edge-case]
 level: beginner
 short_definition: "Specific conditions a change must meet to be accepted."
 example_prompt: "Before editing the search box, list acceptance criteria for empty input, successful results, and request failure."

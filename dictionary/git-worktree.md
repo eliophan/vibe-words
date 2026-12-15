@@ -1,8 +1,10 @@
 ---
 term: "worktree"
 slug: git-worktree
-fields: [vibe-coding]
-topics: [coding-workflow]
+aliases: [git worktree]
+fields: [vibe-coding, deploy-ops]
+topics: [coding-workflow, git]
+related: [branch-git, commit-git]
 level: beginner
 short_definition: "An additional checkout of a Git repository that keeps its working files separate."
 example_prompt: "Use a separate worktree for the parser experiment so my current checkout stays available."
