@@ -5,8 +5,8 @@ aliases: [competitive analysis]
 fields: [ai-writing-marketing, ai-data-analysis]
 topics: [strategy, positioning, research]
 level: beginner
-short_definition: A structured comparison of current and potential rivals' strengths, weaknesses, pricing, and positioning.
-example_prompt: "Create a competitor analysis table in docs/competitors.md comparing our changelog app against 3 named rivals across pricing, setup time, GitHub integration, and main user complaints from public reviews."
+short_definition: A structured assessment of current and potential rivals to identify their strengths, weaknesses, and gaps in the market.
+example_prompt: "Create a competitor analysis in docs/competitors.md comparing our changelog tool with LaunchNotes, Beamer, and Headway. Use dated public sources for pricing, GitHub integration, and common complaints. Mark gaps in the evidence."
 vague_phrases:
   - compare what rival products are doing
   - study other apps in the same space
@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: Competitor analysis"
     url: "https://en.wikipedia.org/wiki/Competitor_analysis"
     supports: "definition of competitive or competitor analysis as assessing the strengths and weaknesses of current and potential competitors to identify opportunities and threats"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

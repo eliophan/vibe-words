@@ -5,8 +5,8 @@ aliases: [citation, source citation]
 fields: [ai-writing-marketing, ai-agents, vibe-coding]
 topics: [research, verification, writing]
 level: beginner
-short_definition: Naming the exact document, URL, or file that backs up a claim so a reader can verify it directly.
-example_prompt: "Summarize PostgreSQL's row-level security limits in docs/rls-notes.md and cite sources with exact official documentation URLs for every claim; if a detail has no source, omit it."
+short_definition: Pointing readers to the specific works or records that support an assertion or supply information.
+example_prompt: "Summarize PostgreSQL 17 row-level security in docs/rls-notes.md. Cite sources from the official version 17 documentation with a section link for each limit. Omit any limit you cannot verify."
 vague_phrases:
   - show where you got this information
   - add links proving each claim
@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Citation"
     url: "https://en.wikipedia.org/wiki/Citation"
     supports: "definition of a citation as an in-text indicator denoting a reference that points to the source work behind a statement"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -39,8 +39,7 @@ Requiring citations forces claims back to concrete, inspectable documents.
 
 ## Where the name comes from
 
-"Cite" comes from legal and scholarly usage meaning to call forward a witness or authority as evidence, and "sources" are the original documents or records where information comes from.
-The cited source does not document the full etymology of the phrase.
+To “cite” is to point to a reference. A “source” is where information comes from. The cited page explains citations, and the history of the phrase is undocumented there.
 
 ## When prompting AI
 

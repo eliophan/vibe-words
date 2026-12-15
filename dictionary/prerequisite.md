@@ -6,7 +6,7 @@ fields: [vibe-coding, ai-writing-marketing]
 topics: [learning, planning, study]
 level: beginner
 short_definition: A skill, topic, tool, or condition that must be learned or put in place before starting the next step.
-example_prompt: "List the prerequisites for learning Docker Compose in docs/study-plan.md: name the 3 topics to know first (with a 1-sentence reason for each) and the tools to install before lesson 1."
+example_prompt: "List the prerequisites for a first Docker Compose lesson in docs/study-plan.md. Explain each required concept in one sentence and include commands learners can run to verify Docker and Compose are ready."
 vague_phrases:
   - what I need to know before learning this
   - things required before we can start
@@ -18,7 +18,7 @@ sources:
   - title: "Wiktionary: prerequisite"
     url: "https://en.wiktionary.org/wiki/prerequisite"
     supports: "definition as something required as a prior condition of something else, and specifically a course or topic that must be completed before another can be started"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

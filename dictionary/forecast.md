@@ -6,12 +6,12 @@ fields: [ai-data-analysis]
 topics: [time-series, reporting, planning]
 level: intermediate
 short_definition: An estimate of future values based on past and present data, often paired with a range of uncertainty.
-example_prompt: "Write a Python script in scripts/forecast_signups.py that reads 24 months of data from data/monthly_signups.csv and produces a 6-month forecast with an 80% prediction interval."
+example_prompt: "Write a Python script in scripts/forecast_signups.py that reads 24 months of data from data/monthly_signups.csv and produces a 6-month forecast with 80% prediction intervals. Report the error on a 6-month holdout before refitting to all 24 months."
 vague_phrases:
   - guess next quarter's numbers from past data
   - project future sales forward
   - predict how this chart continues
-ai_mistake: Asked to predict future numbers without specifying a method or uncertainty range, an AI may draw a straight line from the last two points and ignore seasonality or confidence bounds.
+ai_mistake: Asked to predict future numbers without specifying a method or uncertainty range, an AI may draw a straight line from the last two points and ignore seasonality or uncertainty in future observations.
 related: [time-series, trend-data, baseline]
 english_example: "Our Q3 server cost forecast accounts for the usual back-to-school traffic spike in September."
 sources:
@@ -20,8 +20,8 @@ sources:
     supports: "definition as making predictions based on past and present data that can later be compared with actual outcomes"
   - title: "Forecasting: Principles and Practice, Getting started"
     url: "https://otexts.com/fpp3/intro.html"
-    supports: "forecasting in the context of time series, goals, and planning"
-status: draft
+    supports: "how statistical forecasts inform scheduling, staffing, and long-term planning"
+status: reviewed
 updated: 2026-12-15
 ---
 

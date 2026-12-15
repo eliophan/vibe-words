@@ -1,11 +1,11 @@
 ---
 term: business model
 slug: business-model
-aliases: [revenue model]
+aliases: []
 fields: [ai-writing-marketing, vibe-coding]
 topics: [strategy, monetization, startups]
 level: beginner
-short_definition: The structure describing how an organization creates value for customers, delivers it, and captures revenue to earn a profit.
+short_definition: The way an organization creates something people value, delivers it, and gets value in return.
 example_prompt: "Compare 2 business model options in docs/business-model.md for our browser screenshot tool: a freemium SaaS subscription versus a one-time license with paid cloud sync, listing target customers, key costs, and break-even numbers."
 vague_phrases:
   - how the company makes money
@@ -21,15 +21,13 @@ sources:
   - title: "Wikipedia: Business model"
     url: "https://en.wikipedia.org/wiki/Business_model"
     supports: "definition as how a business organization creates, delivers, and captures value, and how it conducts itself, spends, and earns money to generate profit"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
 
-A business model is the complete blueprint for how a company makes something useful, gets it to customers, covers its costs, and keeps money left over.
-Think of the difference between a movie theater and a streaming service: both deliver films, but one sells per-seat tickets and popcorn while the other charges a flat monthly subscription.
-Common software business models include SaaS subscriptions, usage-based APIs, marketplaces, one-time licenses, and ad-supported free apps.
+A business model describes what an organization offers, whom it serves, how it delivers the offer, and what it gets in return. A cinema and a streaming service both offer films. The cinema sells tickets and snacks from a physical venue, while the streaming service delivers films online for a subscription.
 
 ## Why it exists
 

@@ -1,7 +1,7 @@
 ---
 term: pricing
 slug: pricing
-aliases: [pricing strategy, pricing model]
+aliases: []
 fields: [ai-writing-marketing, ai-data-analysis]
 topics: [monetization, startups, strategy]
 level: beginner
@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: Pricing"
     url: "https://en.wikipedia.org/wiki/Pricing"
     supports: "definition as the process whereby a business sets and displays the price for its products and services, taking into account costs, marketplace, competition, and quality"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,8 +30,7 @@ Good pricing aligns what a customer pays with the value they receive while still
 
 ## Why it exists
 
-Picking a price by guessing often leaves a business in one of two traps: charging too little to cover servers and support, or charging in a way that scares away buyers before they see value.
-Because price also signals quality and shapes which customers sign up, it is a core product and marketing decision rather than a last-minute label.
+A price has to account for what customers are willing to pay and what it costs to serve them. Those amounts vary by customer and usage. Setting prices and billing rules helps a business account for those differences.
 
 ## Where the name comes from
 

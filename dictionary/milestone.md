@@ -5,7 +5,7 @@ aliases: [project milestone]
 fields: [vibe-coding, deploy-ops]
 topics: [planning, product, releasing]
 level: beginner
-short_definition: A named checkpoint on a project timeline that marks a major completed goal, review point, or release gate.
+short_definition: A significant checkpoint on a project timeline, such as a decision, review, or release.
 example_prompt: "Break our billing rewrite into 4 milestones in docs/roadmap.md: schema migration, webhook sync, checkout UI, and cutover, each with a concrete verification check that proves it is done."
 vague_phrases:
   - big checkpoint on the project timeline
@@ -18,15 +18,16 @@ sources:
   - title: "Wikipedia: Milestone (project management)"
     url: "https://en.wikipedia.org/wiki/Milestone_(project_management)"
     supports: "definition as tools used in project management to mark specific points along a project timeline, anchoring major progress points, reviews, or schedule intervals"
-status: draft
+  - title: "Wiktionary: milestone"
+    url: "https://en.wiktionary.org/wiki/milestone"
+    supports: "the word parts and the roadside distance marker sense"
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
 
-A milestone is a clear, named checkpoint on a project schedule that marks a major accomplishment—such as finishing a prototype, passing a security review, or shipping a beta.
-Think of the distance markers placed along a highway: they do not shorten the drive, but they tell you immediately how far you have come and whether you are falling behind schedule.
-Unlike daily tasks, a milestone marks a point in time when an important outcome is verifiably complete.
+A milestone marks a specific point in a project, such as approval of a design or the release of a beta. It is like a roadside distance marker that tells you how far you have come. Teams can mark past achievements or planned checkpoints with milestones.
 
 ## Why it exists
 
@@ -36,8 +37,7 @@ Milestones divide long work into reviewable stages where you can verify progress
 
 ## Where the name comes from
 
-The word borrows from stone markers placed beside roads to show the distance in miles to a town.
-Project management adopted the image for key markers along a timeline; the cited source does not document when the project management use first began.
+The word combines “mile” and “stone.” It can mean a roadside distance marker or an important point on a project timeline. The sources do not document when the project sense began.
 
 ## When prompting AI
 

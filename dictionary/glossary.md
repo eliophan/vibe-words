@@ -5,7 +5,7 @@ aliases: [terminology list]
 fields: [ai-writing-marketing, vibe-coding]
 topics: [documentation, learning, writing]
 level: beginner
-short_definition: An alphabetical list of specialized or domain-specific terms with short, consistent definitions for a project or subject.
+short_definition: A list of terms used in a subject or project, with a brief definition for each.
 example_prompt: "Generate a glossary in docs/GLOSSARY.md for our billing codebase defining 12 terms (invoice, credit note, seat, proration, dunning, and 7 others found in src/billing/), in alphabetical order with one-sentence definitions."
 vague_phrases:
   - list of project words and what they mean
@@ -17,8 +17,8 @@ english_example: "Every new engineer reads the project glossary on day one so no
 sources:
   - title: "Wikipedia: Glossary"
     url: "https://en.wikipedia.org/wiki/Glossary"
-    supports: "definition of a glossary as an alphabetical list of terms in a particular domain of knowledge with their definitions, often defining novel, uncommon, or specialized terms"
-status: draft
+    supports: "list of terms and definitions in a field, and the Greek root meaning language or speech"
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,8 +36,7 @@ A glossary gives everyone one shared reference point.
 
 ## Where the name comes from
 
-A "glossary" is a collection of brief explanations for specialized or unfamiliar words in a subject, also called a vocabulary or clavis in Wikipedia.
-The cited source does not document the etymology or history of the word.
+The word comes from the Greek glōssa, meaning “language” or “speech.”
 
 ## When prompting AI
 

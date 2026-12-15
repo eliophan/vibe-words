@@ -18,15 +18,13 @@ sources:
   - title: "Wikipedia: Flashcard"
     url: "https://en.wikipedia.org/wiki/Flashcard"
     supports: "definition of a flashcard or flash card as a physical or virtual card bearing information on both sides, used to practice and aid memorization"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
 
-Flashcards are physical or digital two-sided cards that put a question, term, or prompt on one side and the answer on the other so you can test yourself from memory.
-Think of quizzing yourself by covering the right half of a vocabulary list with your hand, then lifting your hand to check if you got it right.
-Software like Anki schedules digital flashcards to reappear right before you are about to forget them.
+Flashcards usually show a prompt on one side and the answer on the other. Think of covering the right half of a vocabulary list, trying to recall each answer, and uncovering it to check. An app can show the same cards again at spaced intervals.
 
 ## Why it exists
 

@@ -1,12 +1,12 @@
 ---
 term: spreadsheet
 slug: spreadsheet
-aliases: [worksheet]
+aliases: []
 fields: [ai-data-analysis]
 topics: [tabular-data, reporting]
 level: beginner
 short_definition: A grid-based application or document that organizes data in rows and columns of cells for calculation and analysis.
-example_prompt: "Export the monthly invoice summary from src/reports/export.ts as a spreadsheet-ready CSV with headers in row 1 and ISO dates so Excel and Google Sheets parse every column cleanly."
+example_prompt: "Update src/reports/export.ts to export a spreadsheet-ready CSV with headers invoice_id, invoice_date, and total_usd. Use ISO dates and decimal amounts without currency symbols. Quote commas and quotes correctly."
 vague_phrases:
   - grid table file like Excel
   - rows and columns document that calculates totals
@@ -17,16 +17,14 @@ english_example: "Finance tracks the quarterly budget in a shared spreadsheet be
 sources:
   - title: "Wikipedia: Spreadsheet"
     url: "https://en.wikipedia.org/wiki/Spreadsheet"
-    supports: "definition as a computer application or electronic document for computation, organization, analysis, and storage of data in tabular cells, developed as a computerized analog of paper accounting worksheets"
-status: draft
+    supports: "definition as a computer application or electronic document for computation, organization, analysis, and storage of data in tabular cells, developed from paper accounting worksheets, and the older ledger use of “spread sheet”"
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
 
-A spreadsheet is a program—or a file made with one—that arranges numbers, text, and calculations inside a grid of rows and columns called cells.
-Think of a large ruled accounting ledger where every box can also act like a pocket calculator that updates itself whenever you change a number.
-Tools like Microsoft Excel and Google Sheets are spreadsheets used for budgets, schedules, and quick data analysis.
+A spreadsheet is a tool or document for working with data in a grid. Each box in the grid is a cell that can hold text, a number, or a calculation. Think of a paper ledger with a calculator in each box that can update when another box changes.
 
 ## Why it exists
 
@@ -36,8 +34,7 @@ Spreadsheets also give non-programmers a fast way to inspect and clean tabular d
 
 ## Where the name comes from
 
-The name comes from paper accounting sheets that were "spread" across two facing pages of a ledger book to hold wide tables of figures.
-Digital spreadsheets were built as computerized versions of those paper worksheets.
+The term “spread sheet” was used for accounting grids in paper ledgers. In publishing, a “spread” covers two facing pages. Digital spreadsheets were built as computerized versions of paper worksheets.
 
 ## When prompting AI
 

@@ -6,7 +6,7 @@ fields: [ai-writing-marketing, ai-agents]
 topics: [research, verification, writing]
 level: beginner
 short_definition: Verifying whether specific claims, numbers, dates, or quotes are accurate against primary or reliable evidence.
-example_prompt: "Fact-check docs/release-blog.md against package.json and git log: list every version number, benchmark figure, and API name in a table marked verified, wrong, or unsupported."
+example_prompt: "Fact-check docs/release-blog.md. Use package.json and git tags for versions, the exported code for API names, and saved benchmark reports for performance figures. Mark each claim verified, contradicted, or unsupported and cite the evidence."
 vague_phrases:
   - double-check if these statements are actually true
   - verify every number and claim before publishing
@@ -21,15 +21,13 @@ sources:
   - title: "Wikipedia: Fact-checking"
     url: "https://en.wikipedia.org/wiki/Fact-checking"
     supports: "definition of fact-checking as the process of verifying the factual accuracy of questioned reporting and statements, either internally before publication or externally afterward"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
 
-To fact-check is to test each concrete claim—such as a date, statistic, quote, or technical limit—against a primary source to confirm whether it is actually true.
-Think of checking the receipt against the items in your grocery bag before leaving the store: everything might look fine at a glance until you compare each line item one by one.
-It can happen internally before you publish a doc or externally when reviewing someone else's claims.
+To fact-check is to compare a claim with reliable evidence, such as an official record or original data. Think of matching the items in your grocery bag against your receipt. A check may confirm or contradict a claim, or show that the evidence is missing.
 
 ## Why it exists
 

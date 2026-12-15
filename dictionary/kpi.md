@@ -6,7 +6,7 @@ fields: [ai-data-analysis, ai-writing-marketing]
 topics: [reporting, metrics, planning]
 level: beginner
 short_definition: A measurable number used to judge whether an organization, project, or process is reaching a defined goal.
-example_prompt: "Build a weekly KPI summary from exports/orders.csv showing 3 numbers: paid conversion rate, average order value, and 7-day repeat rate, each compared against our Q4 target."
+example_prompt: "Build a weekly KPI summary from exports/orders.csv showing paid order count, average paid order value, and refund rate by order week. Compare each against its target in docs/q4-targets.md and define the denominator for refund rate."
 vague_phrases:
   - the main numbers that show if we are doing well
   - the scores we track for this project
@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: Performance indicator"
     url: "https://en.wikipedia.org/wiki/Performance_indicator"
     supports: "definition of a performance indicator or key performance indicator (KPI) as a performance measurement used to evaluate success in achieving defined objectives"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

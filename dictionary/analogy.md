@@ -5,7 +5,7 @@ aliases: [analogical explanation]
 fields: [ai-writing-marketing, vibe-coding]
 topics: [learning, writing, communication]
 level: beginner
-short_definition: A comparison between an unfamiliar idea and something familiar based on a shared structure or behavior.
+short_definition: A comparison that shows how two things share a pattern, relationship, or behavior.
 example_prompt: "Explain how database connection pooling works in docs/onboarding.md using one everyday analogy, then explicitly note one place where the comparison breaks down."
 vague_phrases:
   - compare this to something from everyday life
@@ -17,8 +17,8 @@ english_example: "Comparing a reverse proxy to a hotel front desk made the archi
 sources:
   - title: "Wikipedia: Analogy"
     url: "https://en.wikipedia.org/wiki/Analogy"
-    supports: "definition of analogy as a comparison or correspondence between two things because of a third element that they are considered to share"
-status: draft
+    supports: "definition as a comparison based on a shared feature or relationship, and the Greek and Latin roots"
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,10 +35,8 @@ Mapping an unfamiliar mechanism onto a familiar real-world system lets a learner
 
 ## Where the name comes from
 
-"Analogy" names a correspondence between two things that share a common relationship or structure.
-The cited source does not document the etymology or history of the word.
+The English word comes from Latin analogia, from a Greek word meaning “proportion.”
 
 ## When prompting AI
 
-Ask for "one concrete everyday analogy" and tell the AI to map each part of the comparison explicitly (for example, "A corresponds to X, B corresponds to Y").
-Always add "and state one way the analogy breaks down" so you do not carry a misleading assumption into real code.
+Ask for one everyday analogy and have the AI explain how each part maps to the idea. Ask where the comparison breaks down so you can see which details still need an explanation.

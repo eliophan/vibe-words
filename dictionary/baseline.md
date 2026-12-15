@@ -6,7 +6,7 @@ fields: [ai-data-analysis, testing-debugging, deploy-ops]
 topics: [metrics, benchmarking, reporting]
 level: beginner
 short_definition: An initial measurement or reference point used to compare later changes and judge their impact.
-example_prompt: "Before optimizing src/search.ts, record a baseline of p50 and p95 latency over 500 queries against fixtures/catalog.json so we can measure the speedup."
+example_prompt: "Before editing src/search.ts, record a baseline p50 and p95 latency for the 500 queries in fixtures/queries.json against fixtures/catalog.json. After the edit, rerun the same queries with the same warm-up and settings."
 vague_phrases:
   - measure how it works right now before we change it
   - starting number to compare against
@@ -17,16 +17,14 @@ english_example: "Our page load baseline was 2.4 seconds, so dropping to 1.1 sec
 sources:
   - title: "Wiktionary: baseline"
     url: "https://en.wiktionary.org/wiki/baseline"
-    supports: "definition as an initial measurement or observation used as a reference point to compare future changes, and a datum used as the basis for calculation or comparison"
-status: draft
+    supports: "literal reference line and a datum used as a basis for comparison"
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
 
-A baseline is the starting measurement you take before making a change, so you have a clear point of comparison afterward.
-Think of stepping on a bathroom scale on day one of a training plan: without that first number, you cannot tell whether you gained or lost weight a month later.
-In software and data work, baselines are used for response times, error rates, sales, and conversion rates.
+A baseline is a reference point for comparing results. Think of weighing yourself on the first day of a training plan so you have something to compare with a later reading. In software, a baseline could be the current response time or a simple model you compare with a new one.
 
 ## Why it exists
 
@@ -36,8 +34,7 @@ Recording a baseline separates real progress from guesswork and memory bias.
 
 ## Where the name comes from
 
-The word combines "base" and "line", originally a reference line used for measurement or construction.
-By extension, it came to mean any starting datum used to compare future measurements; the cited source does not document when software or analytics adopted it.
+“Base” is the starting point and “line” is a reference mark. The source lists both the literal reference line and the measurement sense. It does not give a date for the measurement sense.
 
 ## When prompting AI
 

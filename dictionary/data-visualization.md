@@ -6,7 +6,7 @@ fields: [ai-data-analysis, frontend-ui]
 topics: [visualization, reporting]
 level: beginner
 short_definition: The practice of turning quantitative or qualitative data into graphic forms so people can explore patterns, trends, and outliers.
-example_prompt: "Design a data visualization in src/pages/dashboard.tsx for exports/latency.csv that compares median and p95 latency across 4 regions without overlapping labels."
+example_prompt: "In src/pages/dashboard.tsx, build a data visualization for exports/latency.csv comparing median and p95 response times across four regions. Use milliseconds, label each region, and show the sample count for each region."
 vague_phrases:
   - show the data visually
   - turn raw numbers into graphics
@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: Data and information visualization"
     url: "https://en.wikipedia.org/wiki/Data_and_information_visualization"
     supports: "definition as designing and creating graphic or visual representations of quantitative and qualitative data to help an audience explore, understand, and spot patterns, trends, and relationships"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

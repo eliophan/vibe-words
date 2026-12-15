@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: Learning pathway"
     url: "https://en.wikipedia.org/wiki/Learning_pathway"
     supports: "definition of a learning pathway as a chosen route through learning activities and a sequence of intermediate steps that lets a learner build knowledge progressively"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,8 +36,7 @@ An ordered sequence turns a huge subject into small, buildable steps.
 
 ## Where the name comes from
 
-The phrase combines "learning" with "path" (a route from a starting point to a destination).
-Wikipedia notes that researchers used "learning pathway" for a sequence of intermediate steps from preconceptions to a target model.
+“Learning” is gaining knowledge or skill, and a “path” is a route toward a destination. The source describes several uses of the phrase and gives no definite origin.
 
 ## When prompting AI
 

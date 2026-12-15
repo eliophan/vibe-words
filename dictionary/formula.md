@@ -7,7 +7,7 @@ fields: [ai-data-analysis]
 topics: [tabular-data, reporting]
 level: beginner
 short_definition: An expression placed in a spreadsheet cell that calculates a value automatically from numbers, text, or other cells.
-example_prompt: "Write a Google Sheets formula for column D that divides column C (Revenue) by column B (Orders) for rows 2 to 500, returning 0 instead of #DIV/0! when Orders is 0."
+example_prompt: "Write a Google Sheets formula for D2:D500 that divides Revenue in C by Orders in B. Leave the result blank when either input is blank or Orders is zero, since revenue per order is undefined with no orders."
 vague_phrases:
   - calculation expression inside a cell
   - equation that updates automatically in Excel
@@ -22,15 +22,16 @@ sources:
   - title: "Wikipedia: Spreadsheet"
     url: "https://en.wikipedia.org/wiki/Spreadsheet"
     supports: "spreadsheet cells containing the results of formulas that automatically calculate and display a value based on the contents of other cells"
-status: draft
+  - title: "Wiktionary: formula"
+    url: "https://en.wiktionary.org/wiki/formula"
+    supports: "the mathematical sense of a rule written in symbols"
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
 
-A spreadsheet formula is an instruction you type into a cell (usually starting with `=`) that computes a result from other cells, numbers, or built-in functions.
-Think of a recipe card taped to a jar: instead of writing down the final weight once, it says "add jar A plus jar B" and recalculates whenever either jar changes.
-For example, `=SUM(B2:B20)` adds up all values in rows 2 through 20 of column B.
+A spreadsheet formula is an instruction in a cell that computes a result. It is like a recipe that uses whatever ingredients you have on hand: change the inputs and the result changes. For example, =SUM(B2:B20) adds values in rows 2 through 20 of column B.
 
 ## Why it exists
 
@@ -39,12 +40,11 @@ Storing the calculation rule inside the cell itself keeps every derived number i
 
 ## Where the name comes from
 
-In mathematics and science, a "formula" is a rule written with symbols that defines how to compute a result.
-Spreadsheets borrowed the word for cell expressions that compute values from other cells; the cited sources do not document when the term first appeared in spreadsheet software.
+“Formula” means a rule written in symbols. In a spreadsheet, the rule can use cell names and functions. The source does not document when spreadsheets began using the word.
 
 ## Example
 
-`=IF(B2=0, 0, C2/B2)` computes revenue per order in row 2 and returns `0` instead of an error when `B2` is zero.
+`=IF(OR(B2="", C2="", B2=0), "", C2/B2)` computes revenue per order in row 2. It leaves the cell blank if either input is blank or there are zero orders.
 
 ## When prompting AI
 

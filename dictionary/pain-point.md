@@ -5,8 +5,8 @@ aliases: [customer pain point]
 fields: [ai-writing-marketing, frontend-ui]
 topics: [positioning, product, copywriting]
 level: beginner
-short_definition: A specific, recurring frustration or obstacle that customers experience and want solved.
-example_prompt: "List the top 3 customer pain points from docs/interviews.md for solo freelance designers, quoting one exact user complaint for each and mapping it to a feature in our roadmap."
+short_definition: A specific difficulty or frustration someone experiences when trying to do something.
+example_prompt: "Identify up to three customer pain points for freelance designers from docs/interviews.md. Quote one recorded complaint for each, link to its interview, and suggest a feature only when it addresses the problem described."
 vague_phrases:
   - the problem users hate dealing with
   - what frustrates customers right now
@@ -18,7 +18,7 @@ sources:
   - title: "Wiktionary: pain point"
     url: "https://en.wiktionary.org/wiki/pain_point"
     supports: "definition as a difficult or challenging aspect of something"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

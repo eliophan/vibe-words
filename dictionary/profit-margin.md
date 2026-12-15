@@ -1,12 +1,12 @@
 ---
 term: profit margin
 slug: profit-margin
-aliases: [net profit margin, gross margin]
+aliases: []
 fields: [ai-data-analysis, ai-writing-marketing]
 topics: [finance, metrics, monetization]
 level: beginner
-short_definition: The percentage of revenue that remains as profit after subtracting business costs.
-example_prompt: "Calculate the monthly profit margin in scripts/margin_report.py from data/pnl.csv by dividing (revenue - total_costs) by revenue, and flag any plan tier below 60%."
+short_definition: Profit expressed as a percentage of revenue.
+example_prompt: "In scripts/margin_report.py, calculate monthly net profit margin by plan from data/pnl.csv. Sum revenue and total expenses per plan and month, then divide net profit by revenue. Flag margins below 60% and mark zero-revenue rows as undefined."
 vague_phrases:
   - percentage of sales we actually keep after costs
   - how much profit we make per dollar sold
@@ -21,15 +21,13 @@ sources:
   - title: "Wikipedia: Profit margin"
     url: "https://en.wikipedia.org/wiki/Profit_margin"
     supports: "definition as a financial ratio measuring the percentage of profit earned in relation to revenue, showing how much profit is made per dollar of revenue"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
 
-Profit margin is the share of each dollar of sales that a business keeps after paying its costs, expressed as a percentage.
-Think of selling a $10 sandwich that costs $6 in bread, fillings, and rent: you keep $4, so your profit margin is 40%.
-A higher margin means the business turns revenue into cash efficiently; a thin or negative margin means growing sales can actually lose money faster.
+Profit margin expresses profit as a share of revenue. If a sandwich shop sells a sandwich for $10 and the costs counted for that margin are $6, the profit is $4 and the margin is 40%. Gross and net profit margins count different costs.
 
 ## Why it exists
 
@@ -39,8 +37,7 @@ Tracking profit margin exposes whether pricing and unit costs actually sustain t
 
 ## Where the name comes from
 
-The phrase combines "profit" (money left after costs) and "margin" (the edge or gap between two amounts—here, between revenue and cost).
-The cited source does not document when accounting first coined the phrase.
+“Profit” is what remains after the relevant costs. “Margin” is the difference between what was earned and those costs. The source documents how the ratio is calculated and gives no origin for the phrase.
 
 ## Example
 
@@ -48,5 +45,4 @@ If a SaaS app earns `$10,000` in monthly revenue and spends `$3,000` on hosting,
 
 ## When prompting AI
 
-State whether you want gross margin (direct delivery costs like hosting, API tokens, and payment fees) or net profit margin (all operating expenses including salaries and marketing).
-List every variable cost line item so the AI does not omit hidden fees.
+Say which margin you need. Gross margin deducts the cost of goods sold. Net profit margin uses what is left after all expenses, including interest and taxes. Give the AI your cost definitions and say how to handle periods with zero revenue.

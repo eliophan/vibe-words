@@ -5,7 +5,7 @@ aliases: [takeaways, key takeaway]
 fields: [ai-writing-marketing, vibe-coding]
 topics: [writing, study, communication]
 level: beginner
-short_definition: The most important conclusions or points a reader should remember and act on after reading a document or meeting.
+short_definition: The most important points or lessons to remember from a document, talk, or meeting.
 example_prompt: "Read docs/postmortem-2026-11.md and write 4 key takeaways at the top of the file, each one sentence naming a concrete lesson or follow-up action."
 vague_phrases:
   - main points to remember from this
@@ -18,7 +18,7 @@ sources:
   - title: "Wiktionary: takeaway"
     url: "https://en.wiktionary.org/wiki/takeaway"
     supports: "definition of takeaway as an idea from a talk, presentation, or document that the listener or reader should remember and consider"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

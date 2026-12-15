@@ -2,12 +2,12 @@
 term: insight
 slug: insight
 sense: data analysis
-aliases: [data insight, actionable insight]
+aliases: [data insight]
 fields: [ai-data-analysis, ai-writing-marketing]
 topics: [reporting, analytics]
 level: beginner
-short_definition: A useful conclusion drawn from patterns in data that helps a team make a better decision.
-example_prompt: "Analyze exports/signups.csv and give me 3 data insights about why mobile users drop off on step 2, backed by the exact row counts and percentages."
+short_definition: An understanding drawn from data that explains why a pattern or difference matters.
+example_prompt: "Analyze exports/signups.csv for three potential data insights. Compare step 2 completion by device, report counts and denominators, and say what extra evidence could explain any gap."
 vague_phrases:
   - tell me what this data actually means
   - find something useful in these numbers
@@ -18,22 +18,18 @@ english_example: "The key insight from the cohort table was that users who invit
 sources:
   - title: "Wiktionary: insight"
     url: "https://en.wiktionary.org/wiki/insight"
-    supports: "definition as extended understanding resulting from identifying relationships and behaviors within a model or context, and knowledge applied by a company to make a product perform better"
-status: draft
+    supports: "understanding from identifying relationships or patterns, and the parts of the word"
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
 
-In data work, an insight is a clear finding hidden inside raw numbers that explains what is happening and guides what to do next.
-Think of a doctor reading a blood test: the lab sheet lists numbers, while the insight is "your iron is low, so change your diet."
-A bare number is a fact; an insight connects that fact to a cause, a segment, or a decision.
+An insight connects a finding with a question or decision. Think of a shopkeeper who notices that returns cluster around one shoe size and checks the size label on that batch. The pattern shows where to look, but further evidence is needed to identify the cause.
 
 ## Why it exists
 
-Raw tables and charts rarely tell you which action to take on their own.
-Readers often scan a report, see dozens of figures, and walk away unsure whether anything needs to change.
-Framing analysis around insights forces the work to move from counting events to explaining what matters.
+Raw counts leave out the context people need to judge what matters. A drop in sales may look alarming until you see that the store was closed for part of the week. Looking at the pattern in context helps people decide what to check next.
 
 ## Where the name comes from
 

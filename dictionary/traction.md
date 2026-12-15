@@ -18,8 +18,8 @@ english_example: "We had enough early traction—40 paying teams in two months�
 sources:
   - title: "Wiktionary: traction"
     url: "https://en.wiktionary.org/wiki/traction"
-    supports: "definition as progress in or momentum toward achieving a goal, especially in gaining support, recognition, or popularity, alongside physical grip and pulling power"
-status: draft
+    supports: "business sense of measurable adoption, and the literal senses of grip and pulling power"
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,8 +37,7 @@ Focusing on traction anchors discussions in verified user behavior instead of op
 
 ## Where the name comes from
 
-The word originally refers to pulling power and the physical grip of a wheel on a surface.
-By metaphor, it came to describe progress and momentum in gaining support or adoption; the cited source does not document when startup culture adopted it.
+“Traction” can mean the grip of a tire on a road or the force used to pull something. In business it describes a product gaining a hold in the market. The source does not document when business usage began.
 
 ## When prompting AI
 
