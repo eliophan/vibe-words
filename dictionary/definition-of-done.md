@@ -10,6 +10,7 @@ example_prompt: "Use our definition of done for the CSV export change. The tests
 vague_phrases:
   - "say what needs checking before we finish"
   - "spell out when this counts as complete"
+  - "what's the quality bar here"
 ai_mistake: "An AI may report the task complete after writing the code even though nobody exercised the export in staging."
 related: ["acceptance-criteria", "verify-empirically"]
 sources:

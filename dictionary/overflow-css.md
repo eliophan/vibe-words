@@ -11,6 +11,7 @@ example_prompt: "The long email in the user card in UserCard.tsx overflows its c
 vague_phrases:
   - "the text is going out of the box"
   - "make this part scrollable"
+  - "the text is cut off"
 ai_mistake: "An AI may hide the problem with overflow: hidden, which cuts off content so users cannot see or reach it, instead of fixing the width."
 related: ["max-width", "sticky-position", "layout-shift"]
 sources:

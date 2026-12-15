@@ -9,6 +9,7 @@ example_prompt: "Proofread welcome-email.md for spelling, punctuation, and gramm
 vague_phrases:
   - "catch the typos in this file"
   - "check the spelling and punctuation"
+  - "polish the text"
 ai_mistake: "An AI may rewrite the author's voice when the only changes needed are two typos and a missing comma."
 related: ["draft", "style-guide"]
 sources:

@@ -11,6 +11,7 @@ example_prompt: "Run CPU profiling on import_csv.py with fixtures/large.csv and 
 vague_phrases:
   - "find where the program spends its time"
   - "show which functions make the import slow"
+  - "it feels laggy"
 ai_mistake: "An AI may rewrite loops it notices in the code without measuring whether those loops run often enough to matter."
 related: ["bottleneck", "benchmark-performance", "memory-leak"]
 sources:

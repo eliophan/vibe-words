@@ -11,6 +11,7 @@ vague_phrases:
   - weird inputs that might break it
   - rare situations at the limits
   - what if the list is empty or huge
+  - "there's an edge case bug"
 ai_mistake: Left to itself, an AI mostly codes and tests for normal "happy path" inputs, forgetting zero, empty arrays, missing fields, leap days, or maximum lengths.
 related: [unit-test, property-based-test, fuzzing, counterexample, regression-test]
 english_example: "The date picker worked all year until a leap-year edge case broke February 29."

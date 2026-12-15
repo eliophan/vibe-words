@@ -11,6 +11,8 @@ example_prompt: "Add a CSS animation to the loading spinner in Spinner.tsx: @key
 vague_phrases:
   - "make it pulse"
   - "add a spinning effect"
+  - "make it bounce"
+  - "make it slide up"
 ai_mistake: "An AI may animate width or top, which forces layout on each frame, instead of transform or opacity."
 related: ["css-transition", "duration-animation", "easing", "spring-animation", "stagger"]
 confused_with:

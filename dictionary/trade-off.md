@@ -10,6 +10,7 @@ example_prompt: "Compare Postgres and MongoDB for my order-tracking app with 2 m
 vague_phrases:
   - "what do I lose if I pick this"
   - "which one is better"
+  - "compare the options"
 ai_mistake: "Asked which option is better, an AI praises one choice and hides its costs, so you do not see what you are giving up."
 related: ["cap-theorem", "premature-optimization"]
 sources:

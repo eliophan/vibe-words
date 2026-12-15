@@ -7,7 +7,10 @@ topics: [git, recovery]
 level: beginner
 short_definition: A Git command that records a new commit to reverse the changes from an earlier commit.
 example_prompt: "Show the diff for the commit that changed the draft form and confirm the working tree is clean. Propose a git revert for that commit. Wait for approval before creating the new commit."
-vague_phrases: [undo that commit without deleting history, put back the old behavior but keep the commit history]
+vague_phrases:
+  - "undo that commit without deleting history"
+  - "put back the old behavior but keep the commit history"
+  - "revert to the old version"
 ai_mistake: The agent resets the branch or discards current edits when the user wanted a history-preserving undo of one committed change.
 related: [commit-git, git-diff, checkpoint, rollback-deploy]
 sources:

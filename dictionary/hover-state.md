@@ -9,6 +9,7 @@ example_prompt: "Add a hover state to ProductLink that underlines the name. Keep
 vague_phrases:
   - "change the link when I point at it"
   - "highlight the row when the mouse is over it"
+  - "change it on hover"
 ai_mistake: "An AI puts the edit button behind hover, leaving touch users without a way to find it."
 related: ["focus-state", "micro-interaction"]
 sources:

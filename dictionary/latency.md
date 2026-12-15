@@ -9,6 +9,7 @@ example_prompt: "Measure end-to-end latency for GET /search from request send to
 vague_phrases:
   - "measure how long one request takes"
   - "how long does the user wait for a response"
+  - "it's slow"
 ai_mistake: "An AI may time only the database call and leave out network delay and time spent waiting in a queue."
 related: ["p95-p99-latency", "bottleneck"]
 confused_with:

@@ -8,7 +8,11 @@ related: [out-of-scope, git-diff]
 level: beginner
 short_definition: "A change limited to what the requested behavior needs."
 example_prompt: "Make the minimal change that preserves saved drafts after refresh. Leave other settings behavior alone and add the regression check."
-vague_phrases: ["fix only what is needed","don't refactor unrelated code"]
+vague_phrases:
+  - "fix only what is needed"
+  - "don't refactor unrelated code"
+  - "just tweak it"
+  - "nudge it a little"
 ai_mistake: "The AI replaces nearby code, making the actual fix harder to review."
 sources:
   - title: "Google engineering practices, Small CLs"

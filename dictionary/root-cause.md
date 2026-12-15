@@ -6,7 +6,10 @@ topics: [coding-workflow, incident-analysis]
 level: beginner
 short_definition: An underlying condition that helps explain why a failure occurs and what could prevent it from recurring.
 example_prompt: "Reproduce the failed save and follow the error to the root cause. Show the smallest observation that supports your explanation. If several conditions contributed, list each one and the check that would distinguish it."
-vague_phrases: [find why this actually broke, figure out why the same error keeps returning]
+vague_phrases:
+  - "find why this actually broke"
+  - "figure out why the same error keeps returning"
+  - "troubleshoot this"
 ai_mistake: The agent suppresses an error message or retries the same call without finding what makes the operation fail.
 related: [reproduce, stack-trace, verify-empirically]
 sources:

@@ -9,6 +9,7 @@ example_prompt: "Add cache invalidation for product details after PATCH /product
 vague_phrases:
   - "clear the old copy when the product changes"
   - "make updates show up in cached responses"
+  - "it's some cache issue"
 ai_mistake: "An AI may clear the cache before the database commit, letting a concurrent reader save the old value again."
 related: ["caching", "cdn"]
 sources:

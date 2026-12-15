@@ -7,7 +7,10 @@ topics: [data-preparation]
 level: beginner
 short_definition: "Finding repeated records and keeping one copy according to a rule."
 example_prompt: "Run deduplication on order_id, keep the latest updated_at for each ID, and report how many rows were removed."
-vague_phrases: ["remove the repeats","keep one row per order"]
+vague_phrases:
+  - "remove the repeats"
+  - "keep one row per order"
+  - "the items show up duplicated"
 ai_mistake: "The model removes valid repeat purchases because two rows have the same customer name."
 sources:
   - title: "pandas DataFrame.drop_duplicates reference"

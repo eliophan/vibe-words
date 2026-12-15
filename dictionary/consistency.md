@@ -9,6 +9,9 @@ example_prompt: "Improve consistency across billing and account settings. Use 'S
 vague_phrases:
   - "make similar pages work the same way"
   - "use the same words for the same actions"
+  - "make it look more professional"
+  - "make it feel polished"
+  - "it looks inconsistent"
 ai_mistake: "An AI redraws both buttons to match but leaves one saving automatically and the other requiring a click."
 related: ["design-system", "component-library"]
 sources:

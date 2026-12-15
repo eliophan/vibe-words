@@ -12,6 +12,7 @@ vague_phrases:
   - "I cannot tell which label goes with which field"
   - "the form looks confusing"
   - "group these items better"
+  - "group these together"
 ai_mistake: "An AI spaces every element the same distance apart. Then labels float halfway between two fields, and users cannot tell which input each one belongs to."
 related: ["negative-space", "information-hierarchy", "alignment-layout"]
 sources:

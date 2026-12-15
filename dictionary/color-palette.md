@@ -9,6 +9,8 @@ example_prompt: "Create a color palette for the dashboard with a neutral surface
 vague_phrases:
   - "pick colors for the whole app"
   - "make a set of colors that go together"
+  - "make the colors more muted"
+  - "make the colors more vibrant"
 ai_mistake: "An AI picks new shades for each page and uses the same orange for warnings and primary buttons."
 related: ["design-tokens", "contrast", "dark-mode"]
 sources:

@@ -11,6 +11,7 @@ vague_phrases:
   - make this easier to read
   - simplify the wording so people don't bounce
   - break up this wall of text
+  - "make the code more readable"
 ai_mistake: Without a readability target, an AI writes long, dense paragraphs with formal Latinate words and nested clauses that web visitors skip instead of reading.
 related: [style-guide, tone-of-voice, information-hierarchy, line-length]
 english_example: "Cutting the average sentence length in half noticeably improved the readability of our pricing FAQ."

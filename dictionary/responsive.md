@@ -10,6 +10,8 @@ example_prompt: "Make Pricing.tsx responsive. Show one plan per row at 390px and
 vague_phrases:
   - "make this work on phones and desktops"
   - "let the page fit different screen sizes"
+  - "stack them on mobile"
+  - "it doesn't work on mobile"
 ai_mistake: "An AI shrinks fixed-width cards until their labels wrap badly instead of adjusting the column count."
 related: ["breakpoint", "layout", "adaptive-layout"]
 sources:

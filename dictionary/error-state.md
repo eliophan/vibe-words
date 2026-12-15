@@ -9,6 +9,7 @@ example_prompt: "Add an error state to SaveProfile.tsx. Preserve the entered val
 vague_phrases:
   - "show something useful if saving fails"
   - "tell people how to recover from a bad request"
+  - "the page goes blank"
 ai_mistake: "An AI clears the form on failure and sends the user back to an empty screen with a generic alert."
 related: ["loading-state", "empty-state", "error-handling"]
 sources:

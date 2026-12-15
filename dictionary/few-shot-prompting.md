@@ -12,6 +12,7 @@ vague_phrases:
   - make it copy this format
   - give it a sample first
   - show what goes in and what comes out
+  - "here is an example of what I want"
 ai_mistake: Without examples, an AI picks its own format, so each answer looks different. With bad examples, it copies their mistakes exactly.
 related: [prompt-llm, chain-of-thought, fine-tuning, context-window]
 confused_with:

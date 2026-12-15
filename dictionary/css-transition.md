@@ -11,6 +11,8 @@ example_prompt: "Add a CSS transition to the buttons in Button.tsx: transition: 
 vague_phrases:
   - "make the hover effect smooth"
   - "fade it instead of snapping"
+  - "make it fade in"
+  - "make it slide in"
 ai_mistake: "An AI may write transition: all 1s, which animates layout properties too and feels slow or janky."
 related: ["css-animation", "duration-animation", "easing", "interruptible-animation"]
 confused_with:

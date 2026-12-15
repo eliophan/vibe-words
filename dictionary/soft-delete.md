@@ -11,6 +11,8 @@ vague_phrases:
   - hide deleted rows instead of actually removing them
   - let users undo a delete later
   - keep deleted records in the database for audit
+  - "archive it instead of deleting"
+  - "let users restore it"
 ai_mistake: When adding soft delete, an AI often adds a deleted_at column to the delete endpoint but forgets to filter it out in other queries or adjust unique constraints on columns like email.
 related: [schema, foreign-key, database-index]
 english_example: "Because we use soft delete, support can restore an accidentally removed project in one click."

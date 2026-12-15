@@ -11,6 +11,7 @@ vague_phrases:
   - the database copies will match after a short delay
   - new data takes a second to show up everywhere
   - replicas are briefly out of sync after a write
+  - "the data is out of sync"
 ai_mistake: When building on an eventually consistent store or read replica, an AI writes tests and UI flows that write a record and immediately read it back expecting the new value to be visible everywhere at once.
 related: [replication, cap-theorem, acid, at-least-once-delivery]
 english_example: "Because the feed uses eventual consistency, a brand-new post may take two seconds to appear for followers in another region."

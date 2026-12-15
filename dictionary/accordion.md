@@ -11,6 +11,7 @@ vague_phrases:
   - "a list of questions that open and close when clicked"
   - "expandable and collapsible FAQ rows"
   - "hide details under clickable headers that fold out"
+  - "make it expand when I click"
 ai_mistake: "An AI attaches click handlers to plain <div> headers instead of native <button> elements with aria-expanded, breaking keyboard navigation and screen readers."
 related: ["progressive-disclosure", "tab", "focus-state"]
 sources:

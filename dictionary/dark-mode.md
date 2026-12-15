@@ -9,6 +9,7 @@ example_prompt: "Add dark mode to AppShell using the system preference until the
 vague_phrases:
   - "give the app a dark theme"
   - "use a dark background at night"
+  - "make it dark and sleek"
 ai_mistake: "An AI darkens the page background but leaves dark input borders and text hard to see."
 related: ["color-palette", "design-tokens", "contrast"]
 sources:

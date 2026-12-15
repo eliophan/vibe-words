@@ -10,6 +10,8 @@ example_prompt: "For SearchBox.tsx, the expected behavior is that clearing the i
 vague_phrases:
   - "say what should happen"
   - "describe what the user should see"
+  - "it's broken"
+  - "it's not working"
 ai_mistake: "An AI may treat an empty panel as intentional and fix a different part of the search flow."
 related: ["acceptance-criteria", "reproduce"]
 sources:

@@ -10,6 +10,7 @@ example_prompt: "Use a feedback loop for Checkout.tsx. Change one label, run the
 vague_phrases:
   - "try it and improve it based on what happens"
   - "use the result to decide the next change"
+  - "let's iterate on it"
 ai_mistake: "An AI may make three edits from its first guess without checking which one changes the outcome."
 related: ["verify-empirically", "debug"]
 sources:

@@ -11,6 +11,8 @@ vague_phrases:
   - "round the corners of the box"
   - "make the button edges curved like a pill"
   - "soften the sharp square corners"
+  - "make the corners rounded"
+  - "make the corners sharp"
 ai_mistake: "An AI mixes inconsistent corner sizes—like 4px on buttons, 16px on inputs, and 24px on cards—or forgets to match inner and outer radii on nested containers."
 related: ["padding", "tailwind-css", "theme"]
 sources:

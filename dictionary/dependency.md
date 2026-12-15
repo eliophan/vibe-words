@@ -11,6 +11,7 @@ vague_phrases:
   - a library my project needs to run
   - third-party packages listed in package.json
   - external code my app relies on
+  - "it's a dependency issue"
 ai_mistake: An AI frequently adds extra dependencies for small tasks, bloating bundle size and expanding security risk from unmaintained packages.
 related: [package-manager, library, dependency-vulnerability, semantic-versioning]
 english_example: "Upgrading that single dependency broke our build because it dropped support for Node 18."

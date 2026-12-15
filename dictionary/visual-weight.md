@@ -10,6 +10,11 @@ vague_phrases:
   - "the layout feels lopsided"
   - "one side looks heavier"
   - "the page feels unbalanced"
+  - "make it bold"
+  - "emphasize this"
+  - "de-emphasize this"
+  - "tone it down"
+  - "bump it up a bit"
 ai_mistake: "An AI fixes imbalance by centring or by changing widths. It does not notice that a dark, large image carries more visual weight than a thin line of text, so the page still leans."
 related: ["information-hierarchy", "optical-center", "negative-space"]
 sources:

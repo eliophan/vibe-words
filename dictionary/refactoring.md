@@ -11,6 +11,8 @@ vague_phrases:
   - clean up this code
   - make it better
   - rewrite it but keep it working
+  - "make it more maintainable"
+  - "restructure this code"
 ai_mistake: Asked to "refactor", an AI often changes behavior as well (fixing "bugs", renaming public APIs, adding features), so you cannot tell whether the change is safe.
 related: [technical-debt, dry, coupling, cohesion]
 english_example: "I'm only refactoring in this PR: no behavior changes, same tests."

@@ -10,6 +10,7 @@ example_prompt: "Build a clickable prototype of the two-step return flow in retu
 vague_phrases:
   - "make a quick version people can try"
   - "build a sample of this flow"
+  - "just a quick demo"
 ai_mistake: "An AI may build real refund processing when all the team needs is a clickable layout."
 related: ["mock-data", "mvp"]
 sources:

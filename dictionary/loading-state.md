@@ -9,6 +9,7 @@ example_prompt: "Add a loading state to InvoiceList.tsx. Keep the toolbar visibl
 vague_phrases:
   - "show something while the data comes in"
   - "make it clear the page is still working"
+  - "it's stuck loading"
 ai_mistake: "An AI shows a no-invoices message until the request returns, so people think their invoices disappeared."
 related: ["skeleton", "error-state", "empty-state"]
 confused_with:

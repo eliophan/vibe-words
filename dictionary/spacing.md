@@ -9,6 +9,9 @@ example_prompt: "Set the spacing in BillingForm.tsx to 4px from label to input, 
 vague_phrases:
   - "give the items room"
   - "fix the gaps in the form"
+  - "it feels too dense"
+  - "tighten the spacing"
+  - "loosen it up a bit"
 ai_mistake: "An AI adds the same gap between every item and makes labels look detached from their fields."
 related: ["layout", "proximity-design"]
 sources:

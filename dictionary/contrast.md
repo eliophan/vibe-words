@@ -9,6 +9,7 @@ example_prompt: "Check the contrast of normal text in PricingCard.tsx. Adjust te
 vague_phrases:
   - "make the gray text easier to see"
   - "make the text stand out from the background"
+  - "the text is hard to read"
 ai_mistake: "An AI changes gray text to a different hue with similar brightness, so the label is still hard to read."
 related: ["accessibility", "color-palette"]
 sources:

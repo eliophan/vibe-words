@@ -10,6 +10,7 @@ example_prompt: "Replace the hard-coded warning colors in Alert.tsx with design 
 vague_phrases:
   - "use named style values"
   - "put shared colors and gaps in one place"
+  - "apply this to all buttons"
 ai_mistake: "An AI hard-codes a yellow background that looks fine in light mode and leaves nearly invisible text in dark mode."
 related: ["design-system", "color-palette", "spacing"]
 sources:

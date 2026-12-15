@@ -12,6 +12,7 @@ vague_phrases:
   - "shared color and font settings for the whole app"
   - "switch between light mode and dark mode styling"
   - "central visual preset for colors and typography"
+  - "change the look and feel"
 ai_mistake: "An AI scatters raw hex colors like #111827 across dozens of components instead of using theme tokens, breaking dark mode or rebranding."
 related: ["tailwind-css", "shadcn-ui", "border-radius", "style-guide"]
 sources:

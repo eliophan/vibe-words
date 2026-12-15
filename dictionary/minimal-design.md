@@ -10,6 +10,7 @@ example_prompt: "Redesign the sign-in page in minimal style: one centered column
 vague_phrases:
   - "make it clean and simple"
   - "remove all the clutter"
+  - "make it look clean"
 ai_mistake: "An AI may read 'minimal' as 'add less', and still keep gradients, icons and extra text, or it may remove labels users need."
 related: ["flat-design", "high-contrast"]
 sources:

@@ -10,6 +10,7 @@ example_prompt: "The dropdown in NavMenu.tsx is hidden behind the hero image. Fi
 vague_phrases:
   - "put this in front of that"
   - "the menu is hiding behind the picture"
+  - "the menu overlaps the header"
 ai_mistake: "An AI may keep raising z-index to 9999 on the wrong element, because a parent stacking context traps the child and the number never competes with the other element."
 related: ["sticky-position", "fixed-position"]
 sources:

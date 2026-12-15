@@ -10,6 +10,7 @@ example_prompt: "Set the priority for these issues: a checkout crash blocks rele
 vague_phrases:
   - "put these in order of importance"
   - "tell me what should come first"
+  - "prioritize these"
 ai_mistake: "An AI may take the easiest visual fix before investigating a crash that blocks purchases."
 related: ["constraint", "requirement"]
 sources:
