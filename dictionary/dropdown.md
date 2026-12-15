@@ -16,7 +16,7 @@ sources:
   - title: "The HTML Select element — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/select"
     supports: "Describes the select control and its drop-down list of options."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

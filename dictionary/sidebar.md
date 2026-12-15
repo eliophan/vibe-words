@@ -15,7 +15,7 @@ sources:
   - title: "Sidebar (computing) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Sidebar_(computing)"
     supports: "Describes a graphical region on the left or right of an app that exposes information or controls."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

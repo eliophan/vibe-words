@@ -15,7 +15,7 @@ sources:
   - title: ":hover — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/:hover"
     supports: "Explains when CSS hover applies and describes its limitations on touch screens."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

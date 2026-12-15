@@ -18,7 +18,7 @@ sources:
   - title: "Website wireframe — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Website_wireframe"
     supports: "Describes a wireframe as a skeletal guide to a website's layout and explains the skeletal meaning of the name."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

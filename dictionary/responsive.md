@@ -15,8 +15,8 @@ related: ["breakpoint", "layout", "adaptive-layout"]
 sources:
   - title: "Responsive web design — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design"
-    supports: "Defines responsive web design and explains how layouts adapt to screen sizes through flexible techniques and media queries."
-status: draft
+    supports: "Defines responsive web design, notes Ethan Marcotte coined 'responsive design' in 2010, and explains flexible layouts and media queries."
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +27,7 @@ A responsive page changes its arrangement to fit the space available. It is like
 People use the same page on screens of many sizes and can resize a window at any time. A fixed arrangement can make controls too narrow or force readers to scroll sideways.
 
 ## Where the name comes from
-Responsive describes something that changes in response to a condition. Here the condition is the available display space. The source describes the design approach.
+Responsive describes something that changes in response to a condition, here the available display space. MDN notes that Ethan Marcotte coined the term "responsive design" in 2010 for using fluid grids, fluid images, and media queries.
 
 ## When prompting AI
 Name the widths to check and describe how each region should behave at those widths. Include long text and narrow screens where content has the least room.

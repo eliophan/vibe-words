@@ -19,7 +19,7 @@ sources:
   - title: "Skeleton — Material UI"
     url: "https://mui.com/material-ui/react-skeleton/"
     supports: "Shows placeholders that preview the shape of content during loading."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

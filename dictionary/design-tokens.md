@@ -16,7 +16,7 @@ sources:
   - title: "Design tokens — Adobe Spectrum"
     url: "https://spectrum.adobe.com/page/design-tokens/"
     supports: "Defines tokens as structured design decisions and illustrates named uses for colors, spacing, typography, and other values."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

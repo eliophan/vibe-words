@@ -15,7 +15,7 @@ sources:
   - title: "Pairing typefaces — Google Fonts Knowledge"
     url: "https://fonts.google.com/knowledge/choosing_type/pairing_typefaces"
     supports: "Explains choosing a secondary typeface that works with a primary typeface."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

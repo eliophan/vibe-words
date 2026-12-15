@@ -15,7 +15,7 @@ sources:
   - title: "Typography — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Typography"
     supports: "Defines typography, lists choices such as typeface and line spacing, and gives the Greek roots of the word."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

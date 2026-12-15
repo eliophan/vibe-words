@@ -15,7 +15,7 @@ sources:
   - title: "Responsive design — Tailwind CSS"
     url: "https://tailwindcss.com/docs/responsive-design"
     supports: "Documents viewport thresholds where responsive utility rules take effect."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -16,7 +16,7 @@ sources:
   - title: "The Dialog element — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog"
     supports: "Explains how a modal dialog makes the rest of the page inert and covers keyboard and focus behavior."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

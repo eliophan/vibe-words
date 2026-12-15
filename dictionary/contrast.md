@@ -15,7 +15,7 @@ sources:
   - title: "Color contrast — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast"
     supports: "Explains foreground and background contrast, legibility, and WCAG ratio thresholds."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

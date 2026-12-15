@@ -15,7 +15,7 @@ sources:
   - title: "Toasts — Bootstrap"
     url: "https://getbootstrap.com/docs/5.3/components/toasts/"
     supports: "Documents small notifications, their automatic dismissal, and accessibility considerations."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

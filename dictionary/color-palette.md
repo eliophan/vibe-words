@@ -15,7 +15,7 @@ sources:
   - title: "Color — Carbon Design System"
     url: "https://carbondesignsystem.com/elements/color/overview/"
     supports: "Explains how Carbon uses a shared palette for consistent themes and describes its color families."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

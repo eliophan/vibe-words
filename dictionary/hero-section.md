@@ -15,7 +15,7 @@ sources:
   - title: "Heroes — Bootstrap"
     url: "https://getbootstrap.com/docs/5.3/examples/heroes/"
     supports: "Shows hero layouts with prominent headlines, supporting copy, and actions."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

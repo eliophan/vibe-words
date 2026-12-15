@@ -15,7 +15,7 @@ sources:
   - title: "What is a user flow? — Figma"
     url: "https://www.figma.com/resource-library/user-flow/"
     supports: "Describes the steps and decisions a user takes to reach a goal and shows how to map them."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

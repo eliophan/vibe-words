@@ -15,7 +15,7 @@ sources:
   - title: "Card — Material UI"
     url: "https://mui.com/material-ui/react-card/"
     supports: "Defines cards as surfaces for content and actions on a single topic and shows examples."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

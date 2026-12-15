@@ -15,7 +15,7 @@ sources:
   - title: "prefers-color-scheme — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme"
     supports: "Explains dark and light theme preferences and how CSS can detect them."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

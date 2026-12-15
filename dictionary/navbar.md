@@ -16,7 +16,7 @@ sources:
   - title: "Navbar — Bootstrap"
     url: "https://getbootstrap.com/docs/5.3/components/navbar/"
     supports: "Documents navigation bars with support for links, branding, and responsive collapse."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -15,7 +15,7 @@ sources:
   - title: "Mobile-App Onboarding — Nielsen Norman Group"
     url: "https://www.nngroup.com/articles/mobile-app-onboarding/"
     supports: "Describes how mobile apps familiarize new users through guidance, customization, and feature introduction."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

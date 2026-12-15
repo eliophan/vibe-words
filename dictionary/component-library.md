@@ -18,7 +18,7 @@ sources:
   - title: "Component overview — Carbon Design System"
     url: "https://carbondesignsystem.com/components/overview/"
     supports: "Describes Carbon's designed and coded components and the role of reuse in visual and functional consistency."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

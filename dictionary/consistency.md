@@ -15,7 +15,7 @@ sources:
   - title: "Maintain Consistency and Adhere to Standards — Nielsen Norman Group"
     url: "https://www.nngroup.com/articles/consistency-and-standards/"
     supports: "Explains why familiar labels, actions, and conventions help users understand an interface."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

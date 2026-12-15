@@ -16,7 +16,7 @@ sources:
   - title: "Microinteractions in User Experience — Nielsen Norman Group"
     url: "https://www.nngroup.com/articles/microinteractions/"
     supports: "Defines microinteractions as trigger-feedback pairs and explains how they convey status and help prevent errors."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

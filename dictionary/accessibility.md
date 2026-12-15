@@ -15,7 +15,7 @@ sources:
   - title: "What is accessibility? — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/What_is_accessibility"
     supports: "Defines web accessibility and describes the people and ways of interacting that inclusive design must account for."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -18,7 +18,7 @@ sources:
   - title: "Design Systems 101 — Nielsen Norman Group"
     url: "https://www.nngroup.com/articles/design-systems-101/"
     supports: "Defines design systems, their standards and reusable parts, and how they help teams work consistently at scale."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

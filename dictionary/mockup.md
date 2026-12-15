@@ -5,7 +5,7 @@ aliases: ["mock-up"]
 fields: ["frontend-ui"]
 topics: ["prototyping", "visual-design"]
 level: beginner
-short_definition: "A static model of a screen that shows how the finished design could look."
+short_definition: "A model of a screen, usually static, that shows how the finished design could look."
 example_prompt: "Make a mockup of the pricing page at 1440px wide with final type, colors, and three plan cards. Deliver one static image."
 vague_phrases:
   - "show me how the finished screen would look"
@@ -19,7 +19,7 @@ sources:
   - title: "Mockup — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Mockup"
     supports: "Describes mockups as models for demonstration and design evaluation, and illustrates their use in interface design."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

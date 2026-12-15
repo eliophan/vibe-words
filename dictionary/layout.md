@@ -15,7 +15,7 @@ sources:
   - title: "Introduction to CSS layout — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Introduction"
     supports: "Explains how CSS positions page elements relative to one another, their containers, and the viewport."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

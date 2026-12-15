@@ -15,7 +15,7 @@ sources:
   - title: "Spacing — Carbon Design System"
     url: "https://carbondesignsystem.com/elements/spacing/overview/"
     supports: "Defines spacing between elements and explains margins, padding, and shared spacing scales."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

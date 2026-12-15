@@ -18,7 +18,7 @@ sources:
   - title: "Loading — Carbon Design System"
     url: "https://carbondesignsystem.com/components/loading/usage/"
     supports: "Explains how loading indicators tell people when retrieval or slow work is in progress."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
