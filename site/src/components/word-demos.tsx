@@ -1,6 +1,6 @@
 // "See it": a frontend word shown twice, without the idea and with it. Each demo is plain CSS and matches the
 // entry's own definition; it shows the idea and states no numbers or rules. Words without a demo show nothing.
-import { Mail } from "lucide-react"
+import { Copy, Mail, Trash2 } from "lucide-react"
 
 type Side = { label: string; node: React.ReactNode }
 
@@ -30,6 +30,25 @@ function Field({ label, gapAfter }: { label: string; gapAfter: number }) {
     </span>
   )
 }
+
+
+// A small screen: a phone (tall) or a browser window (wide). Children are laid out top to bottom.
+const Screen = ({ phone, children, style }: { phone?: boolean; children?: React.ReactNode; style?: React.CSSProperties }) =>
+  <span className={phone ? "wd-screen wd-phone" : "wd-screen"} style={style}>{children}</span>
+const Bar = ({ w = 70, h = 7, style }: { w?: number | string; h?: number; style?: React.CSSProperties }) =>
+  <span className="wd-bar" style={{ width: typeof w === "number" ? `${w}%` : w, height: h, ...style }} />
+const Toggle = ({ on }: { on: boolean }) => <span className="wd-toggle" data-on={on || undefined}><span /></span>
+const PASTEL = ["oklch(0.9 0.06 75)", "oklch(0.88 0.06 25)", "oklch(0.9 0.06 150)", "oklch(0.88 0.06 300)"]
+const VIVID = ["oklch(0.7 0.17 75)", "oklch(0.62 0.21 25)", "oklch(0.63 0.17 150)", "oklch(0.58 0.18 300)"]
+const MASONRY = [46, 30, 58, 36, 50, 26]
+const Settings = ({ all }: { all: boolean }) => (
+  <span className="wd-list">
+    <span className="wd-list-row">Notifications <Toggle on /></span>
+    <span className="wd-list-row">Dark mode <Toggle on={false} /></span>
+    {all ? <><span className="wd-list-row">Proxy server <Toggle on={false} /></span><span className="wd-list-row">Debug logs <Toggle on={false} /></span><span className="wd-list-row">Cache size <Toggle on /></span></>
+      : <span className="wd-list-more">Show advanced ▾</span>}
+  </span>
+)
 
 const DEMOS: Record<string, [Side, Side]> = {
   padding: [
@@ -155,6 +174,158 @@ const DEMOS: Record<string, [Side, Side]> = {
   "dark-mode": [
     { label: "light theme", node: <span className="wd-theme" style={{ background: "oklch(0.98 0 0)", color: "oklch(0.2 0 0)" }}><b>Inbox</b><small>3 new messages</small></span> },
     { label: "dark theme", node: <span className="wd-theme" style={{ background: "oklch(0.2 0 0)", color: "oklch(0.95 0 0)" }}><b>Inbox</b><small>3 new messages</small></span> },
+  ],
+  "layout-shift": [
+    { label: "the button jumped when the image loaded", node: <Screen><Block style={{ width: "100%", height: 46 }} /><Bar w={80} /><span className="wd-shifted"><span className="wd-ghost">Buy now</span><Button style={{ padding: "4px 10px" }}>Buy now</Button></span></Screen> },
+    { label: "space kept for the image: nothing moves", node: <Screen><Block style={{ width: "100%", height: 46 }} /><Bar w={80} /><Button style={{ padding: "4px 10px" }}>Buy now</Button></Screen> },
+  ],
+  "toggle-switch": [
+    { label: "off", node: <span className="wd-list-row wd-solo">Email alerts <Toggle on={false} /></span> },
+    { label: "on", node: <span className="wd-list-row wd-solo">Email alerts <Toggle on /></span> },
+  ],
+  accordion: [
+    { label: "all sections closed", node: <span className="wd-list">{["Shipping", "Returns", "Payment"].map(t => <span key={t} className="wd-list-row">{t} <i>▸</i></span>)}</span> },
+    { label: "one section open", node: <span className="wd-list"><span className="wd-list-row">Shipping <i>▾</i></span><span className="wd-list-body"><Bar w={90} /><Bar w={70} /></span><span className="wd-list-row">Returns <i>▸</i></span><span className="wd-list-row">Payment <i>▸</i></span></span> },
+  ],
+  tab: [
+    { label: "first tab selected", node: <span className="wd-tabs"><span className="wd-tab-row"><b data-on>Account</b><b>Billing</b><b>Team</b></span><Bar w={85} /><Bar w={60} /></span> },
+    { label: "second tab selected", node: <span className="wd-tabs"><span className="wd-tab-row"><b>Account</b><b data-on>Billing</b><b>Team</b></span><Bar w={50} /><Bar w={75} /><Bar w={40} /></span> },
+  ],
+  tooltip: [
+    { label: "an icon on its own", node: <span className="wd-tip-wrap"><span className="wd-iconbutton"><Copy aria-hidden="true" /></span></span> },
+    { label: "a tooltip on hover", node: <span className="wd-tip-wrap"><span className="wd-tip">Copy link</span><span className="wd-iconbutton"><Copy aria-hidden="true" /></span></span> },
+  ],
+  toast: [
+    { label: "after saving, nothing", node: <Screen><Bar w={50} h={9} /><Bar w={90} /><Bar w={75} /></Screen> },
+    { label: "a toast confirms it", node: <Screen><Bar w={50} h={9} /><Bar w={90} /><Bar w={75} /><span className="wd-toast">Changes saved</span></Screen> },
+  ],
+  modal: [
+    { label: "the page", node: <Screen><Bar w={50} h={9} /><Bar w={90} /><Bar w={75} /><Bar w={85} /></Screen> },
+    { label: "a modal blocks the page", node: <Screen><Bar w={50} h={9} /><Bar w={90} /><Bar w={75} /><Bar w={85} /><span className="wd-dim" /><span className="wd-dialog"><b>Rename file</b><span className="wd-field-input" /></span></Screen> },
+  ],
+  "confirmation-dialog": [
+    { label: "the action runs at once", node: <Button style={{ padding: "6px 12px" }}>Delete project</Button> },
+    { label: "it asks first", node: <span className="wd-dialog wd-dialog-solo"><b>Delete this project?</b><small>This cannot be undone.</small><span className="wd-row wd-gap"><span className="wd-chip wd-chip-line">Cancel</span><Button style={{ padding: "5px 10px" }}>Delete</Button></span></span> },
+  ],
+  dropdown: [
+    { label: "closed", node: <span className="wd-select">Sort: Newest <i>▾</i></span> },
+    { label: "open", node: <span className="wd-select-wrap"><span className="wd-select">Sort: Newest <i>▴</i></span><span className="wd-menu"><span data-on>Newest</span><span>Oldest</span><span>Most popular</span></span></span> },
+  ],
+  breadcrumb: [
+    { label: "only the page title", node: <span className="wd-type"><b style={{ fontSize: 18 }}>Billing</b></span> },
+    { label: "a trail back up", node: <span className="wd-type"><small className="wd-crumbs">Home <i>/</i> Settings <i>/</i></small><b style={{ fontSize: 18 }}>Billing</b></span> },
+  ],
+  avatar: [
+    { label: "name only", node: <span className="wd-person"><span>Mai Tran</span></span> },
+    { label: "with an avatar", node: <span className="wd-person"><span className="wd-avatar">MT</span><span>Mai Tran</span></span> },
+  ],
+  card: [
+    { label: "loose content", node: <span className="wd-type"><b>Basic plan</b><small>For one person.</small><Button style={{ padding: "4px 10px", marginTop: 6 }}>Choose</Button></span> },
+    { label: "grouped in a card", node: <span className="wd-card wd-card-wide"><b>Basic plan</b><small>For one person.</small><Button style={{ padding: "4px 10px" }}>Choose</Button></span> },
+  ],
+  icon: [
+    { label: "a text label", node: <span className="wd-chip wd-chip-line">Delete</span> },
+    { label: "an icon", node: <span className="wd-iconbutton" aria-label="Delete"><Trash2 aria-hidden="true" /></span> },
+  ],
+  "loading-state": [
+    { label: "no sign of progress", node: <Button style={{ padding: "6px 14px" }}>Save</Button> },
+    { label: "a loading state", node: <Button style={{ padding: "6px 14px", opacity: 0.7 }}><span className="wd-spinner" />Saving…</Button> },
+  ],
+  "error-state": [
+    { label: "the failure is silent", node: <span className="wd-form"><span className="wd-field"><span className="wd-field-label">Email</span><span className="wd-field-input" /></span><Button style={{ padding: "5px 10px", marginTop: 10, justifySelf: "start" }}>Save</Button></span> },
+    { label: "an error state", node: <span className="wd-form"><span className="wd-field"><span className="wd-field-label">Email</span><span className="wd-field-input" style={{ boxShadow: "inset 0 0 0 1.5px oklch(0.62 0.21 25)" }} /></span><small className="wd-error">Couldn't save. Check your connection and try again.</small><Button style={{ padding: "5px 10px", marginTop: 6, justifySelf: "start" }}>Try again</Button></span> },
+  ],
+  "touch-target": [
+    { label: "only the icon responds", node: <span className="wd-target"><span className="wd-target-area" style={{ inset: 0 }} />✕</span> },
+    { label: "a larger area responds", node: <span className="wd-target"><span className="wd-target-area" style={{ inset: -14 }} />✕</span> },
+  ],
+  "progressive-disclosure": [
+    { label: "every option at once", node: <Settings all /> },
+    { label: "the essentials first", node: <Settings all={false} /> },
+  ],
+  "bottom-sheet": [
+    { label: "the screen", node: <Screen phone><Bar w={60} h={9} /><Bar w={90} /><Bar w={80} /><Bar w={85} /></Screen> },
+    { label: "a bottom sheet", node: <Screen phone><Bar w={60} h={9} /><Bar w={90} /><Bar w={80} /><span className="wd-dim" /><span className="wd-sheet"><span className="wd-grabber" /><b>Share</b><Bar w={80} /><Bar w={60} /></span></Screen> },
+  ],
+  "navigation-drawer": [
+    { label: "drawer closed", node: <Screen phone><span className="wd-menu-icon">☰</span><Bar w={90} /><Bar w={80} /><Bar w={85} /></Screen> },
+    { label: "drawer open", node: <Screen phone><span className="wd-menu-icon">☰</span><Bar w={90} /><Bar w={80} /><Bar w={85} /><span className="wd-dim" /><span className="wd-drawer"><b>Menu</b><Bar w={70} /><Bar w={60} /><Bar w={75} /></span></Screen> },
+  ],
+  sidebar: [
+    { label: "main content only", node: <Screen><Bar w={50} h={9} /><Bar w={90} /><Bar w={75} /></Screen> },
+    { label: "with a sidebar", node: <Screen style={{ gridTemplateColumns: "34% 1fr", display: "grid", alignItems: "start" }}><span className="wd-side"><Bar w={80} /><Bar w={60} /><Bar w={70} /></span><span className="wd-col"><Bar w={60} h={9} /><Bar w={90} /><Bar w={75} /></span></Screen> },
+  ],
+  "split-screen": [
+    { label: "one area", node: <Screen><Block style={{ width: "100%", height: 70 }} /></Screen> },
+    { label: "two areas at once", node: <Screen style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }}><Block style={{ width: "100%", height: 70 }} /><Block style={{ width: "100%", height: 70, background: "var(--wd-accent)" }} /></Screen> },
+  ],
+  "grid-layout": [
+    { label: "placed by hand", node: <span className="wd-scatter">{[[4, 0], [70, 10], [22, 44], [100, 40], [58, 76]].map(([x, y]) => <Block key={`${x}-${y}`} style={{ left: x, top: y }} />)}</span> },
+    { label: "on a grid", node: <span className="wd-grid" style={{ gap: 8 }}>{Array.from({ length: 6 }, (_, i) => <Block key={i} />)}</span> },
+  ],
+  "masonry-layout": [
+    { label: "rows: gaps under short items", node: <span className="wd-rows">{MASONRY.map((h, i) => <Block key={i} style={{ height: h }} />)}</span> },
+    { label: "masonry: items packed upward", node: <span className="wd-masonry">{MASONRY.map((h, i) => <Block key={i} style={{ height: h }} />)}</span> },
+  ],
+  "safe-area": [
+    { label: "content under the notch", node: <Screen phone style={{ paddingTop: 4 }}><span className="wd-notch" /><b className="wd-title-sm">Inbox</b><Bar w={90} /><Bar w={80} /></Screen> },
+    { label: "content inside the safe area", node: <Screen phone style={{ paddingTop: 26 }}><span className="wd-notch" /><b className="wd-title-sm">Inbox</b><Bar w={90} /><Bar w={80} /></Screen> },
+  ],
+  "above-the-fold": [
+    { label: "the main action below the fold", node: <span className="wd-fold"><Bar w={60} h={9} /><Bar w={90} /><Bar w={80} /><Bar w={85} /><span className="wd-fold-line">fold</span><Button style={{ padding: "3px 8px" }}>Start free</Button></span> },
+    { label: "the main action above the fold", node: <span className="wd-fold"><Bar w={60} h={9} /><Bar w={90} /><Button style={{ padding: "3px 8px", justifySelf: "start" }}>Start free</Button><Bar w={85} /><span className="wd-fold-line">fold</span><Bar w={70} /></span> },
+  ],
+  "hero-section": [
+    { label: "the page starts with details", node: <Screen><Bar w={90} /><Bar w={80} /><Bar w={85} /><Bar w={70} /></Screen> },
+    { label: "a hero section first", node: <Screen><span className="wd-hero"><b>Ship your app today</b><small>One line on what it does.</small><Button style={{ padding: "3px 8px" }}>Get started</Button></span><Bar w={80} /></Screen> },
+  ],
+  "max-width": [
+    { label: "text runs the full width", node: <Screen><p className="wd-para wd-para-small" style={{ maxWidth: "none" }}>{PARAGRAPH}</p></Screen> },
+    { label: "a max width keeps it narrow", node: <Screen><p className="wd-para wd-para-small" style={{ maxWidth: "24ch", margin: "0 auto" }}>{PARAGRAPH}</p></Screen> },
+  ],
+  "optical-center": [
+    { label: "centered by measurement", node: <span className="wd-play"><span style={{ marginLeft: 0 }}>▶</span></span> },
+    { label: "centered by eye", node: <span className="wd-play"><span style={{ marginLeft: 5 }}>▶</span></span> },
+  ],
+  "font-pairing": [
+    { label: "one font for everything", node: <span className="wd-type"><b style={{ fontSize: 22, fontFamily: "var(--font-sans, system-ui)" }}>Field notes</b><span style={{ fontSize: 13 }}>Short essays on building things.</span></span> },
+    { label: "a heading font and a body font", node: <span className="wd-type"><b style={{ fontSize: 24, fontFamily: "var(--es-serif)", fontWeight: 500 }}>Field notes</b><span style={{ fontSize: 13 }}>Short essays on building things.</span></span> },
+  ],
+  "x-height": [
+    { label: "Newsreader: shorter lowercase", node: <p className="wd-display" style={{ fontSize: 46 }}>Hxe</p> },
+    { label: "Inter: taller lowercase", node: <p className="wd-display" style={{ fontSize: 46, fontFamily: '"Inter Variable", system-ui' }}>Hxe</p> },
+  ],
+  "pastel-colors": [
+    { label: "strong colors", node: <span className="wd-row wd-gap">{VIVID.map(c => <span key={c} className="wd-swatch" style={{ background: c }} />)}</span> },
+    { label: "pastel colors", node: <span className="wd-row wd-gap">{PASTEL.map(c => <span key={c} className="wd-swatch" style={{ background: c }} />)}</span> },
+  ],
+  "flat-design": [
+    { label: "shadows and shine", node: <span className="wd-chip wd-skeuo">Download</span> },
+    { label: "flat", node: <span className="wd-chip" style={{ color: "oklch(0.2 0 0)", background: "var(--wd-accent)" }}>Download</span> },
+  ],
+  skeuomorphism: [
+    { label: "flat", node: <span className="wd-chip" style={{ color: "oklch(0.2 0 0)", background: "var(--wd-accent)" }}>Download</span> },
+    { label: "like a real raised button", node: <span className="wd-chip wd-skeuo">Download</span> },
+  ],
+  neumorphism: [
+    { label: "a flat card", node: <span className="wd-neu" style={{ boxShadow: "none" }}>72°</span> },
+    { label: "soft and raised from the background", node: <span className="wd-neu">72°</span> },
+  ],
+  glassmorphism: [
+    { label: "a solid panel", node: <span className="wd-glass-stage"><span className="wd-orb" /><span className="wd-orb wd-orb-2" /><span className="wd-glass" style={{ background: "var(--es-fill)", backdropFilter: "none" }}>Now playing</span></span> },
+    { label: "a frosted glass panel", node: <span className="wd-glass-stage"><span className="wd-orb" /><span className="wd-orb wd-orb-2" /><span className="wd-glass">Now playing</span></span> },
+  ],
+  wireframe: [
+    { label: "wireframe: where things go", node: <Screen style={{ background: "transparent", boxShadow: "inset 0 0 0 1px var(--wd-rule)" }}><span className="wd-x" /><Bar w={60} h={9} style={{ background: "transparent", boxShadow: "inset 0 0 0 1px var(--wd-rule)" }} /><Bar w={90} style={{ background: "transparent", boxShadow: "inset 0 0 0 1px var(--wd-rule)" }} /></Screen> },
+    { label: "a styled design of the same screen", node: <Screen><Block style={{ width: "100%", height: 40, background: "var(--wd-accent)" }} /><b className="wd-title-sm">Weekend in Hoi An</b><Bar w={90} /></Screen> },
+  ],
+  "infinite-scroll": [
+    { label: "pages to click through", node: <span className="wd-list"><Bar w={90} /><Bar w={80} /><Bar w={85} /><span className="wd-pages"><b data-on>1</b><b>2</b><b>3</b><b>›</b></span></span> },
+    { label: "more loads as you scroll", node: <span className="wd-list"><Bar w={90} /><Bar w={80} /><Bar w={85} /><span className="wd-list-more"><span className="wd-spinner" />Loading more…</span></span> },
+  ],
+  "pull-to-refresh": [
+    { label: "the list", node: <Screen phone><Bar w={90} /><Bar w={80} /><Bar w={85} /><Bar w={70} /></Screen> },
+    { label: "pulled down to refresh", node: <Screen phone><span className="wd-pull"><span className="wd-spinner" /></span><Bar w={90} /><Bar w={80} /><Bar w={85} /></Screen> },
   ],
 }
 

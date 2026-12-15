@@ -1,0 +1,48 @@
+---
+import "../styles/global.css"
+import Dictionary from "../components/dictionary"
+import catalog from "virtual:catalog"
+import { documentTitle, routesOf } from "../lib/routes"
+// Preloaded so the first paint already uses these fonts and text does not move when they arrive.
+import inter from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url"
+import newsreader from "@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2?url"
+import newsreaderItalic from "@fontsource-variable/newsreader/files/newsreader-latin-opsz-italic.woff2?url"
+import geist from "@fontsource-variable/geist/files/geist-latin-wght-normal.woff2?url"
+import geistMono from "@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2?url"
+const fonts = [inter, newsreader, newsreaderItalic, geist, geistMono]
+
+export function getStaticPaths() {
+  return routesOf(catalog).map(({ route, title }) => ({ params: { route: route === "overview" ? undefined : route }, props: { title } }))
+}
+
+const route = Astro.params.route ?? "overview"
+const { title } = Astro.props
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A small reference for working with AI coding agents." />
+    <title>{documentTitle(title)}</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {fonts.map(href => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
+    <script is:inline>
+      // Links from before every page had its own path used "#route". Send them to the path.
+      if (/^#(start|elsewhere|phrasebook|mixed-up|sentences|skills\/|vocabulary\/)/.test(location.hash)) {
+        location.replace(location.pathname.replace(/\/?$/, "/") + location.hash.slice(1));
+      }
+      const requested = new URLSearchParams(location.search).get("theme");
+      let saved;
+      try { saved = localStorage.getItem("vibe-words-theme") } catch {}
+      const theme = [requested, saved].find(value => value === "light" || value === "dark")
+        ?? (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.classList.toggle("dark", theme === "dark");
+      document.documentElement.style.colorScheme = theme;
+    </script>
+  </head>
+  <body>
+    <Dictionary client:load initialRoute={route} />
+  </body>
+</html>

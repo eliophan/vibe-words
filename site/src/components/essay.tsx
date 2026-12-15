@@ -5,13 +5,14 @@ import { Fragment, useEffect, useRef, useState } from "react"
 import { Check, Copy } from "lucide-react"
 import type { Word } from "@/lib/words"
 import type { Navigate } from "@/components/dictionary"
+import { routeHref } from "@/lib/routes"
 
 export type LinkProps = { href: string; onClick: (event: React.MouseEvent) => void }
 
 // Plain clicks route in place; modified clicks (new tab, new window) are left to the browser.
 export function linker(onNavigate: Navigate) {
   return (route: string): LinkProps => ({
-    href: `#${route}`,
+    href: routeHref(route),
     onClick: event => {
       if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
       event.preventDefault()

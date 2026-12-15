@@ -33,6 +33,9 @@ function ToTop() {
   )
 }
 import type { Catalog } from "@/lib/catalog"
+import catalogData from "virtual:catalog"
+import { documentTitle, routeFromPath, routeHref, routesOf } from "@/lib/routes"
+import { linker } from "@/components/essay"
 import { allWords, referenceWords, REFERENCE, trackWords } from "@/lib/words"
 
 type Theme = "light" | "dark"
@@ -57,9 +60,13 @@ function parse(route: string, catalog: Catalog): View {
 const viewRoute = (view: View) =>
   view.kind === "skill" ? `skills/${view.name}` : view.kind === "vocabulary" ? `vocabulary/${view.track}` : view.page
 
-export default function Dictionary(catalog: Catalog) {
+const TITLES = new Map(routesOf(catalogData).map(({ route, title }) => [route, title]))
+
+export default function Dictionary({ initialRoute }: { initialRoute: string }) {
+  const catalog: Catalog = catalogData
   const { tracks, skills } = catalog
-  const [route, setRoute] = useState("overview")
+  // The server already rendered this route, so the first client render matches it.
+  const [route, setRoute] = useState(initialRoute)
   const [theme, setTheme] = useState<Theme | undefined>()
   const [searchOpen, setSearchOpen] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -80,19 +87,15 @@ export default function Dictionary(catalog: Catalog) {
   // All words also lists the entries that are on no learning path.
   const everyWord = useMemo(() => [...words, ...referenceWords(catalog.reference)], [words, catalog.reference])
 
-  // Layout effects run before the first paint after hydration, so the right page replaces the server's Overview unseen.
   useLayoutEffect(() => {
-    const sync = () => setRoute(location.hash.slice(1) || "overview")
-    sync()
     setTheme(document.documentElement.classList.contains("dark") ? "dark" : "light")
-    window.addEventListener("hashchange", sync)
-    return () => window.removeEventListener("hashchange", sync)
+    // Back and forward buttons.
+    const sync = () => setRoute(routeFromPath(location.pathname))
+    window.addEventListener("popstate", sync)
+    return () => window.removeEventListener("popstate", sync)
   }, [])
 
-  // Show the main column once the page matches the address (index.astro hides it while they differ).
-  useLayoutEffect(() => {
-    if (route === (location.hash.slice(1) || "overview")) document.documentElement.removeAttribute("data-route-pending")
-  }, [route])
+  useEffect(() => { document.title = documentTitle(TITLES.get(route) ?? "") }, [route])
 
   useEffect(() => {
     if (!moveFocus.current) return
@@ -131,16 +134,17 @@ export default function Dictionary(catalog: Catalog) {
     setMobileOpen(false)
     setSearchOpen(false)
     moveFocus.current = true
-    if (location.hash !== `#${next}`) { location.hash = next; return }
+    if (next !== route) {
+      history.pushState(null, "", routeHref(next))
+      setRoute(next)
+      return
+    }
     main.current?.focus({ preventScroll: true })
     window.scrollTo({ top: 0 })
     moveFocus.current = false
   }
 
-  const link = (to: string) => ({
-    href: `#${to}`,
-    onClick: (event: React.MouseEvent) => { event.preventDefault(); navigate(to) },
-  })
+  const link = linker(navigate)
 
   const navigation = (
     <nav aria-label="Site" className="library-nav">
