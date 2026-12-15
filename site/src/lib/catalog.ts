@@ -1,128 +1,85 @@
+import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
+import { loadCollections } from "../../../tools/collections.ts"
 import { loadDictionary } from "../../../tools/dictionary.ts"
+import { TRACKS, type Status, type Track } from "../../../tools/schema.ts"
+import { SKILLS, type SkillCopy } from "../content/skills.ts"
 
-export type ReferenceEntry = {
+export type Term = {
   slug: string
-  title: string
-  summary: string
-  prompt: string
-  aliases?: string[]
-  cue?: string
+  term: string
+  sense?: string
+  definition: string
+  status: Status
+  level: string
+  topics: string[]
+  aliases: string[]
+  vague: string[]
+  example: string
+  mistake: string
+  related: string[]
+  confused: { slug: string; difference: string }[]
+  sections: { title: string; body: string }[]
+  sources: { title: string; url: string; supports?: string }[]
+  updated: string
+  // Only a checked pronunciation is shown.
+  ipa?: string
 }
 
-export type Page = {
-  id: string
-  label: string
-  description: string
-  entries: ReferenceEntry[]
+export type Step = { slug: string; number: number; title: string; summary: string; intro: string; terms: Term[] }
+export type TrackPage = { id: Track; label: string; description: string; steps: Step[] }
+export type Showcase = { before: string; after: string; input: string; baseline: string; model: string; date: string }
+export type SkillPage = SkillCopy & { showcase?: Showcase }
+
+const TRACK_COPY: Record<Track, { label: string; description: string }> = {
+  core: { label: "Core", description: "Everyone starts here: the words for talking to an AI, testing what it writes, and shipping it safely." },
+  web: { label: "Web", description: "Words for screens, layout, and interactions in a web app." },
+  backend: { label: "Backend & data", description: "Words for databases, APIs, and code that keeps working when something fails." },
+  app: { label: "Mobile app", description: "Words for building and shipping mobile apps." },
+  game: { label: "Game", description: "Words for game loops, controls, and how a game feels." },
+  "ai-image-video": { label: "AI image & video", description: "Words for generating and editing images and video with AI." },
+  "ai-writing-marketing": { label: "AI writing & marketing", description: "Words for copy, landing pages, and testing what converts." },
+  "ai-data-analysis": { label: "AI data analysis", description: "Words for cleaning, analyzing, and charting data with AI." },
 }
-
-const groups = [
-  {
-    id: "context",
-    label: "Give useful context",
-    description: "Give your coding agent the instructions and context it needs.",
-    terms: ["agents-md", "context-window"],
-  },
-  {
-    id: "define",
-    label: "Define the change",
-    description: "Set the expected behavior and the limits before the agent edits.",
-    terms: ["acceptance-criteria", "out-of-scope", "minimal-change", "plan-mode"],
-  },
-  {
-    id: "verify",
-    label: "Check & debug",
-    description: "Inspect the patch, reproduce failures, and verify the result.",
-    terms: ["git-diff", "regression-test", "reproduce", "verify-empirically"],
-  },
-  {
-    id: "recovery",
-    label: "Boundaries & recovery",
-    description: "Keep access narrow and retain a way to undo a change.",
-    terms: ["guardrails", "least-privilege", "git-revert"],
-  },
-]
-
-const guides: Page[] = [
-  {
-    id: "setup",
-    label: "Setup",
-    description: "Prepare your project and find the checks that already exist.",
-    entries: [
-      {
-        slug: "preview",
-        title: "Build the skill preview",
-        summary: "From the repository root, install the dictionary dependencies and build the local skill bundle.",
-        prompt: "npm ci\nnpm run build -- --drafts",
-      },
-      {
-        slug: "install",
-        title: "Install the local skills",
-        summary: "Refresh Word, Fix Prompt, Setup, and Coach in this repository's Claude Code project.",
-        prompt: "npm run try",
-      },
-      {
-        slug: "setup-skill",
-        title: "/setup",
-        summary: "Ask the agent to find the project instructions and verification commands before editing.",
-        prompt: "/setup A failed save should keep the draft open and let the user retry. Find the relevant code and test command. Leave the files unchanged.",
-      },
-    ],
-  },
-  {
-    id: "coaching",
-    label: "Coaching",
-    description: "Practice one move on a real task, then check what happened.",
-    entries: [
-      {
-        slug: "coach-skill",
-        title: "/coach",
-        summary: "Get one next step based on the prompt, diff, or check you have.",
-        prompt: "/coach I have a patch for failed saves. Help me pick one check before I accept it.",
-      },
-      {
-        slug: "fix-prompt-skill",
-        title: "/fix-prompt",
-        summary: "Turn a vague request into one with an observable result and a clear scope.",
-        prompt: "/fix-prompt Wait 250 ms after the last keystroke, then send one search request. Keep the API unchanged.",
-      },
-      {
-        slug: "word-skill",
-        title: "/word",
-        summary: "Find the precise English term for a behavior you can describe.",
-        prompt: "/word The check that makes sure a bug does not return after I fix it.",
-      },
-    ],
-  },
-]
 
 export function loadCatalog() {
-  const { entries, problems } = loadDictionary(resolve(process.cwd(), "../dictionary"))
-  if (problems.length) {
-    throw new Error(problems.map(({ file, message }) => `${file}: ${message}`).join("\n"))
-  }
-  const dictionary = new Map(entries.map(({ concept }) => [concept.slug, concept]))
-  const lessons: Page[] = groups.map(({ terms, ...group }) => ({
-    ...group,
-    entries: terms.map(slug => {
-      const term = dictionary.get(slug)
-      if (!term || term.status === "draft") throw new Error(`Expected a reviewed term: ${slug}`)
-      return {
-        slug,
-        title: term.term,
-        summary: term.short_definition,
-        prompt: term.example_prompt,
-        aliases: [...term.aliases, ...term.vague_phrases],
-        cue: term.vague_phrases[0],
-      }
-    }),
-  }))
-  const core: Page = {
-    id: "core",
-    label: "Home",
-    description: "Precise words for working with a coding agent, from the first prompt to the final check.",
-    entries: lessons.flatMap(({ entries }) => entries),
-  }
-  return { pages: [core, ...guides], lessons }
+  const repo = resolve(process.cwd(), "..")
+  const dictionary = loadDictionary(resolve(repo, "dictionary"))
+  const sets = loadCollections(resolve(repo, "collections"))
+  const problems = [...dictionary.problems, ...sets.problems]
+  if (problems.length) throw new Error(problems.map(({ file, message }) => `${file}: ${message}`).join("\n"))
+
+  const bySlug = new Map(dictionary.entries.map(({ concept: c }) => [c.slug, c]))
+  const sections = new Map(dictionary.entries.map(({ concept: c, sections }) => [c.slug, sections]))
+  // Every entry's name, so a word page can name an entry that is not on the learning path.
+  const names: Record<string, string> = Object.fromEntries(dictionary.entries.map(({ concept: c }) => [c.slug, c.term]))
+  const tracks: TrackPage[] = TRACKS.map(id => ({
+    id,
+    ...TRACK_COPY[id],
+    steps: sets.collections
+      .filter(({ collection: c }) => c.path?.track === id)
+      .sort((a, b) => (a.collection.path?.step ?? 0) - (b.collection.path?.step ?? 0))
+      .map(({ collection: c, intro }) => ({
+        slug: c.slug,
+        number: c.path?.step ?? 0,
+        title: c.title,
+        summary: c.summary,
+        intro,
+        terms: c.terms.map(slug => {
+          const e = bySlug.get(slug)
+          if (!e) throw new Error(`collections/${c.slug}.md lists a missing entry: ${slug}`)
+          return { slug, term: e.term, sense: e.sense, definition: e.short_definition, status: e.status, level: e.level, topics: e.topics, aliases: e.aliases, vague: e.vague_phrases, example: e.example_prompt, mistake: e.ai_mistake,
+            related: e.related, confused: e.confused_with, sources: e.sources, updated: e.updated, ipa: e.ipa?.verified ? e.ipa.value : undefined,
+            sections: Object.entries(sections.get(slug) ?? {}).map(([title, body]) => ({ title, body: body ?? "" })) }
+        }),
+      })),
+  })).filter(track => track.steps.length)
+
+  let showcase: (Showcase & { skill: string })[] = []
+  try { showcase = JSON.parse(readFileSync(resolve(process.cwd(), "src/content/showcase.json"), "utf8")) } catch {}
+  const skills: SkillPage[] = SKILLS.map(skill => ({ ...skill, showcase: showcase.find(s => s.skill === skill.name) }))
+
+  return { tracks, skills, names }
 }
+
+export type Catalog = ReturnType<typeof loadCatalog>

@@ -21,6 +21,12 @@ const catalog = loadCatalog()
         ?? (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
       document.documentElement.classList.toggle("dark", theme === "dark");
       document.documentElement.style.colorScheme = theme;
+      // The server renders the Overview. When the address points at another page, hide the main column until
+      // the app shows that page, so the Overview never flashes first. The timeout keeps it from staying hidden.
+      if (location.hash.length > 1 && location.hash !== "#overview") {
+        document.documentElement.setAttribute("data-route-pending", "");
+        setTimeout(() => document.documentElement.removeAttribute("data-route-pending"), 3000);
+      }
     </script>
   </head>
   <body>

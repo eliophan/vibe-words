@@ -1,20 +1,41 @@
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react"
 import { ArrowRight, Menu, Moon, Search, Sun, Terminal } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Command, CommandDialog, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command"
 import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet"
-import { PromptExample } from "@/components/prompt-example"
-import { DictionaryHome } from "@/components/dictionary-home"
-import type { Page } from "@/lib/catalog"
+import { Overview } from "@/components/overview"
+import { SkillPage } from "@/components/skill-page"
+import { VocabularyPage, topicLabel } from "@/components/vocabulary-page"
+import { WordPage } from "@/components/word-page"
+import { ForAiTools, HowChecked, QuickStart } from "@/components/guides"
+import type { Catalog } from "@/lib/catalog"
+import { allWords, trackWords } from "@/lib/words"
 
 type Theme = "light" | "dark"
+export type Navigate = (route: string) => void
 
-function pageLink(page: string, entry?: string) {
-  return entry ? `#${page}/${entry}` : `#${page}`
+const PAGES = ["overview", "start", "reference/checking", "reference/ai"] as const
+type Page = (typeof PAGES)[number]
+
+type View =
+  | { kind: "page"; page: Page }
+  | { kind: "skill"; name: string }
+  | { kind: "vocabulary"; track: string; term?: string }
+
+function parse(route: string, catalog: Catalog): View {
+  const [section, id, term] = route.split("/")
+  if (section === "skills" && catalog.skills.some(s => s.name === id)) return { kind: "skill", name: id }
+  if (section === "vocabulary" && (id === "all" || catalog.tracks.some(t => t.id === id))) return { kind: "vocabulary", track: id, term }
+  const page = PAGES.find(p => p === route)
+  return { kind: "page", page: page ?? "overview" }
 }
 
-export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons: Page[] }) {
-  const [route, setRoute] = useState("core")
+const viewRoute = (view: View) =>
+  view.kind === "skill" ? `skills/${view.name}` : view.kind === "vocabulary" ? `vocabulary/${view.track}` : view.page
+
+export default function Dictionary(catalog: Catalog) {
+  const { tracks, skills } = catalog
+  const [route, setRoute] = useState("overview")
   const [theme, setTheme] = useState<Theme | undefined>()
   const [searchOpen, setSearchOpen] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -22,33 +43,39 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
   const searchTrigger = useRef<HTMLButtonElement>(null)
   const menuTrigger = useRef<HTMLButtonElement>(null)
   const moveFocus = useRef(false)
-  const [sectionId, entryId] = route.split("/")
-  const entryLesson = sectionId === "core" && entryId
-    ? lessons.find(lesson => lesson.entries.some(entry => entry.slug === entryId))
-    : undefined
-  const selected = entryLesson ?? [...pages, ...lessons].find(page => page.id === sectionId) ?? pages[0]
-  const isHome = selected.id === "core"
-  const navigationGroups = [
-    { label: "Get started", links: pages },
-    { label: "Core path", links: lessons },
-  ]
-  const searchGroups = [...lessons, ...pages.filter(page => page.id !== "core")]
+  const view = parse(route, catalog)
+  const current = viewRoute(view)
 
-  useEffect(() => {
-    const sync = () => setRoute(location.hash.slice(1) || "core")
+  const navigationGroups = [
+    { label: "Get started", links: [{ route: "overview", label: "Overview" }, { route: "start", label: "Quick start" }] },
+    { label: "Skills", links: skills.map(s => ({ route: `skills/${s.name}`, label: `/${s.name}` })) },
+    { label: "Vocabulary", links: [{ route: "vocabulary/all", label: "All words" }, ...tracks.map(t => ({ route: `vocabulary/${t.id}`, label: t.label }))] },
+    { label: "Reference", links: [{ route: "reference/checking", label: "How words are checked" }, { route: "reference/ai", label: "For AI tools" }] },
+  ]
+  const words = useMemo(() => allWords(tracks), [tracks])
+
+  // Layout effects run before the first paint after hydration, so the right page replaces the server's Overview unseen.
+  useLayoutEffect(() => {
+    const sync = () => setRoute(location.hash.slice(1) || "overview")
     sync()
     setTheme(document.documentElement.classList.contains("dark") ? "dark" : "light")
     window.addEventListener("hashchange", sync)
     return () => window.removeEventListener("hashchange", sync)
   }, [])
 
+  // Show the main column once the page matches the address (index.astro hides it while they differ).
+  useLayoutEffect(() => {
+    if (route === (location.hash.slice(1) || "overview")) document.documentElement.removeAttribute("data-route-pending")
+  }, [route])
+
   useEffect(() => {
-    if (!moveFocus.current && !entryId) return
-    const target = entryId ? document.getElementById(`entry-${entryId}`) : main.current
-    target?.focus({ preventScroll: true })
-    target?.scrollIntoView({ block: "start" })
-    moveFocus.current = false
-  }, [route, entryId])
+    if (!moveFocus.current) return
+    requestAnimationFrame(() => {
+      main.current?.focus({ preventScroll: true })
+      window.scrollTo({ top: 0 })
+      moveFocus.current = false
+    })
+  }, [route])
 
   useEffect(() => {
     const openSearch = (event: KeyboardEvent) => {
@@ -74,31 +101,30 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
     }
   }
 
-  function navigate(page: string, entry?: string) {
-    const hash = pageLink(page, entry)
+  const navigate: Navigate = next => {
     setMobileOpen(false)
     setSearchOpen(false)
     moveFocus.current = true
-    if (location.hash === hash) {
-      const target = entry ? document.getElementById(`entry-${entry}`) : main.current
-      target?.focus({ preventScroll: true })
-      target?.scrollIntoView({ block: "start" })
-      moveFocus.current = false
-    } else {
-      location.hash = hash
-    }
+    if (location.hash !== `#${next}`) { location.hash = next; return }
+    main.current?.focus({ preventScroll: true })
+    window.scrollTo({ top: 0 })
+    moveFocus.current = false
   }
 
+  const link = (to: string) => ({
+    href: `#${to}`,
+    onClick: (event: React.MouseEvent) => { event.preventDefault(); navigate(to) },
+  })
+
   const navigation = (
-    <nav aria-label="Library" className="library-nav">
+    <nav aria-label="Site" className="library-nav">
       {navigationGroups.map(({ label, links }) => (
         <div className="nav-group" key={label}>
           <p>{label}</p>
           <ul role="list" aria-label={label}>
-            {links.map(page => (
-              <li key={page.id}>
-                <a href={pageLink(page.id)} aria-current={selected.id === page.id ? "page" : undefined}
-                  onClick={event => { event.preventDefault(); navigate(page.id) }}>{page.label}</a>
+            {links.map(item => (
+              <li key={item.route}>
+                <a {...link(item.route)} aria-current={current === item.route ? "page" : undefined}>{item.label}</a>
               </li>
             ))}
           </ul>
@@ -116,33 +142,36 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
     </Button>
   )
 
+  const skill = view.kind === "skill" ? skills.find(s => s.name === view.name) : undefined
+  const track = view.kind === "vocabulary" ? tracks.find(t => t.id === view.track) : undefined
+  const page = view.kind === "page" ? view.page : undefined
+  // A word page belongs to the list it was opened from, so previous and next stay in that list.
+  const list = view.kind === "vocabulary"
+    ? track ? { words: trackWords(track), route: `vocabulary/${track.id}`, label: track.label } : { words, route: "vocabulary/all", label: "All words" }
+    : undefined
+  const listWord = view.kind === "vocabulary" && view.term ? list?.words.find(w => w.slug === view.term) : undefined
+
   return (
     <div className="docs-shell">
-      <a className="skip-link" href="#main" onClick={event => {
-        event.preventDefault()
-        main.current?.focus()
-      }}>Skip to content</a>
+      <a className="skip-link" href="#main" onClick={event => { event.preventDefault(); main.current?.focus() }}>Skip to content</a>
       <header className="site-header">
-        <a className="header-announcement" href="#core" onClick={event => { event.preventDefault(); navigate("core") }}>
+        <a className="header-announcement" {...link("vocabulary/core")}>
           New to vibe coding? Start with Core <ArrowRight aria-hidden="true" />
         </a>
         <div className="toolbar">
-          <a href="#core" className="home-mark" aria-label="vibe-words home"
-            onClick={event => { event.preventDefault(); navigate("core") }}>
+          <a className="home-mark" aria-label="vibe-words overview" {...link("overview")}>
             <Terminal aria-hidden="true" />
           </a>
           <div className="toolbar-actions">
             {themeButton}
             <Button ref={searchTrigger} variant="outline" size="sm" className="header-control search-trigger"
-              aria-label="Search dictionary" aria-keyshortcuts="Meta+K Control+K /"
+              aria-label="Search words and skills" aria-keyshortcuts="Meta+K Control+K /"
               onClick={() => setSearchOpen(true)}>
               <Search data-icon="inline-start" aria-hidden="true" />
               <span>Search</span>
               <kbd aria-hidden="true">⌘ K</kbd>
             </Button>
-            <a className="header-setup" href="#setup" onClick={event => { event.preventDefault(); navigate("setup") }}>
-              Setup
-            </a>
+            <a className="header-setup" {...link("start")}>Quick start</a>
           </div>
           <Button ref={menuTrigger} variant="ghost" size="icon-sm" className="header-control mobile-toggle" aria-label="Open navigation"
             aria-haspopup="dialog" aria-expanded={mobileOpen} onClick={() => setMobileOpen(true)}>
@@ -152,36 +181,33 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
       </header>
       <aside className="desktop-sidebar">{navigation}</aside>
       <div className="docs-main">
-      <main className="reading-column" id="main" ref={main} tabIndex={-1}>
-        {isHome ? <DictionaryHome lessons={lessons} onNavigate={navigate} /> : (
-          <>
-            <h1>{selected.label}</h1>
-            <p className="page-description">{selected.description}</p>
-            <div className="entry-section">
-              {selected.entries.map(entry => (
-                <article className="entry" id={`entry-${entry.slug}`} key={entry.slug} tabIndex={-1}>
-                  <div className="entry-copy">
-                    <h2>{entry.title}</h2>
-                    <p>{entry.summary}</p>
-                    {entry.cue && <p className="entry-cue">Use when you mean “{entry.cue}”.</p>}
-                  </div>
-                  <PromptExample value={entry.prompt} label={entry.title} />
-                </article>
-              ))}
-            </div>
-          </>
-        )}
+        <main className="reading-column" id="main" ref={main} tabIndex={-1}>
+          {skill ? <SkillPage key={skill.name} skill={skill} skills={skills} words={words} onNavigate={navigate} />
+            : view.kind === "vocabulary" && list && listWord ? (
+              <WordPage key={listWord.slug} word={listWord} list={list.words} listRoute={list.route} listLabel={list.label}
+                words={words} names={catalog.names} onNavigate={navigate} />
+            )
+            : track ? <VocabularyPage key={track.id} title={track.label} description={track.description} words={trackWords(track)} route={`vocabulary/${track.id}`} onNavigate={navigate} />
+            : view.kind === "vocabulary" ? (
+              <VocabularyPage key="all" title="All words" words={words} route="vocabulary/all" onNavigate={navigate}
+                description="Every word on the learning path, from every track, in one place."
+                fields={tracks.map(t => ({ id: t.id, label: t.label }))} />
+            )
+            : page === "start" ? <QuickStart onNavigate={navigate} />
+            : page === "reference/checking" ? <HowChecked words={words} />
+            : page === "reference/ai" ? <ForAiTools words={words} />
+            : <Overview tracks={tracks} skills={skills} onNavigate={navigate} />}
         </main>
       </div>
       <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
         <SheetContent side="left" className="mobile-sidebar">
-          <SheetTitle className="sr-only">Library navigation</SheetTitle>
+          <SheetTitle className="sr-only">Navigation</SheetTitle>
           <div className="drawer-heading">
             <span className="home-mark" aria-hidden="true"><Terminal /></span>
           </div>
           {navigation}
           <div className="drawer-actions">
-            <Button variant="outline" className="header-control search-trigger" aria-label="Search dictionary" onClick={() => {
+            <Button variant="outline" className="header-control search-trigger" aria-label="Search words and skills" onClick={() => {
               setMobileOpen(false)
               setSearchOpen(true)
             }}>
@@ -192,8 +218,8 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
         </SheetContent>
       </Sheet>
       <CommandDialog
-        title="Search dictionary"
-        description="Find a term, prompt, or guide."
+        title="Search"
+        description="Find a word or a skill."
         open={searchOpen}
         onOpenChange={open => {
           setSearchOpen(open)
@@ -204,18 +230,27 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
         }}
       >
         <Command>
-          <CommandInput placeholder="Search terms and prompts…" />
+          <CommandInput placeholder="Search words, topics, and skills…" />
           <CommandList>
             <CommandEmpty>No results found.</CommandEmpty>
-            {searchGroups.map(group => (
-              <CommandGroup key={group.id} heading={group.label}>
-                {group.entries.map(entry => (
-                  <CommandItem key={entry.slug} value={`${entry.title} ${entry.slug}`}
-                    keywords={[entry.summary, entry.prompt, ...(entry.aliases ?? [])]}
-                    onSelect={() => navigate(group.id, entry.slug)}>
-                    <span>{entry.title}</span>
+            <CommandGroup heading="Skills">
+              {skills.map(s => (
+                <CommandItem key={s.name} value={`/${s.name}`} keywords={[s.title, s.tagline]}
+                  onSelect={() => navigate(`skills/${s.name}`)}>
+                  <code>/{s.name}</code><span className="search-hint">{s.tagline}</span>
+                </CommandItem>
+              ))}
+            </CommandGroup>
+            {tracks.map(t => (
+              <CommandGroup key={t.id} heading={t.label}>
+                {t.steps.flatMap(step => step.terms.map(term => (
+                  <CommandItem key={`${t.id}-${term.slug}`} value={`${t.id} ${term.term} ${term.slug}`}
+                    keywords={[term.definition, ...term.topics.map(topicLabel), ...term.aliases, ...term.vague]}
+                    onSelect={() => navigate(`vocabulary/${t.id}/${term.slug}`)}>
+                    <span>{term.term}</span>
+                    {term.sense && <span className="search-hint">{term.sense}</span>}
                   </CommandItem>
-                ))}
+                )))}
               </CommandGroup>
             ))}
           </CommandList>

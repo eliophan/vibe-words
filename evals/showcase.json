@@ -1,0 +1,22 @@
+[
+  {
+    "skill": "word",
+    "input": "the test that makes sure a bug I already fixed does not come back",
+    "baseline": "What is the precise English technical term for this? Explain it. the test that makes sure a bug I already fixed does not come back"
+  },
+  {
+    "skill": "fix-prompt",
+    "input": "the search box sends way too many requests when I type, fix it",
+    "baseline": "Rewrite this into a better prompt for an AI coding agent: the search box sends way too many requests when I type, fix it"
+  },
+  {
+    "skill": "setup",
+    "input": "When saving the profile fails, the form closes and the user loses their draft. Look at this project and give me a first prompt for my coding agent. Do not change files.",
+    "baseline": "When saving the profile fails, the form closes and the user loses their draft. Look at this project and give me a first prompt for my coding agent. Do not change files."
+  },
+  {
+    "skill": "coach",
+    "input": "My coding agent changed saveProfile in src/profile.ts so a failed save keeps the form open. I have the diff but I have not run anything yet. What should I do next?",
+    "baseline": "My coding agent changed saveProfile in src/profile.ts so a failed save keeps the form open. I have the diff but I have not run anything yet. What should I do next?"
+  }
+]
