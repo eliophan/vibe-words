@@ -28,7 +28,6 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
     : undefined
   const selected = entryLesson ?? [...pages, ...lessons].find(page => page.id === sectionId) ?? pages[0]
   const isHome = selected.id === "core"
-  const installCommand = pages.find(page => page.id === "setup")?.entries.find(entry => entry.slug === "install")?.prompt
   const navigationGroups = [
     { label: "Get started", links: pages },
     { label: "Core path", links: lessons },
@@ -154,7 +153,7 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
       <aside className="desktop-sidebar">{navigation}</aside>
       <div className="docs-main">
       <main className="reading-column" id="main" ref={main} tabIndex={-1}>
-        {isHome ? <DictionaryHome lessons={lessons} installCommand={installCommand} /> : (
+        {isHome ? <DictionaryHome lessons={lessons} onNavigate={navigate} /> : (
           <>
             <h1>{selected.label}</h1>
             <p className="page-description">{selected.description}</p>
