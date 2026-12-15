@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Law of triviality"
     url: "https://en.wikipedia.org/wiki/Law_of_triviality"
     supports: "definition; C. Northcote Parkinson's 1957 nuclear power plant and bicycle shed example; popularized in software by Poul-Henning Kamp in 1999"
-status: reviewed
 updated: 2026-12-15
 ---
 

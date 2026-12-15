@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Composition over inheritance"
     url: "https://en.wikipedia.org/wiki/Composition_over_inheritance"
     supports: "definition; code reuse without inheritance; discussed in the book Design Patterns (1994); game-object example"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,6 @@ Subclasses depend on the behavior of their parents, so some parent changes can a
 ## Where the name comes from
 The phrase says to prefer *composition* (an object that contains other objects) over *inheritance* (a class that extends another).
 Wikipedia notes that inheritance and composition usually work hand in hand, as discussed in the book *Design Patterns* (1994).
-The sources I opened do not document who first used this exact slogan, so its exact origin is not given here.
 
 ## Example
 ```ts

@@ -21,7 +21,6 @@ sources:
   - title: "Hamel Husain: Your AI Product Needs Evals"
     url: "https://hamel.dev/blog/posts/evals/"
     supports: "uses 'vibe checks' for informal checks of AI output quality, calling them useful but not enough without evals"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ A vibe check is a fast, informal look at whether something feels right—whether
 Formal test suites and benchmarks take time to build and cannot easily score subjective qualities like tone, polish, or visual flow. A quick human sanity check catches obvious awkwardness in seconds before you invest in heavier testing.
 
 ## Where the name comes from
-"Vibe" is slang for the overall mood or feeling of something, and "check" means a quick inspection. Wiktionary records "vibe check" as slang for an impromptu check of mood or qualities. AI practitioners such as Hamel Husain use it for informal checks of model output. Who first said it is not documented in the cited sources.
+"Vibe" is slang for the overall mood or feeling of something, and "check" means a quick inspection. Wiktionary records "vibe check" as slang for an impromptu check of mood or qualities. AI practitioners such as Hamel Husain use it for informal checks of model output.
 
 ## When prompting AI
 Use "vibe check" when you want fast, high-level feedback on tone, layout, or clarity—and pair it with concrete criteria (such as target audience, reading level, or brand voice) so the AI gives specific critiques instead of vague praise.

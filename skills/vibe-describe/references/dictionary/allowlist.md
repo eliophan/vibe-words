@@ -25,7 +25,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Mass Assignment"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Mass_Assignment_Cheat_Sheet.html"
     supports: "explicitly allow-list fields when binding to an object; a block-list fails when a new or overlooked sensitive field remains bindable"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -38,7 +37,7 @@ The set of bad inputs is open-ended and attackers invent new ones. The set of go
 OWASP's input validation sheet says to define what the application accepts and reject the rest, rather than trying to recognize every malicious string. The mass assignment sheet shows the same thing for fields: a blocklist breaks when someone adds a sensitive field and forgets it.
 
 ## Where the name comes from
-The name is the plain meaning: a list of what is allowed. The older word "whitelist" means the same thing; many teams now write "allowlist" and "denylist" or "blocklist" instead. The OWASP pages use "allowlist" and "denylist", and the history of the older word is not documented in them.
+The name is the plain meaning: a list of what is allowed. The older word "whitelist" means the same thing; many teams now write "allowlist" and "denylist" or "blocklist" instead. The OWASP pages use "allowlist" and "denylist".
 
 ## When prompting AI
 Say "allowlist" and name the exact values. Use it for sort fields, redirect targets, file types, outbound hosts and writable fields.

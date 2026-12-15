@@ -22,7 +22,6 @@ sources:
   - title: "PostgreSQL Documentation: Indexes Introduction"
     url: "https://www.postgresql.org/docs/current/indexes-intro.html"
     supports: "how database indexes avoid sequential table scans"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,7 @@ Reading every row works fine for 100 rows, but becomes painfully slow when a tab
 Indexes take space and add work when rows change. Add them for queries that benefit from them.
 
 ## Where the name comes from
-PostgreSQL compares a database index to a book index. Both help a reader or a program find information without reading everything in order. The sources do not document the first database use of the word.
+PostgreSQL compares a database index to a book index. Both help a reader or a program find information without reading everything in order.
 
 ## Example
 ```sql

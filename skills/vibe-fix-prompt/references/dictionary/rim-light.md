@@ -17,7 +17,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Examples of warm and cool rim light"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ A subject can blend into a backdrop with a similar tone. Brightening the edge in
 
 ## Where the name comes from
 
-Rim means an outer edge. The phrase refers to the light visible along that edge. The sources do not date the phrase.
+Rim means an outer edge. The phrase refers to the light visible along that edge.
 
 ## When prompting AI
 

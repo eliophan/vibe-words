@@ -17,7 +17,6 @@ sources:
   - title: "Nielsen Norman Group: Usability 101"
     url: "https://www.nngroup.com/articles/usability-101-introduction-to-usability/"
     supports: "defines usability as how easily people can complete tasks with a design and explains improving it by observing representative users doing realistic tasks"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Usability measures how easily people can learn, operate, and finish real tasks i
 Builders know their own software inside out, so they miss ambiguous labels, hidden menus, and error traps that stall real users. Treating usability as a concrete quality—something you test by watching people do realistic tasks—catches those barriers before launch.
 
 ## Where the name comes from
-"Usability" combines "usable" (able to be used) with "-ity" (the quality or state of being). Nielsen Norman Group uses it as a core quality attribute of user interfaces; the cited overview does not document when the word entered human-computer interaction.
+"Usability" combines "usable" (able to be used) with "-ity" (the quality or state of being). Nielsen Norman Group uses it as a core quality attribute of user interfaces.
 
 ## When prompting AI
 Ask the AI to check specific usability criteria—clear labels, error prevention, visible feedback, keyboard access, and sensible defaults—for a named user task. Giving a concrete user scenario produces far better fixes than asking to "make it user-friendly."

@@ -21,7 +21,6 @@ sources:
   - title: "Appsilon: Advanced Patterns for Cost- and Time-Efficient Coding Agent Usage"
     url: "https://www.appsilon.com/post/advanced-patterns-for-cost-and-time-efficient-development-with-copilot-claude-code-or-codex"
     supports: "uses 'one-shotting' and 'the one-shotted solution' for a coding agent finishing a task in a single prompt, and warns that it is rarely effective"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ When developers say an AI "one-shotted" a task, they mean it built the feature o
 Most AI coding sessions take several turns of clarifying requirements, fixing errors, and adjusting edge cases. Having a slang word for a clean first-try win makes it easy to describe when a prompt had enough context—or when a model was strong enough—to skip that loop. (Note: in technical prompt papers, "one-shot prompting" means giving one example inside the prompt, which is a different meaning.)
 
 ## Where the name comes from
-"One-shot" means done in a single attempt or a single shot. Wiktionary records this sense and also a video game sense, a player who dies from one hit. AI coding writers use "one-shot" as a verb for finishing a task in one prompt. Who first used it this way is not documented in the cited sources.
+"One-shot" means done in a single attempt or a single shot. Wiktionary records this sense and also a video game sense, a player who dies from one hit. AI coding writers use "one-shot" as a verb for finishing a task in one prompt.
 
 ## When prompting AI
 If you want an AI to one-shot a task, front-load the exact file paths, types, constraints, and verification command in your first prompt—and keep the task small enough to verify cleanly in one diff.

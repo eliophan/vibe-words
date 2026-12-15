@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Churn rate"
     url: "https://en.wikipedia.org/wiki/Churn_rate"
     supports: "definition as the proportion of individuals, customers, or items that leave a defined group during a specified period; origin from the analogy of agitation in a butter churn"
-status: reviewed
 updated: 2026-12-15
 ---
 

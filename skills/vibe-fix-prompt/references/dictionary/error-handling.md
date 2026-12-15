@@ -21,7 +21,6 @@ sources:
   - title: "Stripe API Reference: Errors"
     url: "https://docs.stripe.com/api/errors"
     supports: "distinguishing client 4xx errors from server 5xx errors and machine-readable error codes"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ Clear error handling keeps failures contained, debuggable for engineers, and und
 
 ## Where the name comes from
 "Error" means a mistake or failure condition, and "handling" means actively managing or dealing with a situation rather than ignoring it.
-The phrase is plain descriptive English; its exact first coiner in programming is not documented in the sources above.
+The phrase is plain descriptive English.
 
 ## Example
 Return a card-declined response for a confirmed decline. If the payment provider times out, report that payment status is unknown and check the original payment attempt before offering another charge. Log unexpected application errors with the request ID and return a generic HTTP 500 response.

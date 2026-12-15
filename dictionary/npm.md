@@ -20,7 +20,6 @@ sources:
   - title: "npm Docs, npm ci"
     url: "https://docs.npmjs.com/cli/v11/commands/npm-ci"
     supports: "Clean installation using the lockfile and without updating it."
-status: reviewed
 updated: 2026-12-15
 ---
 

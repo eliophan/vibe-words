@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Coupling (computer programming)"
     url: "https://en.wikipedia.org/wiki/Coupling_(computer_programming)"
     supports: "definition: degree of interdependence between software modules; coupling and cohesion invented by Larry Constantine in the late 1960s; published 1974 and 1979"
-status: reviewed
 updated: 2026-12-15
 ---
 

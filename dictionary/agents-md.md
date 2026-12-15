@@ -19,7 +19,6 @@ sources:
   - title: "Claude Code Docs: How Claude remembers your project"
     url: "https://code.claude.com/docs/en/memory"
     supports: "Claude Code can read AGENTS.md in supported sessions and can be configured to load it alongside CLAUDE.md."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ A codebase has local conventions that a general AI model cannot know in advance.
 
 ## Where the name comes from
 
-AGENTS names the intended readers. The .md extension identifies Markdown. The source does not document the history of the term.
+AGENTS names the intended readers. The .md extension identifies Markdown.
 
 ## When prompting AI
 

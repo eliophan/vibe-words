@@ -19,7 +19,6 @@ sources:
   - title: "GitHub Docs: Asking GitHub Copilot questions in your IDE"
     url: "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide"
     supports: "Agent mode lets Copilot autonomously accomplish a set task, using tools to read files, edit code and run commands, and correct itself."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Real tasks take many steps. Fixing one bug can mean reading three files, changin
 Agent mode lets the AI do the steps and see their results, so it can correct itself instead of waiting for you.
 
 ## Where the name comes from
-It is a mode where the AI acts as an agent, which is a system that takes several steps toward a goal. The GitHub docs name the mode "Agent". They do not say who first used the name.
+It is a mode where the AI acts as an agent, which is a system that takes several steps toward a goal. The GitHub docs name the mode "Agent".
 
 ## Example
 Goal: "Make `npm test` pass in the `cart` package." The agent runs the tests, reads the failure, edits `total.ts`, runs the tests again and reports what it changed.

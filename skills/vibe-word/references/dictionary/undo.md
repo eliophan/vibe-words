@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia: Undo"
     url: "https://en.wikipedia.org/wiki/Undo"
     supports: "Undo erases the last change done to a document, reverting it to an older state, lets users explore without fear of mistakes, and not every action, such as scrolling, is stored in the undo list."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A pencil has an eraser. Undo is the eraser for digital work: it takes back the l
 People make mistakes, and fear of mistakes makes them cautious. If a mistake can be taken back, they can explore. Asking "are you sure?" every time is annoying, and undo gives the same safety without interrupting. It needs the app to remember how things were, which means changes must be stored as steps or the old data must be kept.
 
 ## Where the name comes from
-"Undo" is the plain English word for reversing an action. Wikipedia describes the feature but does not document who first used it as a command name.
+"Undo" is the plain English word for reversing an action.
 
 ## When prompting AI
 Say what is undoable, how many steps, what shortcut triggers it, and how long the message stays. For deletes, ask for soft delete so the data is still there.

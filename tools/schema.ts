@@ -17,8 +17,6 @@ export const FIELDS = [
 
 export const LEVELS = ['beginner', 'intermediate', 'advanced'] as const;
 
-export const STATUSES = ['draft', 'reviewed', 'verified'] as const;
-
 // A term is only useful when a learner can follow it and knows why it exists,
 // so these body sections are part of the schema, not a style suggestion.
 export const SECTIONS = {
@@ -56,7 +54,6 @@ export const Concept = z.strictObject({
   sources: z
     .array(z.strictObject({ title: OneLine, url: z.url(), supports: OneLine.optional() }))
     .min(1, 'at least one real source is required'),
-  status: z.enum(STATUSES),
   updated: z.iso.date(),
 });
 
@@ -76,14 +73,10 @@ export const Collection = z.strictObject({
   terms: z.array(Slug).min(COLLECTION_SIZE.min).max(COLLECTION_SIZE.max),
   // Place on the vibe-coder learning path. Only collections with a path, and their terms, ship to learners.
   path: z.strictObject({ track: z.enum(TRACKS), step: z.number().int().positive() }).optional(),
-  status: z.enum(STATUSES),
   updated: z.iso.date(),
 });
 
 export type Collection = z.infer<typeof Collection>;
 export type Field = (typeof FIELDS)[number];
-export type Status = (typeof STATUSES)[number];
-
-export const STATUS_RANK: Record<Status, number> = { draft: 0, reviewed: 1, verified: 2 };
 
 export const MAX_DEFINITION_WORDS = 25;

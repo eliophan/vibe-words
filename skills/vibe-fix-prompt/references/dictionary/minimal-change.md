@@ -18,7 +18,6 @@ sources:
   - title: "Google engineering practices, Small CLs"
     url: "https://google.github.io/eng-practices/review/developer/small-cls.html"
     supports: "Focusing a change on one purpose and keeping the review scope small."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ Broader edits create more interactions to review and test. A narrow change makes
 
 ## Where the name comes from
 
-Minimal describes the least change needed for the goal. The source does not document the history of the term.
+Minimal describes the least change needed for the goal.
 
 ## When prompting AI
 

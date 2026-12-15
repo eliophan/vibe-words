@@ -17,7 +17,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-movements"
     supports: "Sideways camera travel, often parallel to a subject"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ When the viewpoint moves sideways, near and far objects shift by different amoun
 
 ## Where the name comes from
 
-In camera directions, truck names sideways camera travel. The source does not explain the history of the term.
+In camera directions, truck names sideways camera travel.
 
 ## When prompting AI
 

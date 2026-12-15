@@ -21,7 +21,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secure Coding with AI"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
     supports: "section 'Out-of-Scope Edits and Review Anchoring': agents routinely touch lockfiles, CI configurations, unrelated tests, formatting and dependency updates; reviewers anchored on the requested change miss them; review every file in an agent-generated PR; use CODEOWNERS for sensitive files"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ A pull request description says "fixed the login bug". People read it, check the
 OWASP calls this the most common review failure in agentic coding. Agents often touch lockfiles, CI configuration, unrelated tests and dependency updates, and those are places where a harmful change can hide.
 
 ## Where the name comes from
-"Anchoring" is the plain word for a first piece of information pulling later judgment toward it. OWASP uses "review anchoring" in the section title. The page does not discuss where the term came from.
+"Anchoring" is the plain word for a first piece of information pulling later judgment toward it. OWASP uses "review anchoring" in the section title.
 
 ## When prompting AI
 Tell the AI exactly which files may change and to list every changed file with a reason. Check `git diff --stat` against that list yourself.

@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia: Codebase"
     url: "https://en.wikipedia.org/wiki/Codebase"
     supports: "A codebase is a collection of source code maintained as a unit, often stored in a repository, and a repository may hold files that are not source code."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ Software is made of many files that depend on each other. To make a safe change,
 For an AI, the codebase is usually far bigger than it can read at once, so it must find the right parts.
 
 ## Where the name comes from
-The name is "code" plus "base": the base of code a project stands on. The Wikipedia page defines it but does not give a first use.
+The name is "code" plus "base": the base of code a project stands on.
 
 ## When prompting AI
 Say whether you mean the whole codebase or a folder. For a project-wide change, ask the AI to search first and list what it found before it edits.

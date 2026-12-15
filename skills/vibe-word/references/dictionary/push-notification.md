@@ -16,7 +16,6 @@ sources:
   - title: "Apple documentation on remote notification servers"
     url: "https://developer.apple.com/tutorials/data/documentation/usernotifications/setting-up-a-remote-notification-server.json"
     supports: "How a provider server sends remote notifications to devices through Apple Push Notification service."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A server can send a message to a phone through a service such as Apple Push Noti
 The event happens on a server, possibly while the app is inactive. A platform service can deliver the message without the app keeping its own connection open to check for changes.
 
 ## Where the name comes from
-Push describes delivery initiated by the sender, and notification is the message delivered to the device. The source does not document the history of the phrase.
+Push describes delivery initiated by the sender, and notification is the message delivered to the device.
 
 ## When prompting AI
 Name the server event, alert content, and destination on tap. Ask for a delivery check on the target platform and a case where the user declines alerts.

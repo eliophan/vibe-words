@@ -21,7 +21,6 @@ sources:
   - title: "arXiv: Classifier-Free Diffusion Guidance"
     url: "https://arxiv.org/abs/2207.12598"
     supports: "classifier-free guidance combines a conditional and an unconditional diffusion model; trades sample quality against diversity, like low temperature sampling"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,7 @@ This lets the user adjust prompt match and variety without retraining the model.
 
 ## Where the name comes from
 "Guidance" refers to steering generation toward a condition. The "scale" is the number that sets its strength.
-The 2022 paper describes classifier-free guidance. The history of the phrase "guidance scale" is undocumented in these sources.
+The 2022 paper describes classifier-free guidance.
 
 ## When prompting AI
 Name the model and guidance setting, since supported values vary.

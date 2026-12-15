@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Cohesion (computer science)"
     url: "https://en.wikipedia.org/wiki/Cohesion_(computer_science)"
     supports: "definition: degree to which elements inside a module belong together; coupling and cohesion invented by Larry Constantine in the late 1960s"
-status: reviewed
 updated: 2026-12-15
 ---
 

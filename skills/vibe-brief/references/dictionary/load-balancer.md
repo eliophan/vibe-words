@@ -15,7 +15,6 @@ sources:
   - title: "AWS documentation, What is an Application Load Balancer?"
     url: "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html"
     supports: "Explains distributing requests among targets and using target health to guide routing."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A host at a busy restaurant directs guests to available tables. A load balancer 
 Clients need a stable place to send requests while backend instances are added, removed, or restarted. If each client chooses and tracks individual backends itself, traffic can pile onto one instance and failures can linger in client-side routing.
 
 ## Where the name comes from
-Load means the demand arriving at the system. A balancer spreads that demand across available targets using a routing rule. The naming history is not documented in the source.
+Load means the demand arriving at the system. A balancer spreads that demand across available targets using a routing rule.
 
 ## When prompting AI
 Name the traffic protocol, target group, readiness check, and what to do during shutdown. If requests depend on session state, say how any replica can access it.

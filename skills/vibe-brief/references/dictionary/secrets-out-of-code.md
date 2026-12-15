@@ -18,7 +18,6 @@ sources:
   - title: "OWASP Cheat Sheet: Secrets Management"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html"
     supports: "hardcoded secrets are the problem; git history is hard to clean; central store, rotation, detection and response; never log secrets"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,6 @@ Keeping secrets separate also lets you change them without changing code, give e
 
 ## Where the name comes from
 This is a practice, summed up in plain words: "secrets" are the private values, and "out of code" says where they must not be. OWASP's cheat sheet uses the term "secrets management" for the wider practice.
-No source I opened records who first used the short phrase, so its history is not documented.
 
 ## Example
 ```ts

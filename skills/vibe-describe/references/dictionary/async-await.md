@@ -18,7 +18,6 @@ sources:
   - title: "MDN, async function"
     url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function"
     supports: "Async functions always return a promise and permit await inside their body."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ An async function returns a promise. Inside it, `await` pauses the function unti
 A later step often needs a value produced by an earlier call. The time gap makes that dependency harder to see when continuation logic lives in separate functions. Async functions let you read dependent steps in order and use ordinary control flow for their errors.
 
 ## Where the name comes from
-*Async* is short for *asynchronous*. *Await* means to wait for something. The keywords describe an asynchronous function and a point where that function waits. MDN documents that behavior. The history of the paired label is not documented there.
+*Async* is short for *asynchronous*. *Await* means to wait for something. The keywords describe an asynchronous function and a point where that function waits.
 
 ## When prompting AI
 Name the calls that depend on earlier values, the ones that can overlap, and the error boundary.

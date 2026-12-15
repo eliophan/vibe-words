@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia: Exit status"
     url: "https://en.wikipedia.org/wiki/Exit_status"
     supports: "integer number made available to the parent of a terminated process; also called exit code or exit value"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ A single number is that signal. If a script prints an error but returns 0, the m
 
 ## Where the name comes from
 The code is the status given at exit, the end of the process. "Exit status" is the longer name and "return code" is another.
-The cited page lists those names but does not give a coiner or a date.
 
 ## Example
 ```bash

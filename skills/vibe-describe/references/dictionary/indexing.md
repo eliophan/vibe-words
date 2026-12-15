@@ -17,7 +17,6 @@ sources:
   - title: "Visual Studio Code Docs: How Copilot understands your workspace"
     url: "https://code.visualstudio.com/docs/agents/reference/workspace-context"
     supports: "An index helps find relevant snippets but does not put the entire workspace into each model request; results depend on tools, indexing, exclusions and your prompt."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A project can have thousands of files, far more than fit in the AI's context. Re
 The set can be wrong. VS Code's docs say an index does not send the whole workspace and that results depend on exclusions and your prompt.
 
 ## Where the name comes from
-It is the act of making an index. An index in a book lists terms and where to find them. The cited page does not document the name.
+It is the act of making an index. An index in a book lists terms and where to find them.
 
 ## When prompting AI
 If an answer misses a file, name the file or ask for a direct text search. Check which exclusions your tool supports when you want to keep generated files out of the index.

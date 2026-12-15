@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Assertion (software development)"
     url: "https://en.wikipedia.org/wiki/Assertion_(software_development)"
     supports: "definition; 1947 von Neumann and Goldstine 'assertion box' in flow diagrams and Alan Turing's 1949 talk 'Checking a Large Routine'"
-status: reviewed
 updated: 2026-12-15
 ---
 

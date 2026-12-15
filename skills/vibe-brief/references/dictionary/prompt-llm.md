@@ -25,7 +25,6 @@ sources:
   - title: "Wikipedia: Prompt engineering"
     url: "https://en.wikipedia.org/wiki/Prompt_engineering"
     supports: "prompt engineering as the craft of writing prompts, including few-shot, chain-of-thought and role techniques"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -43,7 +42,6 @@ We need a word for this input because its quality strongly shapes the quality of
 ## Where the name comes from
 The English word "prompt" comes from Middle French and Middle English, tracing back to Latin *prōmptus* ("visible, apparent, evident"), the past participle of *prōmō* ("to bring forth").
 Wiktionary lists three related meanings: a hint given to someone, a symbol on a screen showing that a computer is ready for input, and, in machine learning, the text given to a model to get an output.
-The path from the screen symbol to the AI meaning is not documented in these sources.
 In both cases the prompt is what starts the response.
 
 ## When prompting AI

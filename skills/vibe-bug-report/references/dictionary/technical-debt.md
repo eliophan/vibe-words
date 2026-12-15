@@ -24,7 +24,6 @@ sources:
   - title: "Wikipedia: Technical debt"
     url: "https://en.wikipedia.org/wiki/Technical_debt"
     supports: "Cunningham coined the term in 1992 to explain refactoring to his boss"
-status: reviewed
 updated: 2026-12-15
 ---
 

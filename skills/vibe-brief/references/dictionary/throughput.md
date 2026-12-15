@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia, Throughput"
     url: "https://en.wikipedia.org/wiki/Throughput"
     supports: "Defines network throughput as the rate of message delivery over a communication channel and discusses its units."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ Count finished work over a span of time. A bakery may finish 60 loaves an hour e
 Concurrency means that the time for one item tells you little about how many items the system can finish together. Incoming requests can also exceed capacity. Counting completions shows the useful work getting through the system.
 
 ## Where the name comes from
-The name points to work passing through a system. In networking it describes the rate of message delivery per unit of time, such as bits per second. The naming history is not documented in the source.
+The name points to work passing through a system. In networking it describes the rate of message delivery per unit of time, such as bits per second.
 
 ## When prompting AI
 Name the completed unit, observation window, and offered load. Ask the AI to count successful completions at the output and to report failures separately.

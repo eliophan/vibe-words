@@ -18,7 +18,6 @@ sources:
   - title: "Git documentation: git-bisect"
     url: "https://git-scm.com/docs/git-bisect"
     supports: "uses binary search to find the commit that introduced a bug; you mark a known bad and a known good commit"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -33,7 +32,6 @@ This only works if you have a check that says good or bad the same way each time
 
 ## Where the name comes from
 "Bisect" means to cut into two parts. The command cuts the range of commits in half at every step.
-The cited documentation describes the binary search but does not say who chose the name.
 
 ## Example
 ```bash

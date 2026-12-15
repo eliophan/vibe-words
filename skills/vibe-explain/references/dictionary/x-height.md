@@ -20,7 +20,6 @@ sources:
   - title: "MDN Web Docs: font-size-adjust"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust"
     supports: "adjusts font size to preserve a chosen metric, such as x-height, across fallback fonts"
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia: Edge case"
     url: "https://en.wikipedia.org/wiki/Edge_case"
     supports: "definition as a problem or situation occurring at an extreme maximum or minimum operating parameter"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,7 @@ Thinking in edge cases helps you spot fragile assumptions before real users trig
 
 ## Where the name comes from
 "Edge" comes from the picture of a range of allowed values—from minimum to maximum—where the extreme limits sit at the outer edges of the range.
-In engineering, an edge case is a situation at one of those extreme operating limits; the exact first coinage is not documented.
+In engineering, an edge case is a situation at one of those extreme operating limits.
 
 ## When prompting AI
 Ask the AI to "list edge cases first" before writing code or tests, and name categories you care about: empty/null inputs, zero/negative numbers, huge sizes, Unicode, timezones, and concurrency.

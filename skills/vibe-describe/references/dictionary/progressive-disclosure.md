@@ -20,7 +20,6 @@ sources:
   - title: "Wikipedia: Progressive disclosure"
     url: "https://en.wikipedia.org/wiki/Progressive_disclosure"
     supports: "interaction design pattern; Woolsey 1985"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Nielsen Norman Group says the pattern satisfies both needs: most people finish w
 
 ## Where the name comes from
 Wikipedia says Kristina Hooper Woolsey, a founding member of the Apple Human Interface Group, wrote in 1985 what could be seen as the seminal idea of selectively disclosing to new users how a system works. Her quoted sentence does not use the exact phrase.
-Jakob Nielsen described the pattern in a 2006 Nielsen Norman Group article, using a print dialog as an example. The sources do not document who coined the phrase.
+Jakob Nielsen described the pattern in a 2006 Nielsen Norman Group article, using a print dialog as an example.
 
 ## When prompting AI
 Name what is shown first and what is hidden, and what triggers the reveal. Ask that hidden options keep their values and are reachable by keyboard.

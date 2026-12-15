@@ -13,7 +13,6 @@ sources:
   - title: "MDN Web Docs: Anatomy of a video game"
     url: "https://developer.mozilla.org/en-US/docs/Games/Anatomy"
     supports: "Uses game loop for the repeating game cycle and shows update and render calls with requestAnimationFrame."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ In a real-time canvas game, the game loop reads input, advances movement and rul
 A world can change even while the player holds a key steady or does nothing. A falling object still needs to move between input events. A shared cycle lets the game advance its rules and display the resulting state in a predictable order.
 
 ## Where the name comes from
-Game names what runs, and loop describes the repeated cycle. The source documents this use. The history of the phrase is undocumented in that source.
+Game names what runs, and loop describes the repeated cycle.
 
 ## When prompting AI
 Name the engine's update callback, or ask for one requestAnimationFrame chain in a plain browser game. Specify the order of input, updates, and drawing, and when the cycle stops or restarts.

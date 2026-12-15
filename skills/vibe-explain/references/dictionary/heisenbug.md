@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Heisenbug"
     url: "https://en.wikipedia.org/wiki/Heisenbug"
     supports: "definition; pun on Heisenberg and the observer effect; earliest known appearance in 1983, used by Jim Gray in 1985"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -36,7 +35,7 @@ So the usual debug loop of adding output and rerunning may remove the thing you 
 
 ## Where the name comes from
 The word is a pun on Werner Heisenberg, who introduced the uncertainty principle, and refers to the observer effect: looking at a thing changes it.
-According to the cited page, the earliest known appearance is from 1983 in an ACM publication. Jim Gray used it in 1985 but is sometimes wrongly credited with coining it.
+The earliest known appearance is from 1983 in an ACM publication. Jim Gray used it in 1985 but is sometimes wrongly credited with coining it.
 
 ## When prompting AI
 Say "heisenbug" so the AI stops trusting a result that came after it added logging. Ask it to find what the observation changes, such as timing or ordering, and to look for races or unset values.

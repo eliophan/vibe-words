@@ -13,7 +13,6 @@ sources:
   - title: "Android overview of background tasks"
     url: "https://developer.android.com/develop/background-work/background-tasks"
     supports: "Scheduling work that can run without the user interacting with the app and choosing mechanisms based on task constraints."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A background task can retry an upload without requiring the user to keep a scree
 Mobile systems limit work outside the visible app to manage battery and shared resources. A timer tied to an open screen cannot give the operating system a job to schedule after the app process stops.
 
 ## Where the name comes from
-Background means outside the app's visible interaction, and task is a unit of work such as an upload or sync. The source does not document the history of the phrase.
+Background means outside the app's visible interaction, and task is a unit of work such as an upload or sync.
 
 ## When prompting AI
 Tell the AI when the work should run, how much delay is acceptable, and what should happen after interruption. Ask for checks that match the platform scheduler's guarantees.

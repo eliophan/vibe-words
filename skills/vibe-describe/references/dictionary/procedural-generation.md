@@ -13,7 +13,6 @@ sources:
   - title: "Wikipedia, Procedural generation"
     url: "https://en.wikipedia.org/wiki/Procedural_generation"
     supports: "Defines producing data with algorithms and describes its use for game content"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A dungeon builder can create many maps by combining room and connection rules. I
 Hand-authoring every layout takes time and sets a fixed upper limit on variety. An algorithm can make more layouts, but it needs checks for properties that all playable layouts must have.
 
 ## Where the name comes from
-Procedural refers to following a procedure. Generation is the act of producing the content. The history of the combined phrase is undocumented in the source.
+Procedural refers to following a procedure. Generation is the act of producing the content.
 
 ## When prompting AI
 Specify what must always be true, which properties may vary, and how a seed should work. Ask the AI to validate many generated outputs.

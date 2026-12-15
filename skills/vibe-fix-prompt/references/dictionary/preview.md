@@ -16,7 +16,6 @@ sources:
   - title: "Vercel, Environments"
     url: "https://vercel.com/docs/deployments/environments"
     supports: "Explains preview deployments used to share and test changes before production."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A preview gives reviewers a working version of a change to inspect. It is like v
 Code diffs do not show everything customers experience. Layout, navigation, and integration behavior can depend on several changes working together in a deployed version.
 
 ## Where the name comes from
-Pre- means before, and view means look at. A preview is a chance to look before release. The cited source describes deployment previews and does not document the word's history.
+Pre- means before, and view means look at. A preview is a chance to look before release.
 
 ## When prompting AI
 Name the branch, the audience, and what to inspect. State any restrictions on test accounts, data, and access to the preview link.

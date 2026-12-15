@@ -15,7 +15,6 @@ sources:
   - title: "What is accessibility? — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/What_is_accessibility"
     supports: "Defines web accessibility and describes the people and ways of interacting that inclusive design must account for."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Accessibility covers how people perceive, navigate, and operate a product. A ram
 Interfaces often assume everyone sees the screen, hears alerts, or uses a pointer. Those assumptions can block a user before they reach the feature they came for.
 
 ## Where the name comes from
-Access means being able to reach or use something. Accessibility names how well the product allows that use. The source does not trace the word's history.
+Access means being able to reach or use something. Accessibility names how well the product allows that use.
 
 ## When prompting AI
 Name the actual path to check, such as completing a form with a keyboard or reading a dialog with a screen reader. Include the expected behavior at each step.

@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Framing from a character's visual perspective"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ The same event can be viewed from many places. Positioning the camera as the cha
 
 ## Where the name comes from
 
-Point of view means the position from which someone sees. POV takes the first letters of those words. The source does not date the phrase.
+Point of view means the position from which someone sees. POV takes the first letters of those words.
 
 ## When prompting AI
 

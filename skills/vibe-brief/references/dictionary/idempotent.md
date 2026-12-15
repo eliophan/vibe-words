@@ -25,7 +25,6 @@ sources:
   - title: "Stripe API reference: Idempotent requests"
     url: "https://docs.stripe.com/api/idempotent_requests"
     supports: "the Idempotency-Key pattern for payments"
-status: reviewed
 updated: 2026-12-15
 ---
 

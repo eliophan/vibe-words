@@ -24,7 +24,6 @@ sources:
   - title: "Wikipedia: Command–query separation"
     url: "https://en.wikipedia.org/wiki/Command%E2%80%93query_separation"
     supports: "CQS devised by Bertrand Meyer; a method is either a command or a query, not both"
-status: reviewed
 updated: 2026-12-15
 ---
 

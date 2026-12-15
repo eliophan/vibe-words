@@ -26,7 +26,6 @@ sources:
   - title: "Wikipedia: Dependency injection"
     url: "https://en.wikipedia.org/wiki/Dependency_injection"
     supports: "definition; separates how objects are built from how they are used"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -42,7 +41,7 @@ Injection moves the creation outside. The class only says what it needs, and the
 ## Where the name comes from
 Martin Fowler wrote on 23 January 2004 that Java "lightweight containers" shared a pattern for wiring components, usually called "Inversion of Control".
 He proposed the more specific name "Dependency Injection" for it, in his article "Inversion of Control Containers and the Dependency Injection pattern".
-Here, "injection" means supplying the dependency from outside. The cited sources do not trace that wording further.
+Here, "injection" means supplying the dependency from outside.
 
 ## Example
 ```ts

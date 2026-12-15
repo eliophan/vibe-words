@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia: Autocomplete"
     url: "https://en.wikipedia.org/wiki/Autocomplete"
     supports: "Autocomplete is a computing feature that predicts the ending of a word a user is typing."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ In VS Code, for example, you can press Tab to accept a Copilot inline suggestion
 Code has many repeated parts: names, patterns, boilerplate. Typing all of it by hand is slow. A useful suggestion saves keystrokes, and you can check it before taking it.
 
 ## Where the name comes from
-"Auto" means automatic and "complete" means to finish. The program finishes what you started. The sources do not document who first used the word.
+"Auto" means automatic and "complete" means to finish. The program finishes what you started.
 
 ## When prompting AI
 Do not use "autocomplete" when you want the AI to carry out a task. Use it when you mean short suggestions while typing. If you want a multi-file change, ask for agent mode or an edit request instead, and name the files.

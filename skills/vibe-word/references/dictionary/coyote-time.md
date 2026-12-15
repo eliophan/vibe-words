@@ -19,7 +19,6 @@ sources:
   - title: "Matt Thorson: Celeste & Forgiveness"
     url: "https://www.mattmakesgames.com/articles/celeste_and_forgiveness/index.html"
     supports: "a grace period after leaving a ledge; distinct from jump buffering"
-status: reviewed
 updated: 2026-12-15
 ---
 

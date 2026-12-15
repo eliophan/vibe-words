@@ -4,7 +4,6 @@ slug: evolving-and-managing-data
 summary: How to evolve database structure, load starting records, hide deleted rows, and group related writes.
 level: beginner
 terms: [schema, migration, seed-data, soft-delete, transaction]
-status: reviewed
 updated: 2026-12-15
 ---
 

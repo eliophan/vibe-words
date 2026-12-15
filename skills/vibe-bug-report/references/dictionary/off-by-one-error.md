@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia: Off-by-one error"
     url: "https://en.wikipedia.org/wiki/Off-by-one_error"
     supports: "A logic error involving a number that differs from its intended value by 1, often when a loop runs one time too many or too few from using ≤ instead of < or from confusion over zero-based numbering."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Count the posts in a fence of 10 panels: there are 11 posts. If you buy 10 posts
 Code often counts from zero, while people count from one, and ranges can include or exclude their end. A loop with `<` and one with `<=` differ by one run. The mistake is small, so it passes casual checks and shows up only at the first or last item.
 
 ## Where the name comes from
-The name states the result: the answer is off by one. Wikipedia lists the abbreviations OBOE, OBOB and OB1. It does not document who first used the phrase.
+The name states the result: the answer is off by one. Wikipedia lists the abbreviations OBOE, OBOB and OB1.
 
 ## When prompting AI
 Give the exact wrong output (which item is missing or doubled) and ask for tests at the boundaries: first, last, empty and one item. Ask the AI to say whether ranges include their end.

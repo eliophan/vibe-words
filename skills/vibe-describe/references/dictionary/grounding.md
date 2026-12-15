@@ -25,7 +25,6 @@ sources:
   - title: "Wiktionary: ground"
     url: "https://en.wiktionary.org/wiki/ground"
     supports: "ground in the sense of a base or foundation"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -42,7 +41,6 @@ It can still misread the evidence, so ask for citations you can check.
 ## Where the name comes from
 One meaning of "ground" is a base or foundation. Here the evidence is the foundation for the answer.
 Cognitive science also uses "symbol grounding" for the question of how symbols get meaning from the world.
-The sources do not identify a coiner for the generative AI sense.
 
 ## When prompting AI
 Say "ground your answer in" and name the material.

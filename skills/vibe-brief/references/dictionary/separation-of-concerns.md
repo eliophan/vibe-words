@@ -24,7 +24,6 @@ sources:
   - title: "E. W. Dijkstra, On the role of scientific thought (EWD447)"
     url: "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD447.html"
     supports: "Dijkstra's use of the phrase and his explanation of examining one aspect at a time"
-status: reviewed
 updated: 2026-12-15
 ---
 

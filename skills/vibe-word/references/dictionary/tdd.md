@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Test-driven development"
     url: "https://en.wikipedia.org/wiki/Test-driven_development"
     supports: "definition; red-green-refactor; Beck credited with developing or 'rediscovering' TDD; his 2012 account of the output-tape origin"
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -18,7 +18,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "A push-in with parallax from foreground objects"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ A moving viewpoint changes the angle to nearby objects more than the angle to fa
 
 ## Where the name comes from
 
-In this use, parallax names a change in apparent position between viewpoints. The sources describe the effect without tracing the name.
+In this use, parallax names a change in apparent position between viewpoints.
 
 ## When prompting AI
 

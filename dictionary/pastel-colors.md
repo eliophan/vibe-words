@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia: Pastel (color)"
     url: "https://en.wikipedia.org/wiki/Pastel_(color)"
     supports: "Pastels are a pale color family with high value and low or medium saturation in HSV, named after the pastel art medium."
-status: reviewed
 updated: 2026-12-15
 ---
 

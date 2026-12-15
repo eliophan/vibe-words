@@ -20,7 +20,6 @@ sources:
   - title: "Claude Code Docs: Common workflows"
     url: "https://code.claude.com/docs/en/common-workflows"
     supports: "Sessions can be found later and linked to a pull request."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ Think of a meeting with notes you can refer back to when you reconvene.
 The AI needs a place to keep the thread of a task: your goal, what it read, what it tried. A session is that place. The stored history can outgrow what fits in a model request. A new session can start with its own history while still loading project instructions or saved memory.
 
 ## Where the name comes from
-"Session" is a general computing word for a period of interaction. The cited docs use it for a run of the tool but do not trace the word's origin.
+"Session" is a general computing word for a period of interaction.
 
 ## When prompting AI
 When a session gets long or off track, ask for a summary and start a new one. Put facts you need every time in a rules file, not only in chat.

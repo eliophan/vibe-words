@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia on feature toggles"
     url: "https://en.wikipedia.org/wiki/Feature_toggle"
     supports: "Feature flag synonym and common control mechanisms."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A feature flag controls which behavior already deployed code takes. It is like a
 Putting code in production and exposing its behavior can be separate decisions. Without a control in the running system, changing exposure requires another software release. A flag makes exposure a setting that the team can change independently.
 
 ## Where the name comes from
-The feature is the capability being controlled. Flag is the programming sense of a value that signals which path to take. The cited documentation does not give a naming history for this usage.
+The feature is the capability being controlled. Flag is the programming sense of a value that signals which path to take.
 
 ## When prompting AI
 Specify the flag name, default, source of truth, and who should get each behavior. Ask the AI to verify that toggling it changes the intended path.

@@ -21,7 +21,6 @@ sources:
   - title: "AGENTS.md specification"
     url: "https://agents.md/"
     supports: "Describes the shared convention for providing project instructions to coding agents."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ CLAUDE.md gives Claude Code instructions such as the test command and where to f
 Project conventions often live outside the code. Writing them down gives new sessions the same instructions and gives teammates a file they can review together. Claude Code treats this file as context. Use enforced settings for actions that require a hard limit.
 
 ## Where the name comes from
-The filename combines Claude, the tool’s name, with .md for Markdown. The cited docs explain how the file works without tracing the naming decision.
+The filename combines Claude, the tool’s name, with .md for Markdown.
 
 ## When prompting AI
 Give the file and directory you want to update. Include concrete commands or paths, and keep temporary requests in the current prompt.

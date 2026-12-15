@@ -14,7 +14,6 @@ sources:
   - title: "Node.js, Environment Variables"
     url: "https://nodejs.org/api/environment_variables.html"
     supports: "Named values in a process environment and the Node.js process.env interface."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,7 +24,7 @@ An environment variable gives a process a named setting such as `PORT`. Think of
 The same build often runs in places with different endpoints, ports, or settings. Hardcoding those values couples the build to one place and makes every configuration change a code change. A process environment gives the deployment a way to supply those values at launch.
 
 ## Where the name comes from
-The *environment* is the context the process runs in, and a *variable* is a named value that can differ between runs. The Node.js guide documents the named values the process can read. The history of the phrase is not documented there.
+The *environment* is the context the process runs in, and a *variable* is a named value that can differ between runs. The Node.js guide documents the named values the process can read.
 
 ## When prompting AI
 List the variable names, required values or defaults, and what must happen at startup if a value is invalid.

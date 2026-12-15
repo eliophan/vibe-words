@@ -16,7 +16,6 @@ sources:
   - title: "MDN: HTML Drag and Drop API"
     url: "https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API"
     supports: "Lets users select draggable elements with a mouse, drag them to a droppable element and release the mouse button, with a translucent copy following the pointer."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Moving a file into a folder by holding it and letting go is drag and drop. You p
 Moving things is a physical idea that people grasp without training. Menus and dialogs for "move this there" take more steps. Drag and drop lets the hand do it directly. It has costs: it needs a pointer, so touch and keyboard users need another route.
 
 ## Where the name comes from
-The name lists the two steps: drag the item, then drop it. The MDN page documents the HTML interfaces, not the origin of the phrase.
+The name lists the two steps: drag the item, then drop it.
 
 ## When prompting AI
 Say what can be dragged, where it can be dropped, what feedback shows during the drag, and what happens on a bad drop. Always ask for an alternative that works without a mouse.

@@ -21,7 +21,6 @@ sources:
   - title: "OWASP Cheat Sheet: Logging"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
     supports: "which security events to log; when, where, who and what; what never to log; protecting log integrity"
-status: reviewed
 updated: 2026-12-15
 confused_with:
   - slug: security-logging
@@ -41,7 +40,7 @@ A log only works if it can be trusted. OWASP advises tamper detection, restricte
 
 ## Where the name comes from
 An "audit" is a formal check of records, and a "log" is a running list of events, so an audit log is a list of events kept so that they can be checked.
-Wikipedia's page treats "audit trail" and "audit log" as the same thing. The sources I opened do not explain the history of either word, so that is not documented here.
+Wikipedia's page treats "audit trail" and "audit log" as the same thing.
 
 ## When prompting AI
 List the exact events to record, and the fields: when, where, who and what. Ask for a protected store where the app can add records but not edit or delete them.

@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia, Big O notation"
     url: "https://en.wikipedia.org/wiki/Big_O_notation"
     supports: "Explains the growth bound, the letter O for order, the distinction from little o, and Bachmann's introduction of O in 1894."
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Web hosting service"
     url: "https://en.wikipedia.org/wiki/Web_hosting_service"
     supports: "defines web hosting as a service providing space and internet connectivity on servers so websites are accessible on the World Wide Web"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ Hosting is the service that keeps your website or app running on always-on compu
 Running a public app from your laptop stops working the moment you close the lid, lose Wi-Fi, or get a burst of visitors. Hosting providers maintain reliable power, fast network connections, security patches, and scaling across data centers.
 
 ## Where the name comes from
-In computing, a computer that serves files or programs to others over a network is called a "host", borrowed from the everyday idea of a host welcoming guests. "Hosting" is the service of providing that host machine; the cited source does not trace a single coiner.
+In computing, a computer that serves files or programs to others over a network is called a "host", borrowed from the everyday idea of a host welcoming guests. "Hosting" is the service of providing that host machine.
 
 ## When prompting AI
 Name your target hosting platform (static host, serverless platform, container host, or VPS) so the AI chooses compatible storage, build output, and background-job patterns instead of writing code that only works on your laptop.

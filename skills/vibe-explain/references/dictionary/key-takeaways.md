@@ -18,7 +18,6 @@ sources:
   - title: "Wiktionary: takeaway"
     url: "https://en.wiktionary.org/wiki/takeaway"
     supports: "definition of takeaway as an idea from a talk, presentation, or document that the listener or reader should remember and consider"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,6 @@ Surfacing key takeaways forces the writer to separate core conclusions from supp
 ## Where the name comes from
 
 "Takeaway" combines "take" and "away"—literally the idea you "take away" in your mind after a talk or reading, paired with "key" (most important).
-The cited source defines the noun sense and does not document when business writing first popularized the phrase.
 
 ## When prompting AI
 

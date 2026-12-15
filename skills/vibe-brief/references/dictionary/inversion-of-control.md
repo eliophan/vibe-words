@@ -26,7 +26,6 @@ sources:
   - title: "Martin Fowler: Inversion of Control"
     url: "https://martinfowler.com/bliki/InversionOfControl.html"
     supports: "framework calls the user's code; Hollywood Principle appears in a 1983 paper by Richard Sweet on Mesa"
-status: reviewed
 updated: 2026-12-15
 ---
 

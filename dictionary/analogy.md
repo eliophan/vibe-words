@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Analogy"
     url: "https://en.wikipedia.org/wiki/Analogy"
     supports: "definition as a comparison based on a shared feature or relationship, and the Greek and Latin roots"
-status: reviewed
 updated: 2026-12-15
 ---
 

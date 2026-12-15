@@ -16,7 +16,6 @@ sources:
   - title: "MDN: Grid lanes layout (masonry)"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Masonry_layout"
     supports: "Grid lanes layout is often called masonry layout because it resembles the way bricks are laid in a wall, filling gaps as efficiently as possible, and uses display: grid-lanes with grid-template-columns."
-status: reviewed
 updated: 2026-12-15
 ---
 

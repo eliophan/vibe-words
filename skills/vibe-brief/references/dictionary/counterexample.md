@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Counterexample"
     url: "https://en.wikipedia.org/wiki/Counterexample"
     supports: "definition in logic and mathematics as a specific example that contradicts a claim, hypothesis, or generalization"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Property-based testing tools search for counterexamples and shrink them to a sma
 
 ## Where the name comes from
 The word joins *counter-* ("against") and *example*—literally an example that stands against a claim.
-It comes from logic and mathematics, where a single counterexample rigorously disproves a universal statement; its exact first use in software testing is not documented.
+It comes from logic and mathematics, where a single counterexample rigorously disproves a universal statement.
 
 ## When prompting AI
 Instead of asking "does this code have any bugs?", say "prove this invariant holds or give me a concrete counterexample input."

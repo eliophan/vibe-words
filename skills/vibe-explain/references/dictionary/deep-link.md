@@ -13,7 +13,6 @@ sources:
   - title: "React Native Linking API reference"
     url: "https://reactnative.dev/docs/linking"
     supports: "How links enter the app on cold launch and while the app is running."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A deep link can take someone from an email or notification to the relevant scree
 The operating system can deliver a URL to an app, but the app still has to match it to a destination. Startup and sign-in can interrupt that routing unless the app carries the destination through them.
 
 ## Where the name comes from
-Deep describes reaching a destination inside the app, and link is the URL that points there. The source does not document the history of the phrase.
+Deep describes reaching a destination inside the app, and link is the URL that points there.
 
 ## When prompting AI
 Give the AI the URL pattern, target screen, and expected result when the app is closed, running, or waiting for sign-in. Specify the fallback for an unavailable item.

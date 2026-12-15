@@ -21,7 +21,6 @@ sources:
   - title: "MDN Web Docs: Cross-site request forgery (CSRF)"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/CSRF"
     supports: "uses the phrase 'defense in depth' for adding SameSite cookies on top of a primary defence"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,7 @@ Layers should fail in different ways. Wikipedia describes the aim as defending a
 The cost is more work and some overlap, which is the point: the overlap is the safety margin.
 
 ## Where the name comes from
-"In depth" describes several layers of protection. Wikipedia attributes the information-security layering tactic to the US National Security Agency. The cited sources do not trace who coined the phrase.
+"In depth" describes several layers of protection. Wikipedia attributes the information-security layering tactic to the US National Security Agency.
 
 ## When prompting AI
 Ask for at least two independent controls for each risky feature, and say which attack each one covers.

@@ -27,7 +27,6 @@ sources:
   - title: "Apple Human Interface Guidelines: Typography"
     url: "https://developer.apple.com/design/human-interface-guidelines/typography"
     supports: "designers adjust tracking; the system font adjusts it by point size"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -43,7 +42,6 @@ Tracking is that control. Kerning is the other tool, for single pairs.
 
 ## Where the name comes from
 Wikipedia lists "tracking" as another name for letter spacing: an even adjustment to the space between letters to change the visual density of a line or block of text.
-The sources do not document who first used this sense of tracking or why.
 Do not confuse this with "tracking" as in analytics or eye tracking. Here it only means letter spacing.
 
 ## Example

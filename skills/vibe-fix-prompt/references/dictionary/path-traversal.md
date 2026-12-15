@@ -19,7 +19,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Path Traversal Prevention"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Path_Traversal_Prevention_Cheat_Sheet.html"
     supports: "happens when an app builds a file path from user input and the input can point outside the intended directory; ../, absolute paths and symbolic links can expose configuration, credentials or source code; avoid user input in file paths"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Programs join a base folder and a name that came from outside. The operating sys
 OWASP says the result can expose configuration, credentials or source code. The strongest fix is to not use user input in the path at all, and to look files up by an ID you control.
 
 ## Where the name comes from
-"Traversal" means moving across or through something. Here the path moves through the directory tree, up and out of the intended folder. The OWASP page names it and points to CWE-22, but does not describe who coined the term.
+"Traversal" means moving across or through something. Here the path moves through the directory tree, up and out of the intended folder. OWASP files it under CWE-22.
 
 ## When prompting AI
 Ask the AI to map an ID to a stored file instead of accepting a file name. If a name is unavoidable, ask for the final resolved path to be checked against the allowed folder.

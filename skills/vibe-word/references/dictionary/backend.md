@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Front end and back end"
     url: "https://en.wikipedia.org/wiki/Frontend_and_backend"
     supports: "defines the back end as the data access and processing layer separated from the user-facing front end"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ The backend is the behind-the-scenes part of an app that runs on servers you con
 A browser or phone app runs on a device you do not control, so any check done there can be bypassed. Putting data storage, secrets, and access rules on a central backend keeps one source of truth across all users and devices and protects private data.
 
 ## Where the name comes from
-"Back end" pairs with "front end", using the spatial image of the back of a shop or house where operations happen out of customer view. The cited source does not document who first used the term in computing.
+"Back end" pairs with "front end", using the spatial image of the back of a shop or house where operations happen out of customer view.
 
 ## When prompting AI
 Specify which logic must run on the backend—especially authentication, authorization, price or quota checks, and database writes—and name the framework or directory where server handlers live.

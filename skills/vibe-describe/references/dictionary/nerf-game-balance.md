@@ -14,7 +14,6 @@ sources:
   - title: "Wiktionary, nerf"
     url: "https://en.wiktionary.org/wiki/nerf"
     supports: "Defines reducing effectiveness in games and traces the image to the Nerf toy brand"
-status: reviewed
 updated: 2026-12-15
 ---
 

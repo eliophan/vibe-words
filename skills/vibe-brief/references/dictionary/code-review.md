@@ -16,7 +16,6 @@ sources:
   - title: "GitHub on pull request reviews"
     url: "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews"
     supports: "Reading a proposed change and leaving comments, approval, or requests for changes."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A reviewer reads a change and checks how it fits the rest of the system. It is l
 Authors know the expected use of their code and may miss cases outside it. Tests also cover only the behavior their authors chose to exercise. A separate reader can check those assumptions against callers, requirements, and existing behavior.
 
 ## Where the name comes from
-The words describe the work directly. Code is the material under review, and review means examining it and giving feedback. The cited documentation does not give a naming history for this usage.
+The words describe the work directly. Code is the material under review, and review means examining it and giving feedback.
 
 ## When prompting AI
 Supply the diff, intended behavior, and the risks to inspect. Ask for findings with code locations and concrete failure conditions.

@@ -15,7 +15,6 @@ sources:
   - title: "Mobile-App Onboarding — Nielsen Norman Group"
     url: "https://www.nngroup.com/articles/mobile-app-onboarding/"
     supports: "Describes how mobile apps familiarize new users through guidance, customization, and feature introduction."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Onboarding helps a new user get enough context to begin. It is like a colleague 
 New users arrive without the expectations that returning users have learned. If the product offers no clues about the first useful action, people have to guess how it can help them.
 
 ## Where the name comes from
-Onboarding means bringing someone on board. The source uses the process of helping a new employee get started as a comparison for apps, and does not date the software usage.
+Onboarding means bringing someone on board. Apps borrowed the word from helping a new employee get started.
 
 ## When prompting AI
 Name the first outcome a person should reach and which setup it depends on. Say what they may skip and what progress should carry over between visits.

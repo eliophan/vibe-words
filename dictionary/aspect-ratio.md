@@ -16,7 +16,6 @@ sources:
   - title: "Google Cloud Imagen prompt and image attribute guide"
     url: "https://cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide"
     supports: "Aspect ratio options for generated images"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ Different placements give the same image different amounts of horizontal and ver
 
 ## Where the name comes from
 
-The name pairs "aspect," the shape in view, with "ratio," a comparison between two numbers. The source does not document the history of the phrase.
+The name pairs "aspect," the shape in view, with "ratio," a comparison between two numbers.
 
 ## When prompting AI
 

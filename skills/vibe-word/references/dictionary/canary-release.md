@@ -16,7 +16,6 @@ sources:
   - title: "Martin Fowler on canary releases"
     url: "https://martinfowler.com/bliki/CanaryRelease.html"
     supports: "Small initial production rollout and the coal mine warning metaphor."
-status: reviewed
 updated: 2026-12-15
 ---
 

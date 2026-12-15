@@ -15,7 +15,6 @@ sources:
   - title: "Toasts — Bootstrap"
     url: "https://getbootstrap.com/docs/5.3/components/toasts/"
     supports: "Documents small notifications, their automatic dismissal, and accessibility considerations."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A toast gives brief feedback while a user keeps working. It is like a delivery s
 Quick actions can finish with little visible evidence. A small message can confirm success while avoiding another step for the reader to dismiss it.
 
 ## Where the name comes from
-Toast is the name used for this small notification in component libraries such as Bootstrap. The source does not explain where the name came from.
+Toast is the name used for this small notification in component libraries such as Bootstrap.
 
 ## When prompting AI
 Give the message, when it appears, how long it stays, and how assistive tools should announce it. Keep errors that require action available somewhere the user can return to.

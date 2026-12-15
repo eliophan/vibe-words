@@ -17,7 +17,6 @@ sources:
   - title: "NestJS, Controllers"
     url: "https://docs.nestjs.com/controllers"
     supports: "DTO classes describe the data received by a controller and can support runtime validation."
-status: reviewed
 updated: 2026-12-15
 ---
 

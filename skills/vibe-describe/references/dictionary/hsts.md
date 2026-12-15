@@ -19,7 +19,6 @@ sources:
   - title: "web.dev: Security headers quick reference"
     url: "https://web.dev/articles/security-headers"
     supports: "Strict-Transport-Security tells the browser it should never load the site over HTTP and use HTTPS instead, without a redirect, for the duration set in the header; example max-age=31536000"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ A redirect from http to https still starts with one plain http request. Anyone o
 web.dev says HSTS tells the browser to use HTTPS for the domain without a redirect for the length of time in the header. The first request is then already encrypted on later visits.
 
 ## Where the name comes from
-It is the initials of HTTP Strict Transport Security: strict about the transport, which means HTTPS. The header name is `Strict-Transport-Security`. The web.dev page does not give the history of the name.
+It is the initials of HTTP Strict Transport Security: strict about the transport, which means HTTPS. The header name is `Strict-Transport-Security`.
 
 ## When prompting AI
 Ask for the header only on HTTPS responses and confirm HTTPS works first on the domain, and on subdomains if you will include them.

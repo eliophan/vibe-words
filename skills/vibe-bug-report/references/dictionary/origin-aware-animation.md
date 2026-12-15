@@ -16,7 +16,6 @@ sources:
   - title: "MDN Web Docs: transform-origin"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/transform-origin"
     supports: "sets the origin for an element's transformations"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ An element that appears from nowhere gives no hint of what caused it. The eye ha
 Starting from the source shows the cause and effect and helps the user keep their place on the screen.
 
 ## Where the name comes from
-The history of the phrase is not documented in the sources used here. "Origin" is the starting point of the motion.
+"Origin" is the starting point of the motion.
 In CSS the tool is transform-origin, which MDN says sets the origin for an element's transformations.
 
 ## When prompting AI

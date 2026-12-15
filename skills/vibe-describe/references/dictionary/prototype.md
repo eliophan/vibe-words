@@ -17,7 +17,6 @@ sources:
   - title: "GOV.UK Service Manual, Making prototypes"
     url: "https://www.gov.uk/service-manual/design/making-prototypes"
     supports: "Explains using prototypes to explore and test designs before building a service."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ A prototype makes an idea concrete enough to try. It is like making a cardboard 
 People can agree with a description and still imagine different screens or steps. Trying an early model reveals where those expectations diverge before the team has built the full system.
 
 ## Where the name comes from
-The word names an early model. The GOV.UK guide uses it for both simple sketches and more interactive versions and does not document the term's history.
+The word names an early model.
 
 ## When prompting AI
 State the question the prototype should answer. Specify the screens or interactions that need to work and where mock data is enough.

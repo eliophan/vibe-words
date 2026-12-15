@@ -22,7 +22,6 @@ sources:
   - title: "Google SRE Book, Monitoring Distributed Systems"
     url: "https://sre.google/sre-book/monitoring-distributed-systems/"
     supports: "Explains why percentiles expose slow responses and describes the 99th percentile in monitoring."
-status: reviewed
 updated: 2026-12-15
 ---
 

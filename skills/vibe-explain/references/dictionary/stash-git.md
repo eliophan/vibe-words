@@ -16,7 +16,6 @@ sources:
   - title: "Git reference for git stash"
     url: "https://git-scm.com/docs/git-stash"
     supports: "Storage of local changes for later and default handling of tracked files."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A stash puts edits aside and lets you restore them later. Think of putting an un
 An urgent task can interrupt work before the changes are ready to enter history. The next task may need a clean working tree. A stash gives those edits somewhere to go during the interruption.
 
 ## Where the name comes from
-To stash something is to put it away for later. The Git documentation describes putting local modifications away and retrieving them afterward. The cited documentation does not give a naming history for this usage.
+To stash something is to put it away for later. The Git documentation describes putting local modifications away and retrieving them afterward.
 
 ## When prompting AI
 Name which edits to save and whether untracked files belong in the stash. Give it a message so that the AI can identify the right stash when you resume.

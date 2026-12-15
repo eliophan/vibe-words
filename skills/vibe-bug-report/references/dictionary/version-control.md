@@ -16,7 +16,6 @@ sources:
   - title: "Pro Git, About Version Control"
     url: "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
     supports: "Defines version control as recording file changes so earlier versions can be recalled."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Version control records how files change over time. It is like saving dated draf
 Overwriting the same files erases the evidence needed to trace a regression or recover prior work. Copies scattered across machines can make it hard to tell which changes belong together.
 
 ## Where the name comes from
-Version refers to a recorded state of the files. Control refers to managing those states and changes. The cited source describes the practice and does not document the phrase's history.
+Version refers to a recorded state of the files. Control refers to managing those states and changes.
 
 ## When prompting AI
 Name the tool and which files the history should include. Specify the checkpoint you want and whether the AI should commit any changes it finds.

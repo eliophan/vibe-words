@@ -18,7 +18,6 @@ sources:
   - title: "Coding Horror: The 'Works on My Machine' Certification Program"
     url: "https://blog.codinghorror.com/the-works-on-my-machine-certification-program/"
     supports: "2007 satirical 'Works on My Machine' certification badge by Jeff Atwood, based on Joseph Cooney's idea"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Mocking the excuse reminds teams to make builds reproducible with lockfiles, con
 
 ## Where the name comes from
 The phrase is plain English turned into a long-running developer joke.
-Its first use is not documented. On 15 March 2007, Jeff Atwood's Coding Horror blog published a joke 'Works on My Machine' certification badge, based on an idea by Joseph Cooney.
+On 15 March 2007, Jeff Atwood's Coding Horror blog published a joke 'Works on My Machine' certification badge, based on an idea by Joseph Cooney.
 
 ## Example
 A route imports `./UserCard.tsx` as `./userCard.tsx`. It works on a macOS laptop (case-insensitive filesystem) and crashes in Linux production (case-sensitive filesystem).

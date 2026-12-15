@@ -22,7 +22,6 @@ sources:
   - title: "MDN: Using CSS transitions"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transitions/Using_CSS_transitions"
     supports: "CSS transitions control animation speed when changing CSS properties, so changes take place over a period of time instead of immediately, following a customizable acceleration curve."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ A light switch jumps from off to on. A dimmer fades. A CSS transition is the dim
 Instant changes look abrupt and make it hard to see what happened: an item vanishes, a panel is suddenly there. A short transition shows the link between the old and new state. It needs only a duration and a property, with no script.
 
 ## Where the name comes from
-In everyday English, a transition is a change from one state to another. CSS uses the word for that. The MDN guide describes the feature but not who named it.
+In everyday English, a transition is a change from one state to another. CSS uses the word for that.
 
 ## When prompting AI
 Name the property, the duration (150 to 300 ms is common for small controls), and the easing. Avoid `all`. Ask to respect reduced-motion settings.

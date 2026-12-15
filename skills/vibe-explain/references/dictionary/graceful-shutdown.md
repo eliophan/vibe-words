@@ -24,7 +24,6 @@ sources:
   - title: "Wikipedia: Graceful exit"
     url: "https://en.wikipedia.org/wiki/Graceful_exit"
     supports: "Controlled termination after a serious error."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,6 @@ Graceful shutdown gives active work a chance to finish before a deploy or restar
 
 ## Where the name comes from
 "Graceful" means smooth and orderly, and "shutdown" means stopping a machine or process.
-The phrase contrasts an orderly stop (`SIGTERM` + cleanup) with a sudden crash or forced kill (`SIGKILL`). Its exact first coiner is not documented in the sources above.
 
 ## Example
 When the HTTP server receives SIGTERM or SIGINT, start shutdown once and begin a 25-second deadline. Stop accepting new connections and let active requests finish. Close the database pool and flush logs, then let the process exit with code 0. Log cleanup failures and exit with code 1 if cleanup fails or the deadline expires.

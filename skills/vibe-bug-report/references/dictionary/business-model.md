@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Business model"
     url: "https://en.wikipedia.org/wiki/Business_model"
     supports: "definition as how a business organization creates, delivers, and captures value, and how it conducts itself, spends, and earns money to generate profit"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -38,7 +37,6 @@ Defining the business model early aligns product design, pricing, and cost struc
 ## Where the name comes from
 
 The phrase combines "business" and "model" (a simplified structural plan showing how parts work together).
-The cited source does not document who coined the phrase or when it entered general use.
 
 ## When prompting AI
 

@@ -17,7 +17,6 @@ sources:
   - title: "shadcn/ui Documentation: Introduction"
     url: "https://ui.shadcn.com/docs"
     supports: "describes shadcn/ui as open-source, open-code accessible components and a code distribution platform rather than a traditional npm component library, and credits it as built by shadcn"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ shadcn/ui is a collection of accessible UI components—such as dialogs, tabs, b
 Traditional UI libraries are fast to install, but customizing them often forces awkward style overrides and wrapper hacks when your design diverges from the library's defaults. Owning the component source code removes that abstraction wall while keeping accessibility and keyboard behavior intact.
 
 ## Where the name comes from
-The name combines the handle of its creator, "shadcn", with "/ui" for user interface. The official site credits the project as "Built by shadcn". The cited page does not explain the handle itself.
+The name combines the handle of its creator, "shadcn", with "/ui" for user interface. The official site credits the project as "Built by shadcn".
 
 ## When prompting AI
 Tell the AI which shadcn/ui components are already installed in `components/ui/` and ask it to compose them instead of inventing raw `<div>` widgets. Mention the CLI command (`npx shadcn@latest add ...`) if it needs a component not yet in the project.

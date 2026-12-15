@@ -20,7 +20,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Diffuse light and soft window light as prompt directions"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ Light arriving from a broad apparent source reaches around part of an object. Th
 
 ## Where the name comes from
 
-Soft refers to the gradual transition at the edge of the shadow. The sources do not date the term.
+Soft refers to the gradual transition at the edge of the shadow.
 
 ## When prompting AI
 

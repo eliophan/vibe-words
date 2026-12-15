@@ -17,7 +17,6 @@ sources:
   - title: "Design tokens — Adobe Spectrum"
     url: "https://spectrum.adobe.com/page/design-tokens/"
     supports: "Defines tokens as structured design decisions and illustrates named uses for colors, spacing, typography, and other values."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Design tokens give names to choices that appear in many places. A warning text t
 Raw values hide what they are for. Two elements may share the same color today for different reasons, and a theme change may need to update only one of those uses.
 
 ## Where the name comes from
-Design names the decision being stored. Token is the named unit that stands for that decision in code or design tools. The source does not trace the phrase's history.
+Design names the decision being stored. Token is the named unit that stands for that decision in code or design tools.
 
 ## When prompting AI
 Give the AI the token file and the intended roles, such as text on a warning surface. Ask it to use existing names and verify each supported theme.

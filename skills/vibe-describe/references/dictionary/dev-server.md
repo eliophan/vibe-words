@@ -16,7 +16,6 @@ sources:
   - title: "Vite, Getting Started"
     url: "https://vite.dev/guide/"
     supports: "Shows starting Vite's development server and describes Vite's development features."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A dev server serves the app while you work on it. It is like having a fitting ro
 An editor only shows source files. Trying each change by building and publishing the final app would slow down checks that can happen during development.
 
 ## Where the name comes from
-Dev is short for development. Server refers to the program that responds to requests from a browser or another client. The cited source uses the name and does not document its history.
+Dev is short for development. Server refers to the program that responds to requests from a browser or another client.
 
 ## When prompting AI
 Name the project directory and start command if known. Specify the desired port when it matters, and say how to tell the app is ready.

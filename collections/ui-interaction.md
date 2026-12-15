@@ -4,7 +4,6 @@ slug: ui-interaction
 summary: "The terms for making an interface understandable, usable and stable while people use it."
 level: intermediate
 terms: ["affordance", "touch-target", "focus-state", "empty-state", "progressive-disclosure", "optimistic-update", "layout-shift"]
-status: reviewed
 updated: 2026-12-15
 ---
 

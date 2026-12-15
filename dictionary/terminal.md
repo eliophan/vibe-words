@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia: Terminal emulator"
     url: "https://en.wikipedia.org/wiki/Terminal_emulator"
     supports: "A terminal emulator is a program that emulates a video terminal."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ Think of ordering by writing a note to the kitchen instead of pointing at a menu
 Many developer tools have no buttons. They are programs that take text input and give text output. A text window is the simplest way to run them, join them together and repeat the same command exactly.
 
 ## Where the name comes from
-A terminal is an endpoint where you enter commands and receive output. The cited source describes a terminal emulator as software that imitates a terminal. It does not trace the first use of the word.
+A terminal is an endpoint where you enter commands and receive output. A terminal emulator is software that imitates a terminal.
 
 ## When prompting AI
 Paste the command you ran and the full output, not a summary. Say which folder you were in. When an AI agent runs commands for you, say which commands are allowed and which need your approval.

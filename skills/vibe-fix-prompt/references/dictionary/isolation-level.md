@@ -21,7 +21,6 @@ sources:
   - title: "PostgreSQL Documentation: Transaction Isolation"
     url: "https://www.postgresql.org/docs/current/transaction-iso.html"
     supports: "standard SQL isolation levels (Read Uncommitted, Read Committed, Repeatable Read, Serializable) and anomalies"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,6 @@ Databases expose isolation levels so you can choose fast defaults for ordinary r
 
 ## Where the name comes from
 "Isolation" is the "I" in ACID—keeping concurrent transactions separated from one another—and "level" refers to the stepped scale from weak to strict separation.
-The exact first coiner of the phrase is not documented in the sources above.
 
 ## Example
 ```sql

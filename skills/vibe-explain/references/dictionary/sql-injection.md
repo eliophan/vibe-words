@@ -21,7 +21,6 @@ sources:
   - title: "OWASP Cheat Sheet: SQL Injection Prevention"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
     supports: "prepared statements with parameters as the primary defence"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -42,7 +41,6 @@ Least privilege on the database account and allowlist validation reduce the dama
 ## Where the name comes from
 It is "injection" because attacker-controlled text is injected into a command that the developer wrote. Wikipedia describes it as a code injection technique.
 Wikipedia points to a 1998 Phrack article by Jeff Forristal, writing as rain.forest.puppy, as an example of early public discussion.
-The article does not say that this piece coined the name, so the origin of the exact phrase is not documented in my sources.
 
 ## Example
 ```ts

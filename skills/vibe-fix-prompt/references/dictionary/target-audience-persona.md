@@ -21,7 +21,6 @@ sources:
   - title: "Nielsen Norman Group: Personas Make Users Memorable"
     url: "https://www.nngroup.com/articles/persona/"
     supports: "synthesizing user research into a fictional yet realistic character with goals, behaviors, and context"
-status: reviewed
 updated: 2026-12-15
 ---
 

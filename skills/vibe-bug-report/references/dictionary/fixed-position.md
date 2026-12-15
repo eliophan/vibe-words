@@ -20,7 +20,6 @@ sources:
   - title: "MDN: position"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
     supports: "A fixed element is removed from normal flow, takes no space in the layout, and is positioned relative to the viewport for visual media."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ A fixed element is like a sticker on a window. You can move around the room, but
 Some controls must always be reachable: a chat button, a cookie notice, a top bar. If they sit in normal flow they scroll away. Fixed positioning takes them out of the flow and ties them to the screen. Since they take no space, other content slides underneath unless you add room for them.
 
 ## Where the name comes from
-"Fixed" means not moving. In CSS, the element is fixed relative to the viewport. MDN documents the value but not who named it.
+"Fixed" means not moving. In CSS, the element is fixed relative to the viewport.
 
 ## When prompting AI
 Say which screen edge and how far from it. Ask for padding or margin on the content so the fixed element does not cover it. On phones, mention the safe area so it does not sit under the notch or home bar.

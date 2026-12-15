@@ -24,7 +24,6 @@ sources:
   - title: "HubSpot: How to Write a Content Brief"
     url: "https://blog.hubspot.com/marketing/content-brief"
     supports: "content brief as a 1-2 page blueprint for a specific piece of content (subheadings, word count, deliverables), distinct from a campaign-wide creative brief"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ Agreeing on a short brief first aligns the goal and structure before time is spe
 
 ## Where the name comes from
 The phrase pairs "content" (the piece being produced) with "brief" (a concise summary of instructions for an assignment).
-Marketing teams also distinguish a "content brief" for one specific piece from a broader "creative brief" for an entire campaign; the exact origin of the phrase is not documented in the sources cited here.
+Marketing teams also distinguish a "content brief" for one specific piece from a broader "creative brief" for an entire campaign.
 
 ## Example
 A brief for a comparison page might specify: "Audience: developers migrating from spreadsheets. Goal: book a demo. Required H2s: Setup time, Pricing, Data export. Primary keyword: project budget tracker. Length: 700-900 words. CTA: Start free 14-day trial."

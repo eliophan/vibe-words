@@ -28,7 +28,6 @@ sources:
   - title: "Wikipedia: Cross-site request forgery"
     url: "https://en.wikipedia.org/wiki/Cross-site_request_forgery"
     supports: "classified as a confused deputy attack against a browser; pronounced sea-surf; also written XSRF; the page does not say who coined the name"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -46,7 +45,6 @@ SameSite cookie settings add a layer of protection. For example, Lax can still s
 ## Where the name comes from
 The name describes the attack in plain parts: the request is sent from a different site (cross-site), it is a request, and it is a forgery of what the user meant.
 Wikipedia calls it a "confused deputy" attack against a web browser: the browser is the deputy that is tricked into using the user's authority. It is also written XSRF and said "sea-surf".
-The Wikipedia page does not say who coined the name or when, so the origin of the term is not documented in my sources.
 
 ## When prompting AI
 Name each state-changing route, and ask that the server requires and checks a CSRF token on each, plus `SameSite` on the session cookie.

@@ -13,7 +13,6 @@ sources:
   - title: "MDN, Using microtasks in JavaScript with queueMicrotask"
     url: "https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide"
     supports: "Microtask timing and the distinction between microtasks and tasks."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A resolved promise's handler can run as a microtask, and code can queue one expl
 An operation may need to finish its current call before invoking a follow-up, even when its result is already available. Waiting for an unrelated timer or input task can let other work see a partial update. A microtask gives the follow-up a consistent point after the current stack has cleared.
 
 ## Where the name comes from
-*Micro-* means very small, and a *task* is a piece of work. MDN describes a microtask as a short function scheduled at a particular point. The history of the label is not documented there.
+*Micro-* means very small, and a *task* is a piece of work. MDN describes a microtask as a short function scheduled at a particular point.
 
 ## When prompting AI
 Give the exact calls whose order matters and name the runtime. Ask the AI to spell out the log order.

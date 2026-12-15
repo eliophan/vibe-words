@@ -17,7 +17,6 @@ sources:
   - title: "Nielsen Norman Group: Designing empty states in complex applications"
     url: "https://www.nngroup.com/articles/empty-state-interface-design/"
     supports: "definition; purposes; examples"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A blank area is ambiguous: it can mean loading, an error, or really nothing. Use
 Nielsen Norman Group says empty states communicate system status, support learning and give direct paths to key tasks.
 
 ## Where the name comes from
-The history of the phrase is not documented in the sources used here. The parts are plain: a state of the interface in which a container is empty.
+The parts are plain: a state of the interface in which a container is empty.
 Nielsen Norman Group describes empty states as containers, screens or panels for which content does not yet exist or cannot be displayed.
 
 ## When prompting AI

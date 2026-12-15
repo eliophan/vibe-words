@@ -13,7 +13,6 @@ sources:
   - title: "OpenAI image generation guide"
     url: "https://platform.openai.com/docs/guides/image-generation"
     supports: "Using input images as references for generation"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Text can underspecify exact patterns, shapes, or colors. An example makes the in
 
 ## Where the name comes from
 
-"Reference" is something you consult, and "image" is what you supply. The source does not document the history of the phrase.
+"Reference" is something you consult, and "image" is what you supply.
 
 ## When prompting AI
 

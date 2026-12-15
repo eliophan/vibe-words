@@ -20,7 +20,6 @@ sources:
   - title: "Wiktionary on post mortem"
     url: "https://en.wiktionary.org/wiki/post_mortem"
     supports: "Literal meaning of post mortem as after death."
-status: reviewed
 updated: 2026-12-15
 ---
 

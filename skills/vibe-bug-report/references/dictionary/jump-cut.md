@@ -20,7 +20,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#cinematic-terms"
     supports: "Instant outfit changes with the subject and background in the same position"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ Two very similar shots lead viewers to expect continuous action. Skipping a span
 
 ## Where the name comes from
 
-Jump describes the apparent skip in action or time. Cut names the switch. The sources do not date the phrase.
+Jump describes the apparent skip in action or time. Cut names the switch.
 
 ## When prompting AI
 

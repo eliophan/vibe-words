@@ -24,7 +24,6 @@ sources:
   - title: "Claude Code Docs: Create custom subagents"
     url: "https://code.claude.com/docs/en/sub-agents"
     supports: "each subagent runs with its own custom system prompt"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -42,7 +41,7 @@ The model still reads it as plain text, so a system prompt guides the model but 
 ## Where the name comes from
 The parts are plain: "system" is the application or platform that runs the model, and "prompt" is the input text.
 So it is the prompt that comes from the system side, not from the person typing.
-Some APIs call this field "system" or "system message". The history of the name is not documented in the sources used here.
+Some APIs call this field "system" or "system message".
 
 ## When prompting AI
 Put stable things in the system prompt: the role, the output format, the limits and the tools it may use.

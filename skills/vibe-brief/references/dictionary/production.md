@@ -16,7 +16,6 @@ sources:
   - title: "Vercel, Environments"
     url: "https://vercel.com/docs/deployments/environments"
     supports: "Distinguishes production from preview and development environments."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Production is the setting where the software does its real job. It is like a caf
 Teams need places to try changes before exposing people to them. Naming the live environment keeps investigation and release decisions tied to the right system.
 
 ## Where the name comes from
-In this usage, production means the setting for real operation. The cited source uses the term for the live environment and does not document when the usage began.
+In this usage, production means the setting for real operation.
 
 ## When prompting AI
 Name the exact service and time range. Be explicit about whether the task allows reading, deploying, or changing data in the live system.

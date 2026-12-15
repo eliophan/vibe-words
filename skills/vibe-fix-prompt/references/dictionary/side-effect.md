@@ -22,7 +22,6 @@ sources:
   - title: "Wikipedia: Side effect (computer science)"
     url: "https://en.wikipedia.org/wiki/Side_effect_(computer_science)"
     supports: "definition; examples: modifying a non-local variable, performing I/O, calling functions with side effects; order of evaluation matters"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,7 +35,7 @@ The root problem is that effects are invisible in the function's inputs and outp
 Naming them lets you push them to the edges and keep the middle of the code simple.
 
 ## Where the name comes from
-The word *side* means secondary or beside the main point; *effect* means result. Wikipedia's page on the programming sense does not give a coiner or date, so the history is not documented here.
+The word *side* means secondary or beside the main point; *effect* means result.
 
 ## When prompting AI
 Ask the AI to list the side effects of a function, then move them to one place (the caller or an edge layer).

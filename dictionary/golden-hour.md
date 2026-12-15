@@ -23,7 +23,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Golden-hour example with late sunlight"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,7 @@ The sun's position changes what the light hits and where shadows fall. A color i
 
 ## Where the name comes from
 
-Golden describes the warm look of the sunlight, and hour refers to a period around sunrise or sunset. The sources do not date the phrase.
+Golden describes the warm look of the sunlight, and hour refers to a period around sunrise or sunset.
 
 ## When prompting AI
 

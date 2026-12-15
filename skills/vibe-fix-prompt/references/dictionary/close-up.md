@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Tight framing for faces and details"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ Small details compete with the rest of the scene when every object gets similar 
 
 ## Where the name comes from
 
-Close describes the tight view of the subject. The source does not document the history of the term.
+Close describes the tight view of the subject.
 
 ## When prompting AI
 

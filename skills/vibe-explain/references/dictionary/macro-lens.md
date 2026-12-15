@@ -17,7 +17,6 @@ sources:
   - title: "Macro photography"
     url: "https://en.wikipedia.org/wiki/Macro_photography"
     supports: "Close focus and high reproduction ratios"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ Small subjects occupy few pixels in a normal view. Close focus with high magnifi
 
 ## Where the name comes from
 
-In this lens name, macro refers to the enlarged view of a small subject. The sources do not date the name.
+In this lens name, macro refers to the enlarged view of a small subject.
 
 ## When prompting AI
 

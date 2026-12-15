@@ -18,7 +18,6 @@ sources:
   - title: "Python documentation, profiling"
     url: "https://docs.python.org/3/library/profiling.html"
     supports: "Defines a profile as statistics describing how often and for how long parts of a program execute."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ A profile breaks down resource use during a run. A CPU profile can show which fu
 Resource costs add up across many calls, and the total time hides who spent it. A cheap function called a million times can cost more than an expensive function called once. Profiling reveals that distribution.
 
 ## Where the name comes from
-A profile is a summary of characteristics. In the Python documentation, a profile is a set of statistics describing how often and for how long parts of a program execute. The naming history is not documented in the source.
+A profile is a summary of characteristics. In the Python documentation, a profile is a set of statistics describing how often and for how long parts of a program execute.
 
 ## When prompting AI
 Say what to profile, which input to use, and whether you want CPU time, elapsed time, or allocations. For a CPU profile, name whether you want each function's own time or its time including callees.

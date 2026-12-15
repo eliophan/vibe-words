@@ -4,7 +4,6 @@ slug: code-review-shorthand
 summary: The short labels developers use in code review, from first draft to release.
 level: beginner
 terms: [wip, ptal, tldr, nit, bikeshedding, lgtm, ship-it]
-status: reviewed
 updated: 2026-12-15
 ---
 

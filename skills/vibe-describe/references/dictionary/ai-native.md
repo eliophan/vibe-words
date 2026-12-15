@@ -18,7 +18,6 @@ sources:
   - title: "IBM: What Is AI Native?"
     url: "https://www.ibm.com/think/topics/ai-native"
     supports: "defines AI-native as products, companies, or workflows designed from the ground up with AI as a core component rather than bolted on later, and contrasts it with AI-augmented systems"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ An AI-native product, workflow, or company is built around AI from the start ins
 Adding an "Ask AI" button to an old form-heavy workflow rarely changes how fast people work. Naming "AI-native" distinguishes products that rethink data models, user interfaces, and verification loops around what models do best.
 
 ## Where the name comes from
-"-Native" means born in and designed for one medium from the start. IBM's explainer compares it to "mobile native" apps built for smartphones rather than desktops, and contrasts AI-native systems with "AI-augmented" ones that use AI only as a supporting tool. Who first said "AI-native" is not documented in the cited source.
+"-Native" means born in and designed for one medium from the start. IBM's explainer compares it to "mobile native" apps built for smartphones rather than desktops, and contrasts AI-native systems with "AI-augmented" ones that use AI only as a supporting tool.
 
 ## When prompting AI
 Do not just say "make it AI-native." Specify which manual steps the model should automate, what structured input or context it receives, and how the human reviews or overrides the result.

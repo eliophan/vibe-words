@@ -22,7 +22,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Cookie Theft Mitigation"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Cookie_Theft_Mitigation_Cheat_Sheet.html"
     supports: "stealing a valid session cookie can hijack the session for its lifetime, even when 2FA or passkeys protect the login; theft can happen through malware, phishing or application vulnerabilities"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -35,7 +34,7 @@ HTTP has no memory between requests, so sites add a session ID to remember a log
 MDN lists ways to get it: listening on the network when traffic is not encrypted, or stealing it with a cross-site scripting bug. OWASP adds that a stolen session cookie can bypass even strong login steps such as MFA or passkeys, because the login already happened.
 
 ## Where the name comes from
-"Hijacking" is taking control of something that someone else is using, here a session in progress. The MDN page uses the term for this attack; the sources I opened do not say where the word was first used.
+"Hijacking" is taking control of something that someone else is using, here a session in progress.
 
 ## When prompting AI
 Ask for HttpOnly, Secure and SameSite on the session cookie, HTTPS everywhere, a new session ID at login, a sensible expiry, and a server-side logout that really ends the session.

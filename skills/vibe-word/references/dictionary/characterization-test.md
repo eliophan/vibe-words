@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia: Characterization test"
     url: "https://en.wikipedia.org/wiki/Characterization_test"
     supports: "describes actual behavior of existing software to protect legacy code against unintended changes; also called Golden Master Testing; term coined by Michael Feathers"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ A normal test starts from a spec. Here there is no spec, so the code itself is t
 
 ## Where the name comes from
 The test characterizes, meaning describes, what the code actually does.
-The cited page says the term was coined by Michael Feathers and that it is also called golden master testing.
+Michael Feathers coined the term. It is also called golden master testing.
 
 ## When prompting AI
 Say "characterization test" so the AI records current behavior and does not judge it. Tell it to list oddities it finds instead of fixing them.

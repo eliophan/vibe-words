@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-movements"
     supports: "Very fast sideways turn with blur"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ A cut changes the view instantly. A brief visible swing connects the two directi
 
 ## Where the name comes from
 
-Whip describes a sudden, quick movement. Pan names the sideways camera turn. The source does not date the phrase.
+Whip describes a sudden, quick movement. Pan names the sideways camera turn.
 
 ## When prompting AI
 

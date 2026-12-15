@@ -16,7 +16,6 @@ sources:
   - title: "NASA, How to Write a Good Requirement"
     url: "https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/"
     supports: "Explains writing clear and verifiable requirements and separating requirements from implementation."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A requirement gives a concrete condition for the finished work. It is like speci
 Broad goals leave builders to guess what outcomes are mandatory. Small differences in those guesses become expensive once the work depends on them.
 
 ## Where the name comes from
-Require means to make something necessary. A requirement states what is necessary for the work. The cited source does not document the history of its engineering use.
+Require means to make something necessary. A requirement states what is necessary for the work.
 
 ## When prompting AI
 Name the person or system involved, the condition that triggers the behavior, and the result you can verify. Include units and limits where needed.

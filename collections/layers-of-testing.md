@@ -4,7 +4,6 @@ slug: layers-of-testing
 summary: From a single assertion to the full test pyramid, how automated tests fit together without slowing you down.
 level: beginner
 terms: [assertion, fixture, unit-test, test-double, integration-test, end-to-end-test, test-pyramid]
-status: reviewed
 updated: 2026-12-15
 ---
 

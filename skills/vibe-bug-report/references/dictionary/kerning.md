@@ -25,7 +25,6 @@ sources:
   - title: "MDN Web Docs: font-kerning"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning"
     supports: "browsers can apply font kerning data"
-status: reviewed
 updated: 2026-12-15
 ---
 

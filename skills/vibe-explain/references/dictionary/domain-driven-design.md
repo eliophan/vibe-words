@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Domain-driven design"
     url: "https://en.wikipedia.org/wiki/Domain-driven_design"
     supports: "software design approach that models software to match a domain; term coined by Eric Evans in 2003; divides a system into bounded contexts"
-status: reviewed
 updated: 2026-12-15
 ---
 

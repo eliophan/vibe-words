@@ -24,7 +24,6 @@ sources:
   - title: "PostgreSQL Documentation: Explicit Locking"
     url: "https://www.postgresql.org/docs/current/explicit-locking.html"
     supports: "row-level locks such as SELECT ... FOR UPDATE inside database transactions"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -39,7 +38,6 @@ The trade-off is lower concurrency and the risk of deadlocks if two transactions
 
 ## Where the name comes from
 "Pessimistic" means expecting trouble—assuming another writer will collide with you unless you block them first—paired with "locking" for reserving exclusive access to data.
-The exact first coiner of the phrase is not documented in the sources above.
 
 ## Example
 ```sql

@@ -13,7 +13,6 @@ sources:
   - title: "Nikon, 5 Easy Composition Guidelines"
     url: "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/5-easy-composition-guidelines"
     supports: "Framing a photograph and placing the subject within it"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Naming the objects leaves the relationships between them open. That freedom can 
 
 ## Where the name comes from
 
-Here "composition" refers to putting parts together into one image. The source does not document the history of the term.
+Here "composition" refers to putting parts together into one image.
 
 ## When prompting AI
 

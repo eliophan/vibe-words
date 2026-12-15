@@ -19,7 +19,6 @@ sources:
   - title: "Anthropic: Effective context engineering for AI agents"
     url: "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
     supports: "LLMs lose focus at a certain point and have a finite attention budget that each new token uses up."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ Think of a desk piled so high that you cannot find the paper you need.
 Anthropic describes model attention as a limited budget. A long session can bury key facts among old output and abandoned plans. Models vary in how well they handle that extra text.
 
 ## Where the name comes from
-"Rot" borrows the image of something decaying over time. Anthropic's context-window docs use the phrase "context rot" for this effect. The sources do not say who coined it.
+"Rot" borrows the image of something decaying over time. Anthropic's context-window docs use the phrase "context rot" for this effect.
 
 ## When prompting AI
 Keep context small and relevant. Start a fresh chat for a new task, or compact the session with a summary.

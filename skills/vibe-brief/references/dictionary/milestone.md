@@ -21,7 +21,6 @@ sources:
   - title: "Wiktionary: milestone"
     url: "https://en.wiktionary.org/wiki/milestone"
     supports: "the word parts and the roadside distance marker sense"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ Milestones divide long work into reviewable stages where you can verify progress
 
 ## Where the name comes from
 
-The word combines “mile” and “stone.” It can mean a roadside distance marker or an important point on a project timeline. The sources do not document when the project sense began.
+The word combines “mile” and “stone.” It can mean a roadside distance marker or an important point on a project timeline.
 
 ## When prompting AI
 

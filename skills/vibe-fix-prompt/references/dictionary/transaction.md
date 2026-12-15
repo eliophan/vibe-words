@@ -24,7 +24,6 @@ sources:
   - title: "PostgreSQL Documentation: Transactions"
     url: "https://www.postgresql.org/docs/current/tutorial-transactions.html"
     supports: "all-or-nothing bank transfer example with BEGIN, COMMIT, and ROLLBACK"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -39,7 +38,7 @@ Servers can crash, power can fail, or a constraint can reject the second write r
 Without a transaction, the database is stuck halfway through the action with missing money or wrong inventory.
 
 ## Where the name comes from
-In everyday English, a transaction is a deal or exchange. In a database, the word refers to a group of operations treated as one unit. The sources do not identify who first used it this way.
+In everyday English, a transaction is a deal or exchange. In a database, the word refers to a group of operations treated as one unit.
 
 ## Example
 Begin a transaction. Debit account 1 and credit account 2. Check that each update affects exactly one row. Commit only after both checks succeed. Roll back if either update fails or finds no account.

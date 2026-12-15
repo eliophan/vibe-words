@@ -18,7 +18,6 @@ sources:
   - title: "Yaron Minsky: Effective ML Revisited (Jane Street blog)"
     url: "https://blog.janestreet.com/effective-ml-revisited/"
     supports: "uses the phrase 'Make illegal states unrepresentable' with a before-and-after connection_state example"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ The root problem is that the type says more is possible than the business allows
 
 ## Where the name comes from
 The phrase is a direct instruction: *make* wrong *states* (combinations of values) *unrepresentable* (impossible to express in the type).
-Yaron Minsky uses this exact heading in his Jane Street blog post "Effective ML Revisited", based on a talk about OCaml. The page does not say whether he coined it or took it from elsewhere, so its first use is not documented here.
+Yaron Minsky uses this exact heading in his Jane Street blog post "Effective ML Revisited", based on a talk about OCaml.
 
 ## Example
 ```ts

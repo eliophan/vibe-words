@@ -4,7 +4,6 @@ slug: "moving-data-in-node"
 summary: "How Node.js keeps serving work while it processes or transfers data."
 level: "intermediate"
 terms: ["non-blocking-io", "worker-thread", "buffer-io", "stream-io", "websocket"]
-status: reviewed
 updated: 2026-12-15
 ---
 

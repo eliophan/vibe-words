@@ -18,7 +18,6 @@ sources:
   - title: "Wiktionary: baseline"
     url: "https://en.wiktionary.org/wiki/baseline"
     supports: "literal reference line and a datum used as a basis for comparison"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Recording a baseline separates real progress from guesswork and memory bias.
 
 ## Where the name comes from
 
-“Base” is the starting point and “line” is a reference mark. The source lists both the literal reference line and the measurement sense. It does not give a date for the measurement sense.
+“Base” is the starting point and “line” is a reference mark. The word keeps both the literal reference-line sense and the measurement sense.
 
 ## When prompting AI
 

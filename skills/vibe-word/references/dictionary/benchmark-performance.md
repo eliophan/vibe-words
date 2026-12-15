@@ -23,7 +23,6 @@ sources:
   - title: "Wikipedia, Benchmark (surveying)"
     url: "https://en.wikipedia.org/wiki/Benchmark_(surveying)"
     supports: "Explains the survey mark that served as a fixed reference for placing a leveling rod."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ A benchmark is like timing two bikes on the same course under the same condition
 Runtime varies with the input, hardware, warmup, and other work on the machine. An uncontrolled comparison mixes those effects with the change you care about. A repeatable test makes the numbers easier to interpret.
 
 ## Where the name comes from
-In surveying, a benchmark was a fixed mark for placing a leveling rod at the same height again. A computing benchmark also gives you a reference point, this time for comparing performance. The sources do not document when computing adopted the term.
+In surveying, a benchmark was a fixed mark for placing a leveling rod at the same height again. A computing benchmark also gives you a reference point, this time for comparing performance.
 
 ## When prompting AI
 Give the baseline, candidate, workload, metric, environment, and number of runs. Ask for individual results or a measure of variation so you can judge whether a difference repeats.

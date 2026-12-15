@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia, Generative AI"
     url: "https://en.wikipedia.org/wiki/Generative_artificial_intelligence"
     supports: "Generative AI is a subfield of AI that uses generative models to produce text, images, videos, audio, code or other data, learning patterns from training data and generating new data in response to inputs."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Generative AI makes content. A model may take a written request, an image or ano
 Many tasks need something made, not only something found: a draft, a picture, a function. Models that learn the patterns in large amounts of data can produce new items with the same patterns, so people can ask for a first version instead of starting empty.
 
 ## Where the name comes from
-“Generative” means able to produce something, and “AI” stands for artificial intelligence. The cited article also lists the short form “GenAI.” The history of the phrase is not documented there.
+“Generative” means able to produce something, and “AI” stands for artificial intelligence. The short form is “GenAI.”
 
 ## When prompting AI
 Say exactly what to produce, the format, and the limits. Treat the result as a draft. Ask the AI to mark any claim it is unsure about, and check facts, numbers and code before you use them.

@@ -23,7 +23,6 @@ sources:
   - title: "MDN Web Docs: Using CSS transitions"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transitions/Using_CSS_transitions"
     supports: "transitions are state-based"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ If the animation ignores a changed target, the user has to wait or watch the ele
 web.dev says responding to user action within 100 ms feels immediate, so waiting for a 300 ms animation to end is noticeable.
 
 ## Where the name comes from
-The history of the phrase is not documented in the sources used here. It means an animation that can be interrupted.
+It means an animation that can be interrupted.
 MDN documents the Web Animations method reverse(), which reverses the playback direction, one practical tool for this behaviour.
 
 ## When prompting AI

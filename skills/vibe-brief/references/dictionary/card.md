@@ -15,7 +15,6 @@ sources:
   - title: "Card — Material UI"
     url: "https://mui.com/material-ui/react-card/"
     supports: "Defines cards as surfaces for content and actions on a single topic and shows examples."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A card keeps a small set of details about one thing together. Think of a library
 When several similar items appear together, their details can blur across boundaries. A repeatable grouping helps users scan the list and act on the intended item.
 
 ## Where the name comes from
-Card suggests a self-contained piece that holds a small set of information. The source shows how the word is used for interfaces and does not trace that usage's history.
+Card suggests a self-contained piece that holds a small set of information.
 
 ## When prompting AI
 Name the item each card represents and which fields and actions belong to it. Say how cards should handle long titles or missing data.

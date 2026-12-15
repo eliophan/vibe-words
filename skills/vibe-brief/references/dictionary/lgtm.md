@@ -18,7 +18,6 @@ sources:
   - title: "Wiktionary: LGTM"
     url: "https://en.wiktionary.org/wiki/LGTM"
     supports: "expansion 'looks good to me' and reported origin at Google in the early 2000s for code review"
-status: reviewed
 updated: 2026-12-15
 ---
 

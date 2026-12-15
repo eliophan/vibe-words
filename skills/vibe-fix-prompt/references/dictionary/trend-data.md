@@ -13,7 +13,6 @@ sources:
   - title: "Forecasting: Principles and Practice, Time Series Patterns"
     url: "https://otexts.com/fpp3/tspatterns.html"
     supports: "Trend as a longer-term increase or decrease in a time series"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Measurements often jump around from one period to the next. You need enough hist
 
 ## Where the name comes from
 
-"Trend" describes the overall direction in which values move over time. The source does not document the history of the term.
+"Trend" describes the overall direction in which values move over time.
 
 ## When prompting AI
 

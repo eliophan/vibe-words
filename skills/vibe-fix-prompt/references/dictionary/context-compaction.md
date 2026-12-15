@@ -14,7 +14,6 @@ sources:
   - title: "Claude Code workflow internals"
     url: "https://code.claude.com/docs/en/how-claude-code-works"
     supports: "Compaction summarizes prior conversation so work can continue as the context window fills."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ A model has limited context, and long conversations can exceed that limit. Summa
 
 ## Where the name comes from
 
-Compaction means making something occupy less space. The source does not document the history of the term.
+Compaction means making something occupy less space.
 
 ## When prompting AI
 

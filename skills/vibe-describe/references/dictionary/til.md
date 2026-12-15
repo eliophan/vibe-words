@@ -18,7 +18,6 @@ sources:
   - title: "Wiktionary: TIL"
     url: "https://en.wiktionary.org/wiki/TIL"
     supports: "initialism of 'today I learned', used in internet and Reddit slang to introduce a newly learned fact"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ A TIL lowers the bar so anyone, senior or junior, can share a quick win in two s
 
 ## Where the name comes from
 TIL is an initialism of the plain English phrase "today I learned."
-Wiktionary labels it internet and Reddit slang. The cited source does not say who first used it or when.
+Wiktionary labels it internet and Reddit slang.
 
 ## Example
 ```text

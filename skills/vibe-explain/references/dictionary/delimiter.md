@@ -19,7 +19,6 @@ sources:
   - title: "Claude Docs, Prompting best practices (XML tags)"
     url: "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#structure-prompts-with-xml-tags"
     supports: "XML tags help parse prompts that mix instructions, context, examples and variable inputs; wrapping each type of content in its own tag reduces misinterpretation."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A delimiter marks a boundary inside a prompt. Tags such as `<document>` and `</d
 Instructions, documents and examples can all appear in the same text. If the boundary is unclear, the model may summarize your directions or follow text from the document.
 
 ## Where the name comes from
-The word "delimit" means to set the limits of something, and a delimiter is the mark that sets the limit. The prompt guides cited here describe the practice with tags and headings. They do not document the origin of the word.
+The word "delimit" means to set the limits of something, and a delimiter is the mark that sets the limit. The prompt guides cited here describe the practice with tags and headings.
 
 ## When prompting AI
 Wrap each block in matching tags and tell the model how to use it. Put trusted directions outside the tagged content. For untrusted content, use safeguards beyond prompt formatting.

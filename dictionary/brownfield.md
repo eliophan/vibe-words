@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Brownfield (software development)"
     url: "https://en.wikipedia.org/wiki/Brownfield_(software_development)"
     supports: "definition as developing new software in the immediate presence of existing legacy systems; introduced in software in 2008 by Hopkins and Jenkins; analogy to civil engineering brownfield land"
-status: reviewed
 updated: 2026-12-15
 ---
 

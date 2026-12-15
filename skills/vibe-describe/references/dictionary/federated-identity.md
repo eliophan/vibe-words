@@ -19,7 +19,6 @@ sources:
   - title: "MDN Web Docs: Federated identity"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Authentication/Federated_identity"
     supports: "the website delegates authentication to an Identity Provider (IdP); the website is the Relying Party (RP) and trusts the IdP; the IdP returns a token the site must check is valid; it is more an architecture than an authentication method"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Storing passwords is a risk and a chore. Users also dislike making one more acco
 MDN says the website delegates authentication to an Identity Provider, which manages the credentials. The site, called the Relying Party, trusts what the provider says. That trust only holds if the site checks the returned token is valid.
 
 ## Where the name comes from
-"Federated" means joined together by agreement, like states in a federation: several separate systems agree to trust one another's logins. The MDN page uses the term without giving a history of it, so the origin of the word in computing is not documented here.
+"Federated" means joined together by agreement, like states in a federation: several separate systems agree to trust one another's logins.
 
 ## When prompting AI
 Name the provider and ask for a maintained library. Ask the AI to verify the token on the server: signature, issuer, audience and expiry.

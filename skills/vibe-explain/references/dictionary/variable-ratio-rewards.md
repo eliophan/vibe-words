@@ -13,7 +13,6 @@ sources:
   - title: "OpenStax, Operant Conditioning"
     url: "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
     supports: "Defines a variable-ratio schedule as reinforcement after a changing number of responses"
-status: reviewed
 updated: 2026-12-15
 ---
 

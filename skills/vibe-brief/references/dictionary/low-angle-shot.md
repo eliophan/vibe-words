@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Camera below the subject looking up"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ A level view changes how the subject overlaps with the sky and surroundings. The
 
 ## Where the name comes from
 
-Low describes the camera's position relative to the subject. Angle describes where it points. The source does not date the phrase.
+Low describes the camera's position relative to the subject. Angle describes where it points.
 
 ## When prompting AI
 

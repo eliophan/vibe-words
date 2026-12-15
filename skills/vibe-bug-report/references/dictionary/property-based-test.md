@@ -24,7 +24,6 @@ sources:
   - title: "fast-check v4 Documentation: Runners"
     url: "https://v4.fast-check.dev/docs/core-blocks/runners/"
     supports: "running properties with assert in JavaScript and TypeScript; throws on failure"
-status: reviewed
 updated: 2026-12-15
 ---
 

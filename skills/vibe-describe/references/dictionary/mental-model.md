@@ -16,7 +16,6 @@ sources:
   - title: "Nielsen Norman Group, Mental Models"
     url: "https://www.nngroup.com/articles/mental-models/"
     supports: "A mental model is what a user believes about a system and uses to predict its behavior."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A mental model is the picture you carry in your head of how something works. You
 People cannot hold every detail of a system in mind. They keep a smaller picture and act on it. When the picture is wrong, their predictions fail and they make mistakes. A good explanation gives a picture that is simple enough to remember and close enough to the truth to predict with.
 
 ## Where the name comes from
-“Mental” means in the mind, and a “model” is a simplified representation. Nielsen Norman Group describes it as what a user believes about a system. The history of the phrase is not documented in the article.
+“Mental” means in the mind, and a “model” is a simplified representation. Nielsen Norman Group describes it as what a user believes about a system.
 
 ## When prompting AI
 Ask for a mental model when you need to predict behavior, not memorize facts. Name the topic, the comparison domain you know, and the length. Ask the AI to say where the comparison stops being true, so you do not keep a wrong picture.

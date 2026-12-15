@@ -5,7 +5,6 @@ summary: Choose which tools and permissions an agent needs for the task.
 level: intermediate
 terms: [agent-ai, tool-calling, mcp, guardrails, subagent]
 path: { track: core, step: 5 }
-status: reviewed
 updated: 2026-12-15
 ---
 

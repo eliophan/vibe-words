@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Search engine optimization"
     url: "https://en.wikipedia.org/wiki/Search_engine_optimization"
     supports: "focus on unpaid (organic) search results; Danny Sullivan's 2004 account that the phrase came into use in 1997 and Bruce Clay helped popularize it"
-status: reviewed
 updated: 2026-12-15
 ---
 

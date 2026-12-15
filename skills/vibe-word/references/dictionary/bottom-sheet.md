@@ -19,7 +19,6 @@ sources:
   - title: "Apple Human Interface Guidelines: Sheets"
     url: "https://developer.apple.com/design/human-interface-guidelines/sheets"
     supports: "A sheet helps people perform a scoped task closely related to their current context, and can be modal or non-modal on iOS and iPadOS."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ Think of a drawer under a counter that pulls up toward you instead of out. On a 
 Phones are held with one hand, and the thumb reaches the bottom of the screen easily. A full new screen for a small choice is heavy and loses context. A bottom sheet keeps the task close to the thumb and to the page it belongs to.
 
 ## Where the name comes from
-The name describes what it looks like: a sheet, like a sheet of paper, that sits at the bottom. Apple's guidelines use "sheet" for the family of panels that appear over a parent view. The sources do not say who first used "bottom sheet".
+The name describes what it looks like: a sheet, like a sheet of paper, that sits at the bottom. Apple's guidelines use "sheet" for the family of panels that appear over a parent view.
 
 ## When prompting AI
 Say whether it is modal (dims the page and blocks it) or not, how high it can go, and how users close it (swipe, tap outside, button). Mention the safe area at the bottom of the screen.

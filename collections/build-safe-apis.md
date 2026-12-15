@@ -5,7 +5,6 @@ summary: Words that make an API behave well when calls fail, repeat, or arrive i
 level: intermediate
 terms: [rest-api, idempotent, timeout, exponential-backoff, rate-limiting, pagination, error-handling]
 path: { track: backend, step: 2 }
-status: reviewed
 updated: 2026-12-15
 ---
 

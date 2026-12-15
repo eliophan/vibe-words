@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia, Lead generation"
     url: "https://en.wikipedia.org/wiki/Lead_generation"
     supports: "Describes leads through interest in an offer and contact information captured for follow-up."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Think of a person who leaves their number with a bike shop after asking to try a
 A site can get many visits while giving a sales team no way to continue a conversation. Capturing a sign of interest and a way to respond helps the team focus its time.
 
 ## Where the name comes from
-A “lead” can be a clue worth following. Sales teams use the word for a person or organization that could become a customer. The cited source does not document the history of this use.
+A “lead” can be a clue worth following. Sales teams use the word for a person or organization that could become a customer.
 
 ## When prompting AI
 Say what event creates a lead and which details are needed. Tell the AI how to count duplicate forms and how to handle incomplete details.

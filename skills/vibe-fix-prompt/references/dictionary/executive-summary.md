@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia, Executive summary"
     url: "https://en.wikipedia.org/wiki/Executive_summary"
     supports: "Describes the short report overview, its decision-making readers, and common contents."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ Think of briefing a manager before they enter a meeting. An executive summary gi
 Detailed reports explain methods and evidence, but the decision may be scattered across several sections. A reader with little time needs those parts brought together.
 
 ## Where the name comes from
-“Executive” points to the intended decision-making audience. A “summary” gives the main points of a longer work. The cited source does not document the history of this use.
+“Executive” points to the intended decision-making audience. A “summary” gives the main points of a longer work.
 
 ## When prompting AI
 Give the target reader, word limit, and decision they face. Ask the AI to preserve important uncertainty and include only figures the report supports.

@@ -20,7 +20,6 @@ sources:
   - title: "MDN Web Docs: max-width"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/max-width"
     supports: "CSS property used to limit width"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Reading means jumping from the end of one line to the start of the next. On a ve
 Web pages stretch to any screen size, so without a limit the line length changes with the window, and wide screens give the worst reading.
 
 ## Where the name comes from
-The history of the phrase is not documented in the sources used here. It is plain: the length of a line. Typographers also say "measure" for the same width.
+It is plain: the length of a line. Typographers also say "measure" for the same width.
 
 ## When prompting AI
 Give a target in characters and sample text to measure. A CSS width in `ch` is an estimate because it uses the width of the zero glyph. Check the result in the chosen font and at narrow widths.

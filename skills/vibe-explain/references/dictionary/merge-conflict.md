@@ -15,7 +15,6 @@ sources:
   - title: "GitHub on merge conflicts"
     url: "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/about-merge-conflicts"
     supports: "Examples of incompatible edits that need manual resolution."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A conflict can happen when two branches edit the same line in different ways. It
 Git combines changes by comparing each side with their common starting version. When both sides change the same lines, or one side edits a file the other deletes, Git has no safe rule for choosing the result. Only someone who knows what each change was for can write the combined version.
 
 ## Where the name comes from
-The merge is the attempted combination. The conflict is the disagreement that prevents Git from choosing a result on its own. The cited documentation does not give a naming history for this usage.
+The merge is the attempted combination. The conflict is the disagreement that prevents Git from choosing a result on its own.
 
 ## When prompting AI
 Name the files and the behavior that should survive from each side. Ask the AI to inspect the surrounding code and verify the combined result with tests.

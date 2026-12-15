@@ -18,7 +18,6 @@ sources:
   - title: "Claude Code Docs: Create custom subagents"
     url: "https://code.claude.com/docs/en/sub-agents"
     supports: "definition of subagents; they run in their own context window with their own system prompt and return only a summary"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,7 +35,7 @@ A subagent keeps the clutter in its own space and returns only the answer.
 ## Where the name comes from
 The prefix "sub-" means "under", as in subfolder or subroutine, and "agent" is the worker.
 So a subagent is an agent below another one.
-The Claude Code docs describe the idea but do not give a history of the word.
+
 
 ## When prompting AI
 Say exactly what the subagent should return, for example "a list of paths only".

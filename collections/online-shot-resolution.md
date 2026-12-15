@@ -4,7 +4,6 @@ slug: online-shot-resolution
 summary: "How simulation timing, network delay, aim assistance, and hit feedback affect online shots."
 level: intermediate
 terms: ["frame-rate", "tick-rate", "netcode", "hitbox", "favor-the-shooter", "bullet-magnetism", "hit-confirmation-shooter"]
-status: reviewed
 updated: 2026-12-15
 ---
 

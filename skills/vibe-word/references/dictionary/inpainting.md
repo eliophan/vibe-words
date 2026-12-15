@@ -13,7 +13,6 @@ sources:
   - title: "Hugging Face Diffusers inpainting guide"
     url: "https://huggingface.co/docs/diffusers/using-diffusers/inpaint"
     supports: "Inpainting fills or replaces selected parts of an image"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Deleting part of an image leaves a hole that may cross shadows, edges, or textur
 
 ## Where the name comes from
 
-The name combines "in" and "painting," describing painting into a selected area. The source does not document the history of the term.
+The name combines "in" and "painting," describing painting into a selected area.
 
 ## When prompting AI
 

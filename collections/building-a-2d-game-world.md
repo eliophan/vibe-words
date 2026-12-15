@@ -5,7 +5,6 @@ summary: Make a game update, draw a level, and handle contact between objects.
 level: beginner
 terms: [game-loop, delta-time, sprite-graphics, tilemap, hitbox, collision-detection, physics-engine]
 path: { track: game, step: 1 }
-status: reviewed
 updated: 2026-12-15
 ---
 

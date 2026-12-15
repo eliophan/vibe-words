@@ -24,7 +24,6 @@ sources:
   - title: "Robert C. Martin: The Single Responsibility Principle (2014)"
     url: "https://blog.cleancoder.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html"
     supports: "each module should have one and only one reason to change; clarification of what a reason is"
-status: reviewed
 updated: 2026-12-15
 ---
 

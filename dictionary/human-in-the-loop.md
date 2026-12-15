@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Human-in-the-loop"
     url: "https://en.wikipedia.org/wiki/Human-in-the-loop"
     supports: "HITL allows the user to change the outcome of an event or process; use in interactive simulation with human operators"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,7 +35,7 @@ So the idea is to place a person only at the points where an error is costly or 
 ## Where the name comes from
 The phrase describes where the person stands: inside the loop of the process, not outside it.
 Wikipedia says the term is often tied to interactive simulation, where human operators take part in a physical simulation such as a flight or driving simulator, and that being in the loop lets the user change the outcome.
-Later it spread to machine learning and agents. The sources used here do not name a coiner.
+Later it spread to machine learning and agents.
 
 ## When prompting AI
 Say which actions need approval, such as deletes, payments and deploys, and which can run freely.

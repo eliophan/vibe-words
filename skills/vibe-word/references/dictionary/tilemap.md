@@ -14,7 +14,6 @@ sources:
   - title: "Godot: Using TileMaps"
     url: "https://docs.godotengine.org/en/stable/tutorials/2d/using_tilemaps.html"
     supports: "Defines a tilemap as a grid of tiles, explains painting a layout and reusing tilesets, and describes layers and tile collision."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,7 +24,7 @@ A tilemap records which tile goes in each cell of a level. It is like planning a
 Levels often repeat the same floor, wall, and edge shapes. As a level grows, placing and lining up each piece as a separate object takes more work. A grid makes those pieces easy to reuse and gives neighboring cells a predictable position.
 
 ## Where the name comes from
-A tile is one reusable piece and a map is the layout of those pieces. The source documents how the pieces form a grid. The history of the name is undocumented in that source.
+A tile is one reusable piece and a map is the layout of those pieces.
 
 ## When prompting AI
 Give the tile size, tileset, and layer names. Say which layers or tiles have collision and which are decoration. Specify how the level should be edited, such as in Godot's tile editor.

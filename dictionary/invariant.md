@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Invariant (mathematics)"
     url: "https://en.wikipedia.org/wiki/Invariant_(mathematics)"
     supports: "mathematical meaning; computer-science meaning, including loop and class invariants, and assertions that make invariants explicit"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -39,7 +38,6 @@ Writing invariants down explicitly lets you enforce them in types, database cons
 "Invariant" combines the prefix *in-* ("not") and *variant* ("changing")—literally something that does not change.
 Mathematics uses the word for a property that stays the same under transformations.
 Computer science uses it for a condition that holds during a phase of a program's run.
-The cited source does not say when programmers first used it.
 
 ## When prompting AI
 Ask the AI to "list every implicit invariant" in a module before refactoring it, or state your invariants up front as hard rules.

@@ -16,7 +16,6 @@ sources:
   - title: "Refactoring.Guru, Dead Code"
     url: "https://refactoring.guru/smells/dead-code"
     supports: "Defines dead code as unused or obsolete code and recommends deleting unused code and unneeded files."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Dead code is leftover code that serves no active purpose. It is like an old door
 Products change in small steps. A feature can lose its last use without anyone deleting its helper functions, and old code can still look like a maintained part of the system.
 
 ## Where the name comes from
-Dead describes code that no longer takes part in the program's work. The cited source describes this usage and does not document its history.
+Dead describes code that no longer takes part in the program's work.
 
 ## When prompting AI
 Name the area to inspect and any dynamic callers, plugins, or compatibility promises. Ask the AI to show why a candidate is unused before removing it.

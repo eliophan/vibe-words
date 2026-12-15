@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Profit margin"
     url: "https://en.wikipedia.org/wiki/Profit_margin"
     supports: "definition as a financial ratio measuring the percentage of profit earned in relation to revenue, showing how much profit is made per dollar of revenue"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ Tracking profit margin exposes whether pricing and unit costs actually sustain t
 
 ## Where the name comes from
 
-“Profit” is what remains after the relevant costs. “Margin” is the difference between what was earned and those costs. The source documents how the ratio is calculated and gives no origin for the phrase.
+“Profit” is what remains after the relevant costs. “Margin” is the difference between what was earned and those costs.
 
 ## Example
 

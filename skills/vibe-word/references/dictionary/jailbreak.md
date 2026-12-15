@@ -21,7 +21,6 @@ sources:
   - title: "OWASP GenAI: LLM01:2025 Prompt Injection"
     url: "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
     supports: "jailbreaking is a form of prompt injection in which the attacker provides inputs that cause the model to disregard its safety protocols entirely; the two terms are often used interchangeably; effective prevention requires ongoing updates to the model's training and safety mechanisms"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ Models are trained to follow rules and to follow instructions, and both come fro
 OWASP says jailbreaking is a form of prompt injection that makes the model disregard its safety protocols. It notes that prompts and input handling can help, but real prevention needs ongoing updates to the model's training and safety mechanisms. So an app should not rely on the model alone to hold the line.
 
 ## Where the name comes from
-The word is borrowed from "jailbreaking" a device, which means removing the limits its maker put on it. For models, the limits are the safety rules. The OWASP page describes the idea. The sources I opened do not document who first applied the word to language models.
+The word is borrowed from "jailbreaking" a device, which means removing the limits its maker put on it. For models, the limits are the safety rules.
 
 ## When prompting AI
 For your own AI feature, put real limits in the backend: permissions, tool access and data filters. Do not rely on a prompt line.

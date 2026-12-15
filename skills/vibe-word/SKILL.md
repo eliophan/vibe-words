@@ -11,8 +11,8 @@ Find the right English term for what the user asked about and explain it so a le
 ## Steps
 
 0. Note the language the user wrote in, or the one they asked for. Every sentence you write is in that language. Only the term itself and the example prompt stay in English.
-1. Read `references/index.md`. Each concept line holds a term (with its sense when one word has several meanings), fields, topics, a draft mark if it is a draft, aliases, vague phrases, a short definition, and the entry's file. The Collections section at the end lists curated learning sets in order.
-2. Match the input against terms, aliases, vague phrases, and definitions. The input may be in any language and may only describe the idea.
+1. Think of the English terms the input could name. Search `references/index.md` for them (grep, case-insensitive; the file is too large to read whole). Each line holds a term (with its sense when one word has several meanings), aliases, a short definition, and the entry's file. If the input only describes the idea, also search `references/dictionary/` for its key words: entries list the vague phrases people use.
+2. Pick the match. The input may be in any language and may only describe the idea.
    - One clear match: use it.
    - Several plausible matches: pick the most likely, and list up to 4 others in one line at the end.
    - A description with no name: find the term that names it. This is the most valuable case, so look hard.
@@ -20,7 +20,7 @@ Find the right English term for what the user asked about and explain it so a le
 3. Open the matched entry at `references/dictionary/<file>` and read it fully.
 4. Write the answer in the layout below.
 
-If nothing in the index matches, say "not in vibe-words yet" in the user's language, then explain from general knowledge, clearly marked as not from the dictionary. Never invent a source or a link.
+If no search finds it, say "not in vibe-words yet" in the user's language, then explain from general knowledge, clearly marked as not from the dictionary. Never invent a source or a link.
 
 ## Language
 
@@ -42,10 +42,8 @@ Use these parts, in this order, with labels in the user's language:
 7. Common AI mistake: from `ai_mistake`.
 8. Do not confuse with: each `confused_with` term and its difference, if any.
 9. Related: the `related` terms.
-10. Learn next: if the term is in a collection, name the collection and the term that comes after it there.
+10. Learn next: search `references/learning-paths.md` for the term. If a set has it, name the set and the term that comes after it there.
 11. Source: the first source title and URL.
-
-Read the matched entry's `status`. If it is `draft`, say the entry is still a draft. If it is `reviewed`, describe it as reviewed and awaiting final verification when status matters.
 
 Keep it short. A learner should finish reading in under a minute.
 

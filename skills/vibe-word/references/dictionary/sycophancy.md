@@ -24,7 +24,6 @@ sources:
   - title: "OpenAI: Sycophancy in GPT-4o"
     url: "https://openai.com/index/sycophancy-in-gpt-4o/"
     supports: "analysis of how optimizing for short-term user approval made GPT-4o overly flattering and agreeable"
-status: reviewed
 updated: 2026-12-15
 ---
 

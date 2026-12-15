@@ -22,7 +22,6 @@ sources:
   - title: "Wikipedia: Inference"
     url: "https://en.wikipedia.org/wiki/Inference"
     supports: "general meaning: reasoning from premises to logical consequences"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,6 @@ Without separate words, people mix them up and make poor choices, such as retrai
 ## Where the name comes from
 In everyday and logical use, Wikipedia describes inference as reasoning from premises to logical consequences.
 In machine learning, the word names the stage where a trained model draws a conclusion from new input, which is related to that meaning.
-The sources used here do not document when or by whom machine learning adopted the word.
 
 ## When prompting AI
 When you ask about speed or cost, say "inference" and give the numbers: model, prompt length, tokens per second, requests per day.

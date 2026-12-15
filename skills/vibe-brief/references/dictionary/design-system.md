@@ -18,7 +18,6 @@ sources:
   - title: "Design Systems 101 — Nielsen Norman Group"
     url: "https://www.nngroup.com/articles/design-systems-101/"
     supports: "Defines design systems, their standards and reusable parts, and how they help teams work consistently at scale."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ A design system gives teams reusable parts and rules for using them. It is like 
 Different teams face the same interface decisions on different pages. When each solves them alone, the product accumulates small differences and each fix has more places to land.
 
 ## Where the name comes from
-Design covers decisions about appearance and behavior. System means those decisions, rules, and resources work together. The source describes the practice and leaves the phrase's history open.
+Design covers decisions about appearance and behavior. System means those decisions, rules, and resources work together.
 
 ## When prompting AI
 Point the AI to the system's docs and code. Name the components or tokens it should use and ask it to flag missing patterns before adding replacements.

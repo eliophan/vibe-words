@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: GitHub Copilot"
     url: "https://en.wikipedia.org/wiki/GitHub_Copilot"
     supports: "documents GitHub Copilot, an AI coding assistant announced by GitHub in 2021"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ A copilot is an AI assistant that sits beside you inside your editor or app, off
 Many tasks—writing code, drafting emails, analyzing spreadsheets—involve constant small decisions where a human wants fast help without handing over full control. The copilot model keeps the human in the loop on every edit so mistakes are caught immediately.
 
 ## Where the name comes from
-"Copilot" comes from aviation, where a co-pilot assists the main pilot in flying an aircraft. GitHub used it as the name of its AI coding assistant, announced in 2021. Whether that product made the generic word common is not documented in the cited sources.
+"Copilot" comes from aviation, where a co-pilot assists the main pilot in flying an aircraft. GitHub used it as the name of its AI coding assistant, announced in 2021.
 
 ## When prompting AI
 When you want copilot-style help rather than sweeping autonomous edits, tell the AI to work step by step, propose small diffs, and pause for your review before moving to the next file.

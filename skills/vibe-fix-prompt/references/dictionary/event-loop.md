@@ -17,7 +17,6 @@ sources:
   - title: "Node.js, The Node.js event loop"
     url: "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick"
     supports: "The repeating loop, callback queues, and support for non-blocking I/O."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ The event loop repeatedly takes ready work, such as a timer or an I/O callback, 
 Network packets, timers, and other notifications become ready at times the program cannot predict. The runtime needs a way to decide when each callback can use the JavaScript thread. Repeatedly checking for ready work lets many operations share that thread.
 
 ## Where the name comes from
-An *event* is something the program can react to, and a *loop* repeats. Node.js describes the cycle of checking queues and running callbacks. The history of the name is not documented there.
+An *event* is something the program can react to, and a *loop* repeats. Node.js describes the cycle of checking queues and running callbacks.
 
 ## When prompting AI
 Name the runtime and the work that holds the thread, such as a synchronous read or a long calculation.

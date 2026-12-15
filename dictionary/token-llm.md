@@ -25,7 +25,6 @@ sources:
   - title: "Claude Docs: Pricing"
     url: "https://platform.claude.com/docs/en/about-claude/pricing"
     supports: "billing based on input and output tokens"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -45,7 +44,6 @@ Smaller pieces, down to characters or bytes in some models, let the tokenizer ha
 "Token" comes from Old English *tācn*, meaning "sign" or "symbol".
 In computing, a "token" is a unit that software identifies and processes.
 A language-model tokenizer produces these units from text.
-The cited sources do not trace who first used the term for language models.
 
 ## When prompting AI
 Give length limits in tokens or words, not "short" or "long".

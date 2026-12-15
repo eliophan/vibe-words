@@ -16,7 +16,6 @@ sources:
   - title: "Claude Code Docs: How Claude remembers your project"
     url: "https://code.claude.com/docs/en/memory"
     supports: "CLAUDE.md files hold persistent instructions for a project, and the place to write down what you would otherwise re-explain."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Think of briefing a new teammate on their first day.
 An AI can read the files and messages it has access to. It may miss decisions made in meetings or discussions it cannot see. Without them the AI fills gaps with common defaults, which may be wrong for you.
 
 ## Where the name comes from
-It combines "project" with "context", the information around the task. The cited page does not document this phrase.
+It combines "project" with "context", the information around the task.
 
 ## When prompting AI
 Write the goal, users, stack, hard constraints and what is out of scope in a few lines. Put lasting facts in a rules file your tool loads.

@@ -16,7 +16,6 @@ sources:
   - title: "MDN: max-width"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/max-width"
     supports: "max-width sets the maximum width of an element and prevents the used width from being larger; it overrides width, and min-width overrides max-width."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Picture a rubber band around a stack of papers. The stack may be smaller, but ne
 Browser windows range from a phone to an ultrawide screen. If content stretches to the full width, lines of text get too long to read and layouts look empty at the sides. A fixed width fixes this but breaks on small screens. max-width gives a limit and still allows shrinking.
 
 ## Where the name comes from
-The name is literal: the maximum width. The MDN page documents the CSS property, and its history is not documented there.
+The name is literal: the maximum width.
 
 ## When prompting AI
 Give the number and the unit (`1100px`, `70ch`), say how to center, and name the side padding on small screens. Use `ch` for text, since it follows font size.

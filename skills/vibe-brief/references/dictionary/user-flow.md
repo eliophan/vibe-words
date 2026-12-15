@@ -15,7 +15,6 @@ sources:
   - title: "What is a user flow? — Figma"
     url: "https://www.figma.com/resource-library/user-flow/"
     supports: "Describes the steps and decisions a user takes to reach a goal and shows how to map them."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A user flow follows a goal from a starting point through actions and decisions. 
 Teams can design screens one at a time and miss the transitions between them. A user can reach a good screen at the wrong point or arrive at a dead end when a choice changes their route.
 
 ## Where the name comes from
-User names the person taking the steps. Flow describes how those steps connect. The source does not trace the phrase's history.
+User names the person taking the steps. Flow describes how those steps connect.
 
 ## When prompting AI
 Give the start, goal, decisions, and failures to include. Ask for the screens and transitions so the AI accounts for the route between individual pages.

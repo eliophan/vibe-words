@@ -22,7 +22,6 @@ sources:
   - title: "Claude Docs: Streaming messages"
     url: "https://platform.claude.com/docs/en/build-with-claude/streaming"
     supports: "streaming responses from the Messages API"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -41,7 +40,6 @@ The new cost is more complex code: partial text, errors in the middle, and cance
 ## Where the name comes from
 "Streaming" comes from the older use for media. Wikipedia describes streaming media as data sent as a stream of packets that is played in real time or near real time, in contrast to downloading a whole file first.
 The image is a flowing stream of small parts. Applying it to model output follows the same idea.
-The sources used here do not document who first used it for language models.
 
 ## When prompting AI
 Say how the stream is read (server-sent events, for example), what to do with partial text, and how the user can stop it.

@@ -17,7 +17,6 @@ sources:
   - title: "Playwright: Test retries"
     url: "https://playwright.dev/docs/test-retries"
     supports: "failing tests are retried until they pass or until the maximum number of retries; by default failing tests are not retried; useful when a test is flaky"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ But retries do not remove the cause. Used alone, they hide real flaky behavior a
 
 ## Where the name comes from
 A retry is an attempt again. The setting applies that to failing tests.
-The cited page documents the feature but does not trace the name.
 
 ## When prompting AI
 Say how many retries, where they apply (for example CI only), and that passes-after-retry must be reported as flaky.

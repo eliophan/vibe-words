@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: OWASP"
     url: "https://en.wikipedia.org/wiki/OWASP"
     supports: "name expansion; founded by Mark Curphey in 2001; Top Ten first published in 2003; editions list; Web renamed Worldwide in 2023"
-status: reviewed
 updated: 2026-12-15
 ---
 

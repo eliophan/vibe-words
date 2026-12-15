@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-movements"
     supports: "Curved camera path around a subject"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ The subject and the camera can both turn to reveal another side. Moving the came
 
 ## Where the name comes from
 
-Arc means part of a curve. It describes the path the camera takes around the subject. The source does not date the phrase.
+Arc means part of a curve. It describes the path the camera takes around the subject.
 
 ## When prompting AI
 

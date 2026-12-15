@@ -13,7 +13,6 @@ sources:
   - title: "Google Cloud guide to generating videos from an image"
     url: "https://cloud.google.com/vertex-ai/generative-ai/docs/video/generate-videos-from-an-image"
     supports: "Generating a video from a supplied image"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A text-only description can miss details of a chosen shot. The still gives the g
 
 ## Where the name comes from
 
-The name states the input format (image) and the output format (video). The source does not document the history of the phrase.
+The name states the input format (image) and the output format (video).
 
 ## When prompting AI
 

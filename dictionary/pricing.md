@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Pricing"
     url: "https://en.wikipedia.org/wiki/Pricing"
     supports: "definition as the process whereby a business sets and displays the price for its products and services, taking into account costs, marketplace, competition, and quality"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,6 @@ A price has to account for what customers are willing to pay and what it costs t
 ## Where the name comes from
 
 "Pricing" is the noun form of the verb "to price" (to set a price on something).
-The cited source does not document a special origin for the term.
 
 ## When prompting AI
 

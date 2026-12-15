@@ -16,7 +16,6 @@ sources:
   - title: "Android Developers: Support multi-window mode"
     url: "https://developer.android.com/develop/ui/compose/layouts/adaptive/support-multi-window-mode"
     supports: "Multi-window mode lets two apps appear side by side or one above the other in split-screen mode."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Think of a desk where you have a book open on one side and a notebook on the oth
 Many tasks need two things at once: a list and its details, a source and its preview. Switching back and forth makes people lose track. Showing both removes the switch, as long as the screen is wide enough.
 
 ## Where the name comes from
-The words are plain: the screen is split into parts. Android documentation uses "split-screen mode" for two apps shown side by side or one above the other. The history of the term is not documented in the listed source.
+The words are plain: the screen is split into parts. Android documentation uses "split-screen mode" for two apps shown side by side or one above the other.
 
 ## When prompting AI
 Say which content goes in each pane, the widths, whether the divider can move, and what happens on narrow screens (stack, or show one pane at a time).

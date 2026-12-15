@@ -17,7 +17,6 @@ sources:
   - title: "MDN: Window unhandledrejection event"
     url: "https://developer.mozilla.org/en-US/docs/Web/API/Window/unhandledrejection_event"
     supports: "event sent to the global scope when a Promise with no rejection handler is rejected; useful for debugging and fallback handling"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ The result is a message far from the cause, or in some runtimes a crash.
 
 ## Where the name comes from
 A Promise is rejected when it fails, and the rejection is unhandled when no handler is attached.
-The cited MDN page names the event but does not trace the wording.
 
 ## When prompting AI
 Paste the exact console line and ask the AI to find the promise with no handler, using the stack trace.

@@ -20,7 +20,6 @@ sources:
   - title: "Shot (filmmaking)"
     url: "https://en.wikipedia.org/wiki/Shot_(filmmaking)"
     supports: "Shot scales, including long and wide framing"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ A subject can fill a frame by default. The environment needs enough space in the
 
 ## Where the name comes from
 
-Wide describes the amount of the scene in view, and shot means one view. The sources do not date the phrase.
+Wide describes the amount of the scene in view, and shot means one view.
 
 ## When prompting AI
 

@@ -24,7 +24,6 @@ sources:
   - title: "Wikipedia: Publish–subscribe pattern"
     url: "https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern"
     supports: "pub/sub is a sibling of the message queue paradigm; publications are routed to matching subscriptions"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,7 @@ A sender leaves a message and continues. A receiver can pick it up later, like a
 Senders and receivers may run at different speeds or be available at different times. A queue holds work between them so that the sender can hand it off without waiting for processing to finish.
 
 ## Where the name comes from
-"Message" means a unit of data sent to a receiver. "Queue" here means a place for messages to wait for pickup. The cited sources do not identify a first use of the term.
+"Message" means a unit of data sent to a receiver. "Queue" here means a place for messages to wait for pickup.
 
 ## When prompting AI
 Say what happens on failure: retries, a dead-letter queue, a maximum attempts count.

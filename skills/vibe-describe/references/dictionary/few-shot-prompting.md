@@ -28,7 +28,6 @@ sources:
   - title: "Wikipedia: Prompt engineering"
     url: "https://en.wikipedia.org/wiki/Prompt_engineering"
     supports: "few-shot prompting as a prompt engineering technique"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -46,7 +45,6 @@ Showing examples in the prompt gives the model that quick guidance at the time y
 ## Where the name comes from
 The title of the 2020 GPT-3 paper, "Language Models are Few-Shot Learners", made the phrase widely known.
 In it, "few-shot" means the model gets only a few examples of the task. A "shot" is one example.
-The sources used here do not trace the older use of "shot" in machine learning.
 
 ## When prompting AI
 Give two to five examples that are correct and varied, in the exact output format you want.

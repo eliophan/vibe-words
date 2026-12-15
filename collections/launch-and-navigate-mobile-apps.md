@@ -5,7 +5,6 @@ summary: Build mobile screens that open, fit the device, and take users to the r
 level: beginner
 terms: [hot-reload, splash-screen, safe-area, touch-target, adaptive-layout, app-lifecycle, deep-link]
 path: { track: app, step: 1 }
-status: reviewed
 updated: 2026-12-15
 ---
 

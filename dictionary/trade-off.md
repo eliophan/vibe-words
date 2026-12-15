@@ -17,7 +17,6 @@ sources:
   - title: "OpenStax, How Individuals Make Choices Based on Their Budget Constraint"
     url: "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint"
     supports: "A limited budget creates trade-offs because getting more of one thing can mean giving up some of another."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ A trade-off means you cannot have everything. If you pick one thing, you give up
 Resources are limited: time, money, memory, attention. Two good goals often use the same resource, so improving one takes from the other. A choice that looks free usually moves the cost somewhere you have not looked yet.
 
 ## Where the name comes from
-“Trade” refers to an exchange. In a trade-off, getting more of one thing can mean giving up some of another. OpenStax describes this use in economics. The history of the word is not documented in the chapter.
+“Trade” refers to an exchange. In a trade-off, getting more of one thing can mean giving up some of another.
 
 ## When prompting AI
 Ask for the trade-offs of each option, not only a winner. Name the criteria that matter to you, such as speed, cost, or effort to change later. Ask the AI to state what you give up with its recommendation.

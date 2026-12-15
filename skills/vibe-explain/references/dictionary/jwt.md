@@ -22,7 +22,6 @@ sources:
   - title: "RFC 8725: JSON Web Token Best Current Practices"
     url: "https://www.rfc-editor.org/rfc/rfc8725.html"
     supports: "best practices for selecting algorithms and validating issuer, subject and audience"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ For a trust decision, verify the token and check that its claims fit the applica
 
 ## Where the name comes from
 JWT stands for JSON Web Token. RFC 7519 defines a compact, URL-safe format that represents claims as a JSON object and suggests pronouncing JWT like "jot".
-The RFC does not explain why each word was chosen. Plainly, "JSON" is the data format, "Web" points to web use, and "Token" is a small item that stands for something else.
+Plainly, "JSON" is the data format, "Web" points to web use, and "Token" is a small item that stands for something else.
 
 ## When prompting AI
 Ask the server to verify the signature with a trusted issuer's key and a fixed algorithm, check the expiry and audience, and confirm that the issuer and subject are valid for the application.

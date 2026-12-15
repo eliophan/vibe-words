@@ -4,7 +4,6 @@ slug: steer-edit-and-extend-ai-images
 summary: How to edit parts of an image, control layout and style, keep a character, and bring images to life.
 level: intermediate
 terms: [inpainting, outpainting, upscaling, controlnet, style-reference, lora, character-consistency, image-to-video]
-status: draft
 updated: 2026-12-15
 ---
 

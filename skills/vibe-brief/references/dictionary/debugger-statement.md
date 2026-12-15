@@ -23,7 +23,6 @@ sources:
   - title: "Chrome DevTools: Pause your code with breakpoints"
     url: "https://developer.chrome.com/docs/devtools/javascript/breakpoints"
     supports: "debugger in code is equivalent to a line-of-code breakpoint set in your code"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -38,7 +37,6 @@ The cost is that it is part of the source, so it can be committed by mistake.
 
 ## Where the name comes from
 The statement invokes the debugger, so the keyword is the name of the tool it calls.
-The cited sources do not give a history of the keyword.
 
 ## Example
 ```js

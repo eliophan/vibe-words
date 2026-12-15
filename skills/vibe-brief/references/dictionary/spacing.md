@@ -18,7 +18,6 @@ sources:
   - title: "Spacing — Carbon Design System"
     url: "https://carbondesignsystem.com/elements/spacing/overview/"
     supports: "Defines spacing between elements and explains margins, padding, and shared spacing scales."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ Spacing helps readers see what belongs together. Think of books grouped close on
 Readers infer structure from distance before they read the labels. If each gap is the same, nearby items compete for the same apparent connection.
 
 ## Where the name comes from
-Space is the open area around or between things. Spacing describes how that area is distributed. The source does not trace the term's history.
+Space is the open area around or between things. Spacing describes how that area is distributed.
 
 ## When prompting AI
 Give the gaps within groups and between groups separately. Say when to reuse a spacing scale and when the gap should change with screen width.

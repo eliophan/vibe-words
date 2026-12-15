@@ -17,7 +17,6 @@ sources:
   - title: "Key light"
     url: "https://en.wikipedia.org/wiki/Key_light"
     supports: "Use of fill light to soften shadows from the key"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ The main light may leave some details too dark to see. A weaker second source ca
 
 ## Where the name comes from
 
-Fill describes adding light to an area the main source leaves in shadow. The sources do not date the name.
+Fill describes adding light to an area the main source leaves in shadow.
 
 ## When prompting AI
 

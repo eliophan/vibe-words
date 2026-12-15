@@ -27,7 +27,6 @@ sources:
   - title: "Wikipedia: Hash function"
     url: "https://en.wikipedia.org/wiki/Hash_function"
     supports: "definition; everyday meaning of hash as chop up or make a mess; Luhn memo of 1953; word in print in the late 1960s"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -45,7 +44,7 @@ OWASP recommends a slow, tunable password hash to make every guess cost more. Fa
 ## Where the name comes from
 Hash: the everyday meaning of "hash" is to chop up or make a mess of something, which fits a function that scrambles its input.
 Wikipedia says Knuth found that Hans Peter Luhn of IBM seems to have first used the idea, in a memo of January 1953, and that the word itself appeared in print in the late 1960s.
-Salt: the cited sources define a salt and describe early Unix salts. The reason for the name is undocumented in these sources.
+Salt: a salt is random data added to each password before hashing. Early Unix systems already used salts.
 
 ## When prompting AI
 Ask for Argon2id, or scrypt if Argon2id is unavailable. Ask the library to generate a fresh salt for each password hash.

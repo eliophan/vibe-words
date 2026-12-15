@@ -19,7 +19,6 @@ sources:
   - title: "Git reference for git merge"
     url: "https://git-scm.com/docs/git-merge"
     supports: "Integration of changes from diverged histories and the fast-forward case."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A merge combines the work done on two lines of history. It is like producing one
 Branches give people room to work separately, so their changes can end up in different descendants of the same starting version. Replacing the target files with the source files can drop work from the target. Git uses history to integrate changes from both sides.
 
 ## Where the name comes from
-To merge is to join things that were separate. In Git, those things are lines of development. The cited documentation does not give a naming history for this usage.
+To merge is to join things that were separate. In Git, those things are lines of development.
 
 ## When prompting AI
 Name the source and target branches and any merge method your project requires. Tell the AI what to test on the result and when it should stop for a conflict.

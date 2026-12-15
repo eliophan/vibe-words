@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Single source of truth"
     url: "https://en.wikipedia.org/wiki/Single_source_of_truth"
     supports: "definition: every data element is mastered or edited in only one place; read-only copies are allowed"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,6 @@ The root problem is competing authority, not the existence of copies. Lag betwee
 ## Where the name comes from
 The phrase is plain English: one *source* (where a fact is mastered) that is *the truth* (the value everyone trusts).
 Wikipedia describes it as structuring information models and data schemas so that every data element is mastered, or edited, in only one place.
-The sources I opened do not name who first used the phrase, so its history is not documented here.
 
 ## When prompting AI
 Name the authority for the field and which paths may update it. If callers read a cache or copy, say how it is refreshed and how stale it may be.

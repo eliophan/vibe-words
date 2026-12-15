@@ -19,7 +19,6 @@ sources:
   - title: "Visual Studio Code Docs: Integrated terminal"
     url: "https://code.visualstudio.com/docs/terminal/basics"
     supports: "An example of an editor with a terminal inside it that runs commands such as git."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Writing software needs many separate jobs: editing text, building the program, r
 An IDE joins these jobs so that the editor knows about the build and the debugger knows about the code.
 
 ## Where the name comes from
-The name describes the idea: a development environment (the place where you build software) that is integrated (joined into one tool). The sources do not name who first used the term.
+The name describes the idea: a development environment (the place where you build software) that is integrated (joined into one tool).
 
 ## When prompting AI
 Tell the AI which IDE you use and its version if it matters. Then answers can use the right menus, shortcuts and settings. If the IDE has an AI agent, say so, and say whether the AI should only explain or may edit your files.

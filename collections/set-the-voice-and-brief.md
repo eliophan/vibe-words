@@ -5,7 +5,6 @@ summary: How to steer an AI away from generic copy by defining your reader, voic
 level: beginner
 terms: [target-audience-persona, brand-voice, tone-of-voice, style-guide, content-brief, few-shot-prompting, readability]
 path: { track: ai-writing-marketing, step: 1 }
-status: reviewed
 updated: 2026-12-15
 ---
 

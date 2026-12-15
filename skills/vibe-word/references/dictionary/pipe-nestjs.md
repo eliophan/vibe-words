@@ -15,7 +15,6 @@ sources:
   - title: "NestJS, Pipes"
     url: "https://docs.nestjs.com/pipes"
     supports: "Validation and transformation of arguments before they reach route handlers."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A pipe takes input such as a query parameter, checks it or converts it, and pass
 HTTP requests carry values from outside the application. A TypeScript annotation alone cannot turn a string into a number or verify a request was formed correctly. A pipe handles those runtime checks at the point where Nest prepares a handler's arguments.
 
 ## Where the name comes from
-An ordinary *pipe* carries something between points. In NestJS, the input passes through a validation or transformation step on its way to the handler. The NestJS guide documents those steps. The history of the label is not documented there.
+An ordinary *pipe* carries something between points. In NestJS, the input passes through a validation or transformation step on its way to the handler.
 
 ## When prompting AI
 Name the parameter or DTO, its required runtime type, and example values that must be accepted and rejected.

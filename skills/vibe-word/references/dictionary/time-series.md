@@ -21,7 +21,6 @@ sources:
   - title: "NIST/SEMATECH e-Handbook: Introduction to Time Series Analysis"
     url: "https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc4.htm"
     supports: "time series methods take into account possible internal structure in the data, such as dependence between neighboring points"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,6 @@ A random split can also give a forecast model data from after the date it is mea
 
 ## Where the name comes from
 A series is a sequence. Here, the observations are indexed by time.
-The history of the name is undocumented in these sources.
 
 ## Example
 Sales are 100, 110, 120, 130 in four months. A random split could train on month 4 and "predict" month 2. A time-ordered split trains on months 1 to 3 and tests on month 4.

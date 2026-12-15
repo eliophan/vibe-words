@@ -4,7 +4,6 @@ slug: talking-to-ai-models
 summary: The words for what you send to a model, how it answers, and the settings that change the answer.
 level: beginner
 terms: [prompt-llm, system-prompt, rageprompt, few-shot-prompting, chain-of-thought, inference-llm, temperature-llm, streaming-llm]
-status: reviewed
 updated: 2026-12-15
 ---
 

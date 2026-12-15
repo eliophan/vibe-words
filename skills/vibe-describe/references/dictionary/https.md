@@ -24,7 +24,6 @@ sources:
   - title: "Wikipedia: HTTPS"
     url: "https://en.wikipedia.org/wiki/HTTPS"
     supports: "expands the name as Hypertext Transfer Protocol Secure; HTTP over an encrypted TLS connection"
-status: reviewed
 updated: 2026-12-15
 ---
 

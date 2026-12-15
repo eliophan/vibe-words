@@ -23,7 +23,6 @@ sources:
   - title: "Martin Fowler, Test Double"
     url: "https://martinfowler.com/bliki/TestDouble.html"
     supports: "Describes stubs as test doubles that return canned answers."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ A stub gives the code a predictable answer during a test. It is like a practice 
 External services can change data or be unavailable, making their results hard to reproduce. They can also make uncommon conditions such as an empty response hard to arrange on purpose.
 
 ## Where the name comes from
-In Martin Fowler's 2006 summary of Gerard Meszaros's test-double vocabulary, stub names a substitute that returns canned answers; the cited page does not document why the word was originally chosen.
+In Martin Fowler's 2006 summary of Gerard Meszaros's test-double vocabulary, stub names a substitute that returns canned answers.
 
 ## When prompting AI
 Name the dependency and the exact response to return for each case. Specify the behavior you want to observe in the code receiving it.

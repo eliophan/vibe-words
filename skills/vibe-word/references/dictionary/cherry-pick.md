@@ -20,7 +20,6 @@ sources:
   - title: "Wiktionary on cherry-pick"
     url: "https://en.wiktionary.org/wiki/cherry-pick"
     supports: "Fruit-picking metaphor for choosing selected items."
-status: reviewed
 updated: 2026-12-15
 ---
 

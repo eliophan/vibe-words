@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Minimal reproducible example"
     url: "https://en.wikipedia.org/wiki/Minimal_reproducible_example"
     supports: "a minimal reproducible example (MRE) as code and data that let a bug be demonstrated and reproduced"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Reproducing the failure first turns a mystery into a concrete test that fails be
 
 ## Where the name comes from
 "Reproduce" is everyday English meaning to produce or cause something again—joining *re-* ("again") and *produce* ("bring forth").
-In software debugging, it became standard shorthand for triggering a bug reliably, often shortened to "repro"; its exact first use in computing is not documented.
+In software debugging, it became standard shorthand for triggering a bug reliably, often shortened to "repro".
 
 ## When prompting AI
 Tell the AI: "reproduce this bug with a failing test before proposing any fix."

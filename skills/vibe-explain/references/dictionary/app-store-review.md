@@ -13,7 +13,6 @@ sources:
   - title: "Apple App Review Guidelines"
     url: "https://developer.apple.com/app-store/review/guidelines/"
     supports: "Apple's submission guidelines, including build completeness and access for reviewers."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ Apple's App Review checks submitted apps and updates against its guidelines. A r
 The marketplace evaluates a submission from outside the developer's environment. A working local build can still be impossible to assess if the account, backend, or submission details needed to use it are missing.
 
 ## Where the name comes from
-App store names the marketplace that distributes apps, and review describes its evaluation of a submission. The source does not document the history of the phrase.
+App store names the marketplace that distributes apps, and review describes its evaluation of a submission.
 
 ## When prompting AI
 Name the store and build. Ask the AI to prepare access and reproduction steps for features behind sign-in, then verify the steps from a fresh install.

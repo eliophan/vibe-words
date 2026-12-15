@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Bus factor"
     url: "https://en.wikipedia.org/wiki/Bus_factor"
     supports: "definition as the minimum number of team members who must suddenly disappear before a project stalls; origin from 'in case they get hit by a bus'; synonyms 'lottery factor' and 'truck factor'"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Over months, that person accumulates undocumented mental knowledge that lives no
 Measuring the bus factor turns a vague worry into a concrete goal: pair, review code, automate scripts, and write runbooks until no single person is a bottleneck.
 
 ## Where the name comes from
-The phrase comes from the darkly humorous question 'what if they get hit by a bus?'. Wikipedia lists 'lottery factor' and 'truck factor' as other names. An early example is a 1994 Python mailing-list post asking what would happen to the language if Guido van Rossum were hit by a bus. 'Truck number' appears in pattern-language writing from 1994 onward. No single coiner is documented.
+The phrase comes from the darkly humorous question 'what if they get hit by a bus?'. Wikipedia lists 'lottery factor' and 'truck factor' as other names. An early example is a 1994 Python mailing-list post asking what would happen to the language if Guido van Rossum were hit by a bus. 'Truck number' appears in pattern-language writing from 1994 onward.
 
 ## When prompting AI
 Say "raise the bus factor of this repo" when asking an AI to turn cryptic scripts or configs into clear onboarding docs and runbooks.

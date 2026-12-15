@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Solution stack"
     url: "https://en.wikipedia.org/wiki/Solution_stack"
     supports: "explains a software stack as the layered components needed to run a complete application from database to user interface"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ Full-stack means working across every layer of an application—from the buttons
 Most user-facing features touch more than one layer: adding a "Save" button needs UI state, an API endpoint, an authorization check, and a database column. Naming "full-stack" makes clear that a task or tool spans the whole vertical slice rather than stopping at the interface or the server.
 
 ## Where the name comes from
-Software systems are often drawn as a vertical "stack" of layers (database at the bottom, server in the middle, UI on top). "Full-stack" means covering the whole stack from top to bottom; the cited source does not name a single coiner.
+Software systems are often drawn as a vertical "stack" of layers (database at the bottom, server in the middle, UI on top). "Full-stack" means covering the whole stack from top to bottom.
 
 ## When prompting AI
 When asking for a full-stack change, list each layer explicitly (schema/migration, backend endpoint, frontend UI, and tests) and ask the AI to build and verify them in order—database and API first, then UI—so nothing gets left mocked out.

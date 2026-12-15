@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia on blast radius"
     url: "https://en.wikipedia.org/wiki/Blast_radius"
     supports: "Literal area affected by an explosion."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A blast radius describes how far a failure can spread. It is like tracing which 
 Two services can look separate while depending on the same component. A failure in that component can cross service or team boundaries and affect more users than the change itself suggests. Knowing the scope helps a team choose where to put isolation.
 
 ## Where the name comes from
-A literal blast radius describes the reach of an explosion. In operations, the image describes the reach of a failure through the systems that depend on the affected part. The cited documentation does not give a naming history for this usage.
+A literal blast radius describes the reach of an explosion. In operations, the image describes the reach of a failure through the systems that depend on the affected part.
 
 ## When prompting AI
 Tell the AI which change or failure to assume and what counts as impact. Ask it to trace upstream and downstream dependencies and name the limits of its evidence.

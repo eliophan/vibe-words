@@ -18,7 +18,6 @@ sources:
   - title: "Wiktionary: prerequisite"
     url: "https://en.wiktionary.org/wiki/prerequisite"
     supports: "definition as something required as a prior condition of something else, and specifically a course or topic that must be completed before another can be started"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,7 +35,6 @@ Naming prerequisites lets a learner fill missing gaps first instead of feeling s
 ## Where the name comes from
 
 The word combines "pre-" (before) and "requisite" (something required), literally meaning "required beforehand."
-The cited source defines the word and its educational sense; it does not document when the word first entered English.
 
 ## When prompting AI
 

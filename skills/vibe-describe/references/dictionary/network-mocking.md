@@ -17,7 +17,6 @@ sources:
   - title: "Playwright: Mock APIs"
     url: "https://playwright.dev/docs/mock"
     supports: "page.route intercepts a request and fulfills it with custom data; no requests to the real API are made"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ Intercepting at the network edge keeps the page code real and fakes only the out
 
 ## Where the name comes from
 The word mocking comes from "mock", meaning imitation. Network mocking imitates the network's answers.
-The cited Playwright page documents routing and fulfilling requests but does not trace the name.
 
 ## When prompting AI
 Give the URL pattern, the status and the body to return. Ask for at least one error case, such as a 500 or a slow response.

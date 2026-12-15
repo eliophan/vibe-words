@@ -5,7 +5,6 @@ summary: Set up the player's starting view, make jumps more forgiving, and check
 level: intermediate
 terms: [spawn-point, camera-follow, state-machine, input-buffering, coyote-time, game-feel, playtest]
 path: { track: game, step: 2 }
-status: reviewed
 updated: 2026-12-15
 ---
 

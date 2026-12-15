@@ -19,7 +19,6 @@ sources:
   - title: "Google, Machine Learning Glossary"
     url: "https://developers.google.com/machine-learning/glossary"
     supports: "Lists numbers, text, images, video and audio as different modalities."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A multimodal model can work with several kinds of data as inputs, outputs or bot
 Real tasks mix kinds of information. A bug report has a screenshot, a log and a sentence. A model limited to text forces you to describe the picture in words and lose detail. Handling several kinds together removes that step.
 
 ## Where the name comes from
-A "modality" is a type of data, such as text or audio, and "multi" means more than one. Wikipedia and the Google glossary both use the word modality this way. They do not name a coiner for "multimodal".
+A "modality" is a type of data, such as text or audio, and "multi" means more than one. Wikipedia and the Google glossary both use the word modality this way.
 
 ## When prompting AI
 Attach the real image, audio or file instead of describing it. Say what to look at in it, such as "the red border on the email field". Check that your chosen model supports that kind of input.

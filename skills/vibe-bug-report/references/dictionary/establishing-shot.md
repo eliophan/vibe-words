@@ -17,7 +17,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Framing that establishes location and context at the start of a sequence"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ A close view rarely shows how places relate to each other. That makes a later ch
 
 ## Where the name comes from
 
-Establishing describes setting up where the scene takes place. The source does not date the phrase.
+Establishing describes setting up where the scene takes place.
 
 ## When prompting AI
 

@@ -2,7 +2,7 @@ import type { Navigate } from "@/components/dictionary"
 import { CopyBlock, Emphasize, Reveal, linker } from "@/components/essay"
 
 const INSTALL = "npx skills@latest add eliophan/vibe-words"
-const BUILD = "npm ci\nnode tools/vw.ts build --drafts\nmkdir -p /path/to/your-project/.claude/skills\ncp -R .cache/drafts/skills/* /path/to/your-project/.claude/skills/"
+const BUILD = "git clone https://github.com/eliophan/vibe-words\nmkdir -p /path/to/your-project/.claude/skills\ncp -R vibe-words/skills/* /path/to/your-project/.claude/skills/"
 // A hand-written example, not recorded output. Each skill appears once, in the order you would use them.
 const CHAIN = "/vibe-brief a way to save a draft of a post, then stop so I can answer your questions. Once I approve the brief, run /vibe-fix-prompt on the first step and make the change. If something breaks, write a /vibe-bug-report before trying a fix. Use /vibe-explain on any answer I don't follow"
 
@@ -48,9 +48,9 @@ export function QuickStart({ onNavigate }: { onNavigate: Navigate }) {
 
       <section aria-labelledby="qs-source">
         <h2 id="qs-source">Build from source</h2>
-        <p>Run these in the vibe-words repository. Replace the path with your own project.</p>
+        <p>Each skill folder already carries the dictionary, so copying the folders is enough. Replace the path with your own project.</p>
         <CopyBlock text={BUILD} />
-        <p className="es-note"><code>--drafts</code> is needed because no words are verified yet. Using an agent without skills? Give it <code>.cache/drafts/fallback/llms.txt</code> instead.</p>
+        <p className="es-note">Using an agent without skills? Give it <a href="/llms.txt">vibe-words.com/llms.txt</a> instead.</p>
       </section>
 
       <section aria-labelledby="qs-learn">

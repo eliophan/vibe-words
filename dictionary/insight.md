@@ -19,7 +19,6 @@ sources:
   - title: "Wiktionary: insight"
     url: "https://en.wiktionary.org/wiki/insight"
     supports: "understanding from identifying relationships or patterns, and the parts of the word"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Raw counts leave out the context people need to judge what matters. A drop in sa
 ## Where the name comes from
 
 The word combines "in" and "sight", literally meaning a look into the inside of something.
-Wiktionary defines it as deep inspection or extended understanding of relationships within a context; the cited source does not document when business analytics adopted the term.
+Wiktionary defines it as deep inspection or extended understanding of relationships within a context.
 
 ## When prompting AI
 

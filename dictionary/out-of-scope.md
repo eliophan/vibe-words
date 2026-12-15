@@ -20,7 +20,6 @@ sources:
   - title: "Atlassian, Project scope"
     url: "https://www.atlassian.com/work-management/project-management/project-scope"
     supports: "Documenting what is included and excluded in project scope."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Without explicit exclusions, contributors and AI agents often pull in nearby cha
 
 ## Where the name comes from
 
-Scope is the extent of the work. Something outside that extent is out of scope. The source does not document the history of the term.
+Scope is the extent of the work. Something outside that extent is out of scope.
 
 ## When prompting AI
 

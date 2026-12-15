@@ -13,7 +13,6 @@ sources:
   - title: "MDN Web Docs: 2D collision detection"
     url: "https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection"
     supports: "Describes using simple shapes and intersection tests to identify collisions between 2D game entities."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A game can test whether two rectangles overlap to tell whether the objects they 
 Drawing two objects in the same place does not tell the game that a player should pick up a coin or stop at a wall. Those rules need a geometric test. Simple shapes make it practical to do that test many times per update.
 
 ## Where the name comes from
-Collision is the contact or intersection being checked, and detection is the act of finding it. The source documents this usage. The history of the phrase is undocumented in that source.
+Collision is the contact or intersection being checked, and detection is the act of finding it.
 
 ## When prompting AI
 Name the objects that should be checked and what should happen on contact, such as stopping, scoring, or taking damage. For fast objects, ask to test a hit that crosses a target between two updates.

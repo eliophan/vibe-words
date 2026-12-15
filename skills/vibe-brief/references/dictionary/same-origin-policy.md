@@ -24,7 +24,6 @@ sources:
   - title: "web.dev: 'Same-site' and 'same-origin'"
     url: "https://web.dev/articles/same-site-same-origin"
     supports: "origin is a combination of a scheme, a hostname and a port; the page explains how same-site differs from same-origin"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,7 @@ You are often logged in to your email, bank or company tools in other tabs. With
 MDN says the policy helps isolate potentially malicious documents. It lets pages send requests and embed things across origins, but generally blocks reading the responses.
 
 ## Where the name comes from
-The name states the rule: scripts get access when the origin is the same. MDN explains the "scheme/host/port tuple" definition of an origin. The sources do not give the history of the policy's name.
+The name states the rule: scripts get access when the origin is the same. MDN explains the "scheme/host/port tuple" definition of an origin.
 
 ## When prompting AI
 When you see a cross-origin error, paste the exact browser message and the two URLs. Ask which part of the origin differs.

@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia: Exploratory testing"
     url: "https://en.wikipedia.org/wiki/Exploratory_testing"
     supports: "simultaneous learning, test design and test execution; term coined by Cem Kaner in 1984"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ A person or agent who adapts to what it sees can find those, and the findings ca
 
 ## Where the name comes from
 The testing is exploratory because it explores the product instead of following a script.
-The cited page says Cem Kaner coined the term in 1984.
+Cem Kaner coined the term in 1984.
 
 ## When prompting AI
 Give the AI a goal, a time limit and areas to cover, and ask for a log of each step with exact inputs and results.

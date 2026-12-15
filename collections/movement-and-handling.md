@@ -4,7 +4,6 @@ slug: movement-and-handling
 summary: "How characters, vehicles, and races respond to timing, speed, load, and small errors."
 level: intermediate
 terms: ["game-feel", "coyote-time", "input-buffering", "air-strafing", "momentum-preservation", "weight-transfer", "drift-forgiveness", "rubber-banding-racing", "active-ragdolls"]
-status: reviewed
 updated: 2026-12-15
 ---
 

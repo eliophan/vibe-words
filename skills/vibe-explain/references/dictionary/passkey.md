@@ -19,7 +19,6 @@ sources:
   - title: "MDN Web Docs: Passkeys"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Authentication/Passkeys"
     supports: "passkeys let users authenticate without entering passwords; a public/private key pair bound to a user's account on a site; the private key lives in an authenticator, the public key on the server; scope helps defend against phishing"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ A password is a shared secret: you and the site both know it. A leak on either s
 MDN explains that a passkey is a key pair instead of a shared secret, and that the private key stays in an authenticator on your device. A passkey is also tied to the site it was made for, which helps against phishing sites that look like the real one.
 
 ## Where the name comes from
-The word is a blend of "password" and "key", which fits what it replaces and how it works. The MDN page does not give the history of the term, so who coined it is not documented here.
+The word is a blend of "password" and "key", which fits what it replaces and how it works.
 
 ## When prompting AI
 Ask the AI to use the standard WebAuthn flow in the browser and a maintained server library. Do not let it invent its own scheme.

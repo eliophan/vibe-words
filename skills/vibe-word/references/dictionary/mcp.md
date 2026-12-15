@@ -24,7 +24,6 @@ sources:
   - title: "Anthropic: Introducing the Model Context Protocol"
     url: "https://www.anthropic.com/news/model-context-protocol"
     supports: "Anthropic open-sourced MCP as a universal standard replacing fragmented integrations"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -42,7 +41,6 @@ It also gives security a single place to look, because permissions and access ca
 ## Where the name comes from
 The three words describe the job: a *protocol* (an agreed set of rules for talking) about the *context* (the data and tools) that a *model* can use.
 Anthropic announced that it was open-sourcing the Model Context Protocol as a standard for connecting AI assistants to the systems where data lives.
-The sources do not explain why those words were chosen beyond that plain meaning.
 
 ## When prompting AI
 Name the server, the tools it exposes and what is allowed, such as read-only.

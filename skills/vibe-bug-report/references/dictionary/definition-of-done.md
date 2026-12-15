@@ -17,7 +17,6 @@ sources:
   - title: "The Scrum Guide"
     url: "https://scrumguides.org/scrum-guide.html"
     supports: "Defines the Definition of Done as the quality measures required for an Increment."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ A definition of done gives people the same test for whether work is complete. It
 People use finished to mean different things when quality checks are assumed. Code can look complete to its author while others still expect testing, accessibility checks, or documentation.
 
 ## Where the name comes from
-Definition of Done is the name used in the Scrum Guide for the quality measures an Increment must meet. The guide does not document the phrase's first use.
+Definition of Done is the name used in the Scrum Guide for the quality measures an Increment must meet.
 
 ## When prompting AI
 Give checks that can be observed or run. Name the evidence the AI should collect and ask it to say which checks are still pending.

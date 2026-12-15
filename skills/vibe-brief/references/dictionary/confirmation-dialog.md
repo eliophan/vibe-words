@@ -19,7 +19,6 @@ sources:
   - title: "MDN: Window confirm()"
     url: "https://developer.mozilla.org/en-US/docs/Web/API/Window/confirm"
     supports: "window.confirm() asks the browser to display a dialog and wait until the user confirms or cancels."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A bank asks "Send this payment of 5,000?" before it leaves your account. A confi
 Clicks are fast and sometimes wrong. For actions that destroy data or cost money, one wrong click is expensive. A pause lets the user catch a slip. But NN/g warns the pause loses value if used too often: people learn to click "OK" without reading.
 
 ## Where the name comes from
-"Confirm" means to check that something is right. The browser method `confirm()` has used the name for a long time, and NN/g uses "confirmation dialog" for the pattern. The sources do not give a date for the first use.
+"Confirm" means to check that something is right. The browser method `confirm()` has used the name for a long time, and NN/g uses "confirmation dialog" for the pattern.
 
 ## When prompting AI
 Say which actions need it (hard to undo ones only), what the title and buttons say, and which button is the default. Name the thing being deleted in the text. Prefer undo for easy-to-reverse actions.

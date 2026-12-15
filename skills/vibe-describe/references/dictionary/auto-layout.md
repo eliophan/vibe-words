@@ -17,7 +17,6 @@ sources:
   - title: "Figma Help: Guide to auto layout in Figma"
     url: "https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout"
     supports: "explains that auto layout arranges elements automatically using direction, spacing, padding, and alignment so designs adapt when content changes"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Auto layout is a Figma property you apply to a frame so its child layers arrange
 Static mockups break the moment real copy, translations, or dynamic lists replace placeholder text. Without rule-based spacing and sizing, designers have to reposition every layer manually and developers have to guess how elements should stretch or wrap in code.
 
 ## Where the name comes from
-The phrase combines "auto" (automatic) and "layout" (how elements are arranged). Figma Help documents the feature's behavior, and the cited source does not document who first coined the term.
+The phrase combines "auto" (automatic) and "layout" (how elements are arranged).
 
 ## When prompting AI
 Translate auto layout settings into concrete CSS flexbox or grid rules: name the direction (row or column), gap, padding, alignment, and whether each child should hug content or fill the container. That stops the AI from hardcoding fragile pixel sizes.

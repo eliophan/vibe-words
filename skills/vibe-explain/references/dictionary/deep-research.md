@@ -16,7 +16,6 @@ sources:
   - title: "OpenAI, Introducing deep research"
     url: "https://openai.com/index/introducing-deep-research/"
     supports: "Deep research in ChatGPT is an agentic capability that conducts multi-step research on the internet, finding, analyzing and synthesizing many online sources into a report; it can take many minutes."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Deep research is a mode where the AI plans a search, reads many pages, and write
 On a hard question, each source can raise a new question or point to a better source. Research tools can follow those leads, compare what they find and cite the evidence in a report.
 
 ## Where the name comes from
-“Deep” refers to the amount of investigation, and “research” means looking for evidence. OpenAI introduced a ChatGPT feature with this name in February 2025. The announcement does not document the history of the phrase.
+“Deep” refers to the amount of investigation, and “research” means looking for evidence. OpenAI introduced a ChatGPT feature with this name in February 2025.
 
 ## When prompting AI
 State the question, the scope, the number of options, and the format of the report. Ask for citations for each claim. Then open the sources yourself for anything that matters, because a report can still be wrong.

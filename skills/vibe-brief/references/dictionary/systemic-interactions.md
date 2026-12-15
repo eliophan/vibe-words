@@ -13,7 +13,6 @@ sources:
   - title: "Wikipedia, Emergent gameplay"
     url: "https://en.wikipedia.org/wiki/Emergent_gameplay"
     supports: "Explains how combinations of game systems create effects and play possibilities"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ The same water rule can extinguish a torch or soak a wooden crate. It is like a 
 One-off scripts require designers to predict every combination a player might try. Shared properties and rules let many combinations work and give players a basis for predicting the result.
 
 ## Where the name comes from
-Systemic means arising from systems. Interactions are the effects those systems have on each other. The history of the combined phrase is undocumented in the source.
+Systemic means arising from systems. Interactions are the effects those systems have on each other.
 
 ## When prompting AI
 Name the shared rules, their order, and a few combinations that should emerge. Ask the AI to exercise combinations the original scene did not need.

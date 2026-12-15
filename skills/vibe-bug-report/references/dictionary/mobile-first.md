@@ -17,7 +17,6 @@ sources:
   - title: "MDN Glossary: Mobile first"
     url: "https://developer.mozilla.org/en-US/docs/Glossary/Mobile_First"
     supports: "defines mobile first as a progressive-enhancement approach that prioritizes designing and developing for small screens before enriching for larger screens"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Mobile-first means designing and writing your base styles for narrow phone scree
 Shrinking a dense desktop layout down to a phone forces awkward compromises, overflowing tables, and tiny tap targets because secondary clutter was built in from the start. Starting with the tightest screen forces a clear content order and gives every device a working baseline before extras are added.
 
 ## Where the name comes from
-The phrase is literal: design for "mobile" screens "first," then scale up. MDN describes it as a form of progressive enhancement; the cited glossary entry does not document who coined the phrase.
+The phrase is literal: design for "mobile" screens "first," then scale up. MDN describes it as a form of progressive enhancement.
 
 ## When prompting AI
 Say "mobile-first" and list the exact breakpoints and layout changes—for example, single column by default, two columns at `768px`, and sidebar visible at `1024px`. Ask the AI to use `min-width` media queries and verify there is no horizontal scroll at `375px` width.

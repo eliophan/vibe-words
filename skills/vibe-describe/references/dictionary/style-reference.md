@@ -18,7 +18,6 @@ sources:
   - title: "Hugging Face Diffusers: IP-Adapter, style and layout control"
     url: "https://huggingface.co/docs/diffusers/using-diffusers/ip_adapter"
     supports: "shows using a style image with InstantStyle to guide color, texture and overall feel while controlling content and layout separately"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -33,7 +32,6 @@ An example image provides those visual details. A tool with style-specific contr
 
 ## Where the name comes from
 A reference is an example to work from, and style names the visual qualities you want it to guide.
-The history of the phrase is undocumented in these sources.
 
 ## When prompting AI
 Name the reference file, the visual qualities to carry over and the subject to generate.

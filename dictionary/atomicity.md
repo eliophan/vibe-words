@@ -19,7 +19,6 @@ sources:
   - title: "PostgreSQL, Transactions"
     url: "https://www.postgresql.org/docs/current/tutorial-transactions.html"
     supports: "Explains a transaction's all-or-nothing behavior and what rollback does."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ Atomicity makes a group of changes count as one outcome. It is like a booking th
 Programs commonly make changes in more than one step, and any step can fail. If an earlier change stays applied after a later one fails, the stored state can contradict the rules of the application.
 
 ## Where the name comes from
-Atomic describes a unit that is treated as indivisible. The PostgreSQL documentation calls an all-or-nothing transaction atomic and does not document the term's history.
+Atomic describes a unit that is treated as indivisible. The PostgreSQL documentation calls an all-or-nothing transaction atomic.
 
 ## When prompting AI
 Name the exact changes that must commit together and the boundary that provides the guarantee. Ask for a test where a later step fails and the earlier change is absent.

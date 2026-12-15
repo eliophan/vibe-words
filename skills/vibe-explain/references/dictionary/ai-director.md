@@ -13,7 +13,6 @@ sources:
   - title: "Mike Booth, The AI Systems of Left 4 Dead"
     url: "https://cdn.cloudflare.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf"
     supports: "Documents the AI Director, its estimates of survivor intensity, and its pacing controls"
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -26,7 +26,6 @@ sources:
   - title: "Martin Fowler: Practical Test Pyramid"
     url: "https://martinfowler.com/articles/practical-test-pyramid.html"
     supports: "role of integration tests between unit tests and UI end-to-end tests"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -42,7 +41,7 @@ Mocks reflect what you assume the other side does. Running the real parts togeth
 
 ## Where the name comes from
 "Integration" comes from the everyday word for combining separate parts into a whole.
-In software engineering, the term contrasts testing modules after they are combined with testing each module alone; its exact first coinage is not documented.
+In software engineering, the term contrasts testing modules after they are combined with testing each module alone.
 
 ## When prompting AI
 Say "integration test" and name the exact boundary you want tested, such as "API controller to test Postgres" or "checkout service to local Stripe mock server".

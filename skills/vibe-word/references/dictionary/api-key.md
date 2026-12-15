@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: API key"
     url: "https://en.wikipedia.org/wiki/API_key"
     supports: "defines an API key as a unique identifier passed to an API to authenticate a calling program, developer, or user"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ An API key is a unique secret string—like `sk_live_...`—that your app sends 
 API providers need to tell callers apart to enforce rate limits, bill usage, and block abuse without asking a human to type a username and password on every automated request. A key gives software a simple credential to attach to each call.
 
 ## Where the name comes from
-"API key" combines "API" with "key" in the everyday sense of a secret that unlocks access. Wikipedia documents the term's standard use across web services without tracing a single coiner.
+"API key" combines "API" with "key" in the everyday sense of a secret that unlocks access.
 
 ## When prompting AI
 Always tell the AI to load every API key from an environment variable on the backend, document only the variable name in `.env.example`, and never pass private keys into frontend code or git commits.

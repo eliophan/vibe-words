@@ -16,7 +16,6 @@ sources:
   - title: "Wiktionary, repurpose"
     url: "https://en.wiktionary.org/wiki/repurpose"
     supports: "Gives re- and purpose as the parts of the word and defines reuse for a different purpose."
-status: reviewed
 updated: 2026-12-15
 ---
 

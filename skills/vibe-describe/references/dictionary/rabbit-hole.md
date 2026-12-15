@@ -18,7 +18,6 @@ sources:
   - title: "Wiktionary: rabbit hole"
     url: "https://en.wiktionary.org/wiki/rabbit_hole"
     supports: "etymology from rabbit + hole; figurative sense referencing Lewis Carroll's Alice's Adventures in Wonderland"
-status: reviewed
 updated: 2026-12-15
 ---
 

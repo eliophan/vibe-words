@@ -19,7 +19,6 @@ sources:
   - title: "MDN Web Docs: Using CSS transitions"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transitions/Using_CSS_transitions"
     supports: "transition-delay waits before the transition begins"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ When many items move at once, the eye cannot follow them and the change looks li
 Without a limit, the delay adds up and the interface feels slow, so staggering needs a cap.
 
 ## Where the name comes from
-The history of the word as a design term is not documented in the sources used here. In ordinary English, to stagger is to arrange things so they do not happen at the same time.
+In ordinary English, to stagger is to arrange things so they do not happen at the same time.
 In CSS, use different `animation-delay` or `transition-delay` values to start the items at different times.
 
 ## When prompting AI

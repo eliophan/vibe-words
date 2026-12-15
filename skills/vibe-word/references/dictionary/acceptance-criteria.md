@@ -14,7 +14,6 @@ sources:
   - title: "Atlassian, Acceptance criteria"
     url: "https://www.atlassian.com/work-management/project-management/acceptance-criteria"
     supports: "Acceptance criteria describe predefined, measurable conditions a user story or task must meet to be accepted."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ A short goal leaves multiple reasonable interpretations. Observable conditions g
 
 ## Where the name comes from
 
-The words mean the conditions for accepting work. The source does not document the history of the term.
+The words mean the conditions for accepting work.
 
 ## When prompting AI
 

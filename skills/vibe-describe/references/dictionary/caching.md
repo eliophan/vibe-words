@@ -19,7 +19,6 @@ sources:
   - title: "Wiktionary, cache"
     url: "https://en.wiktionary.org/wiki/cache"
     supports: "Traces the English word to a French word for a hiding place for supplies."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A cache saves something you expect to need again. Keeping a recipe on the kitche
 Fetching data over a network or recalculating a result costs time on every request. When inputs and results repeat, a correctly keyed copy can avoid that repeated work.
 
 ## Where the name comes from
-English borrowed cache from French, where it could mean a hiding place for supplies. In HTTP, a cache keeps copies of responses for reuse. The sources do not document when computing adopted the term.
+English borrowed cache from French, where it could mean a hiding place for supplies. In HTTP, a cache keeps copies of responses for reuse.
 
 ## When prompting AI
 Specify what the cache stores, how to form the key, and how long a copy may be used. Include any user or locale fields that change the result.

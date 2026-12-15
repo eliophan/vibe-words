@@ -16,7 +16,6 @@ sources:
   - title: "Kubernetes on Deployments"
     url: "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
     supports: "Returning to an earlier deployment revision and the limits of pod template restoration."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A rollback restores a known earlier deployment. It is like replacing a new train
 Production has traffic, data, and dependencies that tests cannot fully reproduce. When a new version fails there, diagnosing and repairing it can take longer than users can wait. An earlier working version gives the team a faster recovery option when it can still use the current data.
 
 ## Where the name comes from
-The words roll back suggest movement backward. In a deployment, that means returning to an earlier revision. The cited documentation does not give a naming history for this usage.
+The words roll back suggest movement backward. In a deployment, that means returning to an earlier revision.
 
 ## When prompting AI
 Specify the target, earlier version, trigger, and recovery check. Tell the AI to verify compatibility with any schema or data changes before switching.

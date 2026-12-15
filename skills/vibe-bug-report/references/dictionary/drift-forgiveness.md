@@ -13,7 +13,6 @@ sources:
   - title: "Electronic Arts, Need for Speed Unbound Vol. 7 Drift and Drag Update"
     url: "https://www.ea.com/games/need-for-speed/need-for-speed-unbound/news/vol7-drift-and-drag-update"
     supports: "Announces an overhauled drift handling model meant to give players more control in a drift; the page does not use the phrase drift forgiveness"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A drift can remain controllable when a player turns a little too far or releases
 A drift operates near a loss of grip, where a small input error can quickly grow into a spin. A game can widen the recovery window so the player has time to steer back.
 
 ## Where the name comes from
-Drift is the slide being controlled. Forgiveness means the handling tolerates mistakes while the slide is underway. The cited source does not use this phrase; it is a plain description, not an established term with a documented history.
+Drift is the slide being controlled. Forgiveness means the handling tolerates mistakes while the slide is underway. It is a plain description, not an established term.
 
 ## When prompting AI
 Specify how recovery should feel, the yaw or slip-angle range, and the inputs that can recover a slide. Test that a large mistake still produces a spin.

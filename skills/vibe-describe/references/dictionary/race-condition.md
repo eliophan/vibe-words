@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Race condition"
     url: "https://en.wikipedia.org/wiki/Race_condition"
     supports: "definition; term in use by 1954, e.g. David A. Huffman's thesis"
-status: reviewed
 updated: 2026-12-15
 ---
 

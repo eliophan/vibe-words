@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Test fixture"
     url: "https://en.wikipedia.org/wiki/Test_fixture"
     supports: "definition in software and electronics; physical device holding an item under test in place for consistent testing"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,6 @@ Fixtures give every test an isolated, predictable starting point while keeping s
 ## Where the name comes from
 In electronics, a test fixture is a device that holds the item under test in place so it receives the same controlled test signals each time.
 In software, the word names the known state a test starts from.
-The cited source lists both uses but does not say when software took the word.
 
 ## Example
 ```ts

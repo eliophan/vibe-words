@@ -21,7 +21,6 @@ sources:
   - title: "Claude Docs: Context windows"
     url: "https://platform.claude.com/docs/en/build-with-claude/context-windows"
     supports: "says accuracy and recall degrade as token count grows, called context rot, and that older context can be compacted"
-status: reviewed
 updated: 2026-12-15
 ---
 

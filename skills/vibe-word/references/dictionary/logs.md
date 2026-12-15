@@ -19,7 +19,6 @@ sources:
   - title: "OpenTelemetry, Logs"
     url: "https://opentelemetry.io/docs/concepts/signals/logs/"
     supports: "Defines an individual log as a record of an event and describes common fields."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ Logs preserve records of events while a program runs. Think of a building desk's
 A running system can handle many requests at once, and its current state rarely shows what each one did. Without event records, an intermittent failure can leave little evidence after it passes.
 
 ## Where the name comes from
-A log is a running record, and logs are the records a program keeps or emits. The cited source covers software logs and does not document the history of the term.
+A log is a running record, and logs are the records a program keeps or emits.
 
 ## When prompting AI
 Give the service, time window and timezone, and identifiers you want to trace. Specify which sensitive fields to omit from any output.

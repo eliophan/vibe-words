@@ -25,7 +25,6 @@ sources:
   - title: "OWASP Top 10:2025, A01 Broken Access Control"
     url: "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/"
     supports: "failures of access control typically lead to unauthorized information disclosure; CWE-200 Exposure of Sensitive Information to an Unauthorized Actor"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -38,7 +37,7 @@ During development you want detailed errors, so frameworks print them. If the sa
 OWASP says attackers start by gathering technical information, such as server and framework versions, and unhandled errors help them. The fix is a generic response for the user and detailed logs on the server.
 
 ## Where the name comes from
-The words are plain: information is disclosed, meaning shown, to someone who should not see it. OWASP uses this wording in its Top 10 text and CWE names. The sources do not say who first used it as a category.
+The words are plain: information is disclosed, meaning shown, to someone who should not see it. OWASP uses this wording in its Top 10 text and CWE names.
 
 ## When prompting AI
 Ask for one error handler that returns a generic message and a request ID, and writes the detail to the server log. Ask for responses to include only the fields the screen needs.

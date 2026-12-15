@@ -25,7 +25,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Credential Stuffing Prevention"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html"
     supports: "MFA is described as by far the best defense against most password-related attacks, citing analysis suggesting it would have stopped 99.9% of account compromises"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -38,7 +37,7 @@ A password can leak, be guessed or be reused on another site. If the password is
 Adding a second kind of proof means the attacker needs to steal two unrelated things. The OWASP credential stuffing sheet calls MFA by far the best defense against most password-based attacks.
 
 ## Where the name comes from
-"Multi-factor" means more than one factor, where a factor is a category of proof. The OWASP sheet lists the three factor types. "2FA" is the two-factor case. The sources I opened do not say who first used the term.
+"Multi-factor" means more than one factor, where a factor is a category of proof. The OWASP sheet lists the three factor types. "2FA" is the two-factor case.
 
 ## When prompting AI
 Say which second factor you want: authenticator app (TOTP), passkey, or hardware key. Ask for recovery codes, a rate limit on the code step, and what happens when someone loses their phone.

@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia: Real-time web"
     url: "https://en.wikipedia.org/wiki/Real-time_web"
     supports: "The real-time web uses technologies that let users receive information as soon as it is published, rather than checking a source periodically for updates; benefits include user engagement and reduced server load."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A phone call is real-time: you hear words as they are said. A letter is not: you
 The web began with request and response: the browser asks, the server answers. News that happens later is missed until the next ask. Asking often wastes requests, and asking rarely shows old data. Real-time techniques let the server send updates when they exist.
 
 ## Where the name comes from
-"Real time" means the same time as real events, with little delay. Wikipedia uses "real-time web" for the web that delivers information as soon as it is published. The page does not name a single coiner.
+"Real time" means the same time as real events, with little delay. Wikipedia uses "real-time web" for the web that delivers information as soon as it is published.
 
 ## When prompting AI
 Say which events must be live, how late is acceptable, and what happens if the connection drops. Name the transport (WebSocket, server-sent events, polling) when you have a preference.

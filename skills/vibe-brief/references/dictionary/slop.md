@@ -16,7 +16,6 @@ sources:
   - title: "Wiktionary, Slop"
     url: "https://en.wiktionary.org/wiki/slop"
     supports: "Records the AI sense of slop as low-quality generated content."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Slop is a dismissive term for careless output, often generated in bulk. It is li
 Generating more text or code is much quicker than checking each claim or behavior. Without checks tied to the task, that speed can fill a project with material that someone else has to sort through.
 
 ## Where the name comes from
-Slop has older senses involving watery or messy material, and the dictionary also records a sense for low-quality AI output. The cited source does not document the history of that newer sense.
+Slop has older senses involving watery or messy material, and the dictionary also records a sense for low-quality AI output.
 
 ## When prompting AI
 Point to the files and define what should be removed, verified, or kept. Give examples of the defects you mean so the AI can make targeted edits.

@@ -22,7 +22,6 @@ sources:
   - title: "OWASP Top 10:2025, A06 Insecure Design"
     url: "https://top10.owasp.org/2025/A06_2025-Insecure_Design/"
     supports: "calls for more use of threat modeling, secure design patterns and reference architectures; covers design and architectural flaws"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -35,7 +34,7 @@ Many security bugs are design choices, not typing mistakes. A scanner cannot tel
 MDN describes a model of components, data flows and trust boundaries, because attacks usually happen where parts with different privilege meet. OWASP's 2025 list ranks insecure design and calls for more threat modeling.
 
 ## Where the name comes from
-A "threat" is something that could cause harm and a "model" is a simplified picture of a system. A threat model is the picture plus the harms. The MDN page defines the process. It does not say who coined the term.
+A "threat" is something that could cause harm and a "model" is a simplified picture of a system. A threat model is the picture plus the harms.
 
 ## When prompting AI
 Ask for a short threat model before the code for anything with logins, uploads, payments, sharing or AI tools. Ask it to list assets, entry points, and trust boundaries, then the top risks and one fix for each.

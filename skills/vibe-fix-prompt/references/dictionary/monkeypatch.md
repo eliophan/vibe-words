@@ -17,7 +17,6 @@ sources:
   - title: "pytest: How to monkeypatch/mock modules and environments"
     url: "https://docs.pytest.org/en/stable/how-to/monkeypatch.html"
     supports: "monkeypatch fixture safely sets or deletes an attribute, dictionary item or environment variable, or modifies sys.path, for code that depends on global settings or cannot easily be tested"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -30,7 +29,7 @@ Some code reads global state or calls things you do not want in a test, such as 
 A tool that undoes every change keeps tests isolated while still letting you control the code's surroundings.
 
 ## Where the name comes from
-The pytest page uses "monkeypatch" for a fixture that patches and mocks. The page does not explain where the word comes from.
+The pytest page uses "monkeypatch" for a fixture that patches and mocks.
 
 ## When prompting AI
 Name what to replace and with what, and say it must be restored after the test.

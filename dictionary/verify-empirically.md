@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Empirical evidence"
     url: "https://en.wikipedia.org/wiki/Empirical_evidence"
     supports: "definition of empirical evidence as knowledge obtained through observation or experimental procedure rather than theory alone"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Empirical verification replaces opinion and guesswork with observed fact.
 
 ## Where the name comes from
 "Empirical" comes from science and philosophy, meaning based on direct observation and experiment rather than pure theory.
-Paired with "verify" ("prove true"), the phrase means proving software behavior through real execution; its exact first use in software engineering is not documented.
+Paired with "verify" ("prove true"), the phrase means proving software behavior through real execution.
 
 ## When prompting AI
 Say "verify empirically" and specify the exact command, endpoint, or metric the AI must run and paste back as proof.

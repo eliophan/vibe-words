@@ -4,7 +4,6 @@ slug: ui-motion
 summary: "The terms for making interface animation feel natural, quick and clear."
 level: intermediate
 terms: ["easing", "duration-animation", "stagger", "spring-animation", "shared-element-transition", "interruptible-animation", "origin-aware-animation"]
-status: reviewed
 updated: 2026-12-15
 ---
 

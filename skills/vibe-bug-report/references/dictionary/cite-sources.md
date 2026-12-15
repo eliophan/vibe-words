@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Citation"
     url: "https://en.wikipedia.org/wiki/Citation"
     supports: "definition of a citation as an in-text indicator denoting a reference that points to the source work behind a statement"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -39,7 +38,7 @@ Requiring citations forces claims back to concrete, inspectable documents.
 
 ## Where the name comes from
 
-To “cite” is to point to a reference. A “source” is where information comes from. The cited page explains citations, and the history of the phrase is undocumented there.
+To “cite” is to point to a reference. A “source” is where information comes from.
 
 ## When prompting AI
 

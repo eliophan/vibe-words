@@ -22,7 +22,6 @@ sources:
   - title: "Wikipedia: Random seed"
     url: "https://en.wikipedia.org/wiki/Random_seed"
     supports: "a seed initializes a pseudorandom number generator so the same generator can repeat a sequence"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,6 @@ Starting again from the same random generator state lets you control the noise w
 
 ## Where the name comes from
 In random number generation, a seed starts a pseudorandom sequence. Like a seed in a garden, it is a starting point for what comes next.
-The history of the name is undocumented in these sources.
 
 ## When prompting AI
 Ask the AI to save the seed along with the model and generation settings, and to start a fresh generator for each comparison.

@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia: Sprite (computer graphics)"
     url: "https://en.wikipedia.org/wiki/Sprite_(computer_graphics)"
     supports: "Explains the original hardware usage and the image of a spirit floating above a background."
-status: reviewed
 updated: 2026-12-15
 ---
 

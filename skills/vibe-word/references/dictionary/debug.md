@@ -16,7 +16,6 @@ sources:
   - title: "MDN, What are browser developer tools?"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools"
     supports: "Describes browser tools for inspecting scripts and diagnosing problems."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ To debug is to follow clues from a symptom back to its cause. It is like tracing
 Many faults can produce the same symptom. Guessing from the symptom alone can change what the user sees while leaving the cause in place.
 
 ## Where the name comes from
-Debug joins de-, meaning removal, with bug, meaning a fault. The cited source uses debugging for investigating code and does not document the word's history.
+Debug joins de-, meaning removal, with bug, meaning a fault.
 
 ## When prompting AI
 Give the exact symptom, steps to reproduce, and any observations you already have. Ask the AI to test a hypothesis before editing and repeat the same steps after the fix.

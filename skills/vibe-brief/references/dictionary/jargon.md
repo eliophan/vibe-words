@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia, Jargon"
     url: "https://en.wikipedia.org/wiki/Jargon"
     supports: "Defines jargon as a group’s specialized vocabulary and traces the English word through French."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Jargon is the shared vocabulary of a trade or field. Insiders use it as a shortc
 Groups that work on the same problems every day need short, exact names for what they handle. The names save time inside the group. The same names become a wall for anyone outside, because the meaning is not in the word itself.
 
 ## Where the name comes from
-The English word comes through French, where it was used for chatter or unfamiliar speech. The cited article gives more than one possible earlier source.
+The English word comes through French, where it was used for chatter or unfamiliar speech. Its earlier history has more than one possible source.
 
 ## When prompting AI
 Ask the AI to avoid jargon or to define each term the first time it appears. Say who the reader is. Or paste the confusing text and ask for a plain version plus a short list of the terms it replaced.

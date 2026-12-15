@@ -20,7 +20,6 @@ sources:
   - title: "Playwright: Visual comparisons"
     url: "https://playwright.dev/docs/test-snapshots"
     supports: "toHaveScreenshot generates reference screenshots on first run and compares later runs against them; rendering varies by OS, settings and hardware"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,6 @@ Comparing the pictures catches that. But rendering varies with the machine, so r
 
 ## Where the name comes from
 "Regression" means something that used to work has gotten worse. "Visual" says the check is on the appearance.
-The cited Playwright page uses "visual comparisons" and does not trace the longer name.
 
 ## When prompting AI
 Say where the references must be made, which part of the page to capture, and how much difference is allowed.

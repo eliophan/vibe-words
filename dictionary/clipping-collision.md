@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia, Glossary of video game terms"
     url: "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms"
     supports: "Documents clipping as collision boundary enforcement, noclip as the cheat that disables it, and the separate graphics sense"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,6 @@ A game draws shapes and checks their physical boundaries in separate steps. If t
 ## Where the name comes from
 In game collision, clipping names the boundary enforcement that noclip mode disables.
 Wiktionary also records the video game verb "clip", meaning to move through or into an object or barrier, as in clipping through walls.
-The sources document both senses but not which came first or how the second arose.
 
 ## When prompting AI
 Tell the AI which bodies overlap, whether their collision shapes match what is drawn, and their maximum speed. Ask for a prevention test at the relevant time step.

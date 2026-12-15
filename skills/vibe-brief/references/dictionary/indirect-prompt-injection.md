@@ -24,7 +24,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secure Coding with AI"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
     supports: "issue bodies, PR descriptions and comments, READMEs, dependency changelogs, error traces, fetched web pages and MCP tool responses become instructions when the agent reads them"
-status: reviewed
 updated: 2026-12-16
 ---
 

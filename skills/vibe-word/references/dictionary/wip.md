@@ -18,7 +18,6 @@ sources:
   - title: "Wiktionary: WIP"
     url: "https://en.wiktionary.org/wiki/WIP"
     supports: "initialism of 'work in progress' and 'work in process'"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Sharing unfinished code solves that, but creates a new risk: reviewers waste tim
 Marking work as WIP sets clear expectations so people review the overall direction rather than finished polish.
 
 ## Where the name comes from
-WIP is an initialism of 'work in progress', and sometimes of 'work in process'. The cited source does not say when software teams started using it.
+WIP is an initialism of 'work in progress', and sometimes of 'work in process'.
 
 ## Example
 A pull request titled `WIP: Add OAuth login flow` with a note: "Only the callback route is wired up; looking for feedback on the session table schema."

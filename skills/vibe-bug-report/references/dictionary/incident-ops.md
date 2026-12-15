@@ -19,7 +19,6 @@ sources:
   - title: "Google SRE on postmortem culture"
     url: "https://sre.google/sre-book/postmortem-culture/"
     supports: "Impact and resolution of operational incidents."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ During an incident, responders establish impact, coordinate actions, and work to
 An unexpected failure can span several services and teams. Under time pressure, people can duplicate work, issue conflicting changes, or lose track of customer impact. Treating the event as an incident gives coordination and communication an explicit place in the response.
 
 ## Where the name comes from
-An incident is an event that has occurred. In operations the term refers to a disruptive or threatening event serious enough to trigger a response. The cited documentation does not give a naming history for this usage.
+An incident is an event that has occurred. In operations the term refers to a disruptive or threatening event serious enough to trigger a response.
 
 ## When prompting AI
 Give the AI the current status, time zone, and verified symptoms. Ask for clear ownership, known impact, decisions so far, and the next update time.

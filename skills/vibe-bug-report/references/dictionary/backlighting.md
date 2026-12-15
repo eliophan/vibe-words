@@ -17,7 +17,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#lighting"
     supports: "Backlighting for a silhouette"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ The camera sees the side facing away from a rear light. How much fill reaches th
 
 ## Where the name comes from
 
-Back describes the source position on the side away from the camera. The sources do not date the term.
+Back describes the source position on the side away from the camera.
 
 ## When prompting AI
 

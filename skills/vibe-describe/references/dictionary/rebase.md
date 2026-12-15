@@ -18,7 +18,6 @@ sources:
   - title: "Git reference for git rebase"
     url: "https://git-scm.com/docs/git-rebase"
     supports: "Reapplication of commits on a new base tip."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ A rebase takes the changes in a series of commits and applies them in order on a
 The base branch can gain changes while a developer works on a separate branch. The original commits still describe changes relative to their old starting point. Rebase lets the developer test and present the work as a sequence built on the newer state.
 
 ## Where the name comes from
-The base is the starting point of the series. To rebase is to give that series a new base. The cited documentation does not give a naming history for this usage.
+The base is the starting point of the series. To rebase is to give that series a new base.
 
 ## When prompting AI
 Name the branch to replay and the target base. Say whether anyone else already uses the branch and ask the AI to surface conflicts it cannot resolve from the available context.

@@ -21,7 +21,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secure Coding with AI"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
     supports: "section 'Hallucinated Dependencies': AI assistants frequently suggest packages that do not exist; attackers monitor these names and register malicious packages (AI-assisted typosquatting); verify every suggested package, check download count, maintainer history and creation date; do not blindly run npm install, pip install or go get"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ A language model predicts likely text. A package name that fits the pattern can 
 The OWASP cheat sheet explains the risk: attackers watch for names that AI assistants hallucinate and register packages with those names, so the install command succeeds and runs the attacker's code. It also says AI often suggests names close to real packages but slightly different.
 
 ## Where the name comes from
-"Hallucinated" is the common word for a model inventing something false, and a "dependency" is a package your project needs. The OWASP page labels the attack "AI-assisted typosquatting", and typosquatting means registering a name close to a real one. It does not say who first named this risk.
+"Hallucinated" is the common word for a model inventing something false, and a "dependency" is a package your project needs. The OWASP page labels the attack "AI-assisted typosquatting", and typosquatting means registering a name close to a real one.
 
 ## When prompting AI
 Ask the AI to list new packages with a one-line reason and to confirm each exists before any install command.

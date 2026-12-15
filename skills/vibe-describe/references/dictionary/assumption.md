@@ -16,7 +16,6 @@ sources:
   - title: "Wiktionary, Assumption"
     url: "https://en.wiktionary.org/wiki/assumption"
     supports: "Defines an assumption as something taken as true without proof."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ An assumption fills a gap in what you know. It is like planning a picnic on the 
 Requests rarely include every fact an implementation depends on. If an unstated belief turns out wrong, it can invalidate decisions that looked sound at the time.
 
 ## Where the name comes from
-Assumption names something taken as true. That plain meaning also applies to software planning. The cited source does not document that specialized use's history.
+Assumption names something taken as true. That plain meaning also applies to software planning.
 
 ## When prompting AI
 Ask the AI to list any assumption that could change the result, along with a way to check it. Give a stopping point for decisions you need to make yourself.

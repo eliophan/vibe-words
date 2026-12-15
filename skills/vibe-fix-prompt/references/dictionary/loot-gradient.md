@@ -16,7 +16,6 @@ sources:
   - title: "Warcraft Wiki, Quality"
     url: "https://warcraft.wiki.gg/wiki/Quality"
     supports: "Illustrates how rarity tiers can correspond to a higher number of stat bonuses"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A guarded vault can offer routine supplies in its outer rooms and rarer equipmen
 Extra time and risk need a reason. If easy areas offer the same rewards as hard ones, players can earn just as much by repeating the quickest route.
 
 ## Where the name comes from
-Loot means items players collect. Gradient describes the stepwise rise in reward value across areas or tiers. The source shows that usage, while the history of the phrase is undocumented there.
+Loot means items players collect. Gradient describes the stepwise rise in reward value across areas or tiers.
 
 ## When prompting AI
 Name the progression axis, the reward tiers, and the expected value at each step. Specify whether rarity changes power, utility, or only appearance.

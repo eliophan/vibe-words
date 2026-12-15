@@ -24,7 +24,6 @@ sources:
   - title: "Apple Human Interface Guidelines: Layout"
     url: "https://developer.apple.com/design/human-interface-guidelines/layout"
     supports: "order content by relative importance"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -38,7 +37,7 @@ If all items have the same weight, the reader has to work out the order alone, a
 The underlying cause is that attention is limited. Design must spend it on purpose.
 
 ## Where the name comes from
-Information means the content. A hierarchy puts things in a ranked order. Wikipedia connects the concept of visual hierarchy to Gestalt psychology. The sources do not trace the origin of either phrase.
+Information means the content. A hierarchy puts things in a ranked order. Wikipedia connects the concept of visual hierarchy to Gestalt psychology.
 
 ## When prompting AI
 List the items in order of importance and say what should be first. Ask the AI to use size, weight and spacing for the order, and to keep only one strongest element per section.

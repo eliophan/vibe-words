@@ -18,7 +18,6 @@ sources:
   - title: "GitHub Docs: Copilot on GitHub"
     url: "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
     supports: "Copilot can work in the background and run tests and linters in a cloud development environment rather than your local IDE, such as a cloud sandbox or a GitHub Actions runner."
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -30,7 +29,7 @@ Think of sending a task to a contractor who works in their own workshop with the
 Local development depends on the machine and tools you have running. A cloud environment supplies its own compute, workspace and dependencies. It still needs access to the repository and any services the task requires.
 
 ## Where the name comes from
-"Cloud" refers to the infrastructure where the agent runs. The sources do not say who first used the phrase.
+"Cloud" refers to the infrastructure where the agent runs.
 
 ## When prompting AI
 Name the repository, install command and test command. If tests need credentials, refer to how they are configured in the cloud environment.

@@ -17,7 +17,6 @@ sources:
   - title: "Martin Fowler: Contract Test"
     url: "https://martinfowler.com/bliki/ContractTest.html"
     supports: "test doubles raise the question of whether they match the real service; contract tests check the doubles return the same results as the external service; need not run in the regular pipeline"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ The failure then appears in production. A contract test finds the gap early and 
 
 ## Where the name comes from
 The "contract" is the agreement between your code and the service about what requests and responses look like.
-The cited Fowler page uses the term but does not trace its origin.
 
 ## When prompting AI
 Name the fake, the real service or its test environment, and which responses must match.

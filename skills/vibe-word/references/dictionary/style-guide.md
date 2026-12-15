@@ -24,7 +24,6 @@ sources:
   - title: "Mailchimp Content Style Guide"
     url: "https://styleguide.mailchimp.com/"
     supports: "use of a company content style guide to keep writing clear and consistent across teams and channels"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ Writing the choices down once removes guesswork and stops teams from arguing ove
 
 ## Where the name comes from
 The phrase combines "style" (the manner of writing and formatting) and "guide" (a reference document).
-Longer books are often called a "style manual" or "manual of style", while a short one-to-few-page version is called a "style sheet"; the exact first use of the phrase "style guide" is not documented in the sources cited here.
+Longer books are often called a "style manual" or "manual of style", while a short one-to-few-page version is called a "style sheet".
 
 ## Example
 A lightweight project `style-guide.md` might state: "Use sentence case in headings. Say 'Sign in', never 'Log in'. Write dates as `Dec 15, 2026`. Prefer short active sentences and avoid exclamation marks in UI copy."

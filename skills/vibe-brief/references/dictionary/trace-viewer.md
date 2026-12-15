@@ -17,7 +17,6 @@ sources:
   - title: "Playwright: Trace viewer"
     url: "https://playwright.dev/docs/trace-viewer"
     supports: "GUI tool to explore recorded traces after the script has run; useful for debugging tests that fail on CI"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ Recording the run keeps the evidence, so you can inspect it later without reprod
 
 ## Where the name comes from
 A trace is a record of steps followed, and the viewer is the tool to read it.
-The cited page does not give a history of the name.
 
 ## When prompting AI
 Ask the AI to collect and open the trace for a failed run and to cite specific steps, such as the action, the network call and the page state.

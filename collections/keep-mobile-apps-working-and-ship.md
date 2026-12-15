@@ -5,7 +5,6 @@ summary: Handle device access, connectivity, background work, and release review
 level: intermediate
 terms: [runtime-permission, push-notification, on-device-storage, offline-first, optimistic-update, background-task, app-store-review]
 path: { track: app, step: 2 }
-status: reviewed
 updated: 2026-12-15
 ---
 

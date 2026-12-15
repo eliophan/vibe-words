@@ -14,7 +14,6 @@ sources:
   - title: "The Level Design Book, Cover"
     url: "https://book.leveldesignbook.com/process/combat/cover"
     supports: "Defines cover in terms of blocking sightlines and shows how sightlines change around corners"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,7 +24,7 @@ A doorway can let someone see the far end of a hall while a corner blocks the sa
 Small geometry changes decide when players discover landmarks or become exposed to opponents. The floor plan alone hides these changes because it shows routes without showing what players can see from them.
 
 ## Where the name comes from
-The word combines sight with line. A sightline connects the viewer to a point they can see. The history of this game-design use is undocumented in the source.
+The word combines sight with line. A sightline connects the viewer to a point they can see.
 
 ## When prompting AI
 Give the AI eye height, viewer locations, target points, and which obstructions matter. Check each approach at the moment visibility first opens.

@@ -15,7 +15,6 @@ sources:
   - title: "Visual Studio Code Docs: Inline chat"
     url: "https://code.visualstudio.com/docs/chat/inline-chat"
     supports: "Inline chat generates code or makes edits directly in the editor, is scoped to the active editor's code, and suits quick targeted edits."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Think of a teacher correcting one sentence in your essay with a red pen, instead
 Many changes are small and local. Opening a separate chat, pasting code, and pasting the answer back costs more than the change itself. A request tied to the selected code keeps the AI focused on the right place and keeps the change small enough to review.
 
 ## Where the name comes from
-"Inline" means in the same line or place as the code, not in a separate window. VS Code calls its version "inline chat". The sources do not say who first used "inline edit".
+"Inline" means in the same line or place as the code, not in a separate window. VS Code calls its version "inline chat".
 
 ## When prompting AI
 Select only the code you want changed. Say what must stay the same, such as the function's name and its arguments. For changes across many files, use agent mode instead.

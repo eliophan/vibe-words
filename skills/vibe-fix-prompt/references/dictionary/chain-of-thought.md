@@ -18,7 +18,6 @@ sources:
   - title: "Wei et al.: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (arXiv:2201.11903)"
     url: "https://arxiv.org/abs/2201.11903"
     supports: "the term and method; submitted 28 Jan 2022; a series of intermediate reasoning steps improves complex reasoning"
-status: reviewed
 updated: 2026-12-15
 ---
 

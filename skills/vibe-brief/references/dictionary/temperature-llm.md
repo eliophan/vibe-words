@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia: Softmax function"
     url: "https://en.wikipedia.org/wiki/Softmax_function"
     supports: "temperature in softmax: higher temperature gives a more uniform, more random distribution; lower gives a sharper one; relation to the Boltzmann constant"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,6 @@ Temperature is the simple control for that balance.
 Wikipedia's softmax page says that a higher temperature gives a more uniform, "more random" output distribution, and a lower one gives a sharper distribution.
 It writes the parameter with the Boltzmann constant, a constant from physics.
 So the word is borrowed from physics, where heat makes particles move more randomly.
-Who first used it for language models is not documented in this source.
 
 ## When prompting AI
 Say the exact value and why, such as "temperature 0 for extraction".

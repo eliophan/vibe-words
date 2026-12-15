@@ -22,7 +22,6 @@ sources:
   - title: "Wiktionary: bootstrap"
     url: "https://en.wiktionary.org/wiki/bootstrap"
     supports: "meaning of the literal boot loop and the idiom behind the figurative sense"
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -13,7 +13,6 @@ sources:
   - title: "Wikipedia, Griefer"
     url: "https://en.wikipedia.org/wiki/Griefer"
     supports: "Describes players who deliberately disrupt others' play and dates the term to late-1990s online games such as Ultima Online"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A player might repeatedly block a teammate's exit just to delay them. It is like
 Shared worlds give players tools that affect other people. Those tools can be used against teammates or strangers, and automatic rules often cannot observe a player's intent directly.
 
 ## Where the name comes from
-The word comes from causing grief, in the sense of giving someone grief. Wikipedia says players used it for online games by the late 1990s, in early MMOs such as Ultima Online. It does not say who coined it.
+The word comes from causing grief, in the sense of giving someone grief. Wikipedia says players used it for online games by the late 1990s, in early MMOs such as Ultima Online.
 
 ## When prompting AI
 Describe the disruptive action, who it harms, and what evidence the game can observe. Separate repeatable patterns from single incidents when asking for a response rule.

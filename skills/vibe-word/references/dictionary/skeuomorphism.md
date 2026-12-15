@@ -22,7 +22,6 @@ sources:
   - title: "Wikipedia: Skeuomorph"
     url: "https://en.wikipedia.org/wiki/Skeuomorph"
     supports: "Explains the word comes from the Greek skeuos (container or tool) and morphe (shape), and that designers may use skeuomorphs to make a new design feel familiar."
-status: reviewed
 updated: 2026-12-15
 ---
 

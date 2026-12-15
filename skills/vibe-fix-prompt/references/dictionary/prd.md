@@ -19,7 +19,6 @@ sources:
   - title: "Atlassian, Product requirements"
     url: "https://www.atlassian.com/agile/product-management/requirements"
     supports: "Describes what a PRD covers and how teams use it."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A PRD gives the team a shared description of a product or feature. Think of a br
 Product decisions get scattered across chats and meetings. People then fill in different answers about the same feature and build toward different outcomes.
 
 ## Where the name comes from
-PRD stands for product requirements document. The words describe the contents and purpose of the document. The cited source does not document the phrase's history.
+PRD stands for product requirements document. The words describe the contents and purpose of the document.
 
 ## When prompting AI
 Name the reader, the user problem, and the decision the document should help the team make. Specify which fields to include and where to record open questions.

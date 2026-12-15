@@ -13,7 +13,6 @@ sources:
   - title: "Google Cloud video generation prompt guide"
     url: "https://cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide"
     supports: "Lighting choices and their visual effects"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A scene description can leave the light source ambiguous. That changes whether v
 
 ## Where the name comes from
 
-Light refers to illumination, and the "-ing" form describes how a scene is arranged and lit. The source does not document the history of the term.
+Light refers to illumination, and the "-ing" form describes how a scene is arranged and lit.
 
 ## When prompting AI
 

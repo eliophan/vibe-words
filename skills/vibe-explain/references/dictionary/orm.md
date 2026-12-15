@@ -21,7 +21,6 @@ sources:
   - title: "Martin Fowler: OrmHate"
     url: "https://martinfowler.com/bliki/OrmHate.html"
     supports: "trade-offs of using ORMs and why developers still need to understand the underlying SQL"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,7 +35,7 @@ An ORM automates that translation and often gives you type safety, migrations, a
 
 ## Where the name comes from
 ORM stands for "Object-Relational Mapping".
-"Object" refers to objects in programming languages, "relational" refers to relational databases made of tables, and "mapping" means linking each class and property to a table and column. The exact first coiner of the acronym is not documented in the sources above.
+"Object" refers to objects in programming languages, "relational" refers to relational databases made of tables, and "mapping" means linking each class and property to a table and column.
 
 ## Example
 ```ts

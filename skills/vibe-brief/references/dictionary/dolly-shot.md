@@ -20,7 +20,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "A dolly-in and a push-in with parallax in sample prompts"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ The camera's position sets the overlap of near and far objects. Changing that po
 
 ## Where the name comes from
 
-Dolly is the camera's moving support. Prompt guides use dolly in and dolly out for the direction of travel. The sources do not date the term.
+Dolly is the camera's moving support. Prompt guides use dolly in and dolly out for the direction of travel.
 
 ## When prompting AI
 

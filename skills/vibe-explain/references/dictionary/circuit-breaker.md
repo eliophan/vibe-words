@@ -21,7 +21,6 @@ sources:
   - title: "Microsoft Learn: Circuit Breaker pattern"
     url: "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker"
     supports: "preventing cascading failures by stopping calls to an unresponsive remote service"
-status: reviewed
 updated: 2026-12-15
 ---
 

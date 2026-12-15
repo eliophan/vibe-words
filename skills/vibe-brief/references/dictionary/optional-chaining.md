@@ -14,7 +14,6 @@ sources:
   - title: "MDN, Optional chaining"
     url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining"
     supports: "The ?. operator, evaluation on null or undefined, and short-circuit behavior in a continuous chain."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,7 +24,7 @@ Optional chaining uses `?.` at an access that may encounter `null` or `undefined
 An application often reads nested data with legitimately missing parts. Ordinary access throws when it tries to read a property of `null` or `undefined`. Optional chaining marks where absence is expected and stops the access there.
 
 ## Where the name comes from
-*Chaining* refers to linked property accesses or calls. *Optional* marks a step that runs only if its base value exists. MDN documents the syntax and when it short-circuits. The history of the label is not documented there.
+*Chaining* refers to linked property accesses or calls. *Optional* marks a step that runs only if its base value exists.
 
 ## When prompting AI
 Name which values may be nullish, what default should apply, and which missing fields should still be errors.

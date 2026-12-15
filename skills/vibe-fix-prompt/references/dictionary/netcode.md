@@ -13,7 +13,6 @@ sources:
   - title: "Wikipedia, Netcode"
     url: "https://en.wikipedia.org/wiki/Netcode"
     supports: "Defines the umbrella term and covers synchronization when clients experience network delay"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ The game has to send actions and share the results while players see slightly di
 Machines receive messages late, receive them out of order, or miss them entirely. Netcode decides who owns each result and how other machines catch up without every action feeling slow.
 
 ## Where the name comes from
-Netcode combines net, short for network, with code. The history of the shorthand is undocumented in the source.
+Netcode combines net, short for network, with code.
 
 ## When prompting AI
 Tell the AI the game type, who owns the state, and the latency, loss, and bandwidth conditions to test. Name the specific symptom you want to improve.

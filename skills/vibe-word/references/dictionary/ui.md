@@ -20,7 +20,6 @@ sources:
   - title: "MDN Glossary: UI"
     url: "https://developer.mozilla.org/en-US/docs/Glossary/UI"
     supports: "defines UI (User Interface) as anything that facilitates interaction between a user and a machine, such as a webpage, input form, command-line prompt, or app front end"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ UI stands for "user interface"—every control, screen, button, form, menu, or c
 Software runs on data structures and code that people cannot manipulate directly. A clear interface translates human goals into actions the system understands and shows the system's current state back in a form people can read.
 
 ## Where the name comes from
-"UI" is an initialism of "user interface"—the boundary ("interface") where the "user" meets the machine. MDN defines the abbreviation in its glossary; the cited entry does not document who first coined the phrase.
+"UI" is an initialism of "user interface"—the boundary ("interface") where the "user" meets the machine.
 
 ## When prompting AI
 Use "UI" when you want changes to visual layout, styling, or interactive components without touching business logic or API contracts. Pair it with the exact files, design system, and interaction states (hover, focus, loading, error) you expect.

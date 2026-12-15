@@ -16,7 +16,6 @@ sources:
   - title: "RFC 4180, Common Format and MIME Type for CSV Files"
     url: "https://www.rfc-editor.org/rfc/rfc4180"
     supports: "Common CSV conventions, including headers and quoted fields"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ Different programs need a portable way to exchange rows. A plain text format mak
 
 ## Where the name comes from
 
-CSV stands for "comma-separated values." The source documents common conventions for the format, but does not document who coined the name.
+CSV stands for "comma-separated values."
 
 ## When prompting AI
 

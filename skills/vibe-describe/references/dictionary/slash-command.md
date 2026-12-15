@@ -16,7 +16,6 @@ sources:
   - title: "Claude Code Docs: Commands"
     url: "https://code.claude.com/docs/en/commands"
     supports: "Commands control Claude Code from inside a session, for example to switch models, manage permissions and clear context; typing / shows the available commands."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Think of a keyboard shortcut that you write out as text.
 Some actions are about the tool, not the task: change the model, clear the history, set permissions. A reserved prefix lets you invoke a tool feature directly from the chat input.
 
 ## Where the name comes from
-The name comes from the slash character "/" that starts every such command. The sources do not say where the convention began.
+The name comes from the slash character "/" that starts every such command.
 
 ## When prompting AI
 Type the command yourself, since the AI cannot be sure what your tool offers. If you want a saved workflow to be callable this way, ask for it as a skill, and name it.

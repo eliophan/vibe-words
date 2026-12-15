@@ -21,7 +21,6 @@ sources:
   - title: "MDN Web Docs: <meta name> HTML attribute"
     url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name"
     supports: "HTML specification for <meta name=\"description\"> as document-level metadata giving a short, accurate summary of the page"
-status: reviewed
 updated: 2026-12-15
 ---
 

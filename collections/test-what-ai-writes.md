@@ -5,7 +5,6 @@ summary: Read the patch and give the agent checks that show the behavior works.
 level: beginner
 terms: [git-diff, lint-check, type-check, unit-test, integration-test, end-to-end-test, regression-test, flaky-test]
 path: { track: core, step: 3 }
-status: reviewed
 updated: 2026-12-15
 ---
 

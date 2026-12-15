@@ -24,7 +24,6 @@ sources:
   - title: "Claude Code Docs: Run Claude Code programmatically"
     url: "https://code.claude.com/docs/en/headless"
     supports: "non-interactive mode with claude -p for scripts and CI/CD"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -43,7 +42,6 @@ For AI agents, it also means nobody can answer a question, so the permissions an
 The "head" stands for the part you look at and use: the screen, window or interface.
 Wikipedia defines headless software as software that works on a device without a graphical user interface.
 Wiktionary also lists "headless" for objects lacking a physical head, such as a nail or screw, and figuratively for lacking leadership.
-The first person to use it this way is not documented in these sources.
 
 ## When prompting AI
 Say "headless" and add what to do when input is needed: fail, use a default, or stop.

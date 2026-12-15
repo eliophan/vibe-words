@@ -16,7 +16,6 @@ sources:
   - title: "Claude Docs: Context windows"
     url: "https://platform.claude.com/docs/en/build-with-claude/context-windows"
     supports: "A larger context window can handle longer inputs, and accuracy and recall can degrade as token counts grow."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ Many tasks need many facts together, such as a change that touches many files. A
 It has costs. The Claude docs say accuracy and recall degrade as tokens grow, so more input is not always better.
 
 ## Where the name comes from
-It names the property directly: the context is long. The cited page uses "context window" and does not document "long context" as a coined term.
+It names the property directly: the context is long.
 
 ## When prompting AI
 Put only what is relevant in, and ask for citations so you can check. Place the question clearly and, for key facts, repeat them. Compare with a smaller input if answers look off.

@@ -16,7 +16,6 @@ sources:
   - title: "HashiCorp on Terraform"
     url: "https://developer.hashicorp.com/terraform/intro"
     supports: "Versioned configuration and a consistent workflow for provisioning infrastructure."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Infrastructure as code expresses resources and settings in files a tool can appl
 Manual steps live in the memory of the person who performed them or in screenshots of a moment in time. Repeating those steps later can produce a different result. Versioned definitions make intended infrastructure visible and easier to reproduce.
 
 ## Where the name comes from
-Infrastructure means the resources the software relies on, such as networks or databases. As code means representing them in files that tools can use and teams can version. The cited documentation does not give a naming history for this usage.
+Infrastructure means the resources the software relies on, such as networks or databases. As code means representing them in files that tools can use and teams can version.
 
 ## When prompting AI
 Name the environment, resource boundaries, and tool your project uses. Ask for a plan that shows which resources would be created, updated, or removed.

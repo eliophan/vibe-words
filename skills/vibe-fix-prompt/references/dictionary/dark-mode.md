@@ -16,7 +16,6 @@ sources:
   - title: "prefers-color-scheme — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme"
     supports: "Explains dark and light theme preferences and how CSS can detect them."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Dark mode changes a set of surface and foreground colors together. It is like lo
 Bright screens can be uncomfortable in low light, and some users prefer darker surfaces. A theme needs coordinated foreground and background colors because changing one affects the readability of the other.
 
 ## Where the name comes from
-Dark describes the dominant surfaces. Mode describes a setting the interface can switch to. The source does not trace the phrase's history.
+Dark describes the dominant surfaces. Mode describes a setting the interface can switch to.
 
 ## When prompting AI
 Say how the preference is chosen and stored. Ask for theme tokens and list the components and states to check in both modes.

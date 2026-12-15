@@ -25,7 +25,6 @@ sources:
   - title: "Wikipedia: Copywriting"
     url: "https://en.wikipedia.org/wiki/Copywriting"
     supports: "copywriting as persuasive text written for advertising and marketing to engage a target audience"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -41,7 +40,7 @@ A strong hook earns the next ten seconds of attention so the rest of the copy ac
 
 ## Where the name comes from
 The word borrows the physical image of a hook catching and holding onto something—here, catching the reader's attention so they do not slip away.
-Literature and storytelling use "narrative hook" in the same sense; the exact first use of "hook" in copywriting is not documented in the sources cited here.
+Literature and storytelling use "narrative hook" in the same sense.
 
 ## Example
 Slow opening: "In today's competitive SaaS landscape, onboarding is very important for user retention."

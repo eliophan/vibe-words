@@ -24,7 +24,6 @@ sources:
   - title: "Claude Docs: Prompt engineering overview"
     url: "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"
     supports: "official guidance on clarity, examples, XML structure, and testing prompts systematically"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,7 @@ Prompt engineering is the craft of writing clear instructions, supplying the rig
 Language models are sensitive to phrasing, missing context, and ambiguity. Treating prompts as deliberate, testable artifacts—instead of random guesses—turns flaky demos into dependable features and coding workflows.
 
 ## Where the name comes from
-"Prompt" is the input text given to a language model, and "engineering" reflects the systematic, iterative process of designing, testing, and refining those inputs. Wikipedia says the practice became widely seen as a business skill after ChatGPT launched in November 2022. Who coined the term is not documented in the cited sources.
+"Prompt" is the input text given to a language model, and "engineering" reflects the systematic, iterative process of designing, testing, and refining those inputs. Wikipedia says the practice became widely seen as a business skill after ChatGPT launched in November 2022.
 
 ## When prompting AI
 Be explicit about the role, goal, input data, constraints, and exact output format. When building prompts inside an app, test changes against a small set of real examples (evals) instead of guessing whether a new wording improved quality.

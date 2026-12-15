@@ -20,7 +20,6 @@ sources:
   - title: "xUnit Patterns: Fragile Test"
     url: "http://xunitpatterns.com/Fragile%20Test.html"
     supports: "a test fails to compile or run when the system under test is changed in ways that do not affect the part the test is exercising"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,6 @@ The root cause is that the test checks how the code is built, not what it does f
 
 ## Where the name comes from
 Fragile means easy to break. The pattern name is from the xUnit Patterns collection of test smells.
-The cited page does not say who first used it.
 
 ## When prompting AI
 Say what the test should be about, such as visible behavior, and what is allowed to change, such as class names or internals.

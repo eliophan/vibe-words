@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Competitor analysis"
     url: "https://en.wikipedia.org/wiki/Competitor_analysis"
     supports: "definition of competitive or competitor analysis as assessing the strengths and weaknesses of current and potential competitors to identify opportunities and threats"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,6 @@ A structured comparison grounds positioning and roadmap choices in real market o
 ## Where the name comes from
 
 The phrase pairs "competitor" (a rival offering) with "analysis" (breaking something down to examine its parts).
-The cited source does not document when business strategy first standardized the phrase.
 
 ## When prompting AI
 

@@ -21,7 +21,6 @@ sources:
   - title: "Wiktionary: prompt"
     url: "https://en.wiktionary.org/wiki/prompt"
     supports: "the machine learning meaning of prompt: text given to a model to get an output"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ Naming the habit helps you notice it and switch to a clear message that gives th
 ## Where the name comes from
 The word is a blend of "rage" and "prompt".
 Wiktionary traces "rage" to Latin *rabies*, "anger, fury", and defines the AI meaning of "prompt" as text given to a model.
-This is internet slang, and no source used here documents who first said it or when.
+This is internet slang.
 
 ## When prompting AI
 Stop, then write what you expected, what you saw instead, and what you tried.

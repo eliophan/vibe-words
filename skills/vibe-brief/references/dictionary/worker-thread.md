@@ -13,7 +13,6 @@ sources:
   - title: "Node.js, Worker threads"
     url: "https://nodejs.org/api/worker_threads.html"
     supports: "Parallel JavaScript execution, CPU-intensive use cases, and message passing."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ In Node.js, worker threads can execute JavaScript in parallel with the main thre
 A large calculation occupies a thread even when it makes no requests to disk or network. If that thread also serves incoming work, requests queue up until the calculation finishes. Giving the calculation another thread frees the main thread to handle those requests.
 
 ## Where the name comes from
-A *worker* takes on a job, and a *thread* is a path of execution within a process. Node.js documents both ideas through its Worker API and the parallel code it runs. The history of the phrase is not documented there.
+A *worker* takes on a job, and a *thread* is a path of execution within a process. Node.js documents both ideas through its Worker API and the parallel code it runs.
 
 ## When prompting AI
 Name the CPU-heavy work, the input and output, and when the worker should be reused or shut down.

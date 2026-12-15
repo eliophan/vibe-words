@@ -19,7 +19,6 @@ sources:
   - title: "web.dev: Optimize Cumulative Layout Shift"
     url: "https://web.dev/articles/optimize-cls"
     supports: "causes: images without dimensions, ads, injected content, web fonts"
-status: reviewed
 updated: 2026-12-15
 ---
 

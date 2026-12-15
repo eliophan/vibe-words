@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: State (computer science)"
     url: "https://en.wikipedia.org/wiki/State_(computer_science)"
     supports: "defines state in computing as the stored information a system remembers from preceding events"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ State is the data your app currently remembers—like whether a dropdown is open
 Interactive software cannot behave the same way on every click; what happens next depends on what happened before. Tracking state explicitly lets the UI reflect user actions, loading progress, and server responses cleanly and predictably.
 
 ## Where the name comes from
-"State" is the plain English word for the condition something is in at a moment in time. Computer science uses it for the stored information a system remembers from earlier events. When it was first used this way is not documented in the cited sources.
+"State" is the plain English word for the condition something is in at a moment in time. Computer science uses it for the stored information a system remembers from earlier events.
 
 ## When prompting AI
 Say where each piece of state should live (local component state, URL query params, or shared store) and ask the AI to derive calculated values instead of duplicating state in multiple places.

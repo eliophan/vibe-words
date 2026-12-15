@@ -20,7 +20,6 @@ sources:
   - title: "Nielsen Norman Group: Breadcrumbs"
     url: "https://www.nngroup.com/articles/breadcrumbs/"
     supports: "explains that breadcrumbs support wayfinding by listing ancestor links from the home page to the current page"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ A breadcrumb is a compact row of linksâ€”such as `Home / Shop / Running Shoes`â€
 Users frequently land deep inside a site from a search engine or shared link, with no memory of the parent categories above that page. Without a visible hierarchy trail, they feel disoriented and struggle to browse up one level to related items.
 
 ## Where the name comes from
-Wikipedia notes that the name alludes to the trail of bread crumbs left by Hansel and Gretel in the German fairy tale so they could find their way back. The cited sources do not document the exact first website or program to use the term.
+Wikipedia notes that the name alludes to the trail of bread crumbs left by Hansel and Gretel in the German fairy tale so they could find their way back.
 
 ## When prompting AI
 Ask for a semantic `<nav aria-label="Breadcrumb">` containing an ordered list, links for every ancestor level, and non-clickable text with `aria-current="page"` for the current page. Specify how to truncate or scroll the trail on narrow mobile screens.

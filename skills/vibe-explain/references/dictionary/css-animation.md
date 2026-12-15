@@ -22,7 +22,6 @@ sources:
   - title: "MDN: Using CSS animations"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations/Using_CSS_animations"
     supports: "CSS animations animate from one style configuration to another using a style describing the animation and keyframes for start, end and optional waypoints."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ A flip book shows a drawing on each page, and flipping makes it move. A CSS anim
 Some motion has no user trigger: a spinner, a pulse, an entrance on page load. A transition needs a change to start it. Animation lets the author write the whole path with keyframes and run it by itself.
 
 ## Where the name comes from
-"Animation" comes from the idea of giving life to still images. CSS uses the word for keyframe-based motion. The MDN guide does not document the history of the word.
+"Animation" comes from the idea of giving life to still images. CSS uses the word for keyframe-based motion.
 
 ## When prompting AI
 Name the keyframes, duration, easing, repeat count and what happens at the end. Prefer `transform` and `opacity`. Ask for reduced-motion support.

@@ -22,7 +22,6 @@ sources:
   - title: "web.dev: Measure performance with the RAIL model"
     url: "https://web.dev/articles/rail"
     supports: "response within 100ms feels immediate"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,7 +35,7 @@ People notice delays. web.dev, using research on how users perceive delay, says 
 An animation that is too long makes the interface feel slow. One that is too short is not seen and does not explain what changed. So the right time depends on size and purpose.
 
 ## Where the name comes from
-The history of the phrase is not documented in the sources used here. It is the plain word for the length of time something lasts.
+It is the plain word for the length of time something lasts.
 MDN defines animation-duration as the length of time an animation takes to complete one cycle.
 
 ## When prompting AI

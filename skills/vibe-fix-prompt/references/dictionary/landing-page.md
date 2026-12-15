@@ -21,7 +21,6 @@ sources:
   - title: "Mailchimp Marketing Glossary: What is a Landing Page?"
     url: "https://mailchimp.com/marketing-glossary/landing-pages/"
     supports: "contrast with a general homepage; standalone page outside main navigation focused on a single CTA; visitor 'lands' on it"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,6 @@ A focused page matches the promise of the link and reduces competing choices so 
 
 ## Where the name comes from
 The name comes from the simple image of where a visitor "lands" right after clicking a link in an email, advertisement, or search result.
-The exact first use of the phrase "landing page" is not documented in the sources cited here.
 
 ## Example
 An ad says "Free 14-day invoice tracker for freelancers."

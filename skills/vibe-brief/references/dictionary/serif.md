@@ -20,7 +20,6 @@ sources:
   - title: "Wikipedia: Serif"
     url: "https://en.wikipedia.org/wiki/Serif"
     supports: "defines a serif as a small line or stroke regularly attached to the end of a larger stroke in a letter or symbol, and a serif typeface as one using those strokes; its origins section covers Roman stone lettering and the obscure history of the word"
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -4,7 +4,6 @@ slug: debugging-and-staying-on-track
 summary: Words for finding bugs, explaining tricky ideas simply, and noticing when a detour takes over your day.
 level: beginner
 terms: [happy-path, rubber-duck-debugging, eli5, til, rabbit-hole, yak-shaving, scope-creep]
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia: Pair programming"
     url: "https://en.wikipedia.org/wiki/Pair_programming"
     supports: "One programmer, the driver, writes the code while the other, the observer, reviews each line; they switch roles often. Notes AI tools differ from pairing in practice."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ Think of a driver and a map reader on a road trip.
 One person alone misses mistakes and gets stuck in one way of thinking. A partner can spot errors early and suggest other approaches. Talking through the work also forces you to explain it clearly.
 
 ## Where the name comes from
-The name describes the practice: programming done in a pair. The cited page does not say who first used the term.
+The name describes the practice: programming done in a pair.
 
 ## When prompting AI
 Say which role the AI takes and which role you keep. Ask it to explain its steps and to stop and check with you at decisions, instead of finishing everything alone.

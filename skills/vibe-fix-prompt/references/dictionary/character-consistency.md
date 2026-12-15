@@ -21,7 +21,6 @@ sources:
   - title: "Hugging Face Diffusers: Video generation"
     url: "https://huggingface.co/docs/diffusers/using-diffusers/text-img2vid"
     supports: "keeping text, space and time consistent and aligned across frames is a challenge in video generation"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,6 @@ A shared reference or a method that shares information across generations can he
 
 ## Where the name comes from
 A character is the person or figure in a story. Consistency means that recognizable traits stay stable across scenes.
-The history of the phrase is undocumented in these sources.
 
 ## When prompting AI
 Provide a character reference if the tool supports it. Name the traits that should stay fixed and what may change.

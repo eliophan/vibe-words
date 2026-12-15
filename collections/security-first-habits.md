@@ -4,7 +4,6 @@ slug: security-first-habits
 summary: Six habits for checking input, protecting secrets and limiting damage when a safeguard fails.
 level: beginner
 terms: [never-trust-client-input, validate-at-the-boundary, sanitization, least-privilege, secrets-out-of-code, defense-in-depth]
-status: reviewed
 updated: 2026-12-15
 ---
 

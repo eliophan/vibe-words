@@ -23,7 +23,6 @@ sources:
   - title: "Martin Fowler, Test Double"
     url: "https://martinfowler.com/bliki/TestDouble.html"
     supports: "Defines mocks as test doubles with expectations about calls."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ A mock stands in for a dependency and checks expected interactions. It is like a
 The final result can look correct even after the code calls a dependency too often or with the wrong arguments. Real network calls can make those interaction checks slow, costly, or difficult to reproduce.
 
 ## Where the name comes from
-Mock means an imitation. Martin Fowler's 2006 summary of Gerard Meszaros's test-double vocabulary uses mock for a double pre-programmed with call expectations; the cited page does not document the earlier origin of the word.
+Mock means an imitation. Martin Fowler's 2006 summary of Gerard Meszaros's test-double vocabulary uses mock for a double pre-programmed with call expectations.
 
 ## When prompting AI
 State the call, argument, and count that matter. Give the return value if the tested code also needs a response to continue.

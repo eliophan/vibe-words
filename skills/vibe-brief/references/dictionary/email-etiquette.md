@@ -15,7 +15,6 @@ sources:
   - title: "Wikipedia, Etiquette in technology"
     url: "https://en.wikipedia.org/wiki/Etiquette_in_technology"
     supports: "Describes email courtesy and different expectations for primary and copied recipients."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Think of leaving a note on a neighbor's door with your name and the reason for t
 Email arrives without facial expression or tone of voice. A reader who is sorting many messages has to infer urgency and intent from the words and subject line.
 
 ## Where the name comes from
-“Etiquette” refers to conventions for behavior. Here it applies to written messages sent by email. The cited source does not document the history of this use.
+“Etiquette” refers to conventions for behavior. Here it applies to written messages sent by email.
 
 ## When prompting AI
 Name the relationship, tone, and action you want from the recipient. Ask the AI to preserve important facts and to flag unclear requests.

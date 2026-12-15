@@ -21,7 +21,6 @@ sources:
   - title: "Forecasting: Principles and Practice, Getting started"
     url: "https://otexts.com/fpp3/intro.html"
     supports: "how statistical forecasts inform scheduling, staffing, and long-term planning"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,6 @@ Forecasting turns past observations into structured estimates you can plan aroun
 ## Where the name comes from
 
 The word combines "fore" (ahead or in advance) and "cast" (to throw or reckon ahead).
-The cited sources do not document the exact historical origin of the word.
 
 ## When prompting AI
 

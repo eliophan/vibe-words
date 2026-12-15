@@ -13,7 +13,6 @@ sources:
   - title: "OpenRefine"
     url: "https://openrefine.org/"
     supports: "Using OpenRefine to clean messy data and transform formats"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Records often come from different systems or people who enter values in differen
 
 ## Where the name comes from
 
-"Cleaning" is a practical metaphor for correcting or removing problems in the data. The source does not document the history of the phrase.
+"Cleaning" is a practical metaphor for correcting or removing problems in the data.
 
 ## When prompting AI
 

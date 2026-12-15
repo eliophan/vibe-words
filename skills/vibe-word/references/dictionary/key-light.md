@@ -17,7 +17,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "A prompt specifying key light and its direction"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ Several light sources can create conflicting shadows. Naming the main light give
 
 ## Where the name comes from
 
-Key means main or most important. The sources use it for the primary light and do not date the phrase.
+Key means main or most important.
 
 ## When prompting AI
 

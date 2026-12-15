@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Code coverage"
     url: "https://en.wikipedia.org/wiki/Code_coverage"
     supports: "definition; metrics (statements, subroutines, branches); earliest published reference by Miller and Maloney in Communications of the ACM in 1963"
-status: reviewed
 updated: 2026-12-15
 ---
 

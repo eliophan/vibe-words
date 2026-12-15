@@ -21,7 +21,6 @@ sources:
   - title: "Hugging Face Diffusers: Load LoRA weights"
     url: "https://huggingface.co/docs/diffusers/main/en/tutorials/using_peft_for_inference"
     supports: "shows loading image LoRA weights, setting adapter weights and using trigger words for specific adapters"
-status: reviewed
 updated: 2026-12-16
 ---
 

@@ -18,7 +18,6 @@ sources:
   - title: "Martin Fowler: Given When Then"
     url: "https://martinfowler.com/bliki/GivenWhenThen.html"
     supports: "style of representing tests; developed by Daniel Terhorst-North and Chris Matts as part of Behavior-Driven Development; given sets up state, when is the action, then is the expected outcome"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -33,7 +32,7 @@ It also lets non-programmers read the scenario.
 
 ## Where the name comes from
 The three words are the three parts of the scenario.
-The cited Fowler page says the style was developed by Daniel Terhorst-North and Chris Matts as part of Behavior-Driven Development, and credits Ivan Moore for inspiration.
+Martin Fowler says the style was developed by Daniel Terhorst-North and Chris Matts as part of Behavior-Driven Development, and credits Ivan Moore for inspiration.
 
 ## Example
 ```text

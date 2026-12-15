@@ -21,7 +21,6 @@ sources:
   - title: "OWASP GenAI: LLM06:2025 Excessive Agency"
     url: "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/"
     supports: "vulnerability that enables damaging actions in response to unexpected, ambiguous or manipulated LLM outputs; root causes: excessive functionality, excessive permissions, excessive autonomy; mitigations include minimizing extensions, minimal permissions, human approval for high-impact actions, and authorization in downstream systems"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ A model can be wrong, can be tricked, or can simply misread a request. OWASP say
 It names three root causes: too many functions (a tool that can also delete), too many permissions (a database login that can write when only read is needed) and too much autonomy (high-impact actions without approval).
 
 ## Where the name comes from
-"Agency" is the ability to act on your own. "Excessive" means more than is needed. OWASP gives the name to this entry in its 2025 list; it does not describe the origin of the word choice.
+"Agency" is the ability to act on your own. "Excessive" means more than is needed. OWASP gives the name to this entry in its 2025 list.
 
 ## When prompting AI
 List the tools the agent has and ask what each one is for. Remove any that are not needed, and give each remaining one the narrowest permission.

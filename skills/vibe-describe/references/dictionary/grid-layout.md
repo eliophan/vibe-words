@@ -24,7 +24,6 @@ sources:
   - title: "MDN Web Docs: CSS grid layout"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout"
     supports: "grid layout divides a page into regions and rows and columns"
-status: reviewed
 updated: 2026-12-15
 ---
 

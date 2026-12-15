@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Framing from behind one person toward another person or object"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ A direct view of one person gives few clues about who they are facing. A shoulde
 
 ## Where the name comes from
 
-The name describes the camera looking over a person's shoulder. The source does not date the phrase.
+The name describes the camera looking over a person's shoulder.
 
 ## When prompting AI
 

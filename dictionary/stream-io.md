@@ -15,7 +15,6 @@ sources:
   - title: "Node.js, Stream"
     url: "https://nodejs.org/api/stream.html"
     supports: "Incremental reading and writing, stream kinds, and backpressure."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A stream lets code handle a series of chunks over time. Think of filling a glass
 Some inputs are too large to hold comfortably in memory, and others have no known end. Requiring all the data first delays useful work and makes peak memory grow with the input size. A stream lets the producer and consumer make progress in pieces and coordinate their speeds.
 
 ## Where the name comes from
-An everyday *stream* is water flowing along a course. The computing label fits data arriving in a continuing flow. Node.js documents the incremental data interface. The history of the label is not documented there.
+An everyday *stream* is water flowing along a course. The computing label fits data arriving in a continuing flow.
 
 ## When prompting AI
 Name the source, the destination, and how to handle a slow receiver, errors, and cancellation.

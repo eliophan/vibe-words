@@ -19,7 +19,6 @@ sources:
   - title: "GitHub: openai/evals"
     url: "https://github.com/openai/evals"
     supports: "evals as a framework for evaluating LLMs and systems built on them, with a registry of benchmarks and custom evals"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -38,7 +37,7 @@ So we need a way to measure quality over many examples, with rules for what coun
 ## Where the name comes from
 "Eval" is short for "evaluation", the act of judging how good something is.
 The OpenAI Evals project describes itself as a framework for evaluating LLMs and LLM systems.
-The sources used here do not document who first used the short form. In programming, "eval" also names a function that runs code, which is a different idea.
+In programming, "eval" also names a function that runs code, which is a different idea.
 
 ## When prompting AI
 Give the number of examples, the scoring rule and the passing score.

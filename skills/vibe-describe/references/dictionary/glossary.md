@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Glossary"
     url: "https://en.wikipedia.org/wiki/Glossary"
     supports: "list of terms and definitions in a field, and the Greek root meaning language or speech"
-status: reviewed
 updated: 2026-12-15
 ---
 

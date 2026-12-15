@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia: Affordance"
     url: "https://en.wikipedia.org/wiki/Affordance"
     supports: "coined by Gibson; Norman 1988 meaning for design; Norman later added the term signifier"
-status: reviewed
 updated: 2026-12-15
 ---
 

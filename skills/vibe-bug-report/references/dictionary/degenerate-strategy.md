@@ -13,7 +13,6 @@ sources:
   - title: "David Sirlin, Playing to Win"
     url: "https://www.sirlin.net/articles/playing-to-win"
     supports: "Discusses overpowered tactics and how a degenerate game makes other choices ineffective"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ One move can be so safe and rewarding that players repeat it to win. It is like 
 Players looking to win will repeat what works. If the rules reward one option much more than its counters or alternatives, the range of choices in real matches shrinks.
 
 ## Where the name comes from
-Degenerate describes a game or tactic that reduces play to fewer meaningful choices. The history of the exact phrase is undocumented in the source.
+Degenerate describes a game or tactic that reduces play to fewer meaningful choices.
 
 ## When prompting AI
 Ask the AI to identify the repeatable tactic, the reward that sustains it, and the available counterplay. Require comparisons across skill levels and matchups.

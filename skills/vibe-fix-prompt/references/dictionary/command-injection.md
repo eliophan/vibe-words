@@ -19,7 +19,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: OS Command Injection Defense"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html"
     supports: "command injection occurs when software builds a system command from externally influenced input without neutralizing special elements; example where a calc & echo value runs two commands; the page has Primary Defenses and Additional Defenses sections"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ A shell reads one string and splits it by its own rules, where characters like `
 OWASP's example shows a harmless `calc` becoming `calc & echo "test"`, which runs both. The fix is to keep the command and its data apart.
 
 ## Where the name comes from
-The attacker "injects" extra command text into a command the program was building. "Injection" is the group name used by OWASP for flaws where input changes the structure of an instruction; the page does not name who first used it for commands.
+The attacker "injects" extra command text into a command the program was building. "Injection" is the group name used by OWASP for flaws where input changes the structure of an instruction.
 
 ## Example
 ```ts

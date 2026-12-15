@@ -4,7 +4,6 @@ slug: staying-safe-over-time
 summary: How to keep a system safe after launch, with ranked risks, updates, records and layers.
 level: beginner
 terms: [owasp-top-10, dependency-vulnerability, audit-log, defense-in-depth]
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -19,7 +19,6 @@ sources:
   - title: "MDN: border-radius CSS property"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius"
     supports: "defines border-radius as the CSS shorthand property that rounds the corners of an element's outer border edge using one or two radii"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ Border radius controls how rounded the corners of a box are. A value of `0` give
 Corner curvature is one of the fastest visual cues for a product's tone—sharp corners feel technical, while rounded corners feel approachable. Having an explicit numeric radius lets every card, button, and input share a consistent geometry across the entire interface.
 
 ## Where the name comes from
-"Border" is the outer edge of a CSS box, and "radius" is the geometric radius of the circle or ellipse that defines the curve at each corner. MDN documents the `border-radius` CSS property; the cited source does not document who first proposed the property name.
+"Border" is the outer edge of a CSS box, and "radius" is the geometric radius of the circle or ellipse that defines the curve at each corner. MDN documents the `border-radius` CSS property.
 
 ## When prompting AI
 Give a small set of named radius values—such as `8px` for inputs, `12px` for cards, and `9999px` for pills—or point to your theme tokens. For nested boxes, remind the AI that the inner radius should usually equal the outer radius minus the padding.

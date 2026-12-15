@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-movements"
     supports: "Fixed camera during a shot"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ Both subject motion and camera motion change what appears over time. A stable vi
 
 ## Where the name comes from
 
-Static means still. Fixed and locked-off describe a camera held in place. The source does not date the phrase.
+Static means still. Fixed and locked-off describe a camera held in place.
 
 ## When prompting AI
 

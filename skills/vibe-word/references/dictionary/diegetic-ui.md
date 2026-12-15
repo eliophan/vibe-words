@@ -13,7 +13,6 @@ sources:
   - title: "Wikipedia, Head-up display in video games"
     url: "https://en.wikipedia.org/wiki/Head-up_display_(video_games)"
     supports: "Distinguishes diegetic displays from overlays and gives the example of health shown on a suit in Dead Space"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A suit's battery gauge can show remaining power as a device the character wears.
 An overlay can deliver information but can also draw attention away from a scene. Giving the information a place in the world can keep the player's eyes on what they are doing.
 
 ## Where the name comes from
-Diegetic describes what belongs to the story world. UI stands for user interface. The source documents its application to game displays, while the history of the combined phrase is undocumented.
+Diegetic describes what belongs to the story world. UI stands for user interface.
 
 ## When prompting AI
 Say what device carries the information, who can see it, and how it remains legible under real gameplay camera and lighting conditions.

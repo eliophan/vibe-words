@@ -5,7 +5,6 @@ summary: Reproduce failures, follow the evidence, and test the fix.
 level: beginner
 terms: [reproduce, stack-trace, structured-logging, assertion, root-cause, verify-empirically, hallucination, grounding]
 path: { track: core, step: 4 }
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -17,7 +17,6 @@ sources:
   - title: "Buffer, What are Twitter threads?"
     url: "https://buffer.com/social-media-terms/twitter-threads"
     supports: "Defines a series of connected posts that can tell a longer story or develop an argument."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Think of handing someone a stack of numbered recipe cards. Each card holds one p
 A single post has limited space, and separate posts can reach readers out of order. The links give the reader a path through the parts.
 
 ## Where the name comes from
-A physical thread joins pieces of material. The word gives an image for posts joined into one chain of communication. The cited source does not document the history of this use.
+A physical thread joins pieces of material. The word gives an image for posts joined into one chain of communication.
 
 ## When prompting AI
 Name the platform, number of posts, and length per post. Ask for an opening that makes sense on its own and later posts that each add a new point.

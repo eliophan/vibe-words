@@ -17,7 +17,6 @@ sources:
   - title: "Google Cloud Imagen prompt and image attribute guide"
     url: "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide#photography-modifiers"
     supports: "Fisheye as an image prompt modifier"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ A very wide view needs to fit onto a flat image. Fisheye lenses map that view in
 
 ## Where the name comes from
 
-The name combines fish and eye. The sources explain the curved view and give no history for the comparison.
+The name combines fish and eye.
 
 ## When prompting AI
 

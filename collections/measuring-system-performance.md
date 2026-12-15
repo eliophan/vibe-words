@@ -4,7 +4,6 @@ slug: measuring-system-performance
 summary: "Measure how long work takes, how much finishes, and where the system slows down."
 level: intermediate
 terms: ["latency", "throughput", "p95-p99-latency", "load-testing", "bottleneck", "profiling-performance"]
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -16,7 +16,6 @@ sources:
   - title: "OpenAI, Model Spec"
     url: "https://model-spec.openai.com/2025-12-18.html"
     supports: "Discusses when to ask the user to clarify an ambiguous request."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A clarifying question asks for a detail that changes the next decision. It is li
 People often omit facts they think are shared. If two plausible interpretations lead to different edits, choosing one silently can create work the user never wanted.
 
 ## Where the name comes from
-Clarifying means making something clearer, and question names how you ask for the missing detail. The cited source uses the phrase and does not document its history.
+Clarifying means making something clearer, and question names how you ask for the missing detail.
 
 ## When prompting AI
 Name the kind of uncertainty that matters. Include the two plausible options and ask about the choice before any dependent edits.

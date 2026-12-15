@@ -23,7 +23,6 @@ sources:
   - title: "Wikipedia: Dependency inversion principle"
     url: "https://en.wikipedia.org/wiki/Dependency_inversion_principle"
     supports: "statement of the principle; postulated by Robert C. Martin, 1996 article in the C++ Report"
-status: reviewed
 updated: 2026-12-15
 ---
 

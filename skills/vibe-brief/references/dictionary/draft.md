@@ -16,7 +16,6 @@ sources:
   - title: "Wiktionary, draft"
     url: "https://en.wiktionary.org/wiki/draft"
     supports: "Defines the noun as a preliminary written work."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A draft lets people react to actual wording while there is still time to change 
 Writers often need feedback before all the facts and wording are settled. If a document looks ready to send, someone may copy an unconfirmed date into an announcement.
 
 ## Where the name comes from
-The source uses “draft” for a preliminary version of a piece of writing. The cited source does not document the history of this use.
+“Draft” means a preliminary version of a piece of writing.
 
 ## When prompting AI
 Name the intended reader and what still needs review. Tell the AI how to mark open facts and whether the draft belongs in a file or in chat.

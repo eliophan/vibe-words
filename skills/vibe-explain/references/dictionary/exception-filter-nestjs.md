@@ -15,7 +15,6 @@ sources:
   - title: "NestJS, Exception filters"
     url: "https://docs.nestjs.com/exception-filters"
     supports: "The built-in exception layer, @Catch selection, and control of the response body and status."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Nest uses filters to handle exceptions that escape request handling. Think of a 
 An internal exception tells code what failed, while a client needs a stable response it can interpret. If every handler translates exceptions separately, identical failures can yield different status codes or leak internal details. A filter gives selected failures one translation point.
 
 ## Where the name comes from
-An *exception* is an error condition raised during execution. A *filter* selects which conditions it handles. The NestJS guide documents this selection through `@Catch()`. The history of the framework label is not documented there.
+An *exception* is an error condition raised during execution. A *filter* selects which conditions it handles. The NestJS guide documents this selection through `@Catch()`.
 
 ## When prompting AI
 Name the exception types, response status and body, and how failures outside that set should be handled.

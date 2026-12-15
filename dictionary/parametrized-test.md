@@ -17,7 +17,6 @@ sources:
   - title: "pytest: How to parametrize fixtures and test functions"
     url: "https://docs.pytest.org/en/stable/how-to/parametrize.html"
     supports: "pytest.mark.parametrize defines multiple sets of arguments for a test function"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ A table keeps the logic in one place and makes every case visible and separately
 
 ## Where the name comes from
 A parameter is a value passed in. The test is parametrized because its inputs come in as parameters.
-The cited pytest page documents the decorator but does not trace the word.
 
 ## Example
 ```python
@@ -39,7 +37,7 @@ import pytest
 
 @pytest.mark.parametrize("text,expected", [
     ("Hello World", "hello-world"),
-    ("  spaces  ", "spaces"),
+    (" spaces ", "spaces"),
     ("", ""),
 ])
 def test_slug(text, expected):

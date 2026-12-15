@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Regression testing"
     url: "https://en.wikipedia.org/wiki/Regression_testing"
     supports: "definition; why old bugs re-emerge after changes; practice of recording a test that exposes a fixed bug and re-running it on future changes"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ Keeping a regression test for each fixed bug turns past pain into a permanent, a
 
 ## Where the name comes from
 "Regression" is everyday English for slipping backward to a worse or earlier state.
-In software testing, a feature that stops working after an update is called a regression, so tests that catch backward steps are called regression tests; the exact first coinage is not documented.
+In software testing, a feature that stops working after an update is called a regression, so tests that catch backward steps are called regression tests.
 
 ## When prompting AI
 Whenever you ask an AI to fix a bug, add "and write a regression test that reproduces the bug first."

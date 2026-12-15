@@ -21,7 +21,6 @@ sources:
   - title: "Hugging Face Diffusers: ControlNet"
     url: "https://huggingface.co/docs/diffusers/using-diffusers/controlnet"
     supports: "shows how control images guide generation and how controlnet_conditioning_scale adjusts their influence"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,7 @@ ControlNet learns to use the cues while keeping the pretrained base model's weig
 
 ## Where the name comes from
 "Control" describes the spatial steering, and "net" is short for neural network.
-The 2023 ControlNet paper uses the name. The history of how the authors chose it is undocumented in these sources.
+The 2023 ControlNet paper uses the name.
 
 ## When prompting AI
 Name the base model, the compatible ControlNet and the expected type of control map.

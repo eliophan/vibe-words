@@ -24,7 +24,6 @@ sources:
   - title: "Microsoft Learn: Bulkhead pattern"
     url: "https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead"
     supports: "Providing some functionality during a service or resource failure."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ Separating core functionality from optional enhancements lets the product stay u
 
 ## Where the name comes from
 "Degradation" means a drop in quality or capability, and "graceful" means smooth and controlled rather than abrupt or chaotic.
-Together, the phrase describes stepping down functionality cleanly instead of breaking hard. Its exact first coiner is not documented in the sources above.
+Together, the phrase describes stepping down functionality cleanly instead of breaking hard.
 
 ## Example
 ```ts

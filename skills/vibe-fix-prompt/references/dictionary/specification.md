@@ -17,7 +17,6 @@ sources:
   - title: "GitHub Spec Kit"
     url: "https://github.github.com/spec-kit/"
     supports: "Defining what to build before planning the implementation."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ An idea can leave behavior undecided. Writing the expected behavior first makes 
 
 ## Where the name comes from
 
-A specification states requirements with concrete detail. The source does not document the history of the term.
+A specification states requirements with concrete detail.
 
 ## When prompting AI
 

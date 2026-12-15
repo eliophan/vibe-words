@@ -22,7 +22,6 @@ sources:
   - title: "OWASP GenAI: LLM02:2025 Sensitive Information Disclosure"
     url: "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/"
     supports: "sensitive information includes personal identifiable information, financial details, health records, confidential business data, security credentials and legal documents; LLM apps risk exposing it through output; mitigations include data sanitization, input validation and clear terms of use"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -35,7 +34,7 @@ Anything placed in a prompt or in training data can come back in output. A model
 OWASP lists what counts: personal data, financial details, health records, credentials and business secrets. It recommends sanitizing data before it reaches training, validating input, and being clear with users about what is stored. The backend must decide who can see what, because the model cannot.
 
 ## Where the name comes from
-The name states the failing plainly: sensitive information is disclosed to someone who should not have it. OWASP's 2025 list uses it as entry LLM02. The page does not discuss the origin of the wording.
+The name states the failing plainly: sensitive information is disclosed to someone who should not have it. OWASP's 2025 list uses it as entry LLM02.
 
 ## When prompting AI
 Say what data is sensitive and what the model may receive. Ask for filtering before the prompt is built, with checks that follow the signed-in user's permissions.

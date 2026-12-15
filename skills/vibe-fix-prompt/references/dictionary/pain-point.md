@@ -18,7 +18,6 @@ sources:
   - title: "Wiktionary: pain point"
     url: "https://en.wiktionary.org/wiki/pain_point"
     supports: "definition as a difficult or challenging aspect of something"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,6 @@ Identifying specific pain points keeps both product scope and messaging grounded
 ## Where the name comes from
 
 The phrase borrows "pain" (discomfort or hurt) and "point" (a specific spot) to name the exact place where a process hurts the user.
-The cited source does not document when business writing first adopted the phrase.
 
 ## When prompting AI
 

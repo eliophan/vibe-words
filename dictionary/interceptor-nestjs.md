@@ -15,7 +15,6 @@ sources:
   - title: "NestJS, Interceptors"
     url: "https://docs.nestjs.com/interceptors"
     supports: "Hooks before and after handler execution, response transformation, and error handling."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ An interceptor can run code before a handler starts and work with the handler's 
 Some behavior needs both the start of a request and its outcome. A timing field, for example, is incomplete if a request fails before logging its end. Wrapping the handler lets one component apply the same behavior on both paths.
 
 ## Where the name comes from
-To *intercept* is to meet something on its way elsewhere. This component sits on the way into handler execution and can act on the result coming back. The NestJS guide documents those hooks. The history of the label is not documented there.
+To *intercept* is to meet something on its way elsewhere. This component sits on the way into handler execution and can act on the result coming back.
 
 ## When prompting AI
 Specify the handler scope, what happens on success and error, and whether the caller should see any change to the result.

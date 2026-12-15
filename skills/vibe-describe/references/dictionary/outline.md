@@ -16,7 +16,6 @@ sources:
   - title: "Wiktionary, outline"
     url: "https://en.wiktionary.org/wiki/outline"
     supports: "Defines the word as both a visible shape and a general description or summary."
-status: reviewed
 updated: 2026-12-15
 ---
 

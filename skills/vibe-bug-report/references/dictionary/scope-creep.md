@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Scope creep"
     url: "https://en.wikipedia.org/wiki/Scope_creep"
     supports: "definition as continuous or uncontrolled growth in project scope after a project begins; synonyms 'feature creep' and 'requirement creep'; link to schedule and cost overruns"
-status: reviewed
 updated: 2026-12-15
 confused_with:
   - slug: review-anchoring
@@ -36,7 +35,7 @@ Naming scope creep gives teams a polite, neutral way to say "great idea—let's 
 
 ## Where the name comes from
 "Scope" is the defined boundary of a project, and "creep" describes slow, almost unnoticeable movement.
-Together, "scope creep" (and its software cousin "feature creep") describes boundaries slowly stretching without a deliberate decision. No single coiner is documented on Wikipedia.
+Together, "scope creep" (and its software cousin "feature creep") describes boundaries slowly stretching without a deliberate decision.
 
 ## When prompting AI
 Guard against AI-driven scope creep by stating explicit non-goals: "avoid scope creep—edit only src/search.ts, do not refactor unrelated helpers, and do not add new UI controls."

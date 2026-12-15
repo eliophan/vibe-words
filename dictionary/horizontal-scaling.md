@@ -19,7 +19,6 @@ sources:
   - title: "Azure Architecture Center, Autoscaling"
     url: "https://learn.microsoft.com/en-us/azure/architecture/best-practices/auto-scaling"
     supports: "Defines scaling out and in as changing instance count and scaling up and down as resizing a resource."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A store can open another checkout lane and send some shoppers there. In the same
 One instance has finite capacity. Some work can run in parallel, but extra instances only help if the application can route work and manage any state that each instance needs.
 
 ## Where the name comes from
-Horizontal means adding instances alongside existing ones. Azure also calls this scaling out. The naming history of the direction metaphor is not documented in the source.
+Horizontal means adding instances alongside existing ones. Azure also calls this scaling out.
 
 ## When prompting AI
 Name the service, the replica counts, and the shared dependencies. Ask how the new instances receive work and what happens to state that was local to a single instance.

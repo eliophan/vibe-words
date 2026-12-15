@@ -23,7 +23,6 @@ sources:
   - title: "Wikipedia: Fitts's law"
     url: "https://en.wikipedia.org/wiki/Fitts%27s_law"
     supports: "pointing at targets; developed by Paul Fitts; 1954 paper"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,7 +35,7 @@ A finger is much bigger than a mouse pointer, and it hides what it is touching. 
 Nielsen Norman Group says touch target size and placement often decide whether mobile efforts succeed. Fitts's law, from Paul Fitts in 1954, links target width and distance to the time needed to reach a target.
 
 ## Where the name comes from
-The history of the phrase is not documented in the sources used here. "Target" comes from pointing: the thing you aim at. "Touch" is how you aim at it.
+"Target" comes from pointing: the thing you aim at. "Touch" is how you aim at it.
 Paul Fitts studied how target width and distance affect the time it takes to reach a target.
 
 ## When prompting AI

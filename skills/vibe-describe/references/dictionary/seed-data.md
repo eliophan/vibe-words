@@ -18,7 +18,6 @@ sources:
   - title: "Prisma Documentation: Seeding"
     url: "https://www.prisma.io/docs/orm/prisma-migrate/workflows/seeding"
     supports: "definition and workflow of database seeding for initial and test data"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Without starting records, login screens have no admin account, dropdowns have no
 Seed data gives every local setup, preview environment, and test suite a predictable baseline.
 
 ## Where the name comes from
-A seed is a starting point for growth. Seed data gives the app a starting set of records. The source does not document who first used the term for databases.
+A seed is a starting point for growth. Seed data gives the app a starting set of records.
 
 ## Example
 ```ts

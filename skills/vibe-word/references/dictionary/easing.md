@@ -24,7 +24,6 @@ sources:
   - title: "Wikipedia: Inbetweening"
     url: "https://en.wikipedia.org/wiki/Inbetweening"
     supports: "ease-in and ease-out in digital animation"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ A move with constant speed looks artificial. A move that starts or stops instant
 ## Where the name comes from
 Wikipedia defines an easing function as a function that specifies how a variable transitions between two values over time or space.
 Wikipedia's Inbetweening article says "ease-in" and "ease-out" in digital animation describe the physics of a transition.
-The history of the word is not documented in the sources used here. "To ease" means to make less abrupt.
+"To ease" means to make less abrupt.
 
 ## Example
 ```css

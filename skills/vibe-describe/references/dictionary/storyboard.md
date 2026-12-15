@@ -13,7 +13,6 @@ sources:
   - title: "Wikipedia, Storyboard"
     url: "https://en.wikipedia.org/wiki/Storyboard"
     supports: "Illustrations arranged in sequence to plan a film, animation, or similar work"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ An idea for a video leaves many choices about order, framing, and transitions un
 
 ## Where the name comes from
 
-The name combines "story" with "board," the surface used to arrange drawings of the story in order. The source describes the practice but does not say who coined the word.
+The name combines "story" with "board," the surface used to arrange drawings of the story in order.
 
 ## When prompting AI
 

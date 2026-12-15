@@ -20,7 +20,6 @@ sources:
   - title: "Agent Skills"
     url: "https://agentskills.io/home"
     supports: "Agent Skills are a lightweight, open format for extending agent capabilities with specialized knowledge and workflows; a skill is a folder."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ Think of a recipe card that the cook pulls out only when making that dish.
 You would otherwise paste the same long instructions into every chat. That wastes space in the context window and the AI follows them differently each time. A skill gives repeated tasks a consistent starting point and can keep detailed instructions out of unrelated requests.
 
 ## Where the name comes from
-The word is used in the ordinary sense: something an agent knows how to do. The sources describe the format but do not say who chose the name.
+The word is used in the ordinary sense: something an agent knows how to do.
 
 ## When prompting AI
 Ask for a skill when you notice you repeat the same steps. Say when it should trigger, what steps it holds, and what the output must look like. Keep it short, because everything it loads uses context.

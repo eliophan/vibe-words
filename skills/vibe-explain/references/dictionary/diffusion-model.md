@@ -24,7 +24,6 @@ sources:
   - title: "arXiv: Denoising Diffusion Probabilistic Models"
     url: "https://arxiv.org/abs/2006.11239"
     supports: "reports high-quality image generation with diffusion probabilistic models, including unconditional generation"
-status: reviewed
 updated: 2026-12-16
 ---
 

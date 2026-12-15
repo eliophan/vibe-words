@@ -4,7 +4,6 @@ slug: guiding-players-through-levels
 summary: "How level layout helps players discover routes, learn controls, and arrive in a playable state."
 level: intermediate
 terms: ["sightlines", "visual-weenies", "the-40-second-rule", "invisible-tutorial", "spawn-point", "ai-director", "procedural-generation", "systemic-interactions"]
-status: reviewed
 updated: 2026-12-15
 ---
 

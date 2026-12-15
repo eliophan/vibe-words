@@ -15,7 +15,6 @@ sources:
   - title: "Wiktionary, automate"
     url: "https://en.wiktionary.org/wiki/automate"
     supports: "Gives the verb as formed from automation and defines it as replacing or enhancing human labor with machines."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Think of a timer that switches a porch light on each evening. When you automate 
 Recurring work takes time and depends on someone remembering when to act. If its inputs and rules are predictable, a system can repeat the steps consistently.
 
 ## Where the name comes from
-The source says the verb was formed from the noun “automation” by dropping its ending. The cited source does not document a fuller history.
+The verb was formed from the noun “automation” by dropping its ending.
 
 ## When prompting AI
 Give the trigger, inputs, and expected result. Say what requires approval and what the system should do if a run fails.

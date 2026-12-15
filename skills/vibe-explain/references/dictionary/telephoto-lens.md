@@ -17,7 +17,6 @@ sources:
   - title: "Google Cloud Imagen prompt and image attribute guide"
     url: "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide#photography-modifiers"
     supports: "Telephoto examples for sports and wildlife"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ Distance leaves a subject small in a broad frame. A narrower field of view devot
 
 ## Where the name comes from
 
-In telephoto, tele means far and photo refers to photography. The guides show the lens in use and do not date the name.
+In telephoto, tele means far and photo refers to photography.
 
 ## When prompting AI
 

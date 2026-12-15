@@ -18,7 +18,6 @@ sources:
   - title: "MDN: overflow"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow"
     supports: "The overflow property sets what happens when content does not fit in the element's padding box, with values such as visible, hidden, clip, scroll and auto."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ A glass fills to the rim, and then more water pours over the edge. Overflow is t
 A box has a size but content does not know about it. A long word, a wide table or a large image can be larger than the box, especially on small screens. Without a rule, content may cover other things or push the page sideways.
 
 ## Where the name comes from
-The term "overflow" comes from the same image: something flows over the edge of a container. The MDN page documents the property but not who chose the name.
+The term "overflow" comes from the same image: something flows over the edge of a container.
 
 ## When prompting AI
 Say which element overflows and at which screen width. Ask for the cause to be fixed (wrapping, a smaller width, a scroll wrapper) instead of hiding it. Name the direction: `overflow-x` for wide tables, `overflow-y` for long lists.

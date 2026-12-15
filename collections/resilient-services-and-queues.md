@@ -4,7 +4,6 @@ slug: resilient-services-and-queues
 summary: Patterns that stop one failing dependency or poison background job from taking down an entire distributed backend.
 level: intermediate
 terms: [timeout, circuit-breaker, bulkhead, at-least-once-delivery, idempotent, dead-letter-queue]
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -15,7 +15,6 @@ sources:
   - title: "MDN, Promise"
     url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"
     supports: "The Promise object, fulfillment, rejection, and handlers registered with then and catch."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A promise can be pending, fulfilled with a value, or rejected with a reason. It 
 A function can finish its initial call before the work it started has a result. Without a standard value to return, each API has to invent a way for its callers to get the result and handle a failure. Promises give those APIs a common result and error interface.
 
 ## Where the name comes from
-An everyday *promise* is a commitment about the future. The JavaScript object similarly stands for a future outcome, which can include failure. MDN describes the states behind that reading. The history of the JavaScript name is not documented there.
+An everyday *promise* is a commitment about the future. The JavaScript object similarly stands for a future outcome, which can include failure.
 
 ## When prompting AI
 Specify the fulfillment value, what should cause rejection, and which caller handles the rejection.

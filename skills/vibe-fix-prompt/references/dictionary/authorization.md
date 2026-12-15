@@ -27,7 +27,6 @@ sources:
   - title: "OWASP Cheat Sheet: Authorization"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
     supports: "checks on every request; deny by default; unauthenticated users may be authorized for public resources"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -44,7 +43,6 @@ Making this a separate concept helps teams remember that "logged in" is never en
 
 ## Where the name comes from
 "Authorize" means to give permission, and "-ation" makes it the act or result of that. So authorization is the act of giving or checking permission.
-The cited sources explain the distinction between authentication and authorization. They do not trace who first used "authorization" in computing.
 
 ## When prompting AI
 Say "authorization" and state the rule in a sentence: who may do which action on which record.

@@ -22,7 +22,6 @@ sources:
   - title: "Nielsen Norman Group: Legibility, Readability, and Comprehension"
     url: "https://www.nngroup.com/articles/legibility-readability-comprehension/"
     supports: "distinction between legibility (recognizing characters visually), readability (simple words and sentences), and comprehension (understanding meaning)"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -38,7 +37,7 @@ Focusing on readability lowers friction so more of your audience actually absorb
 
 ## Where the name comes from
 The word combines the plain English verb "read" with the suffix "-ability" (how easily something can be done).
-Writers and researchers distinguish it from "legibility" (whether eyes can physically make out individual letters and fonts); the exact first use of "readability" is not documented in the sources cited here.
+Writers and researchers distinguish it from "legibility" (whether eyes can physically make out individual letters and fonts).
 
 ## Example
 Hard to read: "Our platform facilitates the automated orchestration of cross-channel customer communications to optimize engagement outcomes."

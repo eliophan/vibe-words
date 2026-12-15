@@ -5,7 +5,6 @@ summary: Describe what belongs in a still image and where edits should apply.
 level: beginner
 terms: [aspect-ratio, image-composition, lighting, reference-image, negative-prompt, image-mask, inpainting]
 path: { track: ai-image-video, step: 1 }
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -21,7 +21,6 @@ sources:
   - title: "Martin Fowler: Test Pyramid"
     url: "https://martinfowler.com/bliki/TestPyramid.html"
     supports: "many more low-level tests than UI tests; Cohn's 2003–04 drawing and 2009 book; the ice-cream-cone anti-pattern"
-status: reviewed
 updated: 2026-12-15
 ---
 

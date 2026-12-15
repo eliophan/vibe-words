@@ -1,7 +1,7 @@
 import { cpSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { build, checkBundle, checkSkills, RELEASE_STATUS, type BuildPaths } from './build.ts';
+import { build, checkBundle, checkSkills, type BuildPaths } from './build.ts';
 import { checkCollections, loadCollections, type CollectionFile } from './collections.ts';
 import { loadDictionary, type Entry } from './dictionary.ts';
 import { runEval, type EvalCase } from './eval.ts';
@@ -15,8 +15,9 @@ const paths: BuildPaths = {
   collections: join(root, 'collections'),
   skills: join(root, 'skills'),
 };
-const drafts = join(root, '.cache', 'drafts');
-const draftPaths: BuildPaths = { ...paths, dist: drafts, fallback: join(drafts, 'fallback') };
+// eval and try build a throwaway copy of the skills here, so they never touch the committed bundle.
+const local = join(root, '.cache', 'build');
+const localPaths: BuildPaths = { ...paths, dist: local, fallback: join(local, 'fallback') };
 
 // `--files a,b` limits check and sources to those dictionary or collection slugs, so parallel writers see only their own problems.
 const scopeFlag = process.argv.indexOf('--files');
@@ -54,27 +55,24 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
     },
   },
   build: {
-    help: 'Write every reviewed entry into each skill\'s references/ (commit the result). --drafts builds everything, drafts included, into .cache/drafts/.',
-    run(args) {
+    help: 'Write every entry into each skill\'s references/ (commit the result).',
+    run() {
       const { entries, collections } = loadOrFail();
-      const withDrafts = args.includes('--drafts');
-      const minStatus = withDrafts ? 'draft' : RELEASE_STATUS;
-      const result = build(withDrafts ? draftPaths : paths, entries, collections, minStatus);
-      console.log(`built ${result.skills.join(', ')} with ${result.entries} entries and ${result.collections} collections (${withDrafts ? 'drafts included, in .cache/drafts/' : `${RELEASE_STATUS} and up, in skills/*/references/`})`);
+      const result = build(paths, entries, collections);
+      console.log(`built ${result.skills.join(', ')} with ${result.entries} entries and ${result.collections} collections, in skills/*/references/`);
     },
   },
   stats: {
-    help: 'Show the learning path per track (words, reviewed), and how many entries are on no path.',
+    help: 'Show the learning path per track (sets, words), and how many entries are on no path.',
     run() {
       const { entries, collections } = loadOrFail();
-      const status = new Map(entries.map((e) => [e.concept.slug, e.concept.status]));
-      const tracks: Record<string, { sets: number; words: number; reviewed: number }> = {};
+      const tracks: Record<string, { sets: number; words: number }> = {};
       const onPath = new Set<string>();
       for (const track of TRACKS) {
         const sets = collections.filter((c) => c.collection.path?.track === track);
         const words = new Set(sets.flatMap((c) => c.collection.terms));
         for (const w of words) onPath.add(w);
-        tracks[track] = { sets: sets.length, words: words.size, reviewed: [...words].filter((w) => status.get(w) !== 'draft').length };
+        tracks[track] = { sets: sets.length, words: words.size };
       }
       console.table(tracks);
       console.log(`learning path: ${onPath.size} words; on no path (still bundled in the skills): ${entries.length - onPath.size} entries`);
@@ -105,26 +103,26 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
     help: 'Run evals/cases.json through `claude -p` with and without the skills. --model <name>, --only <id,id>.',
     async run(args) {
       const { entries, collections } = loadOrFail();
-      build(draftPaths, entries, collections, 'draft');
+      build(localPaths, entries, collections);
       const flag = (name: string) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined);
       const only = flag('--only')?.split(',');
       const cases = (JSON.parse(readFileSync(join(root, 'evals', 'cases.json'), 'utf8')) as EvalCase[]).filter((c) => !only || only.includes(c.id));
       const outDir = join(root, 'evals', 'runs', new Date().toISOString().replace(/[:.]/g, '-'));
-      const result = await runEval(cases, join(drafts, 'skills'), outDir, flag('--model'));
+      const result = await runEval(cases, join(local, 'skills'), outDir, flag('--model'));
       console.log(`\n${result.summary}\nDetails: ${outDir}`);
     },
   },
   try: {
-    help: 'Build with drafts and install the skills into .claude/skills/ of this repo for local testing.',
+    help: 'Install the skills into .claude/skills/ of this repo for local testing.',
     run() {
       const { entries, collections } = loadOrFail();
-      const { skills } = build(draftPaths, entries, collections, 'draft');
+      const { skills } = build(localPaths, entries, collections);
       const target = join(root, '.claude', 'skills');
       mkdirSync(target, { recursive: true });
       for (const name of skills) {
         const destination = join(target, name);
         rmSync(destination, { recursive: true, force: true });
-        cpSync(join(drafts, 'skills', name), destination, { recursive: true });
+        cpSync(join(local, 'skills', name), destination, { recursive: true });
       }
       console.log('installed into .claude/skills/. Open Claude Code in this repo to use the skills.');
     },

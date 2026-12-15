@@ -17,7 +17,6 @@ sources:
   - title: "MDN: <gradient>"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/gradient"
     supports: "A CSS gradient is a progressive transition between two or more colors, is a special type of image, and has no intrinsic size."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Look at a sunset sky that goes from orange at the horizon to deep blue overhead.
 A solid color has no sense of direction or depth. A gradient adds both without a picture file. Because the browser draws it from a few numbers, it fits any size of box and costs almost no download.
 
 ## Where the name comes from
-In mathematics, a gradient is the rate at which a value changes in a direction. A color gradient borrows the idea: the color changes gradually along a direction. The MDN page listed here does not trace the word further.
+In mathematics, a gradient is the rate at which a value changes in a direction. A color gradient borrows the idea: the color changes gradually along a direction.
 
 ## When prompting AI
 Give the colors, the direction (an angle or "to right") and where each color stops. Say whether it is linear or radial. Check text contrast at the lightest and darkest spot, not only the average.

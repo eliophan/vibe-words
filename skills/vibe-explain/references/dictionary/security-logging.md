@@ -24,7 +24,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Logging"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
     supports: "includes sections on attacks on logs and on confidentiality, integrity, availability and accountability of logs"
-status: reviewed
 updated: 2026-12-16
 ---
 

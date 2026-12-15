@@ -21,7 +21,6 @@ sources:
   - title: "MDN Web Docs: Graceful degradation"
     url: "https://developer.mozilla.org/en-US/docs/Glossary/Graceful_degradation"
     supports: "falling back to a simpler working experience when a primary capability is unavailable"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,7 +35,7 @@ Without a fallback, a tiny non-critical dependency—like a recommendation widge
 A well-chosen fallback keeps the user moving while engineering fixes the primary path, as long as you still log the failure so it does not go unnoticed.
 
 ## Where the name comes from
-Fallback comes from the verb "fall back". As a noun, a fallback is an alternative you can use if your original plan fails. The sources do not document its first use in software.
+Fallback comes from the verb "fall back". As a noun, a fallback is an alternative you can use if your original plan fails.
 
 ## Example
 Give the recommendation service 1.5 seconds to respond. If it times out or returns a 5xx error, log the failure and show cached popular products. Report a validation error through the normal error handler.

@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia: Integrated development environment"
     url: "https://en.wikipedia.org/wiki/Integrated_development_environment"
     supports: "An IDE is software used to develop software; an AI editor adds AI help to this kind of tool."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Copying code between a chat window and an editor loses context. A separate chat 
 Editor integration can let the AI find relevant files or apply changes in place, saving you some copying.
 
 ## Where the name comes from
-The name is plain: an editor, plus AI. The sources do not document who first used "AI editor" as a product category.
+The name is plain: an editor, plus AI.
 
 ## When prompting AI
 Say which files are open or which folder to work in, and what should be true when the work is done, such as "the test in cart.test.ts passes". Tell the AI whether to edit files in place or only suggest changes. Name the mode if the tool has several, such as ask mode or agent mode.

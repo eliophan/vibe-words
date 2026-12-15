@@ -19,7 +19,6 @@ sources:
   - title: "IETF RFC 8446, The Transport Layer Security (TLS) Protocol Version 1.3"
     url: "https://www.rfc-editor.org/rfc/rfc8446.html"
     supports: "Defines TLS 1.3 and the confidentiality, integrity, and authentication its channel is designed to provide."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ TLS protects a connection while data moves between endpoints. It is like sending
 An ordinary network connection can pass through systems outside either endpoint's control. The endpoints need ways to detect tampering, protect what they send, and check who is on the other end.
 
 ## Where the name comes from
-TLS stands for Transport Layer Security. The IETF uses that expansion in the title of its TLS 1.3 specification. The cited source does not document how the name was chosen.
+TLS stands for Transport Layer Security. The IETF uses that expansion in the title of its TLS 1.3 specification.
 
 ## When prompting AI
 Name the endpoint and the affected client. State whether you want to inspect certificate trust, hostname matching, or protocol versions. Include the exact connection error when you have one.

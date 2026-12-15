@@ -20,7 +20,6 @@ sources:
   - title: "Wikipedia: Delta (letter)"
     url: "https://en.wikipedia.org/wiki/Delta_(letter)"
     supports: "Documents capital delta as notation for change or a difference in a quantity."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ Delta time tells an update how much time it needs to account for. An object movi
 Frame intervals vary with the display and the work a game does. Adding the same distance on every frame makes movement depend on how many frames the device can draw. Scaling a speed by elapsed time gives each update the distance appropriate to its duration.
 
 ## Where the name comes from
-In mathematics, delta commonly marks a change or difference. Delta time is the difference between two times. The sources document this usage. The history of the gaming phrase is undocumented in them.
+In mathematics, delta commonly marks a change or difference. Delta time is the difference between two times.
 
 ## When prompting AI
 Give speeds in units per second and name the unit of the engine's delta value. Ask for the same travel distance over a fixed time at two different frame rates. When the physics API already takes a velocity, ask the AI to follow that API's units.

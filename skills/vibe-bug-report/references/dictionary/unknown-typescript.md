@@ -20,7 +20,6 @@ sources:
   - title: "TypeScript Handbook, Narrowing"
     url: "https://www.typescriptlang.org/docs/handbook/2/narrowing.html"
     supports: "Runtime checks that let code use narrower types."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ A variable typed `unknown` can hold any value, but you need evidence of its shap
 External data arrives without the compiler's guarantees. Assigning it a specific type by assertion can let invalid data pass the boundary, where later code expects that type to be true. Typing it as `unknown` represents the missing evidence and makes ordinary uses wait for a check.
 
 ## Where the name comes from
-*Unknown* is the ordinary word for something you have yet to establish. The TypeScript 3.0 release notes introduced the keyword and describe the missing type information and its consequences. They do not document how the name was chosen.
+*Unknown* is the ordinary word for something you have yet to establish. The TypeScript 3.0 release notes introduced the keyword and describe the missing type information and its consequences.
 
 ## When prompting AI
 Name the untrusted input, the shape it must satisfy, and the action to take when validation fails.

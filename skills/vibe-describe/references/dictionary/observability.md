@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia on observability in control theory"
     url: "https://en.wikipedia.org/wiki/Observability"
     supports: "The control-theory meaning of inferring internal state from outputs."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ An observable service gives responders enough evidence to investigate unfamiliar
 Production faults often occur in combinations of timing, input, and dependency state that no one predicted. A fixed dashboard can answer the questions it was built for. Observability depends on collecting enough context to ask new questions when a problem appears.
 
 ## Where the name comes from
-Observability names the ability to observe. In control theory it measures how well a system's internal state can be inferred from its outputs. Software operations uses the same idea when inferring behavior from emitted data. The cited documentation does not give a naming history for this usage.
+Observability names the ability to observe. In control theory it measures how well a system's internal state can be inferred from its outputs. Software operations uses the same idea when inferring behavior from emitted data.
 
 ## When prompting AI
 Name a question responders should be able to answer and the services involved. Specify which fields or trace links would let them connect the evidence.

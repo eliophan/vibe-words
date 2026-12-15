@@ -17,7 +17,6 @@ sources:
   - title: "Nielsen Norman Group: Icon Usability"
     url: "https://www.nngroup.com/articles/icon-usability/"
     supports: "defines icons as visual representations of an object, action, or idea in a GUI and explains why text labels reduce ambiguity"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ An icon is a compact visual symbol—like a magnifying glass for search, a trash
 Screens have limited space, especially in toolbars, navigation bars, and mobile apps, where long text labels crowd the layout. Compact symbols let users scan recurring controls quickly once they recognize the visual cue.
 
 ## Where the name comes from
-"Icon" is an English word for a likeness or representative symbol. Nielsen Norman Group defines UI icons as visual representations of an object, action, or idea; the cited article does not document when computing first adopted the word.
+"Icon" is an English word for a likeness or representative symbol. Nielsen Norman Group defines UI icons as visual representations of an object, action, or idea.
 
 ## When prompting AI
 Name the icon library (such as Lucide or Heroicons), the exact size and stroke weight, and whether each icon needs a visible text label. For icon-only buttons, explicitly ask for an `aria-label` and a tooltip so both sighted and screen-reader users know what it does.

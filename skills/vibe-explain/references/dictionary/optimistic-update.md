@@ -20,7 +20,6 @@ sources:
   - title: "Wikipedia: Optimistic concurrency control"
     url: "https://en.wikipedia.org/wiki/Optimistic_concurrency_control"
     supports: "a related database strategy that assumes conflicts are rare and checks before committing"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ When success is likely, showing the expected result avoids that wait. Keep enoug
 
 ## Where the name comes from
 React documents useOptimistic, a hook that lets you update the UI optimistically while an action is in progress.
-Wikipedia describes optimistic concurrency control, which also assumes that conflicts are rare and checks later. The sources do not document whether UI optimism was borrowed from it, so treat them as related ideas.
+Wikipedia describes optimistic concurrency control, which also assumes that conflicts are rare and checks later. Treat the two as related ideas.
 
 ## When prompting AI
 Specify the rollback: what the user sees on failure, and whether the action is safe to retry. Ask for an idempotent request and handling of two quick clicks.

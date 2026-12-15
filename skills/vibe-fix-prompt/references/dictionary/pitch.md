@@ -22,7 +22,6 @@ sources:
   - title: "Wiktionary: pitch"
     url: "https://en.wiktionary.org/wiki/pitch"
     supports: "business sense of an effort to sell or promote something"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -38,7 +37,7 @@ A crisp pitch puts the problem, solution, and value up front so the right audien
 
 ## Where the name comes from
 
-To “pitch” an idea means to promote it. An “elevator pitch” is short enough to deliver during an elevator ride. The sources do not give a clear origin for the general business sense.
+To “pitch” an idea means to promote it. An “elevator pitch” is short enough to deliver during an elevator ride.
 
 ## When prompting AI
 

@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia, Socratic method"
     url: "https://en.wikipedia.org/wiki/Socratic_method"
     supports: "Describes questioning to examine beliefs, attributes the method to Socrates, and recounts the midwifery comparison in Plato’s Theaetetus."
-status: reviewed
 updated: 2026-12-15
 ---
 

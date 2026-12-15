@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia, Standard operating procedure"
     url: "https://en.wikipedia.org/wiki/Standard_operating_procedure"
     supports: "Expands SOP and describes step-by-step instructions for routine operations."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Think of the opening instructions that staff at a café use each morning. A stan
 When instructions live in one person's head, coworkers have to guess when that person is away. Even experienced people may skip a step if each person learned a different version.
 
 ## Where the name comes from
-“Standard” means agreed or established. An “operating procedure” is a set of steps for doing the work. SOP is the abbreviation. The cited source does not document the history of this use.
+“Standard” means agreed or established. An “operating procedure” is a set of steps for doing the work. SOP is the abbreviation.
 
 ## When prompting AI
 Name the task, the people doing it, and the required checks. Give known failure cases and ask for the point where the operator should stop and seek help.

@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Fact-checking"
     url: "https://en.wikipedia.org/wiki/Fact-checking"
     supports: "definition of fact-checking as the process of verifying the factual accuracy of questioned reporting and statements, either internally before publication or externally afterward"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -38,7 +37,6 @@ A dedicated verification pass catches factual mistakes that normal copy-editing 
 ## Where the name comes from
 
 The compound literally pairs "fact" with "check"—checking the facts in a piece of writing.
-The cited source does not document who first coined the term.
 
 ## When prompting AI
 

@@ -19,7 +19,6 @@ sources:
   - title: "OWASP GenAI: LLM10:2025 Unbounded Consumption"
     url: "https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/"
     supports: "occurs when an LLM application allows excessive and uncontrolled inferences, leading to denial of service, economic losses, model theft and service degradation; examples include variable-length input flood and Denial of Wallet; mitigations include rate limiting and user quotas, resource allocation management, and timeouts and throttling"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Language model calls are heavy and usually billed per use. OWASP says the high c
 It lists forms of the problem: floods of large inputs, "Denial of Wallet" where the pay-per-use model is turned against you, and using the API to copy the model's behavior. The fixes are quotas, rate limits, timeouts and caps on size.
 
 ## Where the name comes from
-The name says the consumption of resources has no upper bound. OWASP uses it as the title of entry LLM10 in the 2025 list, and calls the cost-driven case "Denial of Wallet". The page does not say who coined either name.
+The name says the consumption of resources has no upper bound. OWASP uses it as the title of entry LLM10 in the 2025 list, and calls the cost-driven case "Denial of Wallet".
 
 ## When prompting AI
 Give numbers: max input size, max output tokens, requests per user per minute and per day, timeout, and a daily spend alert.

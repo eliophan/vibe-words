@@ -25,7 +25,6 @@ sources:
   - title: "Wiktionary: formula"
     url: "https://en.wiktionary.org/wiki/formula"
     supports: "the mathematical sense of a rule written in symbols"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ Storing the calculation rule inside the cell itself keeps every derived number i
 
 ## Where the name comes from
 
-“Formula” means a rule written in symbols. In a spreadsheet, the rule can use cell names and functions. The source does not document when spreadsheets began using the word.
+“Formula” means a rule written in symbols. In a spreadsheet, the rule can use cell names and functions.
 
 ## Example
 

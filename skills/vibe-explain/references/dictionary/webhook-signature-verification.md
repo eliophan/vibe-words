@@ -19,7 +19,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Webhook Security"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Webhook_Security_Cheat_Sheet.html"
     supports: "a webhook endpoint is a public unauthenticated POST handler unless you add authentication; signature verification is the first control; HMAC-SHA256 on every delivery against forged events; timestamp with tolerance window and event-ID deduplication against replay; keep signing secrets in a secrets manager; require HTTPS"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Your webhook URL is public. Anyone who learns it can send a fake "payment succee
 The OWASP cheat sheet calls signature verification the first control: the sender signs the body with a shared secret, and you recompute and compare. It adds a timestamp window and event ID checks to stop an attacker replaying a real message, and says the secret should be stored in a secrets manager.
 
 ## Where the name comes from
-A webhook is an HTTP callback: a service calls your URL when something happens. The "signature" is a value computed from the message and a secret. The OWASP page defines webhooks as HTTP callbacks and cites the Standard Webhooks specification; it does not say who coined the word.
+A webhook is an HTTP callback: a service calls your URL when something happens. The "signature" is a value computed from the message and a secret. The OWASP page defines webhooks as HTTP callbacks and cites the Standard Webhooks specification.
 
 ## When prompting AI
 Ask for verification against the raw body before any parsing, with the secret in an environment variable. Ask for the replay checks and for idempotent handling of repeated events.

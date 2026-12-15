@@ -16,7 +16,6 @@ sources:
   - title: "Wiktionary, proofread"
     url: "https://en.wiktionary.org/wiki/proofread"
     supports: "Gives proof and read as the parts of the word and defines it as checking a text for errors in spelling, grammar, syntax, and punctuation."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Think of checking the printed menu before it goes on every table. When you proof
 Reading for meaning makes it easy to glide past a repeated word or a missing letter. A pass with a narrow scope catches those details while keeping approved wording stable.
 
 ## Where the name comes from
-The source gives the word as a compound of “proof” and “read.” The cited source does not explain which sense of “proof” it borrows or when the word appeared.
+The word is a compound of “proof” and “read.”
 
 ## When prompting AI
 Specify the allowed changes and any text to preserve, such as code or quotations. Ask for a list of corrections if you want to apply them yourself.

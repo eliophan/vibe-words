@@ -16,7 +16,6 @@ sources:
   - title: "Carbon Design System: Data table usage"
     url: "https://carbondesignsystem.com/components/data-table/usage/"
     supports: "Users can select rows with checkboxes and perform a single action or batch actions against the selected items."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Instead of washing plates one by one with soap each time, you soap the whole sta
 Admin screens hold many records, and doing the same step on each is slow. A selection plus one action cuts the repeated work. It also raises the stakes: one click can change hundreds of items, so the interface must show what is selected and what happened.
 
 ## Where the name comes from
-"Bulk" means a large amount, and "batch" means a group handled together. Carbon uses "batch actions" for the pattern. The sources listed do not document the origin of either name in software.
+"Bulk" means a large amount, and "batch" means a group handled together. Carbon uses "batch actions" for the pattern.
 
 ## When prompting AI
 Say how items are selected (and whether "select all" covers all pages or just the visible one), which actions exist, how to confirm, and how failures are reported. Ask for partial-failure handling or an all-or-nothing transaction.

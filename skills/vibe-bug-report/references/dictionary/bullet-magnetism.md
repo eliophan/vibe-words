@@ -13,7 +13,6 @@ sources:
   - title: "Destiny 2 Wiki, Aim Assistance"
     url: "https://d2.destinygamewiki.com/wiki/Aim_Assistance"
     supports: "Distinguishes bullet path correction from reticle magnetism"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A near miss can be counted as a hit when a target falls inside a small angle aro
 A small aiming error can cost an entire shot. In games built around fast movement, a limited tolerance can make aiming feel consistent while leaving players responsible for lining up their shots.
 
 ## Where the name comes from
-A bullet appears to be drawn toward a target, much as a magnet draws metal. The history of the phrase is undocumented in the source.
+A bullet appears to be drawn toward a target, much as a magnet draws metal.
 
 ## When prompting AI
 Specify the angle, distance, line-of-sight check, and target selection rule. Ask the AI to keep camera movement independent of this shot adjustment.

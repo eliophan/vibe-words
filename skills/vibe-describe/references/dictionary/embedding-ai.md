@@ -22,7 +22,6 @@ sources:
   - title: "Wikipedia: Large language model"
     url: "https://en.wikipedia.org/wiki/Large_language_model"
     supports: "word embeddings such as Word2Vec by Mikolov in 2013 as a step in language modeling"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,6 @@ Turning text into vectors gives that, and makes search by meaning, grouping and 
 ## Where the name comes from
 Wikipedia describes a word embedding as a representation of a word, usually a real-valued vector, where closer vectors mean similar meaning.
 "Embed" means to fix something inside something else. Here, the words are placed inside a vector space.
-The sources used here do not document who first called it that.
 
 ## When prompting AI
 Say which model creates the embeddings and keep it the same for stored texts and questions.

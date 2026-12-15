@@ -13,7 +13,6 @@ sources:
   - title: "Maddy Thorson, Celeste and Forgiveness"
     url: "https://www.mattmakesgames.com/articles/celeste_and_forgiveness/index.html"
     supports: "Describes remembering a jump pressed shortly before landing"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ The game remembers that you pressed jump just before you landed. It is like an e
 Players time actions from what they see, but the actual state changes between frames. A short window saves intended actions that would be discarded because they arrived slightly early.
 
 ## Where the name comes from
-An input is a command, and a buffer keeps it for later use. The history of the phrase is undocumented in the source.
+An input is a command, and a buffer keeps it for later use.
 
 ## When prompting AI
 Give the AI the duration, the condition that consumes the command, and what expires or clears it. Test presses on both sides of the time boundary.

@@ -16,7 +16,6 @@ sources:
   - title: "Refactoring Catalog: Extract Function"
     url: "https://refactoring.com/catalog/extractFunction.html"
     supports: "Shows the refactoring of turning a code fragment into a named function called from the original place; also known as Extract Method, and is the inverse of Inline Function."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Imagine cutting a long recipe into steps with a title each: "make the sauce", "c
 Long blocks mix many ideas, and a reader must hold all of them to follow any one. A name tells what a part does without showing how. Small named pieces can be tested alone and reused. The same step applies to UI: a long component becomes smaller components.
 
 ## Where the name comes from
-The refactoring catalog calls this refactoring "Extract Function", and lists "Extract Method" as an alias: you extract a fragment from its place. The page does not explain who coined the name.
+The refactoring catalog calls this refactoring "Extract Function", and lists "Extract Method" as an alias: you extract a fragment from its place.
 
 ## Example
 Before: `console.log(name); console.log(amount);` inline. After: `printDetails(outstanding)`, with the two lines now inside `printDetails`.

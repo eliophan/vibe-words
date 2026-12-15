@@ -17,7 +17,6 @@ sources:
   - title: "Testing Library: Guiding Principles"
     url: "https://testing-library.com/docs/guiding-principles/"
     supports: "the more your tests resemble the way your software is used, the more confidence they can give you; utilities deal with DOM nodes, not component instances"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ Testing through what the user sees and does ties the tests to behavior that matt
 
 ## Where the name comes from
 The Testing Library principle says the more tests resemble how the software is used, the more confidence they give.
-The cited page does not name a coiner for the phrase.
 
 ## When prompting AI
 Ask for queries by role, label and visible text, and for assertions on what the user sees.

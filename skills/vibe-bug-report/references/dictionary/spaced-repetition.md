@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia, Spaced repetition"
     url: "https://en.wikipedia.org/wiki/Spaced_repetition"
     supports: "An evidence-based technique, usually done with flashcards, where harder cards are shown more often and easier ones less often, using the spacing effect."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Spaced repetition puts time between reviews of the same material. Flashcard syst
 A long study session can make material feel familiar while it is still fresh. A later review tests whether you can recall it after a gap and gives you another chance to remember it.
 
 ## Where the name comes from
-“Repetition” means reviewing again, and “spaced” means the reviews have gaps between them. The cited article links the method to the spacing effect. The history of the phrase is not documented there.
+“Repetition” means reviewing again, and “spaced” means the reviews have gaps between them. The method builds on the spacing effect.
 
 ## When prompting AI
 Give the AI your notes, the number of cards, and the time you have. Ask for question-and-answer cards and a review calendar with gaps that grow. After each session, tell the AI which cards you missed so it repeats them sooner.

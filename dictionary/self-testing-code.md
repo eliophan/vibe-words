@@ -18,7 +18,6 @@ sources:
   - title: "Martin Fowler: Self Testing Code"
     url: "https://martinfowler.com/bliki/SelfTestingCode.html"
     supports: "writing comprehensive automated tests with the functional software; run a single command; confident the tests illuminate bugs"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Fixes then become scared and slow. A suite that runs on one command, each time, 
 
 ## Where the name comes from
 The code tests itself, in the sense that the tests ship with it and run by themselves.
-In the cited page, Martin Fowler says he used the name in the book Refactoring.
+Martin Fowler says he used the name in the book Refactoring.
 
 ## When prompting AI
 Tell the AI the single command that must pass, and ask it to run that command before saying a change is done.

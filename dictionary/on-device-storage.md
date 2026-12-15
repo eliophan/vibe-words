@@ -16,7 +16,6 @@ sources:
   - title: "Android data and file storage overview"
     url: "https://developer.android.com/training/data-storage"
     supports: "On-device files, preferences, databases, and the lifetimes of different storage options."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ An app can store data in files, a database, or a preferences store on the device
 Memory used by an app can disappear when the operating system stops its process. The network may also be unavailable when the app opens. Data that needs to survive a restart has to be written somewhere with the right lifetime.
 
 ## Where the name comes from
-On-device describes where the data resides, and storage describes keeping it for later use. The source does not document the history of the phrase.
+On-device describes where the data resides, and storage describes keeping it for later use.
 
 ## When prompting AI
 Specify the data, when to save it, and which events it must survive. Say whether it belongs in app-private storage, shared files, or a cache that the app can recreate.

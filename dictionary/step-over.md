@@ -17,7 +17,6 @@ sources:
   - title: "Chrome DevTools: JavaScript debugging reference"
     url: "https://developer.chrome.com/docs/devtools/javascript/reference"
     supports: "step over runs a function without entering it; step into enters a function call; step out finishes the current function"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ Stepping lets you move at the speed of your own reading and skip code that is no
 
 ## Where the name comes from
 The names describe the movement: over a call, into a call, out of a call.
-The cited page documents the buttons but does not trace where the names came from.
 
 ## When prompting AI
 Tell the AI which calls matter and which to skip, for example "step over logging, step into saveUser".

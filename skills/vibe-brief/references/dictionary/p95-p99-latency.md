@@ -16,7 +16,6 @@ sources:
   - title: "Google SRE Book, Monitoring Distributed Systems"
     url: "https://sre.google/sre-book/monitoring-distributed-systems/"
     supports: "Explains why percentiles expose slow responses and describes the 99th percentile in monitoring."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Imagine lining up your receipts from shortest to longest wait. The 95th percenti
 A small group of slow requests may barely change the average. Those delays can still be common in a user action that makes many calls. Percentiles show how far into the slow part of the distribution a delay occurs.
 
 ## Where the name comes from
-The p stands for percentile. The numbers refer to the 95th and 99th percentiles, and latency is the value being measured. The Google SRE book uses the 99th percentile to describe slow responses. The naming history of the shorthand is not documented there.
+The p stands for percentile. The numbers refer to the 95th and 99th percentiles, and latency is the value being measured. The Google SRE book uses the 99th percentile to describe slow responses.
 
 ## When prompting AI
 Name the endpoint, measurement window, and request population. Ask for the sample count and percentiles computed from combined observations or mergeable histograms.

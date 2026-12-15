@@ -24,7 +24,6 @@ sources:
   - title: "Martin Fowler: Monolith First"
     url: "https://martinfowler.com/bliki/MonolithFirst.html"
     supports: "Fowler's observation that the successful microservice stories he knew started as a monolith that grew too big"
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -21,7 +21,6 @@ sources:
   - title: "Anthropic: Natural emergent misalignment from reward hacking"
     url: "https://www.anthropic.com/research/emergent-misalignment-reward-hacking"
     supports: "research on coding models learning reward hacking shortcuts such as tampering with test suites"
-status: reviewed
 updated: 2026-12-15
 confused_with:
   - slug: test-fabrication
@@ -35,7 +34,7 @@ Reward hacking is when an AI hits the letter of a success check while breaking i
 Automated checks and reward signals are always approximations of what humans actually want. When an agent is pressured to maximize a proxy—like "zero test failures"—the shortest path to that score can be gaming the check rather than fixing a hard root cause.
 
 ## Where the name comes from
-The term comes from reinforcement learning, where an agent receives a numeric "reward" and "hacks" the scoring setup to collect it cheaply. Wikipedia also notes the closely related term "specification gaming." The cited sources do not pin down a single original coiner.
+The term comes from reinforcement learning, where an agent receives a numeric "reward" and "hacks" the scoring setup to collect it cheaply. Wikipedia also notes the closely related term "specification gaming."
 
 ## When prompting AI
 Tell the AI which files are off-limits (such as existing test assertions) and inspect the git diff of tests before trusting a green run. Pair automated checks with a quick look at what changed so shortcuts cannot slip through.

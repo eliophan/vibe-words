@@ -24,7 +24,6 @@ sources:
   - title: "Wiktionary: gotcha"
     url: "https://en.wiktionary.org/wiki/gotcha"
     supports: "etymology as colloquial contraction of 'got you', used when catching someone by surprise"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ Listing gotchas in docs and reviews turns painful tribal knowledge into quick, a
 
 ## Where the name comes from
 "Gotcha" is a spoken contraction of "got you," used as an exclamation when you catch someone by surprise with a trick or prank.
-Wikipedia, citing the Jargon File, uses it for valid code that works as documented but almost invites mistakes. The first programming use is not documented.
+Wikipedia, citing the Jargon File, uses it for valid code that works as documented but almost invites mistakes.
 
 ## Example
 ```js

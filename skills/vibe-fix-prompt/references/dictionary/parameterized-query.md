@@ -21,7 +21,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Query Parameterization"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Query_Parameterization_Cheat_Sheet.html"
     supports: "SQL injection is best prevented with parameterized queries; includes prepared statement and stored procedure examples; parameterization must be done server-side; categorized under A05:2025 Injection"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ SQL injection happens because values are glued into the SQL text, so the databas
 OWASP says SQL injection is best prevented by parameterized queries. The database receives the statement structure first and the values second, so a value is never read as SQL. OWASP also notes that this must be done server-side.
 
 ## Where the name comes from
-The "parameters" are the placeholders that stand in for values. "Prepared statement" is the database term for a statement sent ahead of its values; the OWASP page uses it in its code examples. It does not say who coined either name.
+The "parameters" are the placeholders that stand in for values. "Prepared statement" is the database term for a statement sent ahead of its values; the OWASP page uses it in its code examples.
 
 ## Example
 ```ts

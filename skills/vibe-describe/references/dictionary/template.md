@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Template (file format)"
     url: "https://en.wikipedia.org/wiki/Template_(file_format)"
     supports: "defines a template as a standardized starting model or file reused as the basis for new items"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ A template is a ready-made starting file, layout, or folder setup that already h
 Setting up the same structure from a blank page every time wastes hours and invites small inconsistencies. A template captures the repeating skeleton once so every new file or project starts clean and uniform.
 
 ## Where the name comes from
-In woodworking and metalwork, a "template" is a physical pattern used as a guide for cutting identical shapes. Computing borrowed the word for reusable digital patterns and layouts; the cited sources do not trace its first computing use.
+In woodworking and metalwork, a "template" is a physical pattern used as a guide for cutting identical shapes. Computing borrowed the word for reusable digital patterns and layouts.
 
 ## When prompting AI
 Share your existing template file or ask the AI to follow a specific template format, and list which sections must be replaced with real project data so no sample text slips through.

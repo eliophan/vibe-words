@@ -4,7 +4,6 @@ slug: bringing-code-changes-together
 summary: Follow a branch through proposal, review, integration, and conflict resolution.
 level: beginner
 terms: [branch-git, pull-request, code-review, merge-git, merge-conflict]
-status: reviewed
 updated: 2026-12-15
 ---
 

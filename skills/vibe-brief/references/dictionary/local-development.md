@@ -16,7 +16,6 @@ sources:
   - title: "Vite, Getting Started"
     url: "https://vite.dev/guide/"
     supports: "Shows how to run a project with a development server on a local machine."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Local development lets you try changes close to where you edit them. It is like 
 A remote release takes time and can expose unfinished work. Developers need a shorter path from an edit to a result they can inspect.
 
 ## Where the name comes from
-Local means on your own machine in this usage, and development is the work of building and testing the software. The cited source demonstrates this workflow and does not document the phrase's history.
+Local means on your own machine in this usage, and development is the work of building and testing the software.
 
 ## When prompting AI
 Give the package manager, startup commands, and required test services. Ask for a URL or command you can use to confirm the project is ready.

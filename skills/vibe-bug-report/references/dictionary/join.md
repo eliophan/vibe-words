@@ -22,7 +22,6 @@ sources:
   - title: "PostgreSQL Documentation: Joins Between Tables"
     url: "https://www.postgresql.org/docs/current/tutorial-join.html"
     supports: "how SQL joins match rows across tables"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ When a screen or report needs both the order total and the user's email together
 Doing that work with a join inside the database avoids sending hundreds of separate queries over the network.
 
 ## Where the name comes from
-The verb join means to connect. In SQL and relational algebra, a join connects rows from two inputs in a query result. The sources do not document the first use of the name.
+The verb join means to connect. In SQL and relational algebra, a join connects rows from two inputs in a query result.
 
 ## Example
 ```sql

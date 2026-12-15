@@ -14,7 +14,6 @@ sources:
   - title: "ESLint, Getting started"
     url: "https://eslint.org/docs/latest/use/getting-started"
     supports: "Linting analyzes code against configured rules and reports findings."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Common mistakes and conventions are easier to check consistently with rules than
 
 ## Where the name comes from
 
-In this setting, lint refers to the kinds of code problems a rule checker flags. The cited guide describes the practice and gives no history of the term.
+In this setting, lint refers to the kinds of code problems a rule checker flags.
 
 ## When prompting AI
 

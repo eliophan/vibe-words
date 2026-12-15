@@ -27,7 +27,6 @@ sources:
   - title: "OWASP Top 10:2025, A01 Broken Access Control"
     url: "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/"
     supports: "CWE-918 Server-Side Request Forgery is listed among the notable CWEs in this 2025 category"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -40,7 +39,7 @@ Servers often sit inside a private network with access that outside users lack: 
 MDN's example is an image fetch endpoint. Passing `http://localhost:443/admin` or a `file://` URL makes the server read something the client could not, and send it back.
 
 ## Where the name comes from
-The name states the attack: a request is forged (made to look like the server's own) on the server side, in contrast with forgery that happens in the browser. The MDN and OWASP pages use the name but do not say who coined it.
+The name states the attack: a request is forged (made to look like the server's own) on the server side, in contrast with forgery that happens in the browser.
 
 ## Example
 ```ts

@@ -16,7 +16,6 @@ sources:
   - title: "OpenAI Help Center, ChatGPT Custom Instructions"
     url: "https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions"
     supports: "Custom instructions let you share anything you want ChatGPT to consider in its response; in standard ChatGPT chats, updates apply immediately, including in existing conversations."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Custom instructions store preferences such as your tools, tone or answer length.
 Preferences like your usual tools and answer length often matter across several tasks. A saved setting gives the app one place to get them.
 
 ## Where the name comes from
-“Custom” means tailored to your needs, and “instructions” are the directions you give. OpenAI uses the phrase for a ChatGPT setting. The history of the phrase is not documented in the help page.
+“Custom” means tailored to your needs, and “instructions” are the directions you give. OpenAI uses the phrase for a ChatGPT setting.
 
 ## When prompting AI
 Name the language, tools and format you prefer. Keep each instruction short and check that the instructions agree with each other.

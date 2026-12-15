@@ -4,7 +4,6 @@ slug: safe-database-writes
 summary: How databases keep money, inventory, and bookings accurate when many users write at the exact same time.
 level: intermediate
 terms: [transaction, acid, isolation-level, pessimistic-locking, optimistic-locking, deadlock]
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -17,7 +17,6 @@ sources:
   - title: "Low-key lighting"
     url: "https://en.wikipedia.org/wiki/Low-key_lighting"
     supports: "Strong contrast created by lighting some parts and shading others"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ Uniformly lowering brightness makes the whole view harder to read. A small lit a
 
 ## Where the name comes from
 
-Low describes the predominantly dark look. The sources use the phrase without documenting its history.
+Low describes the predominantly dark look.
 
 ## When prompting AI
 

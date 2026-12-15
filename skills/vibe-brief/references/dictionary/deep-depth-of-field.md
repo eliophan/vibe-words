@@ -17,7 +17,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Deep focus keeps foreground and background sharp"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ When several distances carry information, selective focus may hide some of it. A
 
 ## Where the name comes from
 
-Deep describes a large distance from the nearest sharp part to the farthest sharp part. The sources do not date the phrase.
+Deep describes a large distance from the nearest sharp part to the farthest sharp part.
 
 ## When prompting AI
 

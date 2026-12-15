@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia, Action item"
     url: "https://en.wikipedia.org/wiki/Action_item"
     supports: "Describes a task recorded after discussion and typically assigned to an owner."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Think of writing “Sam will pick up the keys Friday” on the kitchen calendar.
 Meeting notes mix ideas, decisions, and promises. When those are all written as a single recap, readers can miss which work someone actually agreed to do.
 
 ## Where the name comes from
-“Action” refers to the work to be done. An “item” is one entry on the list of tasks. The cited source does not document the history of this use.
+“Action” refers to the work to be done. An “item” is one entry on the list of tasks.
 
 ## When prompting AI
 Tell the AI what counts as a commitment and which details to extract. Say how to handle an owner or due date that nobody agreed on.

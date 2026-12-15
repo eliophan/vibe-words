@@ -14,7 +14,6 @@ sources:
   - title: "Wiktionary, buff"
     url: "https://en.wiktionary.org/wiki/buff"
     supports: "Documents the game verb meaning to make a character or item stronger"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,7 +24,7 @@ A designer can make a rarely chosen move more useful by shortening its delay. Th
 An option may have a useful role in theory but demand too much time or effort to earn its reward. Improving the limiting property can give players a reason to choose it.
 
 ## Where the name comes from
-In game balance, buff means to make an option stronger. The ordinary adjective buff suggests a muscular build. The source documents both meanings, while a historical link between them is undocumented there.
+In game balance, buff means to make an option stronger. The ordinary adjective buff suggests a muscular build.
 
 ## When prompting AI
 Give the AI the underperforming situation, the parameter to improve, and the tradeoff that should remain. Ask whether the new numbers preserve room for other options.

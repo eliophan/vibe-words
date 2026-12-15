@@ -19,7 +19,6 @@ sources:
   - title: "Skeleton — Material UI"
     url: "https://mui.com/material-ui/react-skeleton/"
     supports: "Shows placeholders that preview the shape of content during loading."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A skeleton previews the rough shape of content that is still loading. It is like
 A blank page leaves users guessing what is coming. Reserving space for the expected content can also keep nearby controls from moving when data arrives.
 
 ## Where the name comes from
-Skeleton means the underlying frame. Here the placeholders show the rough frame of the content. The source shows the component's use and does not trace the name's history.
+Skeleton means the underlying frame. Here the placeholders show the rough frame of the content.
 
 ## When prompting AI
 Name what is loading and give the shapes and sizes to match. Say when to remove the placeholders and what the interface should show if loading fails.

@@ -20,7 +20,6 @@ sources:
   - title: "MDN, API"
     url: "https://developer.mozilla.org/en-US/docs/Glossary/API"
     supports: "The expanded form of API."
-status: reviewed
 updated: 2026-12-15
 ---
 

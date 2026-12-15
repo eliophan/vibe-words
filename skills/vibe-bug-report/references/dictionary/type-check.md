@@ -14,7 +14,6 @@ sources:
   - title: "TypeScript Handbook, The Basics"
     url: "https://www.typescriptlang.org/docs/handbook/2/basic-types.html"
     supports: "A static type checker checks expected values before running the program."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Several parts of a program can depend on the same data shape. Checking types fin
 
 ## Where the name comes from
 
-Type is the category or shape of a value. Check means testing whether the rules are satisfied. The source does not document the history of the term.
+Type is the category or shape of a value. Check means testing whether the rules are satisfied.
 
 ## When prompting AI
 

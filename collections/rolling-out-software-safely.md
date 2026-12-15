@@ -4,7 +4,6 @@ slug: rolling-out-software-safely
 summary: Limit exposure during a release and recover when a change causes trouble.
 level: intermediate
 terms: [feature-flag, blast-radius-ops, canary-release, blue-green-deployment, rollback-deploy, hotfix]
-status: reviewed
 updated: 2026-12-15
 ---
 

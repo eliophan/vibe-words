@@ -24,7 +24,6 @@ sources:
   - title: "OWASP Top 10:2025, A01 Broken Access Control"
     url: "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/"
     supports: "deny by default: access should be granted only for particular capabilities, roles or users"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,7 @@ Code is written for the working path first, and errors are an afterthought. A `t
 OWASP's 2025 list added a category for mishandled exceptional conditions and names failing open in it. Attackers can sometimes cause the failure, such as a timeout or a malformed value, and then walk through the opening.
 
 ## Where the name comes from
-"Open" and "closed" describe a gate, valve or switch. "Fail open" means that on failure the gate is open. OWASP's CWE-636 title uses "Not Failing Securely ('Failing Open')". The page does not say who first used the term in security.
+"Open" and "closed" describe a gate, valve or switch. "Fail open" means that on failure the gate is open. OWASP's CWE-636 title uses "Not Failing Securely ('Failing Open')".
 
 ## When prompting AI
 Say "fail closed" for auth, permissions, rate limits and payment checks, and name what to return on error. Ask for a test where the dependency is down.

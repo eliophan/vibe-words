@@ -13,7 +13,6 @@ sources:
   - title: "Google Cloud Imagen prompt and image attribute guide"
     url: "https://cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide"
     supports: "Negative prompts as a way to specify elements to avoid"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A requested scene can bring along familiar but unwanted details. Explicit exclus
 
 ## Where the name comes from
 
-"Negative" marks exclusions, and "prompt" is the instruction given to the generator. The source does not document the history of the phrase.
+"Negative" marks exclusions, and "prompt" is the instruction given to the generator.
 
 ## When prompting AI
 

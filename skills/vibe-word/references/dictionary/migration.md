@@ -25,7 +25,6 @@ sources:
   - title: "Prisma Documentation: Prisma Migrate overview"
     url: "https://www.prisma.io/docs/orm/prisma-migrate/understanding-prisma-migrate/overview"
     supports: "migration history and automated schema updates"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -41,7 +40,7 @@ Migrations turn structural changes into repeatable, reviewable code that moves e
 
 ## Where the name comes from
 "Migration" is the everyday word for moving from one place or state to another.
-In databases, it describes moving a schema (and sometimes its data) from one version to the next. The exact person who coined the term for schema scripts is not documented in the sources above.
+In databases, it describes moving a schema (and sometimes its data) from one version to the next.
 
 ## Example
 ```sql

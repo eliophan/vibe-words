@@ -16,7 +16,6 @@ sources:
   - title: "pandas DataFrame.drop_duplicates reference"
     url: "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html"
     supports: "Removing duplicate rows based on selected columns"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A merge or repeated export may add another copy of a record. Without a definitio
 
 ## Where the name comes from
 
-The name combines "de-," meaning removal here, with "duplicate." The source does not document the history of the term.
+The name combines "de-," meaning removal here, with "duplicate."
 
 ## When prompting AI
 

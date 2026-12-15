@@ -14,7 +14,6 @@ sources:
   - title: "Claude Code permissions"
     url: "https://code.claude.com/docs/en/permissions"
     supports: "Permission rules can allow, ask about, or deny tool actions."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ An agent can prepare an action whose effects reach beyond the current conversati
 
 ## Where the name comes from
 
-Approval means permission to proceed. Tool specifies the action interface to which the permission applies. The source does not document the history of the term.
+Approval means permission to proceed. Tool specifies the action interface to which the permission applies.
 
 ## When prompting AI
 

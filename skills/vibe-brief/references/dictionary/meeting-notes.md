@@ -15,7 +15,6 @@ sources:
   - title: "Atlassian, Meeting minutes template"
     url: "https://www.atlassian.com/software/confluence/templates/meeting-notes"
     supports: "Shows a meeting record with discussion points, decisions, and action items."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Think of the note you leave a roommate after a house meeting they missed. Meetin
 A conversation moves quickly and has no fixed reading order. Days later, people can remember the topic while disagreeing on the decision.
 
 ## Where the name comes from
-“Meeting” names the event. “Notes” are the written points taken from it. The cited source does not document the history of this use.
+“Meeting” names the event. “Notes” are the written points taken from it.
 
 ## When prompting AI
 Say who will read the notes and what they need to find. Name the sections and tell the AI how to handle disagreements or unclear statements.

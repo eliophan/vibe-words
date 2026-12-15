@@ -19,7 +19,6 @@ sources:
   - title: "MDN Web Docs: JavaScript prototype pollution"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/Prototype_pollution"
     supports: "attacker can add or modify properties on an object's prototype so malicious values unexpectedly appear on objects; can cause logic errors or XSS; explains the prototype chain up to Object.prototype"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ JavaScript lets a property path such as `__proto__` reach the prototype. Code th
 MDN says the result is malicious values appearing on objects across the application, which can lead to logic errors or further attacks like XSS. Merge, clone and "set by path" helpers are where it usually happens.
 
 ## Where the name comes from
-The "prototype" is the object that other objects inherit from. "Pollution" means contaminating that shared source so everything downstream is affected. The MDN page uses the term but does not say who coined it.
+The "prototype" is the object that other objects inherit from. "Pollution" means contaminating that shared source so everything downstream is affected.
 
 ## When prompting AI
 Mention it whenever you ask for deep merge, clone or "set by path" code on user data. Ask the AI to block `__proto__`, `constructor` and `prototype`, or to use `Map` or objects with no prototype.

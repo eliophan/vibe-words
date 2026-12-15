@@ -16,7 +16,6 @@ sources:
   - title: "Color contrast — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast"
     supports: "Explains foreground and background contrast, legibility, and WCAG ratio thresholds."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Contrast helps people separate text and icons from nearby colors. Dark ink on wh
 Colors that look distinct by hue can have nearly the same brightness. Labels can then blend into their background, especially for readers with low vision or in glare.
 
 ## Where the name comes from
-Contrast means a difference between things seen together. This use compares a foreground color with its background. The source does not trace the history of the word.
+Contrast means a difference between things seen together. This use compares a foreground color with its background.
 
 ## When prompting AI
 Tell the AI which text and background pairs to measure and the ratio to meet. Include state colors and both themes when they change the pairs.

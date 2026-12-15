@@ -24,7 +24,6 @@ sources:
   - title: "Martin Fowler: Test Pyramid"
     url: "https://martinfowler.com/bliki/TestPyramid.html"
     supports: "role of unit tests as the fast, numerous base layer of a test suite"
-status: reviewed
 updated: 2026-12-15
 ---
 

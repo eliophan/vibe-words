@@ -21,7 +21,6 @@ sources:
   - title: "Wiktionary: dogfood"
     url: "https://en.wiktionary.org/wiki/dogfood"
     supports: "verb 'dogfood' meaning to use one's own company's products as an end user"
-status: reviewed
 updated: 2026-12-15
 ---
 

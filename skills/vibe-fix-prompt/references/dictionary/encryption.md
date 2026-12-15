@@ -27,7 +27,6 @@ sources:
   - title: "OWASP Cheat Sheet: Cryptographic Storage"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html"
     supports: "authenticated encryption modes such as GCM are preferred; IV uniqueness across instances sharing a key"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -44,7 +43,7 @@ The strength then moves to the key. If the key is stored next to the data, or is
 
 ## Where the name comes from
 Wikipedia describes encryption as the process of transforming information so that, ideally, only authorized parties can decode it.
-The sources I opened do not explain the history of the word itself, so its origin is not documented here. Plainly, to "encrypt" is to put information into a coded form, and the result is a "cipher" text.
+Plainly, to "encrypt" is to put information into a coded form, and the result is a "cipher" text.
 
 ## When prompting AI
 Say which kind you need: at rest (stored data), in transit (network, see HTTPS) or end to end.

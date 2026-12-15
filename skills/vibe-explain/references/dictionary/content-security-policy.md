@@ -24,7 +24,6 @@ sources:
   - title: "web.dev: Security headers quick reference"
     url: "https://web.dev/articles/security-headers"
     supports: "CSP is listed among headers for sites that handle sensitive user data"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,7 @@ XSS happens when an attacker gets their script into your page. Output encoding a
 MDN describes CSP as an extra layer for when something slips through: injected code that is not from an approved source, or has no matching nonce or hash, does not run. MDN also says CSP is part of a complete strategy, not a replacement for encoding and sanitization.
 
 ## Where the name comes from
-The name is the plain meaning of its parts: a policy about content, for security. It is also the name of the HTTP header, `Content-Security-Policy`. The sources I opened do not say who proposed it.
+The name is the plain meaning of its parts: a policy about content, for security. It is also the name of the HTTP header, `Content-Security-Policy`.
 
 ## When prompting AI
 Ask for report-only mode first, so you can see what would break. Then say how inline scripts are handled: nonces or hashes.

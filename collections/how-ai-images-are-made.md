@@ -4,7 +4,6 @@ slug: how-ai-images-are-made
 summary: The core ideas and settings behind generating an AI image from a prompt.
 level: beginner
 terms: [diffusion-model, text-to-image, seed-image-generation, guidance-scale, negative-prompt, aspect-ratio, image-to-image]
-status: draft
 updated: 2026-12-15
 ---
 

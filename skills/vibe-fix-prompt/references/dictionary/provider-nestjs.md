@@ -18,7 +18,6 @@ sources:
   - title: "NestJS, Modules"
     url: "https://docs.nestjs.com/modules"
     supports: "Visibility of registered and exported providers across modules."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ A provider makes an object or value available for injection under a token. Think
 If each class creates its own dependencies, it also has to know how to configure them. That repeats setup and ties the class to specific implementations. A provider lets Nest supply the registered dependency to a caller that asks for it.
 
 ## Where the name comes from
-A *provider* is something that supplies what another party needs. NestJS uses that role for injectable dependencies. The NestJS guide documents how the framework supplies them. The history of the framework label is not documented there.
+A *provider* is something that supplies what another party needs. NestJS uses that role for injectable dependencies. The NestJS guide documents how the framework supplies them.
 
 ## When prompting AI
 Name the injection token, what value or class it supplies, and the modules that need access to it.

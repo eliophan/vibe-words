@@ -4,7 +4,6 @@ slug: database-tables-and-queries
 summary: How relational databases define structure, link records across tables, and query them fast from application code.
 level: beginner
 terms: [schema, primary-key, foreign-key, join, database-index, orm]
-status: reviewed
 updated: 2026-12-15
 ---
 

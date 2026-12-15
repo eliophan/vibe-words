@@ -24,7 +24,6 @@ sources:
   - title: "Stability AI: Stable Diffusion x4 Upscaler model card"
     url: "https://huggingface.co/stabilityai/stable-diffusion-x4-upscaler"
     supports: "shows a usage example with an input resized to 128 by 128"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -38,7 +37,7 @@ A larger grid needs values for the pixels between the original samples. Interpol
 
 ## Where the name comes from
 "Up" means an increase, and "scale" refers to changing the size.
-Super-resolution is a related term for methods that aim to reconstruct a higher-resolution image. The history of the word "upscaling" is undocumented in these sources.
+Super-resolution is a related term for methods that aim to reconstruct a higher-resolution image.
 
 ## When prompting AI
 Specify the input size, target size and whether the aspect ratio should stay fixed.

@@ -13,7 +13,6 @@ sources:
   - title: "Google Cloud video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Wide, medium, and close-up framings and how much of the scene each shows"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A shot has limited space. Showing the setting gives context, while filling the f
 
 ## Where the name comes from
 
-"Shot" means one continuous view, and "size" describes how much of the subject fills that view. The source does not document the history of the phrase.
+"Shot" means one continuous view, and "size" describes how much of the subject fills that view.
 
 ## When prompting AI
 

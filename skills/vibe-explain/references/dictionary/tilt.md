@@ -15,7 +15,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-movements"
     supports: "Up or down rotation from a fixed camera position"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -29,7 +28,7 @@ Lifting a camera changes where it sees from. Turning it changes the direction of
 
 ## Where the name comes from
 
-Tilt means to turn from one angle toward another. In this camera move the direction is up or down. The source does not date the usage.
+Tilt means to turn from one angle toward another. In this camera move the direction is up or down.
 
 ## When prompting AI
 

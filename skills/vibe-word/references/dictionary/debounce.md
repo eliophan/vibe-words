@@ -22,7 +22,6 @@ sources:
   - title: "Arduino, Debounce example"
     url: "https://raw.githubusercontent.com/arduino/arduino-examples/main/examples/02.Digital/Debounce/Debounce.ino"
     supports: "Uses debounce to describe ignoring noise from a physical button input."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Imagine waiting for someone to finish a sentence before answering. A common debo
 Input arrives in bursts even when a user intends one action. A search box can see several partial strings for one word. Turning each change into work sends requests for values the user has already moved past.
 
 ## Where the name comes from
-A physical button can produce noisy signals during one press. Arduino uses debounce for ignoring that noise. Software uses the same name when it combines a burst of calls. The sources do not document when the term entered this broader software use.
+A physical button can produce noisy signals during one press. Arduino uses debounce for ignoring that noise. Software uses the same name when it combines a burst of calls.
 
 ## When prompting AI
 Give the wait time and say whether to run at the start or after the input goes quiet. Specify which value to use and what should happen to a pending call when its view closes.

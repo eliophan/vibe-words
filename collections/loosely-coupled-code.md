@@ -4,7 +4,6 @@ slug: loosely-coupled-code
 summary: How to give related code a clear home and limit what modules need to know about each other.
 level: intermediate
 terms: [coupling, cohesion, abstraction, encapsulation, single-responsibility-principle, composition-over-inheritance, dependency-inversion, dependency-injection, inversion-of-control]
-status: reviewed
 updated: 2026-12-15
 ---
 

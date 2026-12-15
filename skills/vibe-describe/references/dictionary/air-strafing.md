@@ -13,7 +13,6 @@ sources:
   - title: "injx, Strafing Theory"
     url: "https://www.artifexquake.com/?page_id=186"
     supports: "Explains how movement input and facing direction change airborne acceleration and velocity"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ Movement input can bend the player's path during a jump. Think of a remote-contr
 A fully fixed jump path commits the player at takeoff, even when a moving platform or target changes after that moment. Giving airborne input some control lets the player correct the course.
 
 ## Where the name comes from
-Strafing refers to sideways movement. Air places that input in the part of the move when the character is airborne. The history of the phrase is undocumented in the source.
+Strafing refers to sideways movement. Air places that input in the part of the move when the character is airborne.
 
 ## When prompting AI
 Name the air acceleration, speed cap, and how inputs combine with the existing velocity. Test input reversal and release in midair.

@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia: Debugging"
     url: "https://en.wikipedia.org/wiki/Debugging"
     supports: "print debugging or tracing watches print statements that show flow of execution and data; sometimes called printf debugging"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -30,8 +29,7 @@ You cannot see inside a running program. Printing is the simplest way to make hi
 It works best when each print tests one guess. It fails when output is too large to read, or when the printing changes timing, as with a heisenbug.
 
 ## Where the name comes from
-The cited page says the practice is sometimes called printf debugging, after the printf function in C.
-It does not give a coiner or a date for the phrase.
+The practice is sometimes called printf debugging, after the printf function in C.
 
 ## When prompting AI
 Ask for a small number of prints that each answer a stated question, and for all of them to be removed at the end.

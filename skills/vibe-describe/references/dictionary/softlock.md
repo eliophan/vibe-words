@@ -13,7 +13,6 @@ sources:
   - title: "Wiktionary, softlock"
     url: "https://en.wiktionary.org/wiki/softlock"
     supports: "Defines being able to keep playing while further progress is impossible"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A player can still move around a room after losing the only key that opens the e
 Individual systems can keep working while their combined state has no route forward. Save files may preserve that stuck state, making a reset or earlier save the only way out.
 
 ## Where the name comes from
-Soft describes the fact that the game keeps responding. Lock describes the blocked progress. The history of the coinage is undocumented in the source.
+Soft describes the fact that the game keeps responding. Lock describes the blocked progress.
 
 ## When prompting AI
 Name the required goal, the state that makes it unreachable, and the allowed recovery. Ask the AI to test that recovery after saving and reloading.

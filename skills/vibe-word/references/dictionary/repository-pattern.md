@@ -18,7 +18,6 @@ sources:
   - title: "Martin Fowler, Patterns of Enterprise Application Architecture: Repository"
     url: "https://martinfowler.com/eaaCatalog/repository.html"
     supports: "mediates between the domain and data mapping layers using a collection-like interface for accessing domain objects"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,6 @@ The root problem is that two concerns, what the business wants and how data is s
 ## Where the name comes from
 A repository is a place where things are stored and can be fetched, like a warehouse or archive.
 Fowler's catalog entry defines the pattern as something that mediates between the domain and data-mapping layers using a collection-like interface.
-The page I opened does not say who first applied the word to software, so its history is not documented here.
 
 ## When prompting AI
 Name the methods you want and say it must return domain objects, not ORM rows.

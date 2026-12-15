@@ -22,7 +22,6 @@ sources:
   - title: "Wikipedia: Gestalt psychology"
     url: "https://en.wikipedia.org/wiki/Gestalt_psychology"
     supports: "law of proximity; Wertheimer principles"
-status: reviewed
 updated: 2026-12-15
 ---
 

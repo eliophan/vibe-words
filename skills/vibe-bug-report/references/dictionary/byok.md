@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Bring your own encryption"
     url: "https://en.wikipedia.org/wiki/Bring_your_own_encryption"
     supports: "BYOK as an older cloud security term: customers manage their own encryption keys"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,7 @@ The new problem is that the key is a secret that grants spending power, so the t
 ## Where the name comes from
 The words are "Bring Your Own Key".
 Wikipedia documents the same acronym in cloud security, where "bring your own encryption", also called BYOK, lets customers manage their own encryption keys.
-The AI-tool meaning uses the same pattern for API keys. When that use began is not documented in the source used here.
+The AI-tool meaning uses the same pattern for API keys.
 
 ## When prompting AI
 Say where the key is stored, who can read it and what must never be logged.

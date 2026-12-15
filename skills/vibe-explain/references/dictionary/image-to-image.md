@@ -21,7 +21,6 @@ sources:
   - title: "arXiv: SDEdit"
     url: "https://arxiv.org/abs/2108.01073"
     supports: "adding noise to a guided input and then denoising with a diffusion model gives a more realistic result without task-specific training"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,6 @@ One diffusion approach adds noise to the input and then denoises it. A lower noi
 
 ## Where the name comes from
 The first "image" names the input and the second names the output.
-The history of the phrase is undocumented in these sources.
 
 ## When prompting AI
 Give the input file and describe which parts can change.

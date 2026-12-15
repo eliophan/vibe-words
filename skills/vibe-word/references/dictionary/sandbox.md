@@ -19,7 +19,6 @@ sources:
   - title: "Claude Code Docs: Bash sandboxing"
     url: "https://code.claude.com/docs/en/sandboxing"
     supports: "Claude Code's Bash sandbox restricts shell commands and their child processes. Built-in tools such as Read and Edit have separate permission rules."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ Running code you did not write, or code an AI just generated, can delete files, 
 Check what the sandbox actually covers. Claude Code’s Bash sandbox covers shell commands and child processes. Its built-in Read and Edit tools follow separate permission rules.
 
 ## Where the name comes from
-The name borrows the image of a children's sandbox, a contained place for play. The Wikipedia page describes how sandboxes work but does not document who first used the word for computing.
+The name borrows the image of a children's sandbox, a contained place for play.
 
 ## When prompting AI
 State the limits: which folders it may write, whether network is allowed, and what must stay out of reach. Ask the AI to say what it could not do because of the sandbox. Do not rely on a sandbox as your only protection.

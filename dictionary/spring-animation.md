@@ -27,7 +27,6 @@ sources:
   - title: "Motion: React transitions"
     url: "https://motion.dev/docs/react-transitions"
     supports: "physics-based and duration-based springs, stiffness, damping, mass and initial velocity"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -41,7 +40,6 @@ A dragged element already has a position and a speed when the user lets go. A ph
 
 ## Where the name comes from
 The name comes from the physical spring. Wikipedia describes the law of the spring (Hooke's law) and damping: a mass on a spring bounces and overshoots, and damping reduces and stops the oscillation.
-The sources used here do not say who first applied the word to interface animation.
 
 ## When prompting AI
 Give stiffness, damping and mass (or a bounce amount), and say if it can be interrupted. Name the library or platform feature (for example a spring in Framer Motion or SwiftUI).

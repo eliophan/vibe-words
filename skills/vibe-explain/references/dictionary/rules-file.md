@@ -22,7 +22,6 @@ sources:
   - title: "Gemini CLI: Provide context with GEMINI.md files"
     url: "https://geminicli.com/docs/cli/gemini-md/"
     supports: "Gemini CLI reads instructions from GEMINI.md by default and allows configurable instruction filenames."
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ The AI starts each session without your project's habits. Typing them again each
 In Claude Code, instructions in CLAUDE.md guide the model. Use settings that enforce permissions for actions that must be blocked.
 
 ## Where the name comes from
-The name is plain: a file of rules. Tools use their own names, and the cited sources do not document who first called it a "rules file".
+The name is plain: a file of rules. Tools use their own names.
 
 ## When prompting AI
 Keep it short and specific, with commands and examples. Write checkable rules, such as "run npm test before finishing". Remove rules that are out of date.

@@ -107,6 +107,19 @@ function containsLabel(text: string, label: string): boolean {
   return ` ${words(text).join(' ')} `.includes(` ${normalizeLabel(label)} `);
 }
 
+// Prose in entry bodies must address the reader directly; notes about sources or research belong in frontmatter.
+const AGENT_NOTES: RegExp[] = [
+  /\bI (?:opened|checked|found|read|could not|couldn't|did not|didn't|searched|looked|verified|reviewed|consulted|inspected)\b/,
+  /\b(?:(?:the |these |those |this |that |both |neither |either )?(?:cited|listed) (?:sources?|pages?|docs?|documentation|references?|articles?|guides?)|the cited|according to (?:the|these|those) sources?|none of the sources|no (?:listed|cited) source|sources? (?:used|cited|listed) here|sources? above)\b/i,
+  /\b(?:the|these|those|both|neither) (?:two |available )?sources (?:do not|does not|did not|don't|doesn't|never|say|said|state|describe|note|document|discuss|mention|trace|date|record|explain|define|cover)\b/i,
+  /\b(?:the|this|that) source (?:does not|did not|doesn't|never|says|said|states|describes|notes|discusses|mentions|traces|dates|records|explains|defines|covers|also spells?)\b/i,
+];
+
+const ORIGIN_NOTES: RegExp[] = [
+  /\b(?:not documented|undocumented|not recorded|not traced|not given|not dated|not named|none is claimed|no (?:single |individual )?coiner|without (?:tracing|documenting|a history)|leaves? (?:the |its )?(?:phrase's |term's |name's )?history)\b/i,
+  /\b(?:neither (?:page|source|doc|guide)|(?:the )?(?:[A-Z][\w.\-/]* )?(?:page|pages|doc|docs|documentation|guide|guides|article|articles|handbook|manual|source|sources) (?:does not|do not|did not|doesn't|don't) (?:say|state|mention|name|date|trace|document|record|explain|discuss|give|cover|pin|establish|confirm|attribute)|(?:documents?|describes?|discusses?) (?:the |its )?(?:feature|property|value|role|file|HTML interfaces?),? (?:but )?not (?:who|where|when|the origin|the history))\b/i,
+];
+
 export function checkEntries(entries: Entry[]): Problem[] {
   const problems: Problem[] = [];
   const bySlug = new Map(entries.map((e) => [e.concept.slug, e]));
@@ -184,8 +197,14 @@ export function checkEntries(entries: Entry[]): Problem[] {
       seen.add(next);
     }
 
-    if (c.status === 'verified' && c.ipa && !c.ipa.verified) {
-      report(entry, 'a verified entry cannot ship unverified IPA; check it or remove it');
+    for (const [section, text] of Object.entries(entry.sections)) {
+      if (!text) continue;
+      const prose = text.replace(/```[\s\S]*?```/g, '');
+      const rules = section === 'Where the name comes from' ? [...AGENT_NOTES, ...ORIGIN_NOTES] : AGENT_NOTES;
+      const match = rules.map((re) => re.exec(prose)).find((m) => m !== null);
+      if (match) {
+        report(entry, `section "## ${section}" contains an agent note ("${match[0]}"); write for the reader without mentioning sources or research`);
+      }
     }
   }
   return problems;

@@ -4,7 +4,6 @@ slug: who-are-you-and-what-may-you-do
 summary: How a system proves identity, decides permissions, and protects secrets and traffic.
 level: intermediate
 terms: [authentication, authorization, hashing-and-salting, jwt, encryption, https]
-status: reviewed
 updated: 2026-12-15
 ---
 

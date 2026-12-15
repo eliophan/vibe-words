@@ -15,7 +15,6 @@ sources:
   - title: "Wikipedia, Weight transfer"
     url: "https://en.wikipedia.org/wiki/Weight_transfer"
     supports: "Explains that acceleration changes the load on each wheel, that the car industry calls this weight transfer, and that load transfer is the more exact name"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Under braking, a car's front tires carry more load and its rear tires carry less
 Forces act through the vehicle's mass and its contact with the road. If the simulation assigns constant loads to the tires, it misses how braking and turning change which tires can contribute grip.
 
 ## Where the name comes from
-In the car industry, weight transfer usually means the change in load each wheel carries when the vehicle brakes, accelerates, or turns. Wikipedia notes that load transfer is the more exact name, because the shift happens even when the vehicle's center of mass does not move. The history of the phrase is undocumented in the source.
+In the car industry, weight transfer usually means the change in load each wheel carries when the vehicle brakes, accelerates, or turns. Wikipedia notes that load transfer is the more exact name, because the shift happens even when the vehicle's center of mass does not move.
 
 ## When prompting AI
 Give the AI the mass, center-of-gravity height, wheelbase, track width, and acceleration inputs. Ask it to check total load as well as distribution.

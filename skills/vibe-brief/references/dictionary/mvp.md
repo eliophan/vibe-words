@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Minimum viable product"
     url: "https://en.wikipedia.org/wiki/Minimum_viable_product"
     supports: "definition as a version with just enough features for early customers to give feedback; coined by Frank Robinson in 2001 and popularized by Steve Blank and Eric Ries"
-status: reviewed
 updated: 2026-12-15
 ---
 

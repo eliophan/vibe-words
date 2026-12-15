@@ -27,7 +27,6 @@ sources:
   - title: "MDN Web Docs: Secure cookie configuration"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/Cookies"
     supports: "set SameSite to Strict or Lax to restrict sending cookies on requests from a different site; a partial defense against CSRF, clickjacking and some cross-site leaks"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -40,7 +39,7 @@ Browsers used to attach cookies to every request to a site, including ones start
 SameSite lets a site say which cross-site requests may carry the cookie. MDN calls it a partial defense against CSRF and some cross-site leaks, so it works alongside CSRF tokens and not instead of them.
 
 ## Where the name comes from
-The attribute is named after the idea of "same site": a request that starts on the same site as the cookie. The web.dev companion article on "same-site" and "same-origin" explains how those two terms differ. The sources do not say who named the attribute.
+The attribute is named after the idea of "same site": a request that starts on the same site as the cookie. The web.dev companion article on "same-site" and "same-origin" explains how those two terms differ.
 
 ## When prompting AI
 Ask for `Lax` as the default and `Strict` for sensitive areas. Only allow `None` for a named cross-site feature, and always together with `Secure`.

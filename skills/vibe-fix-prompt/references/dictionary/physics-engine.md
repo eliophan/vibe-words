@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia: Physics engine"
     url: "https://en.wikipedia.org/wiki/Physics_engine"
     supports: "Describes physics engines as software that approximates physical systems, including collision detection and rigid-body dynamics."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A physics engine can work out how a crate falls, hits the floor, and comes to re
 When bodies interact, their movement depends on where they are, how fast they are moving, and what they touch. A preset animation cannot adapt to a floor that appears at a new height. A shared simulation recalculates the result as the world changes.
 
 ## Where the name comes from
-Physics names the behavior being simulated, and engine means the software that runs the simulation. The sources document this usage. The history of the phrase is undocumented in them.
+Physics names the behavior being simulated, and engine means the software that runs the simulation.
 
 ## When prompting AI
 Name the engine's physics system and say which bodies move on their own and which are fixed. Give a gravity value or a target motion and describe the expected response when bodies meet.

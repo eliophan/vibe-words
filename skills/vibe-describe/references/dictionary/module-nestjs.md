@@ -15,7 +15,6 @@ sources:
   - title: "NestJS, Modules"
     url: "https://docs.nestjs.com/modules"
     supports: "The Module decorator, imports, exports, and grouping controllers and providers."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A module groups related controllers and providers. Think of a department that ke
 As an application grows, code in one feature needs some services from other features. With no declared boundary, it is hard to see who owns a dependency or which components are intended for outside use. Module metadata makes those connections explicit to Nest.
 
 ## Where the name comes from
-A *module* is a distinct unit within a larger system. NestJS uses the name for a unit of application structure assembled through `@Module()` metadata. The NestJS guide explains that structure. The history of the framework label is not documented there.
+A *module* is a distinct unit within a larger system. NestJS uses the name for a unit of application structure assembled through `@Module()` metadata.
 
 ## When prompting AI
 Name the module's controllers, providers, imports, and exports. Specify which provider other modules need to use.

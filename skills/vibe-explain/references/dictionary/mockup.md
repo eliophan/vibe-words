@@ -19,7 +19,6 @@ sources:
   - title: "Mockup — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Mockup"
     supports: "Describes mockups as models for demonstration and design evaluation, and illustrates their use in interface design."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A UI mockup shows how a screen might look using realistic text, images, and colo
 A layout sketch leaves questions about readability, tone, and visual emphasis. A mockup helps people judge those choices while changing them is still cheap.
 
 ## Where the name comes from
-The source also spells the name mock-up. To mock up a design is to make a model of it. The source does not trace the phrase's history.
+It is also spelled mock-up. To mock up a design is to make a model of it.
 
 ## When prompting AI
 Specify the screen size, copy, images, and brand rules you want to see. Say which states need their own mockups if the screen changes after a user acts.

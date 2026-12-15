@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Code smell"
     url: "https://en.wikipedia.org/wiki/Code_smell"
     supports: "popularized by Kent Beck on WardsWiki in the late 1990s and in Martin Fowler's 1999 book Refactoring"
-status: reviewed
 updated: 2026-12-15
 ---
 

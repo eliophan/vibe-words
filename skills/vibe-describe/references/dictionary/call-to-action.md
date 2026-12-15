@@ -21,7 +21,6 @@ sources:
   - title: "HubSpot: Call-to-Action Examples"
     url: "https://blog.hubspot.com/marketing/call-to-action-examples"
     supports: "CTA as the part of a webpage, ad, or content that guides the audience to take a specific next step, often as a button or link"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ A specific call to action removes that doubt and turns passive reading into a me
 
 ## Where the name comes from
 The phrase is literal: a "call" (an invitation or prompt) to take an "action".
-Marketers commonly abbreviate it as "CTA"; the exact first use of the phrase in marketing is not documented in the sources cited here.
+Marketers commonly abbreviate it as "CTA".
 
 ## Example
 Weak CTA: "Submit" (sounds like work and gives no reward).

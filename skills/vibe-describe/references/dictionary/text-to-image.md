@@ -21,7 +21,6 @@ sources:
   - title: "OpenAI: Image generation guide"
     url: "https://developers.openai.com/api/docs/guides/image-generation"
     supports: "images can be created from text prompts through the Image API and the Responses API tool"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -36,7 +35,6 @@ Different runs can fill in the gaps differently.
 
 ## Where the name comes from
 "Text" names the input, and "image" names the output.
-The history of the phrase is undocumented in these sources.
 
 ## Example
 With a loaded SDXL pipeline:

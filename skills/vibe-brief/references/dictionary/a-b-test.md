@@ -21,7 +21,6 @@ sources:
   - title: "Nielsen Norman Group: A/B Testing, Usability Engineering, Radical Innovation"
     url: "https://www.nngroup.com/articles/ab-testing-usability-engineering/"
     supports: "splitting live traffic between standard design A and alternative B and choosing a winner based on statistically significant KPI results such as conversion rate"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ Splitting traffic randomly at the same time isolates the effect of your change a
 
 ## Where the name comes from
 "A" and "B" are simply the labels for the two versions being compared (control A and challenger B).
-The method is also called "split testing" or "bucket testing"; the exact origin of the name "A/B testing" is not documented in the sources cited here.
+The method is also called "split testing" or "bucket testing".
 
 ## Example
 An email list of 2,000 subscribers is split randomly into two groups of 1,000.

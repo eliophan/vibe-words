@@ -15,7 +15,6 @@ sources:
   - title: "MDN, Callback function"
     url: "https://developer.mozilla.org/en-US/docs/Glossary/Callback_function"
     supports: "Passing a function to another function to invoke synchronously or asynchronously."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A caller hands an API a function to run at a point chosen by the API. Think of g
 A reusable API knows when an event happens or when an item needs processing, while its caller knows what action belongs at that point. Passing the action as a function lets the API control when it runs and the caller control what it does.
 
 ## Where the name comes from
-To *call back* someone is to return a call. In code, the receiving function calls the function it was given. MDN describes that call pattern. The history of the programming label is not documented there.
+To *call back* someone is to return a call. In code, the receiving function calls the function it was given.
 
 ## When prompting AI
 Name the API's callback signature, when it should run, and how many calls to expect.

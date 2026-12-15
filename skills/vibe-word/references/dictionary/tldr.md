@@ -23,7 +23,6 @@ sources:
   - title: "Wiktionary: tl;dr"
     url: "https://en.wiktionary.org/wiki/tl;dr"
     supports: "initialism of 'too long; didn't read'; earliest OED-noted Usenet appearance on December 21, 2002; dual use as dismissal and summary label"
-status: reviewed
 updated: 2026-12-15
 ---
 

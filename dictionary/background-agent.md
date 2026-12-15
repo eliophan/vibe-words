@@ -22,7 +22,6 @@ sources:
   - title: "Visual Studio Code Docs: AI in VS Code"
     url: "https://code.visualstudio.com/docs/agents/overview"
     supports: "Describes background sessions and juggling concurrent tasks in one repository."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Think of giving a task to a colleague who works at another desk and sends you th
 An agent can take many minutes on a task. Some steps, such as running tests, take time without needing input. A background session lets you switch to another task during that time. Some tools still pause for approval or clarification.
 
 ## Where the name comes from
-"Background" here means work that can continue while your attention is elsewhere. The cited docs use the term without tracing its origin.
+"Background" here means work that can continue while your attention is elsewhere.
 
 ## When prompting AI
 Write the goal, the files in scope, the test or check that proves it is done, and what to hand back, such as a pull request. Say what it must not do, because you will not be there to stop it.

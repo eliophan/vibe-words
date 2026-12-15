@@ -15,7 +15,6 @@ sources:
   - title: "Martin Fowler on blue-green deployment"
     url: "https://martinfowler.com/bliki/BlueGreenDeployment.html"
     supports: "Two near-identical environments, traffic switching, the color labels, and uncertain naming credit."
-status: reviewed
 updated: 2026-12-15
 ---
 

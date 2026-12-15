@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia: Abstraction (computer science)"
     url: "https://en.wikipedia.org/wiki/Abstraction_(computer_science)"
     supports: "definition; Guttag quote 'preserving information that is relevant in a given context, and forgetting information that is irrelevant'; layers isolate implementation details"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Without a way to ignore details, every programmer would need to know everything,
 The root problem is limited human attention. Abstraction keeps relevant information and forgets the rest, as the computer scientist John Guttag puts it, so each layer can be understood and changed on its own.
 
 ## Where the name comes from
-The word means *taking away* detail to leave the essence. The sources I opened do not document a coiner or date for the computing sense, so I only describe it by its plain meaning.
+The word means *taking away* detail to leave the essence.
 Wikipedia quotes Guttag: "The essence of abstraction is preserving information that is relevant in a given context, and forgetting information that is irrelevant in that context."
 
 ## When prompting AI

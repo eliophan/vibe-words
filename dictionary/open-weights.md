@@ -22,7 +22,6 @@ sources:
   - title: "Open Source Initiative, The Open Source AI Definition"
     url: "https://opensource.org/ai/open-source-ai-definition"
     supports: "Defines weights as learned parameters and lists code, training-data information and permissions required for Open Source AI."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Open weights are the learned numbers made available for download. You can use th
 A hosted model runs on someone else’s hardware, where the provider controls what can be run and how. Making the weights available lets people run and test the model on hardware they control. The terms of release determine what they may do with it.
 
 ## Where the name comes from
-“Weights” are learned numbers used in a model’s calculations, and “open” refers to making them available. The cited sources document these uses. The history of the phrase is not documented there.
+“Weights” are learned numbers used in a model’s calculations, and “open” refers to making them available.
 
 ## When prompting AI
 Ask for the license text and terms for commercial use, not only the label. Give your hardware and the task. Ask the AI to say which parts are open: the weights, the code, the training data.

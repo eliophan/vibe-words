@@ -17,7 +17,6 @@ sources:
   - title: "Jest: Timer Mocks"
     url: "https://jestjs.io/docs/timer-mocks"
     supports: "native timer functions depend on real time elapsing; Jest can swap them for functions that control the passage of time with jest.useFakeTimers() and restore them with jest.useRealTimers()"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ Controlling the clock makes time-based code testable fast and the same on every 
 
 ## Where the name comes from
 The timers are fake in that they are stand-ins for the real ones, the way a test double replaces a real object.
-The cited Jest page uses the phrase without tracing its origin.
 
 ## Example
 ```js

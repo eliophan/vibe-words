@@ -17,7 +17,6 @@ sources:
   - title: "NestJS, Middleware"
     url: "https://docs.nestjs.com/middleware"
     supports: "How NestJS middleware runs before route handlers."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Middleware runs along the path a request takes through a web server. Think of a 
 Many routes need the same setup, such as assigning a request ID. Putting the setup in each route leaves some requests with different behavior because every route has to remember to do it. A shared step gives the application one place to apply that behavior.
 
 ## Where the name comes from
-*Middle* describes where this software sits in the request path. *Ware* refers to the software doing the work. The Express and NestJS guides describe that position. They do not document the history of this web-framework sense.
+*Middle* describes where this software sits in the request path. *Ware* refers to the software doing the work. The Express and NestJS guides describe that position.
 
 ## When prompting AI
 Name which requests should run the middleware, its order in the chain, and when it should end the request.

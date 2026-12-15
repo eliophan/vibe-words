@@ -5,7 +5,6 @@ summary: Plan a shot before asking a generator to create or animate it.
 level: intermediate
 terms: [storyboard, shot-size, camera-movement, frame-rate, image-to-video, first-and-last-frames]
 path: { track: ai-image-video, step: 2 }
-status: reviewed
 updated: 2026-12-15
 ---
 

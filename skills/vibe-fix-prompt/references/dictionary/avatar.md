@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia: Avatar (computing)"
     url: "https://en.wikipedia.org/wiki/Avatar_(computing)"
     supports: "defines an avatar in computing as a graphical representation of a user, character, or persona, including 2D profile pictures in online communities and 3D models in virtual worlds"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ An avatar is the small graphic—usually a circular photo, illustrated icon, or 
 In collaborative apps, feeds, and chat threads, lists of plain text names blur together quickly. A consistent visual marker beside each person's actions makes conversations and ownership much faster to scan.
 
 ## Where the name comes from
-Wikipedia notes that in computing, "avatar" names a graphical representation of a user or persona, also called a profile picture or userpic in online communities. The cited intro does not document the full etymology beyond its computing definition.
+Wikipedia notes that in computing, "avatar" names a graphical representation of a user or persona, also called a profile picture or userpic in online communities.
 
 ## When prompting AI
 Ask for explicit size variants (such as `24px`, `36px`, `48px`), `object-cover` cropping so portraits never stretch, and a clean fallback (user initials or a default silhouette) when the image URL is missing or fails to load.

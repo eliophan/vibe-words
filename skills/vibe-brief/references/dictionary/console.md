@@ -16,7 +16,6 @@ sources:
   - title: "Chrome DevTools, Console overview"
     url: "https://developer.chrome.com/docs/devtools/console/"
     supports: "Explains viewing messages and running JavaScript in the browser Console."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ The browser console gives you messages from a running page and a place to run sm
 The page can look normal even when a request or script fails. Developers need to see the messages and values from inside the page while they reproduce the problem.
 
 ## Where the name comes from
-Chrome DevTools calls this panel the Console. It presents messages and an input for commands. The cited source does not document the origin of that name.
+Chrome DevTools calls this panel the Console. It presents messages and an input for commands.
 
 ## When prompting AI
 Name the browser and the action to reproduce. Ask for the first relevant error and include any details needed to connect it to the code.

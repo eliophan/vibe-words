@@ -21,7 +21,6 @@ sources:
   - title: "OWASP Top 10:2025, A01 Broken Access Control"
     url: "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/"
     supports: "ranked first; 100% of tested applications had some form of it; access control enforces policy so users cannot act outside their intended permissions; examples include deny-by-default violations, URL parameter tampering or force browsing, and viewing another account by its identifier"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -35,7 +34,7 @@ OWASP says the category ranks first in the 2025 Top 10 and that all tested appli
 The same page names the rule of least privilege and "deny by default": access is granted only to specific roles or users, and everything else is refused.
 
 ## Where the name comes from
-"Access control" is the plain term for rules about who may do what. "Broken" says those rules fail. The OWASP page uses it as a category name in its Top 10 list; the sources I opened do not say who first used the phrase.
+"Access control" is the plain term for rules about who may do what. "Broken" says those rules fail. The OWASP page uses it as a category name in its Top 10 list.
 
 ## When prompting AI
 Ask for a table first: each route, who may call it, and what check enforces that. Then ask for server-side checks, deny by default, and one test per role.

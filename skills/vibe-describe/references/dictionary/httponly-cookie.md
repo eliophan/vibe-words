@@ -21,7 +21,6 @@ sources:
   - title: "MDN Web Docs: Secure cookie configuration"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/Cookies"
     supports: "set HttpOnly on cookies that do not need JavaScript access, especially session IDs, to help prevent XSS from stealing them; always set Secure so the cookie is sent only over HTTPS; __Host- and __Secure- name prefixes"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -33,7 +32,7 @@ If an attacker gets a script to run on your page through XSS, that script can re
 MDN advises HttpOnly on every cookie that does not need script access, especially session IDs, to help prevent this theft. It is a helper, not a cure: the injected script can still make requests as the user while the page is open.
 
 ## Where the name comes from
-The attribute name says the cookie is for HTTP only: it is for requests, not for scripts. The MDN page lists it as a `Set-Cookie` attribute, and does not describe who introduced it.
+The attribute name says the cookie is for HTTP only: it is for requests, not for scripts.
 
 ## When prompting AI
 Say "HttpOnly, Secure, SameSite" together, and ask the server to set the cookie in the response header. Ask the AI to check in dev tools that the cookie is flagged.

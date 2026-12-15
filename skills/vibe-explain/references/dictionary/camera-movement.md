@@ -13,7 +13,6 @@ sources:
   - title: "Google Cloud video generation prompt guide"
     url: "https://cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide"
     supports: "Examples of camera movements in generated video"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A request to make a shot feel dynamic can leave it unclear whether the subject m
 
 ## Where the name comes from
 
-The name describes the movement of the camera, whether real or simulated. The source does not document the history of the phrase.
+The name describes the movement of the camera, whether real or simulated.
 
 ## When prompting AI
 

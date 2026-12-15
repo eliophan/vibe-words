@@ -4,7 +4,6 @@ slug: product-and-project-lifecycle
 summary: Slang for building software from a blank slate, testing it in real life, maintaining it, and retiring it cleanly.
 level: beginner
 terms: [greenfield, mvp, vibe-coding, dogfooding, brownfield, bus-factor, deprecate, sunset]
-status: reviewed
 updated: 2026-12-15
 ---
 

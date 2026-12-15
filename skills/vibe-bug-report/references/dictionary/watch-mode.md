@@ -17,7 +17,6 @@ sources:
   - title: "Vitest: Command Line Interface"
     url: "https://vitest.dev/guide/cli.html"
     supports: "vitest enters watch mode in development and run mode in CI or non-interactive terminals; vitest run performs a single run without watch mode"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ Watch mode makes feedback quick and small, which suits test-first work. But a pr
 
 ## Where the name comes from
 The tool watches the files for changes.
-The cited Vitest page documents the mode and says it falls back to a single run in CI; it does not trace the name.
+In Vitest, watch mode falls back to a single run in CI.
 
 ## When prompting AI
 Say whether you want watch mode for a live session or `run` for a single check. For scripts and CI ask for the one-shot command so it exits.

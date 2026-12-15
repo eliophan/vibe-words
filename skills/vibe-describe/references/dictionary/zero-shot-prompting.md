@@ -19,7 +19,6 @@ sources:
   - title: "Prompt Engineering Guide, Zero-Shot Prompting"
     url: "https://www.promptingguide.ai/techniques/zeroshot"
     supports: "Large models can do tasks from instructions alone; zero-shot ability is improved by instruction tuning and RLHF."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ Zero-shot prompting means you describe the task and give no examples of the answ
 Writing good examples takes time, and examples add length to every request. If the model already understands the task from its training, an instruction is enough and is faster to write. Zero-shot is the simplest place to start before adding more.
 
 ## Where the name comes from
-"Shot" here means an example given to the model, so "zero-shot" means zero examples. The Prompt Engineering Guide uses "zero-shot capabilities" for tasks done from instructions alone. It does not document who first used the term.
+"Shot" here means an example given to the model, so "zero-shot" means zero examples. The Prompt Engineering Guide uses "zero-shot capabilities" for tasks done from instructions alone.
 
 ## When prompting AI
 Start zero-shot and check the output. If the format or tone is wrong, add a few examples and move to few-shot. State the output format and the labels in words, since there is no example to copy.

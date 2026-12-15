@@ -21,7 +21,6 @@ sources:
   - title: "Nielsen Norman Group: Tabs, Used Right"
     url: "https://www.nngroup.com/articles/tabs-used-right/"
     supports: "explains that UI tabs organize content navigation and evolved from the classic physical file-folder metaphor"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ A tab is one clickable label in a row or column of labels that swaps the visible
 Showing every related view—like Account, Billing, and Notifications—on one long page overwhelms users and forces heavy scrolling. Tabs organize parallel categories into the same screen area so users can switch between them in one click.
 
 ## Where the name comes from
-Nielsen Norman Group notes that interface tabs evolved from the classic physical file-folder tab metaphor—the small projecting strip at the top of a folder divider. The cited sources do not document the exact first software interface to use the pattern.
+Nielsen Norman Group notes that interface tabs evolved from the classic physical file-folder tab metaphor—the small projecting strip at the top of a folder divider.
 
 ## When prompting AI
 List the exact tab names, which tab is active by default, whether the active tab should persist in the URL, and whether keyboard users should move between tabs with arrow keys. Avoid tabs when users must compare content across panels at the same time.

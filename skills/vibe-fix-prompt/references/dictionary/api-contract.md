@@ -24,7 +24,6 @@ sources:
   - title: "Wikipedia: Design by contract"
     url: "https://en.wikipedia.org/wiki/Design_by_contract"
     supports: "the 'contract' image in software; term coined by Bertrand Meyer, first described from 1986"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,7 @@ An API contract says what callers can send and what they can rely on, such as re
 Different teams often build the service and its callers at different times. If expected behavior stays implicit, each team can make a different assumption. Writing it down gives both sides something to review and test.
 
 ## Where the name comes from
-"Contract" means an agreement with obligations. That metaphor also appears in Bertrand Meyer's Design by Contract work, described in articles starting in 1986. The cited sources do not trace the exact phrase "API contract". OpenAPI is one way to document the rules for an HTTP API.
+"Contract" means an agreement with obligations. That metaphor also appears in Bertrand Meyer's Design by Contract work, described in articles starting in 1986.
 
 ## When prompting AI
 Give the contract first (an OpenAPI file or example JSON), then ask the AI to write code that matches it.

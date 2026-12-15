@@ -16,7 +16,6 @@ sources:
   - title: "RFC 6585, Additional HTTP Status Codes"
     url: "https://www.rfc-editor.org/rfc/rfc6585.html#section-4"
     supports: "Defines HTTP 429 as rate limiting, explains the request count per time period, and describes Retry-After."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A rate limit sets a rule such as 60 requests per minute for each key. The server
 Clients can send more requests than a shared service can handle fairly. Since a caller may have no view of how much capacity other callers need, the service must enforce an allowance at a boundary it controls.
 
 ## Where the name comes from
-Rate means a count per unit of time, and limiting means putting a bound on it. RFC 6585 calls too many requests in a given time period rate limiting. The naming history is not documented in the source.
+Rate means a count per unit of time, and limiting means putting a bound on it. RFC 6585 calls too many requests in a given time period rate limiting.
 
 ## When prompting AI
 Give the limit, time window, and identity to count against. For clients handling 429, specify when a retry may occur and which operations are safe to retry.

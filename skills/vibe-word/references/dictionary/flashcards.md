@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Flashcard"
     url: "https://en.wikipedia.org/wiki/Flashcard"
     supports: "definition of a flashcard or flash card as a physical or virtual card bearing information on both sides, used to practice and aid memorization"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,6 @@ Breaking a topic into small two-sided cards makes daily review fast and focused.
 ## Where the name comes from
 
 The name combines "flash" (shown briefly in a quick glance) and "card".
-The cited source does not document who coined the term or when it was first used.
 
 ## When prompting AI
 

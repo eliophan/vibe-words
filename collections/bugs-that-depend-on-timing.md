@@ -4,7 +4,6 @@ slug: bugs-that-depend-on-timing
 summary: How timing can change a result, block tasks, or make a test pass and fail across runs.
 level: intermediate
 terms: [race-condition, deadlock, flaky-test]
-status: reviewed
 updated: 2026-12-15
 ---
 

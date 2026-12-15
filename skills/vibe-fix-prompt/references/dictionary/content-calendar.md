@@ -16,7 +16,6 @@ sources:
   - title: "Buffer, How to create a social media content calendar"
     url: "https://buffer.com/resources/social-media-calendar/"
     supports: "Shows a publishing schedule that helps teams plan social posts in advance."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Think of a meal plan stuck to the fridge. A content calendar puts planned pieces
 Publishing relies on people who need time to write, edit, and approve. When ideas live in an undated list, those people can discover expectations too late.
 
 ## Where the name comes from
-“Content” is the material to publish. A “calendar” puts it on dates so people can plan the work. The cited source does not document the history of this use.
+“Content” is the material to publish. A “calendar” puts it on dates so people can plan the work.
 
 ## When prompting AI
 Name the channels, date range, and publishing limits. Give fixed dates and ask for the owner or review deadline if others will help produce the work.

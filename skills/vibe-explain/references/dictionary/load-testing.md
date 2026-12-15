@@ -15,7 +15,6 @@ sources:
   - title: "Grafana k6 documentation, Types of load testing"
     url: "https://grafana.com/docs/k6/latest/testing-guides/test-types/"
     supports: "Explains the workloads a load test applies, including an average-load test for expected traffic."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A load test is like a rehearsal for a busy hour at a restaurant. Give the system
 Several operations can compete for the same connections, workers, or memory. A request that works on its own may start queueing or failing when enough other requests arrive at the same time.
 
 ## Where the name comes from
-Load means the work placed on the system. Testing means applying a known workload to observe its effects. Grafana describes expected traffic as one type of load test. The naming history is not documented in the source.
+Load means the work placed on the system. Testing means applying a known workload to observe its effects. Grafana describes expected traffic as one type of load test.
 
 ## When prompting AI
 Name the test environment, traffic mix, ramp, duration, and pass conditions. Include both response time and error rate so failed requests cannot make the run look fast.

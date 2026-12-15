@@ -13,7 +13,6 @@ sources:
   - title: "TypeScript Handbook, Everyday Types"
     url: "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"
     supports: "Combining member types and using values compatible with any member."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ In TypeScript, `string | number` allows a value that fits either member type. It
 Real inputs and states can take several valid forms. Typing the value too broadly hides which forms are expected, and picking only one form excludes valid cases. A union keeps the alternatives visible to the compiler and the reader.
 
 ## Where the name comes from
-A *union* brings sets together. A union type brings together the values allowed by its member types. The TypeScript handbook describes how a value can have any one of those types. The history of the programming label is not documented there.
+A *union* brings sets together. A union type brings together the values allowed by its member types. The TypeScript handbook describes how a value can have any one of those types.
 
 ## When prompting AI
 List the allowed members and say what each branch should do when it receives one.

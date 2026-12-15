@@ -17,7 +17,6 @@ sources:
   - title: "Buffer, Social media engagement guide"
     url: "https://buffer.com/resources/social-media-engagement-guide/"
     supports: "Defines social media engagement and lists interactions such as likes, comments, shares, and replies."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Think of the difference between people who hear a talk and people who ask questi
 A view shows that content appeared. It leaves open whether a person reacted. Measuring actions lets a team compare types of response such as replies and shares.
 
 ## Where the name comes from
-The word “engage” can mean to take part. In social media, this use of “engagement” points to the ways people take part after seeing content. The cited source does not document the history of this use.
+The word “engage” can mean to take part. In social media, this use of “engagement” points to the ways people take part after seeing content.
 
 ## When prompting AI
 Name the platform and the actions to count. For an engagement rate, specify the denominator and reporting window so the AI can make a consistent comparison.

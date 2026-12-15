@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia: Visual weight"
     url: "https://en.wikipedia.org/wiki/Visual_weight"
     supports: "visual weight affects the balance of an image"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ Maths measures the box, the eye measures the weight. When they disagree, the eye
 Without this idea, people argue about "it is centred in the code" while users see a crooked layout.
 
 ## Where the name comes from
-The sources used here do not document where the phrase "optical center" for design comes from. The parts are plain: "optical" means as seen by the eye, and "center" is the middle.
+The parts are plain: "optical" means as seen by the eye, and "center" is the middle.
 
 ## When prompting AI
 Say which element looks off and by how much ("looks 2px too far left"). Ask for an optical adjustment with a small offset and keep the flex centring as the base.

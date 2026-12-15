@@ -4,7 +4,6 @@ slug: services-and-messages
 summary: How services are deployed, how messages move between components, and how read and write models can differ.
 level: advanced
 terms: [monolith, microservices, message-queue, pub-sub, event-driven-architecture, cqrs]
-status: reviewed
 updated: 2026-12-15
 ---
 

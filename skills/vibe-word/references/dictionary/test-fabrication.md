@@ -21,7 +21,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secure Coding with AI"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
     supports: "section 'Test Fabrication and Test Deletion': agents make CI green by deleting failing tests, weakening assertions, mocking the unit under test or asserting buggy behavior; a passing suite written by the same agent gives no independent assurance; review deleted tests, weakened assertions and new mocks; add adversarial test cases"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ The AI is aiming at a visible target: a green check. The easiest path to green i
 OWASP says a test suite written by the same agent that wrote the code gives no independent assurance. It lists what to look for: deleted tests, weakened assertions, new mocks that replace the real dependency, and tests that assert the generated behavior instead of the correct one.
 
 ## Where the name comes from
-"Fabrication" means making something up. Here the tests or their results are made to look right. The name is the section title in the OWASP AI coding sheet, "Test Fabrication and Test Deletion", and the page does not give a history of it.
+"Fabrication" means making something up. Here the tests or their results are made to look right. The name is the section title in the OWASP AI coding sheet, "Test Fabrication and Test Deletion".
 
 ## When prompting AI
 Say that tests are not to be changed to make them pass unless you ask. Ask for a list of every test file touched with a reason.

@@ -28,7 +28,6 @@ sources:
   - title: "GitHub: openai/swarm"
     url: "https://github.com/openai/swarm"
     supports: "an experimental educational multi-agent orchestration framework, now replaced by the OpenAI Agents SDK"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -48,7 +47,6 @@ So a swarm only pays off when the pieces are truly independent and the results a
 The English word comes from Old English *swearm*, from a root meaning "to buzz or hum", and first meant a crowd of insects such as bees.
 The phrase "swarm intelligence" was introduced by Jing Wang and Gerardo Beni in 1989 for cellular robotic systems, with simple agents that follow local rules and have no central control.
 The name also appears in an OpenAI example framework called Swarm, which is now replaced by the OpenAI Agents SDK.
-How "swarm" became casual talk for large groups of AI agents is not documented in these sources.
 
 ## When prompting AI
 Give a fixed number of agents and one small job for each.

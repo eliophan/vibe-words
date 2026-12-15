@@ -15,7 +15,6 @@ sources:
   - title: "Wikipedia, Program optimization"
     url: "https://en.wikipedia.org/wiki/Program_optimization"
     supports: "Quotes Donald Knuth on small efficiencies and cites his 1974 paper, Structured Programming with go to Statements."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Buying a larger oven before finding out why dinner is late can solve the wrong p
 Performance depends on the workload and where the system spends its time. Early guesses can add state or complexity that the team must maintain, even if the change saves little time where it matters.
 
 ## Where the name comes from
-Premature means done too early. Donald Knuth used the phrase in his 1974 paper on structured programming while discussing the cost of chasing small efficiencies. The cited source documents Knuth's use of the phrase.
+Premature means done too early. Donald Knuth used the phrase in his 1974 paper on structured programming while discussing the cost of chasing small efficiencies.
 
 ## When prompting AI
 Ask the AI to name the performance requirement and reproduce the slow case before changing code. Give it a fixture or workload and a metric to compare before and after.

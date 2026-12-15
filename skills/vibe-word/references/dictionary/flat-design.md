@@ -22,7 +22,6 @@ sources:
   - title: "NN/g: Flat Design: Its Origins, Its Problems, and Why Flat 2.0 Is Better for Users"
     url: "https://www.nngroup.com/articles/flat-design/"
     supports: "Says flat design became popular around 2012 and that missing signifiers on clickable elements is a major usability problem."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Think of a paper cutout collage: every piece is one color and lies on the same p
 Earlier interfaces copied real objects, with textures, shadows and shine. That took more work to draw and more effort to load, and it did not scale well to many screen sizes. Flat design drops the imitation to keep the screen simple. The cost, as NN/g describes, is that without shadows or other signs, people may not see what can be clicked.
 
 ## Where the name comes from
-"Flat" refers to the lack of depth cues: no shadow, bevel or texture. NN/g dates its popularity to around 2012. The sources listed here do not name who first used the term.
+"Flat" refers to the lack of depth cues: no shadow, bevel or texture. NN/g dates its popularity to around 2012.
 
 ## When prompting AI
 Say what "flat" must keep: a clear clickable look for buttons and links, such as a filled color or an underline. Without that line, an AI may strip all signifiers. Name the color palette and the border width you want.

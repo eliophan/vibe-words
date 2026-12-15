@@ -1,6 +1,6 @@
 # Start a coding task with vibe-words
 
-This repository requires Node 22.18 or later. Run `npm ci`, then run `npm run build -- --drafts` to build the skills with every entry, drafts included. The generated skill folders are in `.cache/drafts/skills/`. To try them in Claude Code here, run `npm run try`. That command refreshes the seven vibe-words skills in this repo's local `.claude/skills/` and preserves other skill folders.
+Install the skills with `npx skills@latest add eliophan/vibe-words`. To try changes from this repository in Claude Code, run `npm ci`, then `npm run try`. That command refreshes the seven vibe-words skills in this repo's local `.claude/skills/` and keeps other skill folders.
 
 | Use | When |
 | --- | --- |
@@ -19,4 +19,3 @@ This repository requires Node 22.18 or later. Run `npm ci`, then run `npm run bu
 3. Use `/vibe-fix-prompt` on each request you send while you build.
 4. Inspect the diff and run the smallest check that observes the behavior. If it fails and the agent starts guessing, use `/vibe-bug-report`.
 
-Draft builds mark draft entries. A release build (`npm run build`) includes every reviewed and verified entry and writes it into each skill's `references/`.

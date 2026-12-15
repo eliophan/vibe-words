@@ -24,7 +24,6 @@ sources:
   - title: "Wiktionary: dead letter"
     url: "https://en.wiktionary.org/wiki/dead_letter"
     supports: "Postal meaning of dead letter."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -38,7 +37,7 @@ Simply deleting the message after three retries avoids blocking, yet silently lo
 A dead letter queue sets aside the failed message for inspection and possible replay. Record the error separately if the broker does not keep it with the message.
 
 ## Where the name comes from
-Undeliverable postal mail is called a dead letter. In messaging, a dead letter queue holds messages that could not complete their normal route. The sources do not document who first used the phrase in software messaging.
+Undeliverable postal mail is called a dead letter. In messaging, a dead letter queue holds messages that could not complete their normal route.
 
 ## When prompting AI
 Ask for a "dead letter queue" whenever setting up background jobs (BullMQ, SQS, RabbitMQ, Kafka) and specify three things: maximum retry count before moving to the DLQ, how you want to be alerted when a message lands there, and a way to replay DLQ messages safely after fixing the bug.

@@ -24,7 +24,6 @@ sources:
   - title: "Microsoft Learn: Sharding pattern"
     url: "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding"
     supports: "how sharding divides a data store into horizontal partitions to improve scalability"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -39,7 +38,7 @@ Sharding breaks past single-machine limits by giving each slice of users its own
 The cost is high complexity: joins across shards, multi-shard transactions, and moving data when one shard gets too hot ("hot spots") are all hard to build and operate.
 
 ## Where the name comes from
-A shard is a broken piece of glass or pottery. In a database, a shard is a piece of the data. The 1997 online game *Ultima Online* also called separate copies of its world shards. The sources do not establish when that usage entered database engineering.
+A shard is a broken piece of glass or pottery. In a database, a shard is a piece of the data. The 1997 online game *Ultima Online* also called separate copies of its world shards.
 
 ## When prompting AI
 Before asking an AI to design sharding, ask it to evaluate simpler alternatives first (indexes, table partitioning on one server, read replicas, or larger hardware).

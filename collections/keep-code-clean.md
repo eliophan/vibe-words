@@ -5,7 +5,6 @@ summary: Design rules you can name in a prompt so AI code stays easy to change.
 level: intermediate
 terms: [separation-of-concerns, single-source-of-truth, dry, yagni, pure-function, side-effect, make-illegal-states-unrepresentable]
 path: { track: backend, step: 4 }
-status: reviewed
 updated: 2026-12-15
 ---
 

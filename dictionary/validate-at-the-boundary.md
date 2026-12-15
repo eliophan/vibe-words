@@ -21,7 +21,6 @@ sources:
   - title: "OWASP Cheat Sheet: Input Validation"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html"
     supports: "server-side checks at the trust boundary; allowlist rules; syntax and meaning checks; reject invalid requests; validation is separate from output encoding and parameterized queries"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ OWASP stresses that the check must happen on the server, because browser checks 
 ## Where the name comes from
 A trust boundary is a line where the receiving part of a system needs to check the data it gets.
 "Validate" means to check that something is valid, that is, that it meets the rules.
-No source I opened records who first said "validate at the boundary". The phrase is the plain combination of these parts, and its history is not documented.
+The phrase is the plain combination of these parts.
 
 ## When prompting AI
 Say "validate at the boundary" and name where the boundary is (the route handler, the queue consumer, the CLI argument parser).

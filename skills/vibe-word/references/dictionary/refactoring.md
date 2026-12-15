@@ -23,7 +23,6 @@ sources:
   - title: "Wikipedia: Code refactoring"
     url: "https://en.wikipedia.org/wiki/Code_refactoring"
     supports: "definition, \"changing the factoring\" wording, and a documented use by Opdyke and Johnson in September 1990"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,7 +35,7 @@ Code is written when you know the least about the problem. Later you learn more,
 The root problem is that structure decays as requirements change. Refactoring pays that cost in small, safe steps. Tests help check that the behavior they cover stays the same.
 
 ## Where the name comes from
-William Opdyke and Ralph Johnson used "refactoring" in a September 1990 article. The cited history describes the word as changing the factoring of code, or how its parts are arranged.
+William Opdyke and Ralph Johnson used "refactoring" in a September 1990 article. The word means changing the factoring of code, or how its parts are arranged.
 
 ## When prompting AI
 Say "no behavior change" and name the tests that must pass.

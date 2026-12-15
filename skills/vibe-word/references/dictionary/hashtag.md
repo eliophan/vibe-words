@@ -15,7 +15,6 @@ sources:
   - title: "Wiktionary, hashtag"
     url: "https://en.wiktionary.org/wiki/hashtag"
     supports: "Gives hash and tag as the components and defines a tag starting with the hash sign."
-status: reviewed
 updated: 2026-12-15
 ---
 

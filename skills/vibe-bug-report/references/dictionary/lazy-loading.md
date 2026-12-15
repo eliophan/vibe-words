@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia: Lazy loading"
     url: "https://en.wikipedia.org/wiki/Lazy_loading"
     supports: "Lazy loading, also known as asynchronous loading, defers initialization of an object until it is needed."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ You do not cook every dish on the menu before guests arrive; you cook what they 
 Pages carry many large resources, and most are not needed at the first moment. Loading everything at the start makes the visible part wait for the invisible part. Delaying the non-critical items makes the first view faster and saves data for items never seen.
 
 ## Where the name comes from
-"Lazy" here means "does work only when forced". Wikipedia says the technique defers initialization of an object until it is needed. The sources listed do not document who first coined the term.
+"Lazy" here means "does work only when forced". Wikipedia says the technique defers initialization of an object until it is needed.
 
 ## When prompting AI
 Say what to lazy load and what not to: the content visible at first load should load normally. Ask to reserve space (width and height) so the layout does not jump. Name the trigger, such as scroll near the viewport.

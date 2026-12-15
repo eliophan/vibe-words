@@ -20,7 +20,6 @@ sources:
   - title: "Chrome DevTools: Pause your code with breakpoints"
     url: "https://developer.chrome.com/docs/devtools/javascript/breakpoints"
     supports: "logpoints log a message to the Console without pausing execution and without cluttering code with console.log calls"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,6 @@ A logpoint keeps the change in the debugger instead of in the source.
 
 ## Where the name comes from
 A logpoint is a point in the code, like a breakpoint, that logs instead of stopping.
-The cited page uses the term but does not say who coined it.
 
 ## When prompting AI
 Ask for a logpoint when you want values from a line that runs many times, and say exactly which expressions to print.

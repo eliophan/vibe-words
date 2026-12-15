@@ -4,7 +4,6 @@ slug: web-attacks-and-their-fixes
 summary: Three classic web attacks, the browser rule that is often confused with them, and the list that ranks risks.
 level: intermediate
 terms: [sql-injection, xss, csrf, cors, owasp-top-10]
-status: reviewed
 updated: 2026-12-15
 ---
 

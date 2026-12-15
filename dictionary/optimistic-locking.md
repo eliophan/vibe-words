@@ -21,7 +21,6 @@ sources:
   - title: "Martin Fowler: Optimistic Offline Lock"
     url: "https://martinfowler.com/eaaCatalog/optimisticOfflineLock.html"
     supports: "Detecting conflicts before commit to prevent lost updates, with validation and updates in one system transaction."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,6 @@ Optimistic locking prevents silent "lost updates" (where the second save wipes o
 
 ## Where the name comes from
 "Optimistic" means expecting the best—here, assuming nobody else will edit the same row at the exact same moment—and "locking" refers to protecting shared data from conflicting writes.
-The exact first coiner of the phrase is not documented in the sources above.
 
 ## Example
 ```sql

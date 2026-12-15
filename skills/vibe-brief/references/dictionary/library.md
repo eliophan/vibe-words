@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Library (computing)"
     url: "https://en.wikipedia.org/wiki/Library_(computing)"
     supports: "defines a software library as a collection of reusable routines and resources invoked by programs"
-status: reviewed
 updated: 2026-12-15
 ---
 

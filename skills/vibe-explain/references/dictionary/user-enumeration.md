@@ -19,7 +19,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Forgot Password"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html"
     supports: "the forgot-password flow is a common source of vulnerabilities such as user enumeration; return a consistent message for existent and non-existent accounts; keep response time uniform"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Helpful error messages are good for honest users and equally good for attackers.
 The OWASP cheat sheet says the reset flow is a common source of the flaw. It recommends one message for existing and missing accounts, and a response time that does not give the answer away.
 
 ## Where the name comes from
-To "enumerate" is to list things one by one. The attacker builds a list of users. The OWASP page calls it "the renowned user enumeration attack" but does not say who first named it.
+To "enumerate" is to list things one by one. The attacker builds a list of users. The OWASP page calls it "the renowned user enumeration attack".
 
 ## When prompting AI
 Ask for the same message and same timing for existing and missing accounts on login, signup and reset. Say the reset link goes only to the email address on file.

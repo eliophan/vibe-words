@@ -16,7 +16,6 @@ sources:
   - title: "MDN: Color contrast"
     url: "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast"
     supports: "WCAG recommends 4.5:1 for body text (7:1 enhanced), 3:1 for large text, and 3:1 for active interface components and graphical objects."
-status: reviewed
 updated: 2026-12-15
 ---
 

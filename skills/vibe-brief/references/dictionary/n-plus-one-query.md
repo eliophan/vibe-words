@@ -16,7 +16,6 @@ sources:
   - title: "EF Core documentation, Efficient Querying"
     url: "https://learn.microsoft.com/en-us/ef/core/performance/efficient-querying"
     supports: "The name counts one query for the parent list and one query per parent when related data is loaded lazily."
-status: reviewed
 updated: 2026-12-15
 ---
 

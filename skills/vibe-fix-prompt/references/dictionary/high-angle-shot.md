@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Camera above the subject looking down"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ Camera height and viewing direction affect which surfaces appear. A subject desc
 
 ## Where the name comes from
 
-High refers to the camera's position relative to the subject. Angle describes where it points. The source does not date the phrase.
+High refers to the camera's position relative to the subject. Angle describes where it points.
 
 ## When prompting AI
 

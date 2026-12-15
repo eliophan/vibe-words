@@ -24,7 +24,6 @@ sources:
   - title: "fast-check v4 Documentation: Custom Reports"
     url: "https://v4.fast-check.dev/docs/configuration/custom-reports/"
     supports: "a failure report prints the seed and path needed to replay it"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ A replay seed gives you both benefits at once: broad random exploration in norma
 
 ## Where the name comes from
 "Seed" comes from the idea of a tiny starting value from which a whole sequence of numbers grows, just as a plant grows from a seed.
-"Replay" adds the testing purpose: feeding that starting value back in to play the failing run again; the exact coinage of the two-word phrase is not documented.
+"Replay" adds the testing purpose: feeding that starting value back in to play the failing run again.
 
 ## Example
 ```ts

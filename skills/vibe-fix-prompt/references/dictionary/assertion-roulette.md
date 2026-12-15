@@ -17,7 +17,6 @@ sources:
   - title: "xUnit Patterns: Assertion Roulette"
     url: "http://xunitpatterns.com/Assertion%20Roulette.html"
     supports: "it is hard to tell which of several assertions within the same test method caused a test failure"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ The cause is putting many reasons to fail in one place.
 
 ## Where the name comes from
 The name compares guessing which assertion failed to a game of roulette.
-The cited xUnit Patterns page uses the name as a test smell but does not trace its origin.
+xUnit Test Patterns lists it as a test smell.
 
 ## When prompting AI
 Ask for one behavior per test, or a descriptive message on each assertion. Ask that a failure alone shows which value was wrong and what was expected.

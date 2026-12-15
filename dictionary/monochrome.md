@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia: Monochrome"
     url: "https://en.wikipedia.org/wiki/Monochrome"
     supports: "Says a monochrome or monochromatic image, object or palette is composed of one color or values of one color, and that grayscale is a separate case."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Imagine a room painted in one blue, with a dark navy sofa and a pale blue wall. 
 With many hues, a page needs rules for which color means what, and colors can clash. Using one hue removes the clash and makes the palette easy to keep consistent. The price is that color alone can no longer separate things, so contrast and spacing must do that job.
 
 ## Where the name comes from
-The word joins the Greek-derived parts "mono", meaning one, and "chrome", meaning color. The listed source does not trace its history further.
+The word joins the Greek-derived parts "mono", meaning one, and "chrome", meaning color.
 
 ## When prompting AI
 Give the single hue and the number of shades, and state the exceptions, such as red for errors. Say that contrast between text and background must still meet a target ratio.

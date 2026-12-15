@@ -21,7 +21,6 @@ sources:
   - title: "OWASP Cheat Sheet: Secrets Management"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html"
     supports: "fine-grained, scoped access policies for workloads and roles"
-status: reviewed
 updated: 2026-12-15
 ---
 

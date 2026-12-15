@@ -18,7 +18,6 @@ sources:
   - title: "OpenAI: DALL·E: Introducing outpainting"
     url: "https://openai.com/index/dall-e-introducing-outpainting/"
     supports: "the 2022 announcement describes extending an image beyond its original borders using its existing visual elements as context"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -33,7 +32,7 @@ Outside the original edges, there are no pixels to resize or recover. The model 
 
 ## Where the name comes from
 "Out" describes where the new painting goes: outside the original frame.
-OpenAI used the name when it announced the DALL·E feature in August 2022. The first use of the word is undocumented in the source.
+OpenAI used the name when it announced the DALL·E feature in August 2022.
 
 ## When prompting AI
 Say how many pixels to add and on which sides, and the final size.

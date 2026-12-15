@@ -18,7 +18,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-movements"
     supports: "Left or right rotation from a fixed camera position"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ A sideways reveal can come from turning or moving. Moving the viewpoint changes 
 
 ## Where the name comes from
 
-In camera work, pan names a sideways turn from a fixed position. The source does not explain the history of the word.
+In camera work, pan names a sideways turn from a fixed position.
 
 ## When prompting AI
 

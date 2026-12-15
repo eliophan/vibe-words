@@ -21,7 +21,6 @@ sources:
   - title: "OWASP GenAI: LLM05:2025 Improper Output Handling"
     url: "https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/"
     supports: "insufficient validation, sanitization and handling of LLM outputs before they are passed downstream; can result in XSS and CSRF in browsers and SSRF, privilege escalation or remote code execution on backends; treat the model as any other user with a zero-trust approach; use context-aware output encoding, parameterized queries and strict CSP"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ Developers trust output from their own AI feature because it feels internal. But
 OWASP says this works like giving users indirect access to extra functionality. If the output reaches a browser it can cause XSS; if it reaches a database or a shell it can cause injection or code execution. The fix is the same as for user input: validate, encode for the place it goes, and use parameterized queries.
 
 ## Where the name comes from
-The name describes the failing: output is not handled properly before it is passed downstream. OWASP uses it as the title of entry LLM05 in the 2025 list. The page does not describe who coined it.
+The name describes the failing: output is not handled properly before it is passed downstream. OWASP uses it as the title of entry LLM05 in the 2025 list.
 
 ## When prompting AI
 Say "treat model output as untrusted user input" and name where the output goes: HTML, SQL, a shell, a file path, another API.

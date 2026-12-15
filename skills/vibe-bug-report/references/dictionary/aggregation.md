@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Aggregate function"
     url: "https://en.wikipedia.org/wiki/Aggregate_function"
     supports: "an aggregate function processes multiple values together to form a single summary statistic"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,6 @@ Once you summarize, details can be lost. An unweighted mean of group averages gi
 
 ## Where the name comes from
 To aggregate is to gather separate things into a whole. In a table, a summary gathers values from multiple rows.
-The history of this use of the name is undocumented in these sources.
 
 ## Example
 For an order table with a `month` column already derived from `order_date`:

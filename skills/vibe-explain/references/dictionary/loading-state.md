@@ -19,7 +19,6 @@ sources:
   - title: "Loading — Carbon Design System"
     url: "https://carbondesignsystem.com/components/loading/usage/"
     supports: "Explains how loading indicators tell people when retrieval or slow work is in progress."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A loading state tells people the app is still working. It is like the number dis
 Network requests and background work take time. If nothing changes after a user acts, they have little basis for deciding whether to wait, retry, or leave.
 
 ## Where the name comes from
-Loading names the work in progress. State names the interface condition during that work. The source does not trace the phrase's history.
+Loading names the work in progress. State names the interface condition during that work.
 
 ## When prompting AI
 Describe what to show, what controls stay usable, and what takes over on success, failure, or an empty result. Specify whether old content can stay visible during a refresh.

@@ -18,7 +18,6 @@ sources:
   - title: "Wiktionary: ship"
     url: "https://en.wiktionary.org/wiki/ship"
     supports: "definition of 'ship' as releasing a product to customers and the phrase 'Ship it!'; origin in water-borne and freight transport"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,6 @@ Saying "ship it" draws that line: the remaining flaws are small enough to fix la
 ## Where the name comes from
 The verb "ship" originally meant sending cargo by water-borne vessel, and later sending parcels or freight by any transport.
 Software teams borrowed the word for releasing a product to customers—even when nothing physical moves—and turned "ship it" into a short approval phrase.
-The exact person who first used "ship it" in software is not documented.
 
 ## Example
 A teammate reviews your pull request for a login bug fix, sees that the regression test passes, and comments: "Clean fix, no blockers. Ship it!"

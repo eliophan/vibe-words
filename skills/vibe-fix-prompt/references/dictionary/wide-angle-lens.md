@@ -17,7 +17,6 @@ sources:
   - title: "Google Cloud Imagen prompt and image attribute guide"
     url: "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide#photography-modifiers"
     supports: "Wide-angle photography as a prompting choice"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ The camera may have little room to move back. A broad field of view can fit more
 
 ## Where the name comes from
 
-Wide angle means the lens takes in a larger angle of view. The sources do not date the phrase.
+Wide angle means the lens takes in a larger angle of view.
 
 ## When prompting AI
 

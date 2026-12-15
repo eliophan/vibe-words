@@ -13,7 +13,6 @@ sources:
   - title: "Datawrapper guide to creating a line chart"
     url: "https://www.datawrapper.de/academy/how-to-create-a-line-chart"
     supports: "Creating line charts and choosing meaningful axes and labels"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A table can make it hard to see direction or turning points. Joining ordered obs
 
 ## Where the name comes from
 
-The name comes from the lines connecting the plotted points on the chart. The source does not document the history of the phrase.
+The name comes from the lines connecting the plotted points on the chart.
 
 ## When prompting AI
 

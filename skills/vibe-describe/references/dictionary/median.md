@@ -16,7 +16,6 @@ sources:
   - title: "NIST Engineering Statistics Handbook, Measures of Location"
     url: "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm"
     supports: "Definition of the median and its robustness to extreme values"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A few very large or small values can shift the arithmetic mean substantially. Th
 
 ## Where the name comes from
 
-"Median" refers to the middle position in the ordered data. The source does not document the history of the term.
+"Median" refers to the middle position in the ordered data.
 
 ## When prompting AI
 

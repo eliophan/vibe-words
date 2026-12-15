@@ -19,7 +19,6 @@ sources:
   - title: "Wiktionary: yak shaving"
     url: "https://en.wiktionary.org/wiki/yak_shaving"
     supports: "general meaning and the reported Ren & Stimpy reference"
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -18,7 +18,6 @@ sources:
   - title: "Wiktionary: PTAL"
     url: "https://en.wiktionary.org/wiki/PTAL"
     supports: "software engineering acronym for 'please take a look', asking someone to review and comment on a proposed code change"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Posting "PTAL" cleanly passes the ball back to the reviewer.
 
 ## Where the name comes from
 PTAL is an initialism of the plain English phrase "please take a look."
-Wiktionary records it as software-development shorthand for asking someone to review a proposed code change. The source does not say who first used it or when.
+Wiktionary records it as software-development shorthand for asking someone to review a proposed code change.
 
 ## Example
 After pushing two commits that fix a reviewer's comments, the author posts on the pull request: "Updated the error messages and added a unit test for empty input. PTAL @alex."

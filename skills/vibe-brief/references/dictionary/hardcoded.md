@@ -19,7 +19,6 @@ sources:
   - title: "Wiktionary, Hard code"
     url: "https://en.wiktionary.org/wiki/hard_code"
     supports: "Defines the computing sense of hard code as putting fixed values in a program."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A hardcoded value is written into the program itself. It is like printing a dail
 Some values vary across machines, releases, or customers. If the source fixes such a value in place, every legitimate variation can require its own code change.
 
 ## Where the name comes from
-Hardcoded combines hard, suggesting something fixed, with coded, meaning written in the program. Wiktionary records the computing sense. The cited sources do not document the word's history.
+Hardcoded combines hard, suggesting something fixed, with coded, meaning written in the program. Wiktionary records the computing sense.
 
 ## When prompting AI
 Name the value, where the new value should come from, and what should happen if it is missing. Identify which environments or callers need different values.

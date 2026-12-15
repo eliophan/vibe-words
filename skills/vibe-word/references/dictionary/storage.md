@@ -21,7 +21,6 @@ sources:
   - title: "MDN: Web Storage API"
     url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API"
     supports: "explains browser-side key-value storage mechanisms (localStorage and sessionStorage)"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ Storage is anywhere an application saves data so it survives a page reload, app 
 Working memory (RAM) disappears when a browser tab closes or a server restarts. Different kinds of data have different needs—tiny UI settings, huge video files, or searchable user tables—so apps pair each kind with the storage layer built for it.
 
 ## Where the name comes from
-"Storage" is the everyday English word for keeping things in a safe place for later use. Computing adopted it directly for retaining digital data; the cited sources do not trace a single coiner.
+"Storage" is the everyday English word for keeping things in a safe place for later use. Computing adopted it directly for retaining digital data.
 
 ## When prompting AI
 Name the exact storage layer you want (browser `localStorage`, SQL database, Redis, or S3-compatible object storage) and state the retention, size limit, and privacy rules so the AI does not default to ephemeral local files.

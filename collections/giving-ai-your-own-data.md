@@ -4,7 +4,6 @@ slug: giving-ai-your-own-data
 summary: How to make a general model work with your documents and your needs, and how to know it works.
 level: intermediate
 terms: [embedding-ai, rag, fine-tuning, eval-llm, byok]
-status: reviewed
 updated: 2026-12-15
 ---
 

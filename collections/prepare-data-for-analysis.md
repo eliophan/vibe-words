@@ -5,7 +5,6 @@ summary: Import tabular data and make explicit decisions about questionable reco
 level: beginner
 terms: [csv, data-cleaning, missing-value, deduplication, outlier, join]
 path: { track: ai-data-analysis, step: 1 }
-status: reviewed
 updated: 2026-12-15
 ---
 

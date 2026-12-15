@@ -13,7 +13,6 @@ sources:
   - title: "Wikipedia, Glossary of video game terms"
     url: "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms"
     supports: "Defines spawn and spawn point as places where players, enemies, or items are generated, and notes that designers choose spawn locations"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A game can bring a player back at one of several marked places on the map. It is
 A spawn selects the first situation the new entity experiences. An arbitrary location may trap it in geometry or expose it to immediate attack before the player can respond.
 
 ## Where the name comes from
-Spawn is the game verb for creating or placing an entity. A point is the location where it appears. The source documents the use, while the history of the combined phrase is undocumented.
+Spawn is the game verb for creating or placing an entity. A point is the location where it appears.
 
 ## When prompting AI
 Specify what may spawn there, when the point is eligible, and what to do if all candidates are blocked. Ask for a test with occupied points.

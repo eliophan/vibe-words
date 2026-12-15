@@ -21,7 +21,6 @@ sources:
   - title: "Lewis et al.: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (arXiv:2005.11401)"
     url: "https://arxiv.org/abs/2005.11401"
     supports: "RAG introduced in a paper submitted 22 May 2020; models combining parametric and non-parametric memory; the limits of knowledge stored in model parameters"
-status: reviewed
 updated: 2026-12-15
 ---
 

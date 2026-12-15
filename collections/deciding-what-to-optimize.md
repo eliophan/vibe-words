@@ -4,7 +4,6 @@ slug: deciding-what-to-optimize
 summary: "Use growth estimates and runtime measurements to choose and check a performance change."
 level: intermediate
 terms: ["premature-optimization", "big-o-notation", "benchmark-performance", "profiling-performance", "memory-leak"]
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -21,7 +21,6 @@ sources:
   - title: "Vite Docs: Getting Started"
     url: "https://vite.dev/guide/"
     supports: "official project scaffolding templates for starting frontend apps with pre-configured build tooling"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ A starter kit is a ready-to-run project foundation that already wires together a
 Modern apps combine many moving parts—bundlers, linters, type checkers, auth, and database configs—that are tedious to connect from zero. Starter kits give teams a tested baseline so they can spend their first day on product features instead of fighting configuration errors.
 
 ## Where the name comes from
-"Starter kit" is borrowed from everyday retail and hobbies (like a gardening or painting starter kit) for a bundled set of essentials that lets a beginner start immediately. Software ecosystems adopted it for pre-configured project bundles; the cited sources do not trace a single coiner.
+"Starter kit" is borrowed from everyday retail and hobbies (like a gardening or painting starter kit) for a bundled set of essentials that lets a beginner start immediately. Software ecosystems adopted it for pre-configured project bundles.
 
 ## When prompting AI
 Before letting an AI scaffold a project from scratch, tell it which official starter kit or CLI generator to use. If you already cloned a starter kit, list which bundled modules to keep and which to delete so dead code does not linger.

@@ -20,7 +20,6 @@ sources:
   - title: "Nielsen Norman Group: Scrolling and Attention"
     url: "https://www.nngroup.com/articles/scrolling-and-attention/"
     supports: "eyetracking data showing users scroll but still spend the largest share of viewing time (about 57%) above the fold"
-status: reviewed
 updated: 2026-12-15
 ---
 

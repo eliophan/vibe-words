@@ -13,7 +13,6 @@ sources:
   - title: "pandas pivot_table reference"
     url: "https://pandas.pydata.org/docs/reference/api/pandas.pivot_table.html"
     supports: "Grouping and aggregation with pivot tables"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A raw table tells you what happened record by record. It takes deliberate groupi
 
 ## Where the name comes from
 
-"Pivot" here refers to reshaping the view of the data around chosen categories, and "table" is the resulting summary grid. The source does not document the history of the phrase.
+"Pivot" here refers to reshaping the view of the data around chosen categories, and "table" is the resulting summary grid.
 
 ## When prompting AI
 

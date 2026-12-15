@@ -15,7 +15,6 @@ sources:
   - title: "Typography — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Typography"
     supports: "Defines typography, lists choices such as typeface and line spacing, and gives the Greek roots of the word."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Typography covers the appearance and arrangement of text. Think of the different
 Readers need to recognize letters and tell headings, labels, and longer passages apart. A single text treatment gives little help with either task on a dense page.
 
 ## Where the name comes from
-The source traces the word to Greek roots for an impression or form and for writing. Today the word describes how type is arranged.
+The word comes from Greek roots for an impression or form and for writing. Today the word describes how type is arranged.
 
 ## When prompting AI
 Name the roles, sizes, weights, line heights, and reading widths to apply. Ask the AI to reuse the project's type scale when one exists.

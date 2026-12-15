@@ -4,7 +4,6 @@ slug: reading-and-responding-to-production
 summary: Use production signals to evaluate reliability, respond to failures, and learn from them.
 level: intermediate
 terms: [health-check-service, metrics-ops, slo, structured-logging, distributed-tracing, observability, incident-ops, postmortem-ops]
-status: reviewed
 updated: 2026-12-15
 ---
 

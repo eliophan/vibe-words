@@ -14,7 +14,6 @@ sources:
   - title: "MDN, Introducing asynchronous JavaScript"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS/Introducing"
     supports: "How asynchronous work lets the program continue and receive a result later."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,7 +24,7 @@ A program can start a save, update the screen, and handle the result when it arr
 File and network work often depends on a device or another computer whose response time the program cannot control. If every caller waits in place, a single slow operation can delay unrelated work such as responding to input. Starting the operation and handling completion separately keeps that other work moving.
 
 ## Where the name comes from
-The prefix *a-* conveys absence, and *synchronous* describes things happening in step. Here the caller and the completion of the operation can proceed on separate schedules. The source explains that usage. The history of the programming label is not documented there.
+The prefix *a-* conveys absence, and *synchronous* describes things happening in step. Here the caller and the completion of the operation can proceed on separate schedules.
 
 ## When prompting AI
 Name what should keep running, where the result should be handled, and what happens on failure.

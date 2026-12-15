@@ -16,7 +16,6 @@ sources:
   - title: "Microinteractions in User Experience — Nielsen Norman Group"
     url: "https://www.nngroup.com/articles/microinteractions/"
     supports: "Defines microinteractions as trigger-feedback pairs and explains how they convey status and help prevent errors."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A micro-interaction ties a small event to a clear response. Think of the light t
 Many actions leave a user with almost the same screen as before. A short response gives them evidence that the action was noticed or that the system changed.
 
 ## Where the name comes from
-Micro means small. Interaction refers to the event and the response the user can perceive. The source defines the pair and does not trace the phrase's origin.
+Micro means small. Interaction refers to the event and the response the user can perceive.
 
 ## When prompting AI
 Name the trigger, what should change, and when that change should end. Specify which feedback waits for a successful result.

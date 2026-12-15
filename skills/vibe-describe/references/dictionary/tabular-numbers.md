@@ -20,7 +20,6 @@ sources:
   - title: "MDN Web Docs: font-variant-numeric"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-numeric"
     supports: "the tabular-nums value in CSS"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Proportional digits can take different widths. In a table, digits in the same pl
 
 ## Where the name comes from
 Wikipedia explains that tabular spacing gives numbers with the same count of digits the same width, so it is used for price lists, stock listings and sums that need columns to line up.
-The name comes from that use: tabular means made for tables. The page does not document who first used the phrase.
+The name comes from that use: tabular means made for tables.
 
 ## When prompting AI
 Ask for font-variant-numeric: tabular-nums and name the places (table column, timer, price). Check that the chosen font has tabular figures.

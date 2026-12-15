@@ -24,7 +24,6 @@ sources:
   - title: "AWS Documentation: Using dead-letter queues in Amazon SQS"
     url: "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html"
     supports: "How a receive limit moves messages from the source queue to a dead-letter queue and how retention determines expiry in the dead-letter queue."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -39,7 +38,6 @@ Check retention and dead-letter settings to find out when delivery attempts stop
 
 ## Where the name comes from
 The phrase states the delivery count literally: "at least once" (one or more times), contrasting with "at most once" (zero or one time) and "exactly once".
-Its exact first coiner is not documented in the sources above.
 
 ## When prompting AI
 Ask for an operation that is safe to repeat and specify when to acknowledge.

@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia on software deployment"
     url: "https://en.wikipedia.org/wiki/Software_deployment"
     supports: "Deployment activities that make a system available for use."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A deployment makes a particular version available in an environment such as stag
 A build is a set of files where it was made, such as a CI machine or an image registry. Users can reach it only after the target has those files, the right settings and resources, and running processes. Deployment is the step from built artifact to working software in a specific place.
 
 ## Where the name comes from
-To deploy is to put something in position for use. In software, the position is the chosen operating environment. The cited documentation does not give a naming history for this usage.
+To deploy is to put something in position for use. In software, the position is the chosen operating environment.
 
 ## When prompting AI
 Name the artifact version, target, and settings the target needs. Ask the AI to verify the running version and a user-facing path after the change.

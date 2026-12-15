@@ -16,7 +16,6 @@ sources:
   - title: "Error-Message Guidelines — Nielsen Norman Group"
     url: "https://www.nngroup.com/articles/error-message-guidelines/"
     supports: "Explains how visible error messages help people understand and recover from a problem."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ An error state tells someone what failed and gives them a way forward when one e
 A failed action leaves people unsure whether anything changed and whether trying again will work. The interface can explain the outcome and provide the next safe step.
 
 ## Where the name comes from
-Error names the problem. State names the condition the interface is in after a failure. The source discusses error messages and does not trace the phrase's history.
+Error names the problem. State names the condition the interface is in after a failure.
 
 ## When prompting AI
 Name the failures to handle, what information to keep, and what recovery actions are safe. Say where the message should appear and how the user can reach it.

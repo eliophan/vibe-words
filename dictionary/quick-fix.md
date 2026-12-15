@@ -16,7 +16,6 @@ sources:
   - title: "Wiktionary, Quick fix"
     url: "https://en.wiktionary.org/wiki/quick_fix"
     supports: "Defines a quick fix as a rapidly implemented solution to an immediate problem."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A quick fix addresses a problem with a change that can be made soon. It is like 
 The most complete repair may require more time than the people affected can spare. A small change can restore the needed behavior when its limits are clear.
 
 ## Where the name comes from
-Quick describes the speed of the change, and fix means a repair. The cited source does not document when software teams started using the phrase.
+Quick describes the speed of the change, and fix means a repair.
 
 ## When prompting AI
 Describe the behavior to restore, the allowed scope, and the smallest verification that still proves it works. Ask for any follow-up when the repair leaves part of the problem open.

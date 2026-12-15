@@ -21,7 +21,6 @@ sources:
   - title: "Amazon Builders' Library: Timeouts, retries, and backoff with jitter"
     url: "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
     supports: "why retries need backoff and jitter in production systems"
-status: reviewed
 updated: 2026-12-15
 ---
 

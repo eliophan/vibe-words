@@ -20,7 +20,6 @@ sources:
   - title: "GitHub Docs: About repositories"
     url: "https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories"
     supports: "A repository contains all of your code, your files, and each file's revision history."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ Think of a filing cabinet that keeps the versions you chose to file.
 Files change over time and many people edit them. Without saved revisions, it is harder to recover an earlier version or see who changed what. A repository keeps that history in one place and lets people share it.
 
 ## Where the name comes from
-"Repository" means a place where things are stored. "Repo" is the short form. The GitHub page uses the long word and does not give the history of the short one.
+"Repository" means a place where things are stored. "Repo" is the short form.
 
 ## When prompting AI
 Say what is in scope: this repo only, which branch, whether to commit, and whether to push. Ask the AI to report which files it changed so you can check the diff.

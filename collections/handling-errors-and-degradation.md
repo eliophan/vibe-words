@@ -4,7 +4,6 @@ slug: handling-errors-and-degradation
 summary: Practical habits that keep an application predictable, debuggable, and usable when inputs, dependencies, or servers fail.
 level: beginner
 terms: [error-handling, fail-fast, timeout, fallback, graceful-degradation, graceful-shutdown]
-status: reviewed
 updated: 2026-12-15
 ---
 

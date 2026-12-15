@@ -4,7 +4,6 @@ slug: scaling-databases-across-machines
 summary: What changes when one database server is no longer enough and data has to live across multiple machines.
 level: intermediate
 terms: [replication, failover, sharding, eventual-consistency, cap-theorem]
-status: reviewed
 updated: 2026-12-15
 ---
 

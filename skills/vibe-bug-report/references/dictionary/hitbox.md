@@ -13,7 +13,6 @@ sources:
   - title: "Wikipedia, Glossary of video game terms"
     url: "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms"
     supports: "Documents hitbox as an attack region and the broader use for a region that can receive damage"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ The game checks whether two simple shapes touch during an attack. It is like usi
 Visible models often contain more detail than combat needs, and players need stable rules they can learn. Separate shapes make combat contact cheap to check and let designers tune it to what the animation communicates.
 
 ## Where the name comes from
-Hit describes what the test helps decide. Box refers to the test shape, which can also be a capsule or another volume. The history of the term is undocumented in the source.
+Hit describes what the test helps decide. Box refers to the test shape, which can also be a capsule or another volume.
 
 ## When prompting AI
 Say whether you mean the attack region, the target's damage-receiving region, or both. Name the active frames and ask for a debug overlay to inspect the shapes.

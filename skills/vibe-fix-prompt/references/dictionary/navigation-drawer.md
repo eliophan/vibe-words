@@ -17,7 +17,6 @@ sources:
   - title: "Android Developers: Navigation drawer"
     url: "https://developer.android.com/develop/ui/compose/components/drawer"
     supports: "The navigation drawer is a slide-in menu that lets users navigate to various sections of an app, opened by swiping from the side or tapping a menu icon."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Think of a filing cabinet drawer that slides out when you need it and slides bac
 Small screens cannot show a full sidebar next to the content. Putting navigation in a hidden panel saves space for the content. The cost is that hidden links are less visible, so important actions should not live only there.
 
 ## Where the name comes from
-The name uses the furniture image: a drawer slides out from a body and back in. Android's documentation uses "navigation drawer" for this component. The listed source does not trace who first used the term.
+The name uses the furniture image: a drawer slides out from a body and back in. Android's documentation uses "navigation drawer" for this component.
 
 ## When prompting AI
 Give the side (left or right), width, the trigger, and all the ways to close it. Ask for focus handling: focus moves into the drawer on open and returns to the trigger on close.

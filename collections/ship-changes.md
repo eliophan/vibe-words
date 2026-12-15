@@ -5,7 +5,6 @@ summary: Keep a recoverable history and review the change before it reaches user
 level: beginner
 terms: [commit-git, git-revert, branch-git, git-worktree, pull-request, merge-conflict, ci-cd, staging-deploy, rollback-deploy]
 path: { track: core, step: 7 }
-status: reviewed
 updated: 2026-12-15
 ---
 

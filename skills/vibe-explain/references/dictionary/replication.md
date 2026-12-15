@@ -27,7 +27,6 @@ sources:
   - title: "PostgreSQL Documentation: Synchronous Replication"
     url: "https://www.postgresql.org/docs/current/warm-standby.html#SYNCHRONOUS-REPLICATION"
     supports: "Commit latency and the difference between writing to the standby operating system, flushing to durable storage, and replaying changes so queries can see them."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -41,7 +40,7 @@ Extra copies give the system other places to read from or recover service.
 Changes take time to reach and become visible on each copy. If writes wait for replicas to confirm changes, that wait can add latency.
 
 ## Where the name comes from
-To replicate means to make a copy. In computing, replication keeps copies of data or services in sync. The cited sources do not establish when database engineers adopted the term.
+To replicate means to make a copy. In computing, replication keeps copies of data or services in sync.
 
 ## When prompting AI
 Name the replication setup and what a replica must confirm before a write succeeds.

@@ -15,7 +15,6 @@ sources:
   - title: "Wiktionary, stakeholder"
     url: "https://en.wiktionary.org/wiki/stakeholder"
     supports: "Explains the parts of the word and the sense of a party with an interest in an outcome."
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -19,7 +19,6 @@ sources:
   - title: "Wiktionary: traction"
     url: "https://en.wiktionary.org/wiki/traction"
     supports: "business sense of measurable adoption, and the literal senses of grip and pulling power"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ Focusing on traction anchors discussions in verified user behavior instead of op
 
 ## Where the name comes from
 
-“Traction” can mean the grip of a tire on a road or the force used to pull something. In business it describes a product gaining a hold in the market. The source does not document when business usage began.
+“Traction” can mean the grip of a tire on a road or the force used to pull something. In business it describes a product gaining a hold in the market.
 
 ## When prompting AI
 

@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Communication endpoint"
     url: "https://en.wikipedia.org/wiki/Communication_endpoint"
     supports: "general networking concept of an endpoint as one end of a communication channel"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ An endpoint is one specific address on an API—such as `GET /api/users` or `POS
 A service usually supports dozens of different operations—creating accounts, searching items, uploading files—each needing different inputs and permissions. Giving each operation its own endpoint lets servers route requests cleanly, apply per-action security rules, and log or rate-limit each action separately.
 
 ## Where the name comes from
-In networking, a communication channel connects two ends, so each end is called an "endpoint." Web APIs adopted the word for the URL where a client request arrives; the cited sources do not name a single coiner.
+In networking, a communication channel connects two ends, so each end is called an "endpoint." Web APIs adopted the word for the URL where a client request arrives.
 
 ## When prompting AI
 Give the exact HTTP method, path, path or query parameters, expected status codes, and authentication requirement for each endpoint you want added or changed.

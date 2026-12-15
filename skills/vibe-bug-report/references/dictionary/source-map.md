@@ -17,7 +17,6 @@ sources:
   - title: "Chrome DevTools: Debug your original code with source maps"
     url: "https://developer.chrome.com/docs/devtools/javascript/source-maps"
     supports: "source maps map original code to the minified or compiled code that runs; DevTools shows the original in the Sources panel"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ A mapping from output position back to source position keeps the build optimizat
 
 ## Where the name comes from
 It is a map from the output file back to its source.
-The cited page explains how DevTools uses it but does not trace the name.
 
 ## When prompting AI
 Ask for source maps in the build config and say where they may be served. Add "do not expose them publicly" if the source is private.

@@ -13,7 +13,6 @@ sources:
   - title: "Flutter SafeArea API reference"
     url: "https://api.flutter.dev/flutter/widgets/SafeArea-class.html"
     supports: "Insets that help widgets avoid operating system intrusions."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ Put important text and controls inside the safe area. The framework supplies ins
 An edge-to-edge app window can include space used by system bars or a physical cutout. The size and position of those obstructions vary by device and orientation.
 
 ## Where the name comes from
-Safe means protected from obstructions, and area is the portion of the view where content can fit. The source does not document the history of the phrase.
+Safe means protected from obstructions, and area is the portion of the view where content can fit.
 
 ## When prompting AI
 Name the controls that need protection and the elements that can extend to the edges. Ask for checks on devices or emulators with different insets.

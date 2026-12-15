@@ -19,7 +19,6 @@ sources:
   - title: "MDN Web Docs: Secure contexts"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Secure_Contexts"
     supports: "a secure context meets a defined standard of authentication and confidentiality; many Web APIs and features are accessible only in a secure context; https, localhost and file URLs are secure, plain http on a normal host is not"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Some APIs can reach sensitive things, and an attacker who can change a plain htt
 In MDN's table, `https://` pages, `http://localhost` and `file://` URLs count as secure; `http://example.com` does not. That is why an app can work on your laptop and fail on a test server.
 
 ## Where the name comes from
-"Context" is the environment where the page runs, and "secure" refers to the standard of authentication and confidentiality it meets. MDN points to the Secure Contexts specification as the canonical definition. It does not tell the history of the name.
+"Context" is the environment where the page runs, and "secure" refers to the standard of authentication and confidentiality it meets. MDN points to the Secure Contexts specification as the canonical definition.
 
 ## When prompting AI
 When an API is "undefined" or "not allowed" only in one environment, say which URL you used and ask whether it is a secure context.

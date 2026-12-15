@@ -4,7 +4,6 @@ slug: "building-a-node-http-api"
 summary: "From installing and configuring the project to defining the data and behavior clients see."
 level: "beginner"
 terms: ["npm", "environment-variable", "optional-chaining", "dto", "controller-nestjs", "rest-api"]
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -18,7 +18,6 @@ sources:
   - title: "Microsoft Learn: Bulkhead pattern"
     url: "https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead"
     supports: "definition of bulkhead isolation into resource pools and origin of the name from watertight partitions in a ship's hull"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,6 @@ Bulkheads cap how much shared capacity any single workload is allowed to take, c
 
 ## Where the name comes from
 The pattern is named directly after the watertight dividing walls ("bulkheads") built inside a ship's hull to stop flooding in one compartment from spreading to the whole vessel.
-The exact person who first used the term for software architecture is not documented in the sources above.
 
 ## When prompting AI
 Name which workloads need separate bulkheads (for example, "interactive user API vs background jobs" or "free tier vs paid tier") and give explicit pool or concurrency limits for each compartment.

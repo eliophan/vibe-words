@@ -4,7 +4,6 @@ slug: ui-typography
 summary: "The vocabulary designers use to talk about letters, lines and numbers on screen."
 level: beginner
 terms: ["kerning", "tracking-typography", "leading-typography", "x-height", "type-scale", "line-length", "tabular-numbers"]
-status: reviewed
 updated: 2026-12-15
 ---
 

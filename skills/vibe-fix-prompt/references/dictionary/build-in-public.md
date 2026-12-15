@@ -21,7 +21,6 @@ sources:
   - title: "Hacker News: Does building in public work?"
     url: "https://news.ycombinator.com/item?id=41618505"
     supports: "developers describe building in public as sharing product development details, screenshots, and sometimes revenue, and debate whether it works"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ To build in public means sharing the real, ongoing story of creating your app—
 Working quietly for months in secret ("stealth mode") often ends in launching to silence because nobody knows you exist or gave early feedback. Sharing small updates along the way builds an audience and brings early testers. Critics point out that it can also help copycats and turn into marketing aimed only at other founders.
 
 ## Where the name comes from
-The phrase is plain English: "build" (create a product) "in public" (openly, in front of an audience). It is common among indie founders, who share progress on social media. Who first used it as a catchphrase is not documented in the cited sources.
+The phrase is plain English: "build" (create a product) "in public" (openly, in front of an audience). It is common among indie founders, who share progress on social media.
 
 ## When prompting AI
 Feed the AI real facts from your week—an actual commit, bug, user quote, or metric—and ask for a plain, specific build-in-public post with no hype words or fake milestones.

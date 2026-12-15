@@ -20,7 +20,6 @@ sources:
   - title: "Martin Fowler: Unit Test"
     url: "https://martinfowler.com/bliki/UnitTest.html"
     supports: "solitary versus sociable unit tests; solitary tests use test doubles for collaborators so a fault elsewhere does not fail the test; Jay Fields came up with the terms"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ Solitary tests make the failure local. The cost is that doubles can differ from 
 
 ## Where the name comes from
 "Solitary" means working alone, contrasting with "sociable" tests that use real collaborators.
-The cited Fowler page credits Jay Fields with coming up with the terms "solitary" and "sociable", though it does not give a date.
+Martin Fowler credits Jay Fields with coming up with the terms "solitary" and "sociable".
 
 ## When prompting AI
 State which style you want per test. Say which collaborators to replace and why, and ask for at least one sociable or integration test so the real parts are also checked.

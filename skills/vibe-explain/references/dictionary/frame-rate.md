@@ -14,7 +14,6 @@ sources:
   - title: "Wikipedia, Frame rate"
     url: "https://en.wikipedia.org/wiki/Frame_rate"
     supports: "Defines frames per second as the rate at which consecutive images are presented or captured"
-status: reviewed
 updated: 2026-12-15
 ---
 

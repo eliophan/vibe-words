@@ -4,7 +4,6 @@ slug: balancing-and-testing-games
 summary: "How to observe design problems, adjust difficulty, and keep play moving when things go wrong."
 level: intermediate
 terms: ["playtest", "clipping-collision", "softlock", "griefing", "degenerate-strategy", "nerf-game-balance", "buff-game-balance", "oneshot-protection"]
-status: reviewed
 updated: 2026-12-15
 ---
 

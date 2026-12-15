@@ -4,7 +4,6 @@ slug: simple-code-rules
 summary: Short rules of thumb that keep code small, clear and in one place.
 level: beginner
 terms: [yagni, kiss, dry, single-source-of-truth, separation-of-concerns, solid]
-status: reviewed
 updated: 2026-12-15
 ---
 

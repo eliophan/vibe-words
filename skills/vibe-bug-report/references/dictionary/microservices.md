@@ -24,7 +24,6 @@ sources:
   - title: "Martin Fowler: Monolith First"
     url: "https://martinfowler.com/bliki/MonolithFirst.html"
     supports: "Fowler's observation about troubled microservice systems started from scratch"
-status: reviewed
 updated: 2026-12-15
 ---
 

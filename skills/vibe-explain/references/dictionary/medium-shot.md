@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Waist-up framing for people"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ Faces and gestures need space, especially when people talk while handling object
 
 ## Where the name comes from
 
-Medium describes a middle framing between tight and wide views. The source does not date the phrase.
+Medium describes a middle framing between tight and wide views.
 
 ## When prompting AI
 

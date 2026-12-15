@@ -17,7 +17,6 @@ sources:
   - title: "Git manual: git-revert"
     url: https://git-scm.com/docs/git-revert
     supports: "The command applies the reverse of earlier commits and normally records new commits. It expects a clean working tree."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ Other people may already have copies of a commit. Adding a new change to undo it
 
 ## Where the name comes from
 
-In everyday English, revert means to return to an earlier state. The manual explains the command and gives no history of the name.
+In everyday English, revert means to return to an earlier state.
 
 ## When prompting AI
 

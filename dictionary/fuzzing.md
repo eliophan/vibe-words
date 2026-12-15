@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Fuzzing"
     url: "https://en.wikipedia.org/wiki/Fuzzing"
     supports: "definition; coined in a 1988 University of Wisconsin graduate class project (CS736) led by Prof. Barton Miller, published in 1990, crashing 25 to 33 percent of tested UNIX utilities"
-status: reviewed
 updated: 2026-12-15
 ---
 

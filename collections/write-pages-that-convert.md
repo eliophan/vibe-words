@@ -5,7 +5,6 @@ summary: How to structure marketing pages, help search engines find them, and te
 level: beginner
 terms: [landing-page, value-proposition, hook-copywriting, call-to-action, seo, meta-description, conversion-rate, a-b-test]
 path: { track: ai-writing-marketing, step: 2 }
-status: reviewed
 updated: 2026-12-15
 ---
 

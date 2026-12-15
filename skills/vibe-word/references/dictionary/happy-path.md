@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Happy path"
     url: "https://en.wikipedia.org/wiki/Happy_path"
     supports: "definition as the default scenario with no error or exception conditions; synonyms 'happy flow', 'golden path', and 'sunny day scenario'"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Naming the happy path makes it easy to ask the next question: "Great, now what h
 
 ## Where the name comes from
 "Happy path" pairs plain English "happy" (everything goes right) with "path" (an execution route through code or a use case).
-Related informal names include "golden path" and "sunny day scenario." No single coiner or first date is documented.
+Related informal names include "golden path" and "sunny day scenario."
 
 ## Example
 For a password reset endpoint, the happy path is: valid email -> token generated -> email sent -> 200 OK. Unhappy paths include an unknown email, a rate-limited user, or a down mail server.

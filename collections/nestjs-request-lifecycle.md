@@ -4,7 +4,6 @@ slug: "nestjs-request-lifecycle"
 summary: "Where NestJS runs shared request steps, permission checks, validation, and error handling."
 level: "intermediate"
 terms: ["middleware", "guard-nestjs", "interceptor-nestjs", "pipe-nestjs", "exception-filter-nestjs"]
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -15,7 +15,6 @@ sources:
   - title: "Sidebar (computing) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Sidebar_(computing)"
     supports: "Describes a graphical region on the left or right of an app that exposes information or controls."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A sidebar holds supporting material next to the main work. It is like the margin
 Some tools and information need to stay close to the main content without taking over the main area. A dedicated region makes them easy to find while a user keeps their place.
 
 ## Where the name comes from
-Side describes its position next to the main area. Bar describes the band of space it occupies. The source does not trace the term's history.
+Side describes its position next to the main area. Bar describes the band of space it occupies.
 
 ## When prompting AI
 Say which side to use, what belongs there, and how wide it should be. Explain what happens to it when the window narrows.

@@ -17,7 +17,6 @@ sources:
   - title: "Google Ads Help, About keywords"
     url: "https://support.google.com/google-ads/answer/6323?hl=en"
     supports: "Defines keywords as words or phrases used to match ads to search terms and related content."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Think of looking for a recipe under “quick rice dinner.” A keyword can be on
 A business may describe its product differently from its customers. If those vocabularies do not line up, the ad or page may miss the people who need it.
 
 ## Where the name comes from
-“Key” means important in this compound. The word or phrase is a clue to the subject a person wants to find. The cited source does not document the history of this use.
+“Key” means important in this compound. The word or phrase is a clue to the subject a person wants to find.
 
 ## When prompting AI
 Give the audience, language, and available query data. Ask the AI to mark ideas it suggests separately from wording recorded in the data.

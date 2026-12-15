@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Front end and back end"
     url: "https://en.wikipedia.org/wiki/Frontend_and_backend"
     supports: "defines the front end as the presentation layer interacting with users and contrasts it with the back end"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ The frontend is everything the user sees, reads, clicks, or taps—such as scree
 Separating what users interact with from where data is stored lets teams change the look and feel without rewriting core business rules or database tables. It also creates a clear security boundary: the device in the user's hands cannot be trusted to hold private keys or enforce permissions on its own.
 
 ## Where the name comes from
-"Front end" borrows a spatial metaphor from buildings and shops: the "front" is the part facing the customer, and the "back" is behind the scenes. Wikipedia notes the pairing is standard across software engineering; the cited source does not document a single coiner.
+"Front end" borrows a spatial metaphor from buildings and shops: the "front" is the part facing the customer, and the "back" is behind the scenes. Wikipedia notes the pairing is standard across software engineering.
 
 ## When prompting AI
 Name which files belong to the frontend and state what belongs on the backend instead. Remind the AI never to embed secret keys or rely solely on frontend validation for security or pricing.

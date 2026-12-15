@@ -30,7 +30,6 @@ sources:
   - title: "Wiktionary: sunset"
     url: "https://en.wiktionary.org/wiki/sunset"
     supports: "etymology from Middle English sun + set and figurative sense of a final period or set termination date"
-status: reviewed
 updated: 2026-12-15
 ---
 

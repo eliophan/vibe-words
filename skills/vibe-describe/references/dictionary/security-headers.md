@@ -22,7 +22,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: HTTP Headers"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html"
     supports: "lists security-relevant headers including Set-Cookie, Strict-Transport-Security, Content-Security-Policy, COOP, COEP, CORP, and Permissions-Policy, and shows how to test them"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -35,7 +34,7 @@ Browsers have to stay compatible with old sites, so many protections are off unt
 web.dev groups them: some are recommended for every website, others for sites that handle sensitive data or use advanced browser features.
 
 ## Where the name comes from
-HTTP "headers" are the name-value lines sent before the body of a response. These are the ones about security. The pages use the phrase plainly and do not say who first grouped them under one name.
+HTTP "headers" are the name-value lines sent before the body of a response. These are the ones about security.
 
 ## When prompting AI
 Ask for the full list by name, and ask where they are set (app code, proxy or hosting config) so they are not set twice.

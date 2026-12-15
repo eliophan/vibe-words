@@ -17,7 +17,6 @@ sources:
   - title: "Claude Code Docs: Configure permissions"
     url: "https://code.claude.com/docs/en/permissions"
     supports: "Permission rules pre-approve, deny or require approval for specific actions; Claude Code uses a tiered system balancing power and safety."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ An agent that can act can also act wrongly. Without limits, one wrong command ca
 For a hard filesystem or network limit, check what the tool can enforce and what needs a sandbox.
 
 ## Where the name comes from
-The word is ordinary English: permission is the act of allowing. The cited page does not document the history.
+The word is ordinary English: permission is the act of allowing.
 
 ## When prompting AI
 Spell out what is allowed (read, edit, which commands) and what is not (secrets, deleting, network). Put hard limits in the tool's settings, not only in your message.

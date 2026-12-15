@@ -26,7 +26,6 @@ sources:
   - title: "PostgreSQL documentation: Deadlocks"
     url: "https://www.postgresql.org/docs/current/explicit-locking.html#LOCKING-DEADLOCKS"
     supports: "a database breaks a deadlock by aborting one transaction"
-status: reviewed
 updated: 2026-12-15
 ---
 

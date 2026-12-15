@@ -24,7 +24,6 @@ sources:
   - title: "Mailchimp Content Style Guide: Voice and Tone"
     url: "https://styleguide.mailchimp.com/voice-and-tone/"
     supports: "voice stays steady while tone changes based on context and the reader's emotional state"
-status: reviewed
 updated: 2026-12-15
 ---
 

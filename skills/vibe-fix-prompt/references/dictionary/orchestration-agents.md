@@ -25,7 +25,6 @@ sources:
   - title: "Wikipedia: Multi-agent system"
     url: "https://en.wikipedia.org/wiki/Multi-agent_system"
     supports: "systems of several interacting agents can solve problems hard for one agent"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -42,7 +41,7 @@ Those problems come from sharing work, not from the model, so they need a coordi
 ## Where the name comes from
 Wiktionary shows "orchestrate" as "orchestra" plus the suffix "-ate", so the word borrows the image of an orchestra.
 In system administration, Wikipedia describes orchestration as the automated coordination and management of computer systems and software, a use older than AI agents.
-Applying it to agents extends that meaning. Who first used it that way is not documented in these sources.
+Applying it to agents extends that meaning.
 
 ## When prompting AI
 Name the roles, the order, and what each role hands to the next.

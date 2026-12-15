@@ -13,7 +13,6 @@ sources:
   - title: "React Native AppState API reference"
     url: "https://reactnative.dev/docs/appstate"
     supports: "Foreground and background app states and notifications when they change."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ An app can move to the background while the same screen remains open. It may ret
 The operating system manages which apps get screen time and can reclaim their resources. A screen can disappear without the user navigating away, and a later launch may have to rebuild its state.
 
 ## Where the name comes from
-Life refers to the app's time running, and cycle refers to transitions that recur as people open, leave, and return to it. The source does not document the history of the phrase.
+Life refers to the app's time running, and cycle refers to transitions that recur as people open, leave, and return to it.
 
 ## When prompting AI
 Name the transitions to test and the state to restore after a fresh launch. Specify what the app should do each time it becomes active again.

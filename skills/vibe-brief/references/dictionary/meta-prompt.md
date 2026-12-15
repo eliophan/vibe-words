@@ -19,7 +19,6 @@ sources:
   - title: "Prompt Engineering Guide, Meta Prompting"
     url: "https://www.promptingguide.ai/techniques/meta-prompting"
     supports: "Some sources use meta prompting for a technique that focuses on the structure and syntax of tasks rather than their content."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A meta-prompt is a prompt about prompts. You describe the task, and the model dr
 Writing a clear prompt from scratch is slow, and a blank page hides what is missing. A model can draft a first version that includes the usual parts, which you then edit with your own facts and limits.
 
 ## Where the name comes from
-Here “meta” means the prompt is about another prompt. OpenAI uses “meta-prompt” for instructions that generate or improve a prompt. The history of that use is not documented in the cited guide.
+Here “meta” means the prompt is about another prompt. OpenAI uses “meta-prompt” for instructions that generate or improve a prompt.
 
 ## When prompting AI
 Give the task, the audience, the output format and a success check, then ask for the prompt. Review what comes back and add real file names, numbers and limits. Run the new prompt and compare it to your own.

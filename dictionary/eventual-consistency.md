@@ -19,7 +19,6 @@ sources:
   - title: "Werner Vogels: Eventually Consistent - Revisited (2008)"
     url: "https://www.allthingsdistributed.com/2008/12/eventually_consistent.html"
     supports: "definition of eventual consistency and why large-scale distributed systems trade immediate consistency for availability and low latency"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Updates take time to reach other machines. Waiting for every copy to agree can s
 
 ## Where the name comes from
 "Eventual" means "happening at some later point in time", and "consistency" means all copies hold the same data.
-Together, the phrase states the exact promise: agreement is guaranteed *eventually*, not instantaneously. The exact first coiner is not documented in the sources above.
+Together, the phrase states the exact promise: agreement is guaranteed *eventually*, not instantaneously.
 
 ## When prompting AI
 Tell the AI when a datastore, search index, cache, or replica is eventually consistent, and state the typical lag (for example, "1 to 3 seconds").

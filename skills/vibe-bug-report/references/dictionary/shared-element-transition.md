@@ -20,7 +20,6 @@ sources:
   - title: "MDN Web Docs: View Transition API"
     url: "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API"
     supports: "animated transitions between views"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ When a screen changes completely, the user has to work out where things went. A 
 Moving one element across shows continuity, so the user knows what happened and where they are.
 
 ## Where the name comes from
-The history of the phrase is not documented in the sources used here. The parts are plain: an element shared by two screens, and a transition.
+The parts are plain: an element shared by two screens, and a transition.
 On the web, MDN describes view-transition-name, which lets chosen elements take part in a view transition and animate separately from the rest of the page, which uses a default cross-fade.
 
 ## When prompting AI

@@ -19,7 +19,6 @@ sources:
   - title: "AWS, What is a CDN?"
     url: "https://aws.amazon.com/what-is/cdn/"
     supports: "The alternative expansion content distribution network and how edge delivery reduces distance to users."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A CDN is like a network of local stores that keep copies of goods from a central
 A single origin can be far from users and has limited capacity for sending copies of the same file. Placing copies at many network locations can cut round trips to the origin and spread the delivery work.
 
 ## Where the name comes from
-CDN stands for content delivery network. Content is what gets sent, delivery is sending it to users, and network is the set of servers that do the work. The naming history is not documented in the source.
+CDN stands for content delivery network. Content is what gets sent, delivery is sending it to users, and network is the set of servers that do the work.
 
 ## When prompting AI
 Specify which paths are public and cacheable, how long their copies can be kept, and what should happen when a file changes. Ask the AI to verify an edge cache hit using response headers.

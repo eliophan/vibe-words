@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia, Copywriting"
     url: "https://en.wikipedia.org/wiki/Copywriting"
     supports: "Identifies copy as written content produced for advertising or other marketing."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Think of the words on a bakery sign that invite someone to try a new loaf. In ma
 A marketing plan can name an audience and goal but still leave the writer to choose the words customers see. Those words have to fit the space and communicate the offer quickly.
 
 ## Where the name comes from
-The cited source uses “copy” as the name for the text that copywriting produces for advertising or other marketing. The cited source does not document the history of this use.
+“Copy” is the name for the text that copywriting produces for advertising or other marketing.
 
 ## When prompting AI
 Give the audience, placement, and facts that can be claimed. Set length limits for each part and name the action the copy should encourage.

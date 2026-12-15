@@ -20,7 +20,6 @@ sources:
   - title: "Nielsen Norman Group: Tooltip Guidelines"
     url: "https://www.nngroup.com/articles/tooltip-guidelines/"
     supports: "defines a tooltip as a brief, informative user-triggered message providing additional information about a GUI element"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ A tooltip is a small floating text label that appears briefly when you hover a p
 Compact toolbars and dense forms cannot print a full explanation next to every button without turning into a wall of text. Tooltips keep the default layout clean while still offering on-demand clarification when a user pauses on a control.
 
 ## Where the name comes from
-The word joins "tool", as in a toolbar button, and "tip", a short helpful hint. The cited sources do not document who first used the compound.
+The word joins "tool", as in a toolbar button, and "tip", a short helpful hint.
 
 ## When prompting AI
 Tell the AI to trigger tooltips on both hover and keyboard focus, keep the copy to a few words with no interactive links inside, and never hide essential information in a tooltip since touch-screen users cannot hover.

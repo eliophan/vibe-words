@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Software versioning"
     url: "https://en.wikipedia.org/wiki/Software_versioning"
     supports: "semantic versioning as one of the version number schemes"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,6 @@ The semver site names this problem "dependency hell". The root problem is that v
 
 ## Where the name comes from
 "Semantic" means "about meaning": the number's parts carry meaning, not only order. The semver.org site says the specification was originally authored by Tom Preston-Werner, inventor of Gravatar and cofounder of GitHub.
-The site opened does not give a date for the first version of the name, so none is claimed here.
 
 ## When prompting AI
 Describe the change precisely ("removed a public function") and ask the AI to say which part of the number to bump and why.

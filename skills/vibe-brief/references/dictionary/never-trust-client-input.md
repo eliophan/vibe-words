@@ -18,7 +18,6 @@ sources:
   - title: "OWASP Cheat Sheet: Input Validation"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html"
     supports: "client-side validation is bypassable and useful for immediate feedback, and the server must validate independently"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,6 @@ The server cannot see which program sent a request. A script can send a request 
 
 ## Where the name comes from
 This is a rule of thumb, not a term with a known inventor. It joins three plain words: "trust" (rely on), "client" (the side that makes requests) and "input" (data that comes in).
-No source I opened documents who first stated it, so its history is not documented.
 
 ## When prompting AI
 Say which values the server must not accept from the client (prices, roles, user ids, file paths) and where the true value should come from (the database, the session).

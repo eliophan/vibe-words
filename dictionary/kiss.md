@@ -22,7 +22,6 @@ sources:
   - title: "Wikipedia: KISS principle"
     url: "https://en.wikipedia.org/wiki/KISS_principle"
     supports: "design principle noted by the US Navy in 1960; reportedly coined by Kelly Johnson of Lockheed Skunk Works; 'Keep it Short and Simple' attested in 1938"
-status: reviewed
 updated: 2026-12-15
 ---
 

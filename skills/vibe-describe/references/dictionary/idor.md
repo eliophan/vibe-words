@@ -24,7 +24,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Insecure Direct Object Reference Prevention"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html"
     supports: "IDOR arises when attackers access or modify objects by manipulating identifiers in URLs or parameters; it occurs due to missing access control checks; three ingredients start with an object and a reference to it"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -38,7 +37,7 @@ MDN says the flaw is insufficient access control combined with exposed identifie
 A framework can load a record by ID in one line. That line has no idea who is asking, so the check has to be added on purpose.
 
 ## Where the name comes from
-The words describe the flaw: a direct reference to an object (an ID that points straight at a record) is insecure because nothing guards it. The MDN and OWASP pages use the full name and the short form. They do not say who first used the name or when, so the history is not documented here.
+The words describe the flaw: a direct reference to an object (an ID that points straight at a record) is insecure because nothing guards it.
 
 ## Example
 ```ts

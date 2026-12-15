@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Rubber duck debugging"
     url: "https://en.wikipedia.org/wiki/Rubber_duck_debugging"
     supports: "definition; origin from an anecdote in The Pragmatic Programmer by Andy Hunt and Dave Thomas about research assistant Greg Pugh carrying a rubber duck"
-status: reviewed
 updated: 2026-12-15
 ---
 

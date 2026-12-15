@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, readdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, test } from 'node:test';
-import { build, checkBundle, RELEASE_STATUS, renderIndex, renderLlmsTxt, selectCollections, selectEntries } from './build.ts';
+import { build, checkBundle, renderIndex, renderLlmsTxt, selectCollections, sortEntries } from './build.ts';
 import { checkCollections, loadCollections, parseCollection, type CollectionFile } from './collections.ts';
 import { checkEntries, loadDictionary, parseEntry, type Entry } from './dictionary.ts';
 import { hitsExpected, inUserLanguage } from './eval.ts';
@@ -45,7 +45,6 @@ function entryText(overrides: Overrides = {}, body = BODY): string {
     example_prompt: 'Add jitter to our client retries so a brief outage cannot turn into a retry storm.',
     ai_mistake: 'It adds fixed-delay retries to every client, which all fire together.',
     sources: [{ title: 'Example source', url: 'https://example.com/source' }],
-    status: 'draft',
     updated: '2026-12-15',
     ...overrides,
   };
@@ -147,7 +146,7 @@ describe('vw check', () => {
     const a = entry('token-llm.md', { ...tokenLlm, sense: 'language models' });
     const b = entry('access-token.md', { ...accessToken, sense: 'authentication' });
     assert.deepEqual(problemsOf([a, b]), []);
-    const index = renderIndex([a, b], [], 'draft');
+    const index = renderIndex([a, b]);
     assert.match(index, /\*\*token \(language models\)\*\*/);
     assert.match(index, /\*\*token \(authentication\)\*\*/);
   });
@@ -165,15 +164,30 @@ describe('vw check', () => {
     assert.match(problemsOf([entry(FILE, { short_definition: long })]).join('\n'), /has 30 words/);
   });
 
-  test('a verified entry cannot ship unverified IPA', () => {
-    const messages = problemsOf([entry(FILE, { status: 'verified', ipa: { value: '/x/', verified: false } })]);
-    assert.match(messages.join('\n'), /unverified IPA/);
-  });
-
   test('broader chains cannot loop', () => {
     const a = entry(FILE, { broader: 'retry' });
     const b = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', broader: 'retry-storm' });
     assert.match(problemsOf([a, b]).join('\n'), /broader chain loops/);
+  });
+
+  test('rejects agent notes in body sections', () => {
+    const cases = [
+      BODY.replace('Plain words.', 'I opened the docs.'),
+      BODY.replace('Plain words.', 'The cited source agrees.'),
+      BODY.replace('A root problem.', 'The sources do not say why.'),
+      BODY.replace('An origin.', 'The history is not documented.'),
+    ];
+    for (const body of cases) {
+      assert.match(problemsOf([entry(FILE, {}, body)]).join('\n'), /contains an agent note/);
+    }
+  });
+
+  test('allows legitimate wording about sources and undocumented concepts', () => {
+    const body = BODY
+      .replace('Plain words.', 'Supply the source documents yourself and say "no source found".')
+      .replace('A root problem.', 'A team often relies on undocumented assumptions.')
+      .replace('Say the word.', 'Say the word.\n\n```ts\n// I opened the cited source and the history is not documented.\n```');
+    assert.deepEqual(problemsOf([entry(FILE, {}, body)]), []);
   });
 });
 
@@ -186,14 +200,7 @@ describe('the real dictionary', () => {
 });
 
 describe('vw build', () => {
-  const pathSet = (overrides: Overrides = {}) => collectionFile({ terms: ['retry', 'retry-storm'], status: 'verified', path: { track: 'core', step: 1 }, ...overrides });
-
-  test('a release build ships reviewed and verified entries, never drafts', () => {
-    const draft = entry(FILE);
-    const reviewed = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'reviewed' });
-    const verified = entry('backoff.md', { term: 'backoff', slug: 'backoff', example_prompt: 'Back off.', status: 'verified' });
-    assert.deepEqual(selectEntries([draft, reviewed, verified], RELEASE_STATUS).map((e) => e.concept.slug), ['backoff', 'retry']);
-  });
+  const pathSet = (overrides: Overrides = {}) => collectionFile({ terms: ['retry', 'retry-storm'], path: { track: 'core', step: 1 }, ...overrides });
 
   test('the bundle check passes after a release build and fails once an entry changes', () => {
     const dir = mkdtempSync(join(tmpdir(), 'vw-bundle-'));
@@ -204,9 +211,9 @@ describe('vw build', () => {
     mkdirSync(join(paths.skills, 'vibe-coach'));
     writeFileSync(join(paths.skills, 'vibe-coach', 'SKILL.md'), '---\nname: vibe-coach\ndescription: d\n---\n');
     writeFileSync(join(paths.dictionary, FILE), 'entry text');
-    const shipped = [entry(FILE, { status: 'reviewed' })];
+    const shipped = [entry(FILE)];
     assert.match(checkBundle(paths, shipped, []).join(), /out of date/);
-    build(paths, shipped, [], RELEASE_STATUS);
+    build(paths, shipped, []);
     assert.deepEqual(checkBundle(paths, shipped, []), []);
     assert.deepEqual(readdirSync(join(paths.skills, 'vibe-word', 'references', 'dictionary')), [FILE]);
     assert.deepEqual(readdirSync(join(paths.skills, 'vibe-coach', 'references')), ['index.md']);
@@ -215,23 +222,22 @@ describe('vw build', () => {
   });
 
   test('entries on no learning path ship too', () => {
-    const onPath = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'verified' });
-    const offPath = entry(FILE, { status: 'verified' });
-    assert.deepEqual(selectEntries([onPath, offPath], 'verified').map((e) => e.concept.slug), ['retry-storm', 'retry']);
+    const onPath = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.' });
+    const offPath = entry(FILE);
+    assert.deepEqual(sortEntries([onPath, offPath]).map((e) => e.concept.slug), ['retry-storm', 'retry']);
   });
 
   test('learning-path collections ship core first, then by track and step; other collections do not ship', () => {
     const a = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.' });
     const b = entry(FILE);
     const sets = [pathSet({ slug: 'web-first', path: { track: 'web', step: 1 } }), pathSet({ slug: 'second', path: { track: 'core', step: 2 } }), pathSet({ slug: 'first', path: { track: 'core', step: 1 } }), collectionFile({ slug: 'extra', terms: ['retry', 'retry-storm'] })];
-    assert.deepEqual(selectCollections(sets, [a, b], 'draft').map((c) => c.slug), ['first', 'second', 'web-first']);
+    assert.deepEqual(selectCollections(sets, [a, b]).map((c) => c.slug), ['first', 'second', 'web-first']);
   });
 
-  test('a draft build warns readers in the index', () => {
-    const index = renderIndex([entry(FILE)], [], 'draft');
-    assert.match(index, /includes drafts/);
-    assert.match(index, /\| draft \|/);
-    assert.doesNotMatch(renderIndex([entry(FILE, { status: 'reviewed' })], [], 'draft'), /includes drafts/);
+  test('the index is one short searchable line per concept', () => {
+    const index = renderIndex([entry(FILE, { aliases: ['thundering herd'] })]);
+    assert.match(index, /^- \*\*retry storm\*\* \| aka: thundering herd \| Many clients .* → dictionary\/retry-storm\.md$/m);
+    assert.doesNotMatch(index, /intermediate|backend-database/);
   });
 
   test('llms.txt lists a multi-field entry under each of its fields', () => {
@@ -240,13 +246,10 @@ describe('vw build', () => {
     assert.match(txt, /## deploy-ops\n\n- \[retry storm\]/);
   });
 
-  test('a release build drops unshipped terms from collections, and drops collections left too small', () => {
-    const verified = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'verified' });
-    const draft = entry(FILE);
-    const set = pathSet();
-    const shipped = selectEntries([verified, draft], 'verified');
-    assert.deepEqual(selectCollections([set], shipped, 'verified'), []);
-    assert.deepEqual(selectCollections([set], [verified, draft], 'draft')[0]?.terms, ['retry', 'retry-storm']);
+  test('collections drop terms that have no entry, and drop collections left too small', () => {
+    const retry = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.' });
+    assert.deepEqual(selectCollections([pathSet()], [retry]), []);
+    assert.deepEqual(selectCollections([pathSet()], [retry, entry(FILE)])[0]?.terms, ['retry', 'retry-storm']);
   });
 });
 
@@ -284,7 +287,6 @@ function collectionFile(overrides: Overrides = {}, intro = 'Why these belong tog
     summary: 'Retrying without harm.',
     level: 'intermediate',
     terms: ['retry-storm', 'retry'],
-    status: 'draft',
     updated: '2026-12-15',
     ...overrides,
   };
@@ -324,7 +326,7 @@ describe('collections', () => {
   });
 
   test('a collection is small enough to learn in one sitting', () => {
-    const parsed = parseCollection('big.md', `---\n${yamlOf({ title: 'Big', slug: 'big', summary: 's', level: 'beginner', terms: Array.from({ length: 13 }, (_, i) => `t${i}`), status: 'draft', updated: '2026-12-15' })}\n---\nx`);
+    const parsed = parseCollection('big.md', `---\n${yamlOf({ title: 'Big', slug: 'big', summary: 's', level: 'beginner', terms: Array.from({ length: 13 }, (_, i) => `t${i}`), updated: '2026-12-15' })}\n---\nx`);
     assert.ok('problems' in parsed && /terms/.test(parsed.problems[0]!.message));
   });
 

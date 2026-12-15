@@ -20,7 +20,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Slow motion used on one action beat"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ A quick movement may end before viewers can follow the important changes. Spread
 
 ## Where the name comes from
 
-The phrase describes motion that plays back slowly. The sources do not date the phrase.
+The phrase describes motion that plays back slowly.
 
 ## When prompting AI
 

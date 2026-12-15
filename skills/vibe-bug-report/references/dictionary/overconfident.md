@@ -21,7 +21,6 @@ sources:
   - title: "arXiv: Just Ask for Calibration (Tian et al., 2023)"
     url: "https://arxiv.org/abs/2305.14975"
     supports: "reports that language models fine-tuned with human feedback can have poorly calibrated confidence, and tests ways to get better-calibrated confidence scores"
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -19,7 +19,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secrets Management"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html"
     supports: "risk-based automated rotation for static credentials and cryptographic keys, dual-credential phased rotation, immediate revocation on compromise, and secret lifecycle governance"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Secrets leak: in commits, logs, screenshots, chat messages and old laptops. A se
 The OWASP cheat sheet recommends automated rotation for API keys and machine credentials, overlapping new and old keys during rollout, and immediate revocation upon suspected compromise. Deleting a secret from the code does not remove it from git history or from anyone who copied it.
 
 ## Where the name comes from
-To "rotate" is to turn a thing so a new part is in use, the way crops or tires are rotated. For secrets, the new value takes the place of the old one in turn. The OWASP page uses the word as normal practice and does not give its history.
+To "rotate" is to turn a thing so a new part is in use, the way crops or tires are rotated. For secrets, the new value takes the place of the old one in turn.
 
 ## When prompting AI
 Ask for the ordered steps: create the new secret, deploy it, verify, revoke the old one, then check logs. Say what service and where it is stored.

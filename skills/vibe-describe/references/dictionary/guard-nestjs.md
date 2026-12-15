@@ -18,7 +18,6 @@ sources:
   - title: "NestJS, Guards"
     url: "https://docs.nestjs.com/guards"
     supports: "The CanActivate contract, route authorization, and access to execution context."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ A guard examines the request and handler context and decides whether Nest should
 Permission depends on who made the request and which action they are trying to perform. A check buried in business logic can run after a side effect or be omitted from a new route. A guard makes the decision before the handler runs.
 
 ## Where the name comes from
-A *guard* controls entry. In NestJS, the protected point is the route handler and the `CanActivate` contract expresses the entry decision. The NestJS guide documents that role. The history of the label is not documented there.
+A *guard* controls entry. In NestJS, the protected point is the route handler and the `CanActivate` contract expresses the entry decision.
 
 ## When prompting AI
 Name the protected handler, where the identity comes from, the permission rule, and the expected status for denied requests.

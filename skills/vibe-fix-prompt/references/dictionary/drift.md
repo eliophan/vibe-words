@@ -21,7 +21,6 @@ sources:
   - title: "IBM: What Is Model Drift?"
     url: "https://www.ibm.com/think/topics/model-drift"
     supports: "general ML background on drift as degradation or divergence from expected behavior over time"
-status: reviewed
 updated: 2026-12-15
 ---
 

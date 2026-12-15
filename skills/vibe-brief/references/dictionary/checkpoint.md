@@ -13,7 +13,6 @@ sources:
   - title: "Claude Code checkpointing"
     url: "https://code.claude.com/docs/en/checkpointing"
     supports: "Tracking edits and using rewind options to restore code or conversation state."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Several edits can leave a project in a state that is hard to reconstruct from me
 
 ## Where the name comes from
 
-A checkpoint is a named point for checking progress or returning to a known state. The source does not document the history of the term.
+A checkpoint is a named point for checking progress or returning to a known state.
 
 ## When prompting AI
 

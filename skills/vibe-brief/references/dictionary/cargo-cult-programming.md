@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Cargo cult programming"
     url: "https://en.wikipedia.org/wiki/Cargo_cult_programming"
     supports: "definition as ritual inclusion of unnecessary code without understanding; etymology via Melanesian cargo cults and Richard Feynman's 'cargo cult science'"
-status: reviewed
 updated: 2026-12-15
 ---
 

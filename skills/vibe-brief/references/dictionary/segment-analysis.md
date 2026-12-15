@@ -13,7 +13,6 @@ sources:
   - title: "Google Analytics Segment builder"
     url: "https://support.google.com/analytics/answer/9304353?hl=en"
     supports: "Selecting subsets of users, events, or sessions using conditions"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A total can hide differences between groups. Conditions make the subset explicit
 
 ## Where the name comes from
 
-"Segment" means a portion cut from a larger whole. The source does not document the history of the term.
+"Segment" means a portion cut from a larger whole.
 
 ## When prompting AI
 

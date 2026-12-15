@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Domain name"
     url: "https://en.wikipedia.org/wiki/Domain_name"
     supports: "explains the Domain Name System hierarchy and mapping of names to IP addresses"
-status: reviewed
 updated: 2026-12-15
 ---
 

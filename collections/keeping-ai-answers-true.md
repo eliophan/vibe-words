@@ -4,7 +4,6 @@ slug: keeping-ai-answers-true
 summary: What a model can see, why it invents things, and how to tie its answers to real sources.
 level: beginner
 terms: [token-llm, context-window, hallucination, grounding, prompt-injection]
-status: reviewed
 updated: 2026-12-15
 ---
 

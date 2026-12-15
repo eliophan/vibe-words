@@ -16,7 +16,6 @@ sources:
   - title: "Red Hat on CI/CD"
     url: "https://www.redhat.com/en/topics/devops/what-is-ci-cd"
     supports: "Expansion of CI and CD and the approval distinction between delivery and deployment."
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Immutable object"
     url: "https://en.wikipedia.org/wiki/Immutable_object"
     supports: "definition: an object whose state cannot be modified after it is created; contrast with mutable objects"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Immutable data can be shared freely, because nobody can change it.
 
 ## Where the name comes from
 The word means "not mutable": *mutable* is "able to be changed", and the negative prefix reverses it.
-Wikipedia uses the term in this sense and contrasts it with mutable objects. The sources I opened do not document who first used it for programming.
+Wikipedia uses the term in this sense and contrasts it with mutable objects.
 
 ## When prompting AI
 Say "return a new object, never mutate the input", and name the data (the cart, the config).

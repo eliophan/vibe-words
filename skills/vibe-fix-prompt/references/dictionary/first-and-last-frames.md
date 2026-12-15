@@ -13,7 +13,6 @@ sources:
   - title: "Google Cloud guide to first and last video frames"
     url: "https://cloud.google.com/vertex-ai/generative-ai/docs/video/generate-videos-from-first-and-last-frames"
     supports: "Using two supplied images as video endpoints"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A description may tell the model what happens while leaving the ending compositi
 
 ## Where the name comes from
 
-"Frame" means one still image in a video, and "first" and "last" name the endpoints. The source does not document the history of the phrase.
+"Frame" means one still image in a video, and "first" and "last" name the endpoints.
 
 ## When prompting AI
 

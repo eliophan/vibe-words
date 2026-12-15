@@ -4,7 +4,6 @@ slug: handling-busy-systems
 summary: "Control how work arrives and decide how to add capacity when demand grows."
 level: intermediate
 terms: ["debounce", "throttle-events", "rate-limiting", "backpressure", "vertical-scaling", "horizontal-scaling", "load-balancer"]
-status: reviewed
 updated: 2026-12-15
 ---
 

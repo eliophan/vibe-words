@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia, Feedback"
     url: "https://en.wikipedia.org/wiki/Feedback"
     supports: "Defines feedback as routing a system's outputs back as inputs in a chain of cause and effect that forms a loop."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ A feedback loop uses an observation to shape the next attempt. It is like tastin
 At the start, you rarely know how every change will affect the result. Checking only at the end means later decisions still rely on the original guess.
 
 ## Where the name comes from
-Feedback is information about the last result. Loop describes sending that information back into the next round of work. The cited source does not document the phrase's history.
+Feedback is information about the last result. Loop describes sending that information back into the next round of work.
 
 ## When prompting AI
 Give a short cycle with an action, a measurable observation, and a decision about what to change next. Include a condition for stopping.

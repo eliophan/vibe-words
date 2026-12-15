@@ -19,7 +19,6 @@ sources:
   - title: "Google, Design Docs at Google"
     url: "https://www.industrialempathy.com/posts/design-docs-at-google/"
     supports: "Describes non-goals as explicit exclusions in a design document."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A non-goal makes an excluded outcome visible in a plan. It is like telling a con
 Related requests often sound like natural extensions of planned work. If exclusions stay implicit, different readers can picture deliverables of very different sizes.
 
 ## Where the name comes from
-Non- marks exclusion, and goal is an outcome someone wants to reach. The cited source shows the term in design documents and does not document its history.
+Non- marks exclusion, and goal is an outcome someone wants to reach.
 
 ## When prompting AI
 Name the specific excluded outcome and the release or task it applies to. Say where to record ideas for later if they come up during the work.

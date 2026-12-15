@@ -27,7 +27,6 @@ sources:
   - title: "Martin Fowler: Practical Test Pyramid"
     url: "https://martinfowler.com/articles/practical-test-pyramid.html"
     supports: "end-to-end tests exercise the entire, completely integrated system, often through the UI, and are prone to flakiness"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -43,7 +42,6 @@ End-to-end tests catch those full-stack failures, though they are slower and mor
 
 ## Where the name comes from
 "End-to-end" means from one end of a path to the other: here, from the user interface through the backend to storage and back.
-The cited sources do not trace when the phrase entered software testing.
 
 ## When prompting AI
 Say "end-to-end test" (or "E2E test") and list only the critical user journeys you want covered, such as login or checkout.

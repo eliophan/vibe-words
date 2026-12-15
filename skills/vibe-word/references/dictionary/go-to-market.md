@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Go to market"
     url: "https://en.wikipedia.org/wiki/Go_to_market"
     supports: "definition of a go-to-market (GTM) strategy as a plan to deliver a unique value proposition to customers, enter a defined market, and target a specific audience"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ A go-to-market plan aligns product, marketing, and sales around one repeatable p
 ## Where the name comes from
 
 The phrase is literal: how a company plans to "go to market" with an offering.
-Teams commonly abbreviate it as "GTM"; the cited source does not document when the phrase was first coined.
+Teams commonly abbreviate it as "GTM".
 
 ## When prompting AI
 

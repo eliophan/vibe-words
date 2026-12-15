@@ -15,7 +15,6 @@ sources:
   - title: "Node.js documentation, Backpressuring in Streams"
     url: "https://nodejs.org/en/learn/modules/backpressuring-in-streams"
     supports: "Explains pressure building up behind a buffer and how a writable stream signals upstream to pause."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A stream writer can tell its producer to pause while a buffer drains. It works l
 Producers and consumers run at different speeds. When the difference lasts, a buffer can only postpone the problem. Feedback lets the producer respond to the receiver's current capacity before waiting work uses all available memory.
 
 ## Where the name comes from
-The Node.js guide describes data building up behind a buffer. The pressure goes back toward the producer when the consumer falls behind. The naming history is not documented in the source.
+The Node.js guide describes data building up behind a buffer. The pressure goes back toward the producer when the consumer falls behind.
 
 ## When prompting AI
 Tell the AI which component must pause, what signal tells it to resume, and how much work may wait. Ask for a test with a deliberately slow receiver.

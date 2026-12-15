@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Authentication"
     url: "https://en.wikipedia.org/wiki/Authentication"
     supports: "definition as proving an assertion; difference from authorization; Greek origin from authentikos and authentes"
-status: reviewed
 updated: 2026-12-15
 ---
 

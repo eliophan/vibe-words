@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia, Workflow"
     url: "https://en.wikipedia.org/wiki/Workflow"
     supports: "Defines workflow as orchestrated, repeatable patterns of activity organized into processes."
-status: reviewed
 updated: 2026-12-15
 ---
 

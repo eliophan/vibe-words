@@ -19,7 +19,6 @@ sources:
   - title: "Visual Studio Code Docs: Chat context"
     url: "https://code.visualstudio.com/docs/chat/copilot-chat-context"
     supports: "You can add context explicitly by typing a special character in the chat input, and add specific files, folders or editor selections."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ VS Code uses # to mention files or folders in a prompt.
 The AI can search your project, but search can miss, and it takes steps. If you already know which file matters, naming it is faster and more exact. The Claude Code docs say to include files this way without waiting for Claude to read them.
 
 ## Where the name comes from
-The name combines the at sign (@) with “mention”, meaning to refer to something by name. The cited docs do not trace the phrase.
+The name combines the at sign (@) with “mention”, meaning to refer to something by name.
 
 ## When prompting AI
 Mention only what is relevant. Too many files fill the context window and can hide the important part. State what to do with each file, such as read-only or edit.

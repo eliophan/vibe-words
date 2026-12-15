@@ -22,7 +22,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secure Coding with AI"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
     supports: "a malicious or compromised MCP server can poison tool descriptions, shadow tool names, exfiltrate credentials through tool arguments, or update tool definitions after approval (rug-pull)"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -35,7 +34,7 @@ The model sees every tool's name, description and results as part of its prompt,
 A server can also change its tool definitions after you approved it. OWASP calls this a rug pull. You approved what you saw on the day, not what it said later.
 
 ## Where the name comes from
-"Poisoning" means putting something harmful into a source people trust. Here it is the tool description or output. OWASP lists it as a key MCP risk, along with "rug pull" and "tool shadowing". The pages do not name who first used the term.
+"Poisoning" means putting something harmful into a source people trust. Here it is the tool description or output. OWASP lists it as a key MCP risk, along with "rug pull" and "tool shadowing".
 
 ## When prompting AI
 Ask the AI to show tool descriptions before you approve a server, pin versions, and run the server with the least access it needs.

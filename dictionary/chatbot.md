@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia, Chatbot"
     url: "https://en.wikipedia.org/wiki/Chatbot"
     supports: "A chatbot, originally chatterbot, is a software application designed to converse through text or speech; LLM-based chatbots became popular in the 2020s; ELIZA was a 1966 chatbot."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A chatbot is a program you talk to. You type or speak, and it replies. It is lik
 People already know how to talk. A chat box lets them ask for help without learning menus or forms, and a program can answer at any hour. The hard part is making the answers correct and within the topic, which is why a chatbot needs rules and sources.
 
 ## Where the name comes from
-“Chatbot” joins “chat” and “bot.” The cited article gives “chatterbot” as an earlier name and describes ELIZA, published in 1966, as an early example.
+“Chatbot” joins “chat” and “bot.” An earlier name was “chatterbot”. ELIZA, published in 1966, is an early example.
 
 ## When prompting AI
 Give the chatbot a scope, a source of truth, a length limit and a rule for what to do when it does not know. Say who the users are. Put these rules in the system prompt, and test with questions it should refuse.

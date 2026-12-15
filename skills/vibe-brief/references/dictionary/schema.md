@@ -24,7 +24,6 @@ sources:
   - title: "Wiktionary: schema"
     url: "https://en.wiktionary.org/wiki/schema"
     supports: "origin from the Greek word for form or plan"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -39,7 +38,7 @@ A schema enforces structure at the database boundary so bad or mismatched data i
 
 ## Where the name comes from
 "Schema" comes from a Greek word meaning "form", "shape", or "plan".
-Database designers adopted it to describe the formal plan of how data is organized, though the exact person who first used it for databases is not documented in the sources above.
+Database designers adopted it to describe the formal plan of how data is organized.
 
 ## Example
 ```sql

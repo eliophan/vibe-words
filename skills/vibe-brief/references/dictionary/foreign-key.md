@@ -24,7 +24,6 @@ sources:
   - title: "PostgreSQL Documentation: Constraints"
     url: "https://www.postgresql.org/docs/current/ddl-constraints.html"
     supports: "foreign key constraints and referential integrity actions like ON DELETE"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -38,7 +37,7 @@ Once data is split, links can break: an app bug might save an order for user `99
 A foreign key makes the database validate the references you store.
 
 ## Where the name comes from
-A foreign key uses a key from the row being referenced. That row often belongs to a different table. The sources do not document the term's first use.
+A foreign key uses a key from the row being referenced. That row often belongs to a different table.
 
 ## Example
 ```sql

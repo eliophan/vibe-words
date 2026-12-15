@@ -24,7 +24,6 @@ sources:
   - title: "OpenAI API docs: Function calling"
     url: "https://developers.openai.com/api/docs/guides/function-calling"
     supports: "the same capability under the name function calling"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -42,7 +41,6 @@ Tool calling gives the model a safe, structured way to ask for real facts and re
 ## Where the name comes from
 The two names for this are plain descriptions. OpenAI's docs use "function calling" (noting it is also known as "tool calling"), and Claude's docs use "tool use".
 They name the same idea: the model "calls" a function, as a program calls a subroutine.
-The sources used here do not document who coined either name.
 
 ## When prompting AI
 Name each tool, its inputs and when it should be used.

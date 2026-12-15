@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Package manager"
     url: "https://en.wikipedia.org/wiki/Package_manager"
     supports: "defines a package manager as a collection of tools that automates installing, upgrading, configuring, and removing software packages"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ A package manager—such as `npm`, `pnpm`, `pip`, `cargo`, or `brew`—is the co
 A single modern app can rely on hundreds of direct and indirect libraries, each requiring compatible versions of other libraries. Downloading and updating them by hand leads to version clashes and "works on my machine" bugs; a package manager resolves version trees and keeps every teammate on the same versions.
 
 ## Where the name comes from
-"Package" refers to a bundled unit of software plus metadata, and "manager" describes the tool that coordinates installing and tracking those bundles. The cited source documents the concept across operating systems and programming languages without attributing a single coiner.
+"Package" refers to a bundled unit of software plus metadata, and "manager" describes the tool that coordinates installing and tracking those bundles. The idea appears across operating systems and programming languages.
 
 ## When prompting AI
 Name the exact package manager your repo uses (`npm`, `pnpm`, `yarn`, `bun`, `pip`, `uv`, `cargo`) so the AI generates matching commands and does not create a second lockfile.

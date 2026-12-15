@@ -17,7 +17,6 @@ sources:
   - title: "Playwright: Isolation"
     url: "https://playwright.dev/docs/browser-contexts"
     supports: "each test runs in an isolated clean-slate browser context with its own storage and cookies; isolation improves reproducibility and prevents cascading failures"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ The cause is hidden coupling between tests. A clean slate per test removes it.
 
 ## Where the name comes from
 "Isolation" means being kept separate. Test isolation keeps tests separate from each other.
-The cited Playwright page uses the term for its browser contexts; it does not trace the word's history.
+Playwright uses the term for its browser contexts.
 
 ## When prompting AI
 Say what must be reset between tests, such as the database, cookies or files, and ask to run the suite in random order to prove it.

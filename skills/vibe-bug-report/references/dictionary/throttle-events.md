@@ -20,7 +20,6 @@ sources:
   - title: "MDN glossary, Throttle"
     url: "https://developer.mozilla.org/en-US/docs/Glossary/Throttle"
     supports: "Defines throttling as limiting how often an operation runs, including during continuous input."
-status: reviewed
 updated: 2026-12-15
 ---
 

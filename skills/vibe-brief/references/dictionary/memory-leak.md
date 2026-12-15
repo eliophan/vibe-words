@@ -15,7 +15,6 @@ sources:
   - title: "Chrome DevTools, Fix memory problems"
     url: "https://developer.chrome.com/docs/devtools/memory-problems?hl=en"
     supports: "Describes memory leaks and shows how a reference can keep detached DOM nodes in memory."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Imagine a library that keeps reserving a shelf for each book after the book is g
 In a managed runtime, the collector can reclaim an object only after it is unreachable. A reference from a listener or a long-lived collection can keep the object reachable even when the feature no longer needs it. In manually managed code, missing a release can leave the memory allocated.
 
 ## Where the name comes from
-The word leak evokes capacity that quietly becomes unavailable over time. In the Chrome DevTools example, detached page elements stay in memory because references still reach them. The naming history is not documented in the source.
+The word leak evokes capacity that quietly becomes unavailable over time. In the Chrome DevTools example, detached page elements stay in memory because references still reach them.
 
 ## When prompting AI
 Name a repeatable operation that should release its memory and give the AI a way to measure what remains. Ask it to identify the reference or missed release before changing cleanup code.

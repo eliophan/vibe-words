@@ -20,7 +20,6 @@ sources:
   - title: "Brandur Leach: Soft Deletion Probably Isn't Worth It"
     url: "https://brandur.org/soft-deletion"
     supports: "definition of soft deletion using a deleted_at timestamp and its trade-offs with queries and constraints"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,7 @@ Hard-deleting a row removes that evidence forever.
 Keeping the row supports history and restoration, but each view and uniqueness rule needs to account for deleted rows.
 
 ## Where the name comes from
-Soft describes marking the row as deleted while keeping its data. The source does not document who first used the phrase.
+Soft describes marking the row as deleted while keeping its data.
 
 ## Example
 ```sql

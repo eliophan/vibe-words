@@ -28,7 +28,6 @@ sources:
   - title: "Wikipedia: Test double"
     url: "https://en.wikipedia.org/wiki/Test_double"
     supports: "definition of test doubles for isolating software under test from production dependencies"
-status: reviewed
 updated: 2026-12-15
 ---
 

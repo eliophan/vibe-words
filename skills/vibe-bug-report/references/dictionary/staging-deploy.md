@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia on deployment environments"
     url: "https://en.wikipedia.org/wiki/Deployment_environment"
     supports: "Staging as a production-like place to validate releases."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Staging gives the team a place to rehearse a release under conditions close to p
 Local development often skips deployment steps and replaces services with simpler substitutes. Those differences can hide errors in the real configuration or interactions between services. Staging reproduces enough of the production setup to catch those problems before release.
 
 ## Where the name comes from
-Staging means getting things ready for their next use. In software delivery, the staging environment is where a release goes through a final rehearsal. The cited documentation does not give a naming history for this usage.
+Staging means getting things ready for their next use. In software delivery, the staging environment is where a release goes through a final rehearsal.
 
 ## When prompting AI
 State which services and settings should resemble production and which accounts or data must be safe for testing. Ask for the checks to run before the release advances.

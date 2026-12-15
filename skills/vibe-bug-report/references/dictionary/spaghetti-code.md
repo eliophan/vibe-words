@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Spaghetti code"
     url: "https://en.wikipedia.org/wiki/Spaghetti_code"
     supports: "definition; early references by Martin Hopkins (1972) and Richard Conway (1978); uncertain exact coiner; association with unstructured control flow and goto"
-status: reviewed
 updated: 2026-12-15
 ---
 

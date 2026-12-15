@@ -14,7 +14,6 @@ sources:
   - title: "Riot Games, Peeking into VALORANT's Netcode"
     url: "https://www.riotgames.com/en/news/peeking-valorants-netcode"
     supports: "Explains checking a shot against what the shooter saw and bounding server rewind"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,7 +24,7 @@ The server checks historical positions so it can judge the shot from the shooter
 Packets take time to travel, so the shooter and target see different moments of the match. Rewind gives the shooter a consistent aim target, while a rewind cap limits how far behind cover the target can appear to get hit.
 
 ## Where the name comes from
-The wording describes whose view gets priority when the two views disagree. The history of the phrase is undocumented in the source.
+The wording describes whose view gets priority when the two views disagree.
 
 ## When prompting AI
 Give the AI a rewind limit and say which server-owned state to rewind. Include a test where a high-latency shot falls outside the limit.

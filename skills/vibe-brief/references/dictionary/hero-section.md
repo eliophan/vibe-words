@@ -15,7 +15,6 @@ sources:
   - title: "Heroes — Bootstrap"
     url: "https://getbootstrap.com/docs/5.3/examples/heroes/"
     supports: "Shows hero layouts with prominent headlines, supporting copy, and actions."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A hero section gives visitors the page's main message near the top. It is like a
 Visitors need to decide quickly if a page has what they came for. If the opening gives every point equal space, readers have to search for what the page offers and what to do next.
 
 ## Where the name comes from
-Section means a distinct part of the page. Hero describes the lead role it plays. The source shows examples and does not trace the origin of the name.
+Section means a distinct part of the page. Hero describes the lead role it plays.
 
 ## When prompting AI
 Give the headline, supporting copy, and primary action. State whether the layout has an image and what should appear first on a narrow screen.

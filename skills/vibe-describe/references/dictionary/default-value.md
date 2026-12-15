@@ -19,7 +19,6 @@ sources:
   - title: "MDN: Default parameters"
     url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters"
     supports: "Default function parameters initialize named parameters with default values if no value or undefined is passed."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ When you buy a phone, the ringtone is already set. You did not choose it, but it
 Software has many settings, and most people will not set most of them. Without defaults, every user must decide everything before starting, and every missing value is an error. A default gives a safe starting point. Because most people never change it, the default is a design decision with real effect.
 
 ## Where the name comes from
-Wikipedia says a default is the preexisting value of a setting and relates it to factory settings. The word "default" in general English means what happens when nothing else is chosen. The listed sources do not trace its history.
+Wikipedia says a default is the preexisting value of a setting and relates it to factory settings. The word "default" in general English means what happens when nothing else is chosen.
 
 ## When prompting AI
 State each field's default, where it is set (code, schema or both), and the difference between "not provided" and "empty". Ask that defaults never overwrite a value the user passed.

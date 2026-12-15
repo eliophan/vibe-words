@@ -20,7 +20,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Volumetric light as a visual cue in prompts"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ Light passing through clear air is hard to see from the side. Particles in the a
 
 ## Where the name comes from
 
-Volumetric refers to the volume of space the light passes through. The sources do not date the phrase.
+Volumetric refers to the volume of space the light passes through.
 
 ## When prompting AI
 

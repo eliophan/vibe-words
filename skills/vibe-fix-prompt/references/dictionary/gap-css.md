@@ -17,7 +17,6 @@ sources:
   - title: "MDN: gap"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/gap"
     supports: "gap sets the gaps, also called gutters, between rows and columns on multi-column, flex and grid containers."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Think of a shelf with books in rows. The gap is the empty space between the book
 Spacing with margins on each child causes problems: the first and last items get extra space at the edge, and the numbers pile up when items wrap. Gap says the space belongs between items, so one number controls it.
 
 ## Where the name comes from
-The word means an empty space between two things. MDN notes the same space is also called a gutter, an older print term for the space between columns. The listed source does not document who named the CSS property.
+The word means an empty space between two things. MDN notes the same space is also called a gutter, an older print term for the space between columns.
 
 ## When prompting AI
 Ask for `gap` on the container instead of margins on children. Give one value or a row and column pair, and say whether it changes at small screen sizes.

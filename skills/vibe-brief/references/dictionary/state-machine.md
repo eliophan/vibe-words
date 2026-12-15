@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia: Finite-state machine"
     url: "https://en.wikipedia.org/wiki/Finite-state_machine"
     supports: "Defines states, inputs, transitions, and the finite set of possible states."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ A character controller can use an explicit state such as grounded or airborne to
 The same input can call for a different response depending on what the game is already doing. With independent flags, the number of combinations grows, and some combinations may have no sensible behavior. Explicit transitions give each supported change a defined rule.
 
 ## Where the name comes from
-State means the current condition, and machine describes the rules that process events and switch between conditions. A finite state machine has a limited set of states. The sources document those meanings. The history of the name is undocumented in them.
+State means the current condition, and machine describes the rules that process events and switch between conditions. A finite state machine has a limited set of states.
 
 ## When prompting AI
 List the initial state, allowed transitions, and what triggers each one. Include an input to ignore and a case where two events happen in the same update. Say which event should take priority.

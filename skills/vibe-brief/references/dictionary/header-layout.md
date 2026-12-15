@@ -17,7 +17,6 @@ sources:
   - title: "MDN: <header>"
     url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/header"
     supports: "The header element represents introductory content, typically a group of introductory or navigational aids such as headings, a logo or a search form."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ A header is like the title strip at the top of a letter: the sender's name and l
 Visitors need a stable place to see where they are and how to move around. Putting the same introduction and navigation at the top gives them one. A semantic `<header>` also tells tools what the block is, so a div does not need a label.
 
 ## Where the name comes from
-The word borrows the older meaning of a header in documents: a line at the top of a page. HTML adopted `<header>` as an element name. MDN describes its role but not the history of the name.
+The word borrows the older meaning of a header in documents: a line at the top of a page. HTML adopted `<header>` as an element name.
 
 ## When prompting AI
 Say what goes in it, how tall it is, and whether it stays on screen when scrolling (sticky or fixed). Ask for the `<header>` element and a `<nav>` inside it.

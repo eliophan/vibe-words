@@ -4,7 +4,6 @@ slug: changing-code-safely
 summary: How to improve code and release changes without breaking the people who depend on it.
 level: beginner
 terms: [technical-debt, refactoring, api-contract, breaking-change, semantic-versioning]
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -13,7 +13,6 @@ sources:
   - title: "NIST Engineering Statistics Handbook, What are outliers in the data?"
     url: "https://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm"
     supports: "Outliers as observations unusually far from other values"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Extreme values can reveal a measurement error or a real event worth investigatin
 
 ## Where the name comes from
 
-The word describes a value lying outside the usual group. The source does not document the history of the term.
+The word describes a value lying outside the usual group.
 
 ## When prompting AI
 

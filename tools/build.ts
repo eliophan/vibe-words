@@ -2,16 +2,13 @@ import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, write
 import { join } from 'node:path';
 import type { CollectionFile } from './collections.ts';
 import type { Entry } from './dictionary.ts';
-import { COLLECTION_SIZE, FIELDS, STATUS_RANK, TRACKS, type Collection, type Status } from './schema.ts';
+import { COLLECTION_SIZE, FIELDS, TRACKS, type Collection } from './schema.ts';
 
 const REPO_URL = 'https://github.com/eliophan/vibe-words/blob/main';
 
 // `dist` unset means a release build: each skill's references/ is written into the skill folder itself and committed,
 // so `npx skills add eliophan/vibe-words` installs skills that already carry the dictionary.
 export type BuildPaths = { root: string; dictionary: string; collections: string; skills: string; dist?: string; fallback?: string };
-
-// What a release ships: every entry a second reader has reviewed.
-export const RELEASE_STATUS: Status = 'reviewed';
 
 const CONTENT_LICENSE = 'Dictionary text: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from https://github.com/eliophan/vibe-words';
 
@@ -20,20 +17,16 @@ const INDEX_ONLY = new Set(['vibe-coach']);
 
 const trackOrder = (c: Collection) => (c.path ? TRACKS.indexOf(c.path.track) : TRACKS.length);
 
-const onPath = (collections: CollectionFile[]) => collections.filter((c) => c.collection.path !== undefined);
-
-// The skills bundle every entry that meets the review threshold, on a learning path or not.
-export function selectEntries(entries: Entry[], minStatus: Status): Entry[] {
-  return entries
-    .filter((e) => STATUS_RANK[e.concept.status] >= STATUS_RANK[minStatus])
-    .sort((a, b) => a.file.localeCompare(b.file));
+export function sortEntries(entries: Entry[]): Entry[] {
+  return [...entries].sort((a, b) => a.file.localeCompare(b.file));
 }
 
-export function selectCollections(collections: CollectionFile[], entries: Entry[], minStatus: Status): Collection[] {
+// Only collections on a learning path ship, in path order, with the terms that exist.
+export function selectCollections(collections: CollectionFile[], entries: Entry[]): Collection[] {
   const shipped = new Set(entries.map((e) => e.concept.slug));
-  return onPath(collections)
+  return collections
     .map((c) => c.collection)
-    .filter((c) => STATUS_RANK[c.status] >= STATUS_RANK[minStatus])
+    .filter((c) => c.path !== undefined)
     .map((c) => ({ ...c, terms: c.terms.filter((slug) => shipped.has(slug)) }))
     .filter((c) => c.terms.length >= COLLECTION_SIZE.min)
     .sort((a, b) => trackOrder(a) - trackOrder(b) || (a.path?.step ?? 0) - (b.path?.step ?? 0));
@@ -41,36 +34,33 @@ export function selectCollections(collections: CollectionFile[], entries: Entry[
 
 const label = (c: Entry['concept']) => (c.sense ? `${c.term} (${c.sense})` : c.term);
 
-export function renderIndex(entries: Entry[], collections: Collection[], minStatus: Status): string {
+// The index is searched, not read: one short line per concept, so a grep for a term or alias returns its file.
+export function renderIndex(entries: Entry[]): string {
   const lines = [
     '# vibe-words index',
     '',
-    `${entries.length} concepts. One line each: term, fields, topics, aliases, vague phrases, short definition, file. Draft entries are marked draft.`,
+    `${entries.length} concepts, one line each: term, aliases, short definition, file.`,
     CONTENT_LICENSE,
-    'Search this file first. Open a concept file only when you need its full entry.',
+    'Search this file for the English terms you have in mind (for example with grep, case-insensitive). Reading it whole wastes context.',
+    'When references/dictionary/ is present, search it to match vague phrases people use.',
     'When several lines share a term, they are different meanings. Pick by context, or ask the user which one they mean.',
+    '',
   ];
-  if (minStatus === 'draft' && entries.some(({ concept }) => concept.status === 'draft')) {
-    lines.push('', 'This build includes drafts. Identify the review status of each entry you use.');
-  }
-  lines.push('', '## Concepts', '');
   for (const { file, concept: c } of entries) {
-    const parts = [
-      `**${label(c)}**`,
-      `fields: ${c.fields.join(', ')}`,
-      `topics: ${c.topics.join(', ')}`,
-      c.status === 'draft' ? 'draft' : '',
-      c.aliases.length ? `aka: ${c.aliases.join('; ')}` : '',
-      c.vague_phrases.length ? `vague: ${c.vague_phrases.map((v) => `"${v}"`).join('; ')}` : '',
-      c.short_definition,
-      `→ dictionary/${file}`,
-    ];
-    lines.push(`- ${parts.filter(Boolean).join(' | ')}`);
+    const aka = c.aliases.length ? ` | aka: ${c.aliases.join('; ')}` : '';
+    lines.push(`- **${label(c)}**${aka} | ${c.short_definition} → dictionary/${file}`);
   }
-  if (collections.length) {
-    lines.push('', '## Collections', '', 'The learning path. Everyone takes the core track, then the track for what they build. Each line is one set, in the order to learn it. Suggest the next term from the same set.', '');
-    for (const c of collections) lines.push(`- **${c.title}** (track ${c.path?.track}, step ${c.path?.step}, ${c.level}): ${c.terms.join(' → ')}. ${c.summary}`);
-  }
+  return `${lines.join('\n')}\n`;
+}
+
+export function renderPaths(collections: Collection[]): string {
+  const lines = [
+    '# vibe-words learning paths',
+    '',
+    'Everyone takes the core track, then the track for what they build. Each line is one set, in the order to learn it. Suggest the next term from the same set.',
+    '',
+  ];
+  for (const c of collections) lines.push(`- **${c.title}** (track ${c.path?.track}, step ${c.path?.step}, ${c.level}): ${c.terms.join(' → ')}. ${c.summary}`);
   return `${lines.join('\n')}\n`;
 }
 
@@ -120,10 +110,11 @@ export function checkSkills(skillsDir: string): string[] {
 const skillNames = (skillsDir: string) =>
   readdirSync(skillsDir, { withFileTypes: true }).filter((d) => d.isDirectory() && !d.name.startsWith('_')).map((d) => d.name).sort();
 
-export function build(paths: BuildPaths, entries: Entry[], collectionFiles: CollectionFile[], minStatus: Status) {
-  const selected = selectEntries(entries, minStatus);
-  const collections = selectCollections(collectionFiles, selected, minStatus);
-  const index = renderIndex(selected, collections, minStatus);
+export function build(paths: BuildPaths, entries: Entry[], collectionFiles: CollectionFile[]) {
+  const selected = sortEntries(entries);
+  const collections = selectCollections(collectionFiles, selected);
+  const index = renderIndex(selected);
+  const learningPaths = renderPaths(collections);
 
   if (paths.dist) rmSync(paths.dist, { recursive: true, force: true });
   const names = skillNames(paths.skills);
@@ -135,6 +126,7 @@ export function build(paths: BuildPaths, entries: Entry[], collectionFiles: Coll
     mkdirSync(refs, { recursive: true });
     writeFileSync(join(refs, 'index.md'), index);
     if (INDEX_ONLY.has(name)) continue;
+    writeFileSync(join(refs, 'learning-paths.md'), learningPaths);
     mkdirSync(join(refs, 'dictionary'));
     for (const { file } of selected) cpSync(join(paths.dictionary, file), join(refs, 'dictionary', file));
   }
@@ -155,17 +147,19 @@ export function renderLlmsFull(dictionaryDir: string, entries: Entry[]): string 
 
 // The committed references/ in each skill must match what a release build would write now.
 export function checkBundle(paths: BuildPaths, entries: Entry[], collectionFiles: CollectionFile[]): string[] {
-  const selected = selectEntries(entries, RELEASE_STATUS);
-  const index = renderIndex(selected, selectCollections(collectionFiles, selected, RELEASE_STATUS), RELEASE_STATUS);
+  const selected = sortEntries(entries);
+  const index = renderIndex(selected);
+  const learningPaths = renderPaths(selectCollections(collectionFiles, selected));
   const wanted = new Map(selected.map(({ file }) => [file, readFileSync(join(paths.dictionary, file), 'utf8')]));
+  const read = (file: string) => (existsSync(file) ? readFileSync(file, 'utf8') : undefined);
   const problems: string[] = [];
   for (const name of skillNames(paths.skills)) {
     const refs = join(paths.skills, name, 'references');
     const stale = () => problems.push(`skills/${name}/references: out of date. Run npm run build and commit the result.`);
-    if (!existsSync(join(refs, 'index.md')) || readFileSync(join(refs, 'index.md'), 'utf8') !== index) { stale(); continue; }
     const shipped = existsSync(join(refs, 'dictionary')) ? readdirSync(join(refs, 'dictionary')) : [];
-    if (INDEX_ONLY.has(name)) { if (shipped.length) stale(); continue; }
-    if (shipped.length !== wanted.size || shipped.some((file) => wanted.get(file) !== readFileSync(join(refs, 'dictionary', file), 'utf8'))) stale();
+    if (read(join(refs, 'index.md')) !== index) stale();
+    else if (INDEX_ONLY.has(name)) { if (shipped.length || existsSync(join(refs, 'learning-paths.md'))) stale(); }
+    else if (read(join(refs, 'learning-paths.md')) !== learningPaths || shipped.length !== wanted.size || shipped.some((file) => wanted.get(file) !== readFileSync(join(refs, 'dictionary', file), 'utf8'))) stale();
   }
   return problems;
 }

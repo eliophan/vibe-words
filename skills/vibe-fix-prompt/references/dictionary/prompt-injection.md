@@ -21,7 +21,6 @@ sources:
   - title: "OWASP GenAI Security Project: LLM01 Prompt Injection"
     url: "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
     supports: "LLM01 in the 2025 list, direct and indirect forms, and mitigation strategies"
-status: reviewed
 updated: 2026-12-15
 confused_with:
   - slug: jailbreak

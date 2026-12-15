@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Directly overhead view and its map-like effect"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ An angled view makes near objects appear larger and lets them hide parts of the 
 
 ## Where the name comes from
 
-Top-down gives the direction of the view. Bird's-eye view compares it to looking from above like a bird. The source does not date the terms.
+Top-down gives the direction of the view. Bird's-eye view compares it to looking from above like a bird.
 
 ## When prompting AI
 

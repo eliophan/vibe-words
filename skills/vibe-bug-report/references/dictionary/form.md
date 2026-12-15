@@ -18,7 +18,6 @@ sources:
   - title: "MDN: <form> HTML form element"
     url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form"
     supports: "defines the HTML <form> element as a document section containing interactive controls for submitting information"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ A form is a structured group of inputs—such as text fields, checkboxes, select
 Users need a predictable, structured way to hand data to a system—whether signing in, filtering results, or checking out. Without semantic form structure, validation states, error messages, and keyboard submission break in subtle ways that frustrate users and assistive tools.
 
 ## Where the name comes from
-The name matches the everyday paper form: a sheet with labeled blanks to fill in and hand over. MDN documents the HTML `<form>` element, but the cited page does not document how the word entered web use.
+The name matches the everyday paper form: a sheet with labeled blanks to fill in and hand over. MDN documents the HTML `<form>` element.
 
 ## When prompting AI
 Ask for a semantic `<form>` with explicit `<label>` elements, exact field names and validation rules, and clear states for loading, inline field errors, and server errors. Remind the AI to validate the submitted data again on the server.

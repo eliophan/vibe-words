@@ -17,7 +17,6 @@ sources:
   - title: "Vitest: Test API reference"
     url: "https://vitest.dev/api/"
     supports: "the only option and test.only alias run this test as the only one in a suite; skip and todo options also exist"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ The danger is leaving the mark in. The suite then reports success while most che
 
 ## Where the name comes from
 The test is focused, meaning set apart as the only one in view.
-The cited Vitest page documents the option as `only` and does not trace the name.
 
 ## When prompting AI
 Ask the AI to remove any focused tests before finishing, and to report how many tests ran against the expected total.

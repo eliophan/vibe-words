@@ -24,7 +24,6 @@ sources:
   - title: "Wiktionary: deprecate"
     url: "https://en.wiktionary.org/wiki/deprecate"
     supports: "etymology from Latin deprecatus ('to pray against', from de- 'off' + precor 'to pray'), meaning to express disapproval of"
-status: reviewed
 updated: 2026-12-15
 ---
 

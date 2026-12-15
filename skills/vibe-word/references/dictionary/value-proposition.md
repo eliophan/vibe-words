@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Value proposition"
     url: "https://en.wikipedia.org/wiki/Value_proposition"
     supports: "definition as the economic value and benefit-price promise a product delivers to a target segment; coined by McKinsey consultants Michael Lanning and Edward Michaels in a 1988 staff paper"
-status: reviewed
 updated: 2026-12-15
 ---
 

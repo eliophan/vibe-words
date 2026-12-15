@@ -13,7 +13,6 @@ sources:
   - title: "Claude Code common workflows"
     url: "https://code.claude.com/docs/en/common-workflows"
     supports: "Plan Mode explores and proposes changes before implementing them."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ An agent may have permission to act immediately. Planning surfaces what it inten
 
 ## Where the name comes from
 
-Plan means to decide how to do the work before acting. The source does not document the history of the term.
+Plan means to decide how to do the work before acting.
 
 ## When prompting AI
 

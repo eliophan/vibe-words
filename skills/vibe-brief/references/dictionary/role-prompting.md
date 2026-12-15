@@ -20,7 +20,6 @@ sources:
   - title: "Google, Prompt design strategies"
     url: "https://ai.google.dev/gemini-api/docs/prompting-strategies"
     supports: "Recommends placing role definitions (persona) in system instructions or the start of a prompt, with role examples."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ Role prompting means giving the AI a part to play, such as "senior code reviewer
 A model can answer from many points of view. With no guidance, it picks a general one. A role narrows the point of view to the one you need, so tone, depth and focus fit the job.
 
 ## Where the name comes from
-The name is plain: you assign a role in the prompt. The Claude documentation describes giving the model a role, often in the system prompt. The page does not say who first used the label "role prompting".
+The name is plain: you assign a role in the prompt. The Claude documentation describes giving the model a role, often in the system prompt.
 
 ## When prompting AI
 Name the role and the task, then add limits: what to check, what to ignore, and the output format. A role does not replace facts, so still give the files or data it needs.

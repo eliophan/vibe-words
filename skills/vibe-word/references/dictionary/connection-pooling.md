@@ -15,7 +15,6 @@ sources:
   - title: "node-postgres documentation, Pooling"
     url: "https://node-postgres.com/features/pooling"
     supports: "Explains connection setup cost and a shared pool of reusable clients that callers borrow and return."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ A connection pool works like a shared set of tools in a workshop. Borrow one for
 Setting up a connection requires work such as a network handshake and authentication. Opening one per operation repeats that cost, and too many active connections can exhaust the database's capacity. A pool gives callers reusable connections and a place to enforce a limit.
 
 ## Where the name comes from
-A pool is a shared supply. In this case the supply is open connections, which callers check out and return. The naming history is not documented in the source.
+A pool is a shared supply. In this case the supply is open connections, which callers check out and return.
 
 ## When prompting AI
 Name the database driver, pool lifetime, maximum size per process, and wait timeout. For transactions, require one checked-out connection throughout and release after cleanup on both success and failure.

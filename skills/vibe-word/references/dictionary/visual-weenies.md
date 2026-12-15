@@ -14,7 +14,6 @@ sources:
   - title: "The Level Design Book, Wayfinding"
     url: "https://book.leveldesignbook.com/process/blockout/wayfinding"
     supports: "Uses weenies for visible distant attractions and describes how landmarks support navigation"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,7 +24,7 @@ A distant lighthouse or floating powerup gives a player somewhere they want to g
 Players entering an unfamiliar place lack a mental map. A visible attraction can give them an immediate destination and a reference for judging how they are moving.
 
 ## Where the name comes from
-The Level Design Book lists collectibles or powerups visible in the distance, which it calls weenies, as one way to lead players along a path. Visual describes how the player discovers them. The source does not explain where the word weenie comes from, and the history of the combined phrase is undocumented there.
+The Level Design Book lists collectibles or powerups visible in the distance, which it calls weenies, as one way to lead players along a path. Visual describes how the player discovers them.
 
 ## When prompting AI
 Name the location that should attract attention, where players first see it, and what route leads to it. Ask for checks from the relevant approach angles.

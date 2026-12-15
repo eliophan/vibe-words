@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia: Chart"
     url: "https://en.wikipedia.org/wiki/Chart"
     supports: "definition as a graphical representation for data and information visualization where data is represented by symbols such as bars, lines, or slices"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,7 @@ Without charts, important differences stay buried inside dense tables.
 
 ## Where the name comes from
 
-A map used for navigation can also be called a chart. In data work, the word means a graphic that shows data. The source does not document when the data sense began.
+A map used for navigation can also be called a chart. In data work, the word means a graphic that shows data.
 
 ## When prompting AI
 

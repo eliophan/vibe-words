@@ -19,7 +19,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Secure Coding with AI"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
     supports: "section 'Prompt Context Leakage and Sensitive Code Exposure': AI coding assistants send code context (open files, project structure, terminal output) to the provider's API, which may contain credentials, personal data or proprietary logic; review what is sent; exclude .env, *.pem, *.key and similar via .cursorignore or .copilotignore"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ To answer well, the tool needs context, so it collects as much as it can. It doe
 OWASP's AI coding sheet says that context may contain credentials, personal data, proprietary business logic and internal architecture details. Its advice is to review what is sent, and to exclude sensitive files with the tool's ignore file.
 
 ## Where the name comes from
-"Context" is what the model is given with your prompt, and "leakage" means information escaping to a place it should not go. The OWASP section title is "Prompt Context Leakage and Sensitive Code Exposure". The page does not discuss the origin of the phrase.
+"Context" is what the model is given with your prompt, and "leakage" means information escaping to a place it should not go. The OWASP section title is "Prompt Context Leakage and Sensitive Code Exposure".
 
 ## When prompting AI
 Ask for the tool's ignore file to list secret files, and check that your real keys live outside the project folder or in a secrets manager.

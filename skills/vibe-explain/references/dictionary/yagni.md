@@ -24,7 +24,6 @@ sources:
   - title: "Wikipedia: You aren't gonna need it"
     url: "https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it"
     supports: "arose from extreme programming; Ron Jeffries quote 'Always implement things when you actually need them'"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,6 @@ The root problem is that unused code still has a cost, while its benefit is only
 ## Where the name comes from
 YAGNI is an acronym for "You Aren't Gonna Need It".
 Fowler describes it as a mantra from Extreme Programming (XP), and Wikipedia credits Ron Jeffries, an XP co-founder, with the explanation: "Always implement things when you actually need them, never when you just foresee that you [will] need them."
-The sources I opened do not say who first said the phrase, only where it became known.
 
 ## When prompting AI
 Write "YAGNI" plus an explicit boundary: "only CSV, no other formats, no options".

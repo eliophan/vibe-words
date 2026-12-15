@@ -21,7 +21,6 @@ sources:
   - title: "AWS Builders' Library: Timeouts, retries, and backoff with jitter"
     url: "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
     supports: "why bounding wait times prevents resource exhaustion and cascading failures"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,7 +35,7 @@ Without a timeout, every incoming user request piles up waiting for that silent 
 
 ## Where the name comes from
 "Timeout" combines "time" and "out"—meaning the allotted time has run out.
-In computing and telecommunications, it directly describes a timer expiring while waiting for an expected event. Its exact first coiner in computing is not documented in the sources above.
+In computing and telecommunications, it directly describes a timer expiring while waiting for an expected event.
 
 ## Example
 ```ts

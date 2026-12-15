@@ -4,7 +4,6 @@ slug: keeping-tests-trustworthy
 summary: Practices and checks that keep a test suite catching real bugs instead of giving false confidence.
 level: intermediate
 terms: [tdd, smoke-test, regression-test, snapshot-test, code-coverage, mutation-testing, flaky-test]
-status: reviewed
 updated: 2026-12-15
 ---
 

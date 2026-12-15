@@ -17,7 +17,6 @@ sources:
   - title: "Amazon Ads, What is the marketing funnel?"
     url: "https://advertising.amazon.com/library/guides/marketing-funnel"
     supports: "Describes the marketing funnel as a framework for the journey customers take on their path to purchase, in stages."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Think of a real funnel with a wide opening and a narrow exit. Many people can en
 People need different information at different stages. Without a stage-by-stage view, a team may see weak overall sales and have no idea whether people missed the offer or stopped at checkout.
 
 ## Where the name comes from
-A physical funnel is wide at the top and narrow at the bottom. The marketing diagram borrows that shape to show how fewer people reach later stages. The cited source does not document the history of this use.
+A physical funnel is wide at the top and narrow at the bottom. The marketing diagram borrows that shape to show how fewer people reach later stages.
 
 ## When prompting AI
 Name the stages, the event that marks each one, and the time window. If you want counts, tell the AI what makes two events belong to the same person.

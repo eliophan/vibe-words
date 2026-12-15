@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: ACID"
     url: "https://en.wikipedia.org/wiki/ACID"
     supports: "definition of Atomicity, Consistency, Isolation, and Durability; coined by Andreas Reuter and Theo Härder in 1983 building on Jim Gray's earlier work"
-status: reviewed
 updated: 2026-12-15
 ---
 

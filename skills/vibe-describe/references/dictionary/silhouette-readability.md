@@ -13,7 +13,6 @@ sources:
   - title: "Illustrative Rendering in Team Fortress 2"
     url: "https://cdn.cloudflare.steamstatic.com/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf"
     supports: "Describes distinctive character silhouettes designed for recognition at different distances and orientations"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A player can tell a bulky figure from a thin one even when the lighting hides th
 Fine detail and color can disappear with distance, poor lighting, or visual effects. A distinct outline preserves enough information to identify a character before the player has to react.
 
 ## Where the name comes from
-A silhouette is an outline filled as one shape. Readability here means how easily players can interpret the outline. The history of the phrase is undocumented in the source.
+A silhouette is an outline filled as one shape. Readability here means how easily players can interpret the outline.
 
 ## When prompting AI
 Give the AI the characters to distinguish, the viewing distance, and the poses or backgrounds to include in the review.

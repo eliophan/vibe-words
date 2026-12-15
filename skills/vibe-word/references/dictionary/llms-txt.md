@@ -16,7 +16,6 @@ sources:
   - title: "llms.txt proposal"
     url: "https://llmstxt.org/"
     supports: "The proposal describes Markdown guidance and links at the site root or a subpath."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Think of the table of contents and a short welcome note at the front of a manual
 Web pages are full of menus, scripts and layout that make them noisy for an AI to read. A coding agent that needs a library's docs wastes context on that clutter. A short file made for AI points straight to clean pages.
 
 ## Where the name comes from
-"LLM" means large language model, and ".txt" is a text file. The cited proposal uses that name for the file.
+"LLM" means large language model, and ".txt" is a text file. The proposal uses that name for the file.
 
 ## When prompting AI
 Give the URL of the llms.txt, or ask the AI to check whether the site has one. Then name which linked pages to read, so it does not load them all.

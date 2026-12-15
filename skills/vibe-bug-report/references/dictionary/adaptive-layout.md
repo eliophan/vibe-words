@@ -13,7 +13,6 @@ sources:
   - title: "Flutter documentation on adaptive and responsive design"
     url: "https://docs.flutter.dev/ui/adaptive-responsive"
     supports: "Flutter's distinction between fitting the available space and making the interface usable in that space."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ In Flutter's distinction, responsive layout adjusts where elements fit, and adap
 Window size and input methods vary across devices and can change while the app is open. An arrangement that fits can still waste space or make common actions harder.
 
 ## Where the name comes from
-Adaptive describes adjusting to the conditions, and layout is the arrangement of the interface. The source does not document the history of the phrase.
+Adaptive describes adjusting to the conditions, and layout is the arrangement of the interface.
 
 ## When prompting AI
 Give the AI the window width or input condition and the arrangement to use in each case. Specify what state to keep when crossing the breakpoint.

@@ -21,7 +21,6 @@ sources:
   - title: "OWASP GenAI: LLM07:2025 System Prompt Leakage"
     url: "https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/"
     supports: "system prompts can contain sensitive information not meant to be discovered; the system prompt should not be considered a secret or used as a security control; credentials and connection strings should not be in it; the real risk is the underlying elements such as guardrail bypass or improper separation of privileges; attackers can often infer guardrails by interacting with the app"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ The model sees the system prompt in the same stream as user messages, and users 
 OWASP says the system prompt should not be considered a secret or used as a security control. The real danger is not the wording leaking but what the prompt contains or depends on: credentials, connection strings, or permission rules that should be enforced elsewhere.
 
 ## Where the name comes from
-The "system prompt" is the hidden instruction text an app gives a model, and "leakage" is its escape to people who should not have it. OWASP uses this as the title of entry LLM07 in the 2025 list. The page does not trace the history of the phrase.
+The "system prompt" is the hidden instruction text an app gives a model, and "leakage" is its escape to people who should not have it. OWASP uses this as the title of entry LLM07 in the 2025 list.
 
 ## When prompting AI
 Assume users can read the system prompt. Keep secrets, keys and permissions out of it and in server-side code.

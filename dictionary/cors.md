@@ -25,7 +25,6 @@ sources:
   - title: "MDN Web Docs: Cross-Origin Resource Sharing (CORS)"
     url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS"
     supports: "definition and the parts of the name; same-origin policy; opt-in headers; preflight; credentialed request rules; simple requests are still sent; servers must still defend against CSRF"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -41,8 +40,7 @@ CORS is that controlled relaxation. The key facts, from MDN: the browser enforce
 So CORS is not a server-side access control. A script outside a browser, such as curl, ignores it, so the server still needs authentication and authorization.
 
 ## Where the name comes from
-MDN explains the three parts. "Cross-Origin": the request goes to an origin (domain, scheme or port) different from the page's. "Resource": the thing fetched, such as data or fonts. "Sharing": the server opts in to share the response with scripts from other origins.
-The page does not say who proposed the name, so the history is not documented here.
+"Cross-Origin": the request goes to an origin (domain, scheme or port) different from the page's. "Resource": the thing fetched, such as data or fonts. "Sharing": the server opts in to share the response with scripts from other origins.
 
 ## When prompting AI
 Give the exact origins to allow, the methods and headers needed, and whether cookies are sent. With credentials, the wildcard `*` is not allowed.

@@ -13,7 +13,6 @@ sources:
   - title: "Wikipedia, Gold sink"
     url: "https://en.wikipedia.org/wiki/Money_sink"
     supports: "Explains gold sinks that remove in-game currency, or items valued against it, to curb inflation"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ Repairing gear can consume gold that disappears when the repair completes. It is
 Repeatable activities can keep creating currency or items. If players only trade them back and forth, supply keeps rising and prices or progression costs can lose their intended effect.
 
 ## Where the name comes from
-The sink receives resources and takes them out of circulation. Wikipedia calls the currency version a gold sink. The history of the broader phrase is undocumented in the source.
+The sink receives resources and takes them out of circulation. Wikipedia calls the currency version a gold sink.
 
 ## When prompting AI
 Name the resource to remove, the transaction that consumes it, and the ownership rule. Ask for a ledger check that proves the quantity in circulation went down.

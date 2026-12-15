@@ -13,7 +13,6 @@ sources:
   - title: "Wikipedia, Playtest"
     url: "https://en.wikipedia.org/wiki/Playtest"
     supports: "Describes observing intended players using a game to identify design problems and gather feedback"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A designer watches a player try a build and records what they actually do. It is
 Designers already know the rules and intended route, which makes it easy for them to overlook information new players need. Observing play exposes those gaps while the design can still change.
 
 ## Where the name comes from
-Play is what the participant does. Test is the designer's attempt to learn from that play. The history of the compound is undocumented in the source.
+Play is what the participant does. Test is the designer's attempt to learn from that play.
 
 ## When prompting AI
 Give the AI the research question, player profile, build, and observations to record. Ask for tasks that let players reveal confusion without an instructor giving away the solution.

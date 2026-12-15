@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Greenfield project"
     url: "https://en.wikipedia.org/wiki/Greenfield_project"
     supports: "definition as a project lacking constraints from prior work; analogy to building on undeveloped greenfield land"
-status: reviewed
 updated: 2026-12-15
 ---
 

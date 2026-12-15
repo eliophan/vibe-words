@@ -18,7 +18,6 @@ sources:
   - title: "Chromium, Reporting bugs"
     url: "https://www.chromium.org/for-testers/bug-reporting-guidelines/"
     supports: "Asks bug reporters to include the expected behavior along with steps to replicate the issue."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ Expected behavior describes the result you should see in one situation. It is li
 The same observed result can be correct in one design and a bug in another. Without a target, a report says what happened but leaves the decision about what should change open.
 
 ## Where the name comes from
-Expected describes the intended result, and behavior describes what the system does. The cited source uses the expression in bug reports and does not document its history.
+Expected describes the intended result, and behavior describes what the system does.
 
 ## When prompting AI
 Give the starting state, the action, and the observable result. For a bug report, include what you got under those same conditions.

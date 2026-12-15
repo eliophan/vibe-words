@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Product/market fit"
     url: "https://en.wikipedia.org/wiki/Product/market_fit"
     supports: "definition of product-market fit as the degree to which a product satisfies a specific market segment"
-status: reviewed
 updated: 2026-12-15
 ---
 

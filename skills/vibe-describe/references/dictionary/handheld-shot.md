@@ -17,7 +17,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Handheld framing as a style cue"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ A perfectly smooth move removes the small changes that handheld footage gets fro
 
 ## Where the name comes from
 
-Handheld means held in the hands. The sources do not date this use in camera work.
+Handheld means held in the hands.
 
 ## When prompting AI
 

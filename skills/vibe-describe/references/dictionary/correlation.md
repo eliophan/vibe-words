@@ -13,7 +13,6 @@ sources:
   - title: "NIST Engineering Statistics Handbook, Scatter Plot"
     url: "https://www.itl.nist.gov/div898/handbook/eda/section3/eda33q.htm"
     supports: "Associations between two variables and the limits of causal inference"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Two variables can move together because one influences the other, because both h
 
 ## Where the name comes from
 
-"Correlation" combines "co-" (together) and "relation," describing how two variables relate when considered together. The source does not document the history of the term.
+"Correlation" combines "co-" (together) and "relation," describing how two variables relate when considered together.
 
 ## When prompting AI
 

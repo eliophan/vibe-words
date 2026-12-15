@@ -17,7 +17,6 @@ sources:
   - title: "MDN: Block and inline layout in normal flow"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_display/Block_and_inline_layout_in_normal_flow"
     supports: "Explains how block and inline elements behave when they are part of the normal flow."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ In a sentence, a bold word stays in the line with its neighbors. An inline eleme
 Pages mix big structure (sections, paragraphs) with small marks inside text (links, emphasis, icons). The browser needs two behaviors: blocks stack down the page and inline pieces flow along the line. Without the two, a single link would break the sentence.
 
 ## Where the name comes from
-"Inline" means "in the line". MDN describes the behavior of block and inline boxes in normal flow. The origin of the term is not documented in the listed source.
+"Inline" means "in the line". MDN describes the behavior of block and inline boxes in normal flow.
 
 ## When prompting AI
 Say "inline" when something must stay on the same line as text, and say what should happen when the line is full (wrap). Ask for `inline-flex` or `inline-block` if it needs width or height.

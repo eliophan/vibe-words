@@ -5,7 +5,6 @@ summary: How a system keeps working, or fails cleanly, when part of it breaks.
 level: intermediate
 terms: [fail-fast, fallback, graceful-degradation, circuit-breaker, message-queue, caching, cache-invalidation]
 path: { track: backend, step: 3 }
-status: reviewed
 updated: 2026-12-15
 ---
 

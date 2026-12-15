@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Software framework"
     url: "https://en.wikipedia.org/wiki/Software_framework"
     supports: "defines a software framework, inversion of control, and how it differs from a library"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ A framework—such as Next.js, NestJS, Django, or Rails—provides the skeleton 
 Every web or backend app needs the same core plumbing: routing, request parsing, lifecycle hooks, and build pipelines. A framework solves those common problems once with shared conventions so developers can move between projects without re-learning a custom setup from scratch.
 
 ## Where the name comes from
-"Framework" comes from carpentry and construction, where a frame is the supporting structure around which the rest of a building is assembled. Software engineering borrowed the term for reusable application skeletons; the cited source does not name a single coiner.
+"Framework" comes from carpentry and construction, where a frame is the supporting structure around which the rest of a building is assembled. Software engineering borrowed the term for reusable application skeletons.
 
 ## When prompting AI
 Always name your framework and major version (for example, "Next.js 15 App Router" or "NestJS 11") so the AI follows that framework's conventions instead of writing custom glue code or outdated patterns.

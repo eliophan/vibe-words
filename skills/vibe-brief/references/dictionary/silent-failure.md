@@ -16,7 +16,6 @@ sources:
   - title: "Python documentation, subprocess"
     url: "https://docs.python.org/3/library/subprocess.html#subprocess.run"
     supports: "Shows that subprocess.run can return a nonzero status without raising an exception unless check is enabled."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A silent failure hides the fact that an operation went wrong from whoever needs 
 System boundaries often use different ways of signaling failure, such as return codes or exceptions. If the caller checks for the wrong signal, it can continue as though the work succeeded.
 
 ## Where the name comes from
-Silent describes the missing signal, and failure describes work that did not finish correctly. The cited source gives a concrete case and does not document the phrase's history.
+Silent describes the missing signal, and failure describes work that did not finish correctly.
 
 ## When prompting AI
 Name the operation, how it signals failure, and where that signal should appear. Ask for a test that forces the operation to fail and checks the message or result.

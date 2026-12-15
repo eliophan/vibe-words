@@ -16,7 +16,6 @@ sources:
   - title: "Google SRE on service level objectives"
     url: "https://sre.google/sre-book/service-level-objectives/"
     supports: "A target value for a measured service level and examples of service indicators."
-status: reviewed
 updated: 2026-12-15
 ---
 

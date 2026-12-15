@@ -17,7 +17,6 @@ sources:
   - title: "Atlassian, Product backlog"
     url: "https://www.atlassian.com/agile/scrum/backlogs"
     supports: "Explains ordering backlog work by factors such as needs and dependencies."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Priority gives a team an order when several items compete for the same time. It 
 A queue alone records what arrived. It cannot tell a team which delay costs the most or which work is a prerequisite for something else.
 
 ## Where the name comes from
-Priority means precedence. A backlog uses that ordering to guide what gets considered next. The cited source does not document when product teams adopted the term.
+Priority means precedence. A backlog uses that ordering to guide what gets considered next.
 
 ## When prompting AI
 Name the decision rule, such as customer impact or release risk. Tell the AI what to do when two items have the same rank.

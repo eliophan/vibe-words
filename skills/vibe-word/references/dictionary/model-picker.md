@@ -19,7 +19,6 @@ sources:
   - title: "Visual Studio Code Docs: AI in VS Code"
     url: "https://code.visualstudio.com/docs/agents/overview"
     supports: "You can choose models from multiple providers."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ Think of choosing between a bicycle, a car and a truck for different trips.
 No single model is best at everything. A model that responds quickly may suit simple edits, while another may handle harder reasoning better. A picker lets you match the model to the task instead of using one for everything.
 
 ## Where the name comes from
-You "pick" a model from a list. The sources describe switching models but do not document the name "model picker".
+You "pick" a model from a list.
 
 ## When prompting AI
 Use the picker to select an available model for your task. Check the picker when you need to confirm your selection.

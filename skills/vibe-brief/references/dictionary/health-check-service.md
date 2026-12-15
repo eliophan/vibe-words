@@ -16,7 +16,6 @@ sources:
   - title: "Kubernetes on liveness, readiness and startup probes"
     url: "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/"
     supports: "Different service checks and what the platform does when they fail."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A health check asks a running service a small question about its condition. It i
 A process can exist while startup is incomplete or while it cannot serve requests. A platform that only sees a running process has too little information to choose what to do. Probes give it signals tied to specific operational decisions.
 
 ## Where the name comes from
-Health here means the operating condition of a service. A check is a test of a particular part of that condition, such as readiness to receive traffic. The cited documentation does not give a naming history for this usage.
+Health here means the operating condition of a service. A check is a test of a particular part of that condition, such as readiness to receive traffic.
 
 ## When prompting AI
 Say which decision the check drives, what it must verify, and how quickly it must respond. Name the expected response for pass and failure.

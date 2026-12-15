@@ -20,7 +20,6 @@ sources:
   - title: "Claude Docs: Context windows"
     url: "https://platform.claude.com/docs/en/build-with-claude/context-windows"
     supports: "The context window is all the text a model can reference when generating a response, including the response itself."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ A model works from the input the tool supplies for that turn. If the facts it ne
 So the quality of an answer depends strongly on what you put in context.
 
 ## Where the name comes from
-"Context" comes from ordinary English: the surrounding information that gives something its meaning. The cited sources use it for what the model is given, and do not trace the word's origin.
+"Context" comes from ordinary English: the surrounding information that gives something its meaning.
 
 ## When prompting AI
 Add the files, errors and rules that matter, and leave out the ones that do not. Name files exactly. If a chat gets long, start a fresh one with a short summary.

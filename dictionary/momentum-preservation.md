@@ -13,7 +13,6 @@ sources:
   - title: "Maddy Thorson, Celeste and Forgiveness"
     url: "https://www.mattmakesgames.com/articles/celeste_and_forgiveness/index.html"
     supports: "Illustrates carrying a moving platform's momentum into a jump and retaining it briefly"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A character jumping off a fast lift can carry some of the lift's motion into the
 Movement states often set velocity independently. If each one starts from a fixed speed, the transition throws away motion the player just built up or got from the world.
 
 ## Where the name comes from
-The phrase describes preserving momentum through an event that could erase it. Game code often implements this by retaining velocity. The history of the phrase is undocumented in the source.
+The phrase describes preserving momentum through an event that could erase it. Game code often implements this by retaining velocity.
 
 ## When prompting AI
 Specify which velocity components survive, when they expire, and whether there is a cap. Include a test for transitions at very low and high speeds.

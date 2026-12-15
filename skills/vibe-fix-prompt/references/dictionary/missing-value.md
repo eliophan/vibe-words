@@ -13,7 +13,6 @@ sources:
   - title: "pandas guide to working with missing data"
     url: "https://pandas.pydata.org/docs/user_guide/missing_data.html"
     supports: "Missing-value representations and handling in pandas"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A missing measurement can be stored as a blank cell or another marker. Treating 
 
 ## Where the name comes from
 
-"Missing" indicates that a recorded value is absent. The source does not document the history of the phrase.
+"Missing" indicates that a recorded value is absent.
 
 ## When prompting AI
 

@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Mutation testing"
     url: "https://en.wikipedia.org/wiki/Mutation_testing"
     supports: "definition; mutants and killing mutants; proposed by Richard Lipton in 1971, published by DeMillo, Lipton, and Sayward, and first tool built by Timothy Budd in 1980"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -36,7 +35,7 @@ Because coverage only checks that a line ran, it cannot tell you whether your te
 Mutation testing directly measures bug-catching power by proving whether small faults in your logic cause tests to fail.
 
 ## Where the name comes from
-"Mutation" means a small change. Each changed copy of the code is called a "mutant". The cited source does not explain who chose the name.
+"Mutation" means a small change. Each changed copy of the code is called a "mutant".
 Richard Lipton proposed the technique as a student in 1971, Richard DeMillo, Lipton, and Frederick Sayward published it, and Timothy Budd built the first mutation testing tool in his 1980 Yale PhD work.
 
 ## When prompting AI

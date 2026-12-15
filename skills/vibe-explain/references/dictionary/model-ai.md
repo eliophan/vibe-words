@@ -17,7 +17,6 @@ sources:
   - title: "Google, Machine Learning Glossary"
     url: "https://developers.google.com/machine-learning/glossary"
     supports: "In general, a model is any mathematical construct that processes input data and returns output; it is the set of parameters and structure a system needs to make predictions."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ A machine learning model uses patterns learned from data to turn inputs into out
 Writing rules for every possible input takes a lot of work. Training can capture patterns from examples, and the resulting model can apply those patterns to new inputs.
 
 ## Where the name comes from
-A “model” is a representation of something. In machine learning it captures patterns that can be applied to new examples. The history of the term is not documented in the cited glossary.
+A “model” is a representation of something. In machine learning it captures patterns that can be applied to new examples.
 
 ## When prompting AI
 Name the model you use when you compare results, because the same prompt can behave differently on another model. When choosing, state the task, the quality bar, the speed you need, and your budget.

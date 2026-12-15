@@ -21,7 +21,6 @@ sources:
   - title: "Wiktionary: footgun"
     url: "https://en.wiktionary.org/wiki/footgun"
     supports: "definition as programming slang for a feature likely to make the user shoot themselves in the foot; etymology from foot + gun"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ Calling a design a footgun shifts the focus to fixing the interface so that safe
 
 ## Where the name comes from
 "Footgun" joins "foot" and "gun," playing on the English idiom "shoot yourself in the foot" (accidentally hurting your own cause).
-It imagines a gun designed specifically to aim at your own foot. Wiktionary records it as humorous programming slang, with book quotations from 2015 onward. No coiner is documented.
+It imagines a gun designed specifically to aim at your own foot. Wiktionary records it as humorous programming slang, with book quotations from 2015 onward.
 
 ## Example
 A database helper `deleteRows(table, where?)` that deletes every row in the table when `where` is omitted or `undefined` is a classic footgun.

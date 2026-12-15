@@ -22,7 +22,6 @@ sources:
   - title: "Wiktionary: agent"
     url: "https://en.wiktionary.org/wiki/agent"
     supports: "word comes from Latin agens, from agere meaning to drive, conduct, do"
-status: reviewed
 updated: 2026-12-15
 ---
 

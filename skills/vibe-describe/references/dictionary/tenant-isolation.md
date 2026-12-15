@@ -19,7 +19,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Multi-Tenant Application Security"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html"
     supports: "multi-tenant applications serve multiple customers from shared infrastructure, code and often databases; one vulnerability can expose all tenants' data; sections on preventing cross-tenant data access, cache and session isolation, and file storage isolation"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Sharing code and a database is cheap, and it is also what makes a mistake costly
 The walls must exist everywhere data lives, not only in the main query. The cheat sheet has separate sections for cross-tenant data access, cache and session isolation, and file storage, because a leak can come from any of them.
 
 ## Where the name comes from
-A "tenant" is a customer who rents a share of a system, like a tenant in a building. "Multi-tenant" means many tenants share one system. The OWASP page uses these terms plainly and does not say who first used them for software.
+A "tenant" is a customer who rents a share of a system, like a tenant in a building. "Multi-tenant" means many tenants share one system.
 
 ## When prompting AI
 Say where the tenant comes from: the logged-in session, never a field in the request. Ask for the filter in every query, cache key, background job and file path, plus a cross-tenant test.

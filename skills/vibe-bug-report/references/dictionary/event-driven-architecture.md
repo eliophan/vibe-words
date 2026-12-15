@@ -21,7 +21,6 @@ sources:
   - title: "Martin Fowler: What do you mean by 'Event-Driven'?"
     url: "https://martinfowler.com/articles/201701-event-driven.html"
     supports: "Event notification, event-carried state transfer, and event sourcing are distinct patterns. CQRS may accompany them and can also be used without events."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,6 @@ A producer that directly calls every interested component must know them all. Ev
 ## Where the name comes from
 It means an architecture whose *driving force* is *events*, things that happened. Wikipedia describes it as a paradigm concerning the production and detection of events.
 Fowler warns that "event-driven" is used for several different patterns, so people often talk past each other.
-The sources I opened do not name who coined the phrase.
 
 ## When prompting AI
 Define each event by name, in the past tense, with its fields and who owns it.

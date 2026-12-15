@@ -20,7 +20,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#cinematic-terms"
     supports: "Match cut as an editing cue"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ An abrupt cut can make two scenes feel unrelated. A repeated detail gives viewer
 
 ## Where the name comes from
 
-Match refers to the shared detail. Cut is the instant switch between views. The sources do not date the phrase.
+Match refers to the shared detail. Cut is the instant switch between views.
 
 ## When prompting AI
 

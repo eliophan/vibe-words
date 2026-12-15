@@ -14,7 +14,6 @@ sources:
   - title: "TypeScript Handbook, Narrowing"
     url: "https://www.typescriptlang.org/docs/handbook/2/narrowing.html"
     supports: "Control flow analysis and how guards reduce the types possible in a branch."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,7 +24,7 @@ A check such as `typeof value === "string"` gives TypeScript evidence about what
 A broad type can accurately describe an input while leaving some operations unsafe. TypeScript needs evidence before it can accept an operation that only some possible values support. Branches based on checks supply that evidence.
 
 ## Where the name comes from
-*Narrowing* means making the range smaller. Here the range is the possible types of a value at one point in the code. The TypeScript handbook describes that reduction. The history of the label is not documented there.
+*Narrowing* means making the range smaller. Here the range is the possible types of a value at one point in the code.
 
 ## When prompting AI
 Name the starting type, the condition that proves a case, and the operation that should be allowed in that branch.

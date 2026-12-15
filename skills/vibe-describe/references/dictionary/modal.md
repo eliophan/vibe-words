@@ -16,7 +16,6 @@ sources:
   - title: "The Dialog element — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog"
     supports: "Explains how a modal dialog makes the rest of the page inert and covers keyboard and focus behavior."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A modal lets a person work on one task while the rest of the interface waits. It
 Some actions need the user's attention before other actions make sense. If the page stays interactive, the person can change the context while a prompt is still asking them to make a decision about it.
 
 ## Where the name comes from
-Modal relates to a mode. Opening the dialog puts the interface in a condition where that dialog is the active area. The source explains this behavior and does not trace the name's history.
+Modal relates to a mode. Opening the dialog puts the interface in a condition where that dialog is the active area.
 
 ## When prompting AI
 Say what opens it, which control gets focus, and how it closes. Ask for focus to return to the opener and for background controls to stay unavailable while it is open.

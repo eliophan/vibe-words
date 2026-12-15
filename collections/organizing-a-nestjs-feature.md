@@ -4,7 +4,6 @@ slug: "organizing-a-nestjs-feature"
 summary: "How NestJS registers feature code, supplies dependencies, and defines request data."
 level: "beginner"
 terms: ["decorator-nestjs", "module-nestjs", "provider-nestjs", "controller-nestjs", "dto"]
-status: reviewed
 updated: 2026-12-15
 ---
 

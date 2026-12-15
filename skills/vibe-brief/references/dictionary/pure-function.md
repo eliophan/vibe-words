@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Pure function"
     url: "https://en.wikipedia.org/wiki/Pure_function"
     supports: "two properties: identical return values for identical arguments, and no side effects"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,6 @@ The root problem is hidden inputs and hidden outputs. Pure functions have only t
 
 ## Where the name comes from
 "Pure" is used in the sense of unmixed: only a calculation, with nothing else mixed in. In functional programming, pure is the opposite of "impure", the label for functions with side effects.
-The sources I opened do not say who first used "pure function", so only the plain meaning is given here.
 
 ## Example
 ```ts

@@ -22,7 +22,6 @@ sources:
   - title: "Wiktionary: spawn"
     url: "https://en.wiktionary.org/wiki/spawn"
     supports: "older meaning: to produce or deposit eggs in water; recorded since 1413 from Middle English spawnen"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ The cost is that a new process uses memory and must be watched, stopped and clea
 ## Where the name comes from
 Wiktionary records "spawn" in English since 1413, from Middle English *spawnen*, from Old French *espandre* and Latin *expandere*, "to spread out".
 Its older sense is a fish or frog releasing eggs in water, which gives the image of many new things appearing at once.
-Wikipedia describes the computing "spawn" as a function that loads a new child process, notes a family of spawn functions in DOS, and traces an early use of the egg-deposition metaphor to VMS (now OpenVMS) in 1977. No individual coiner is named in these sources.
+Wikipedia describes the computing "spawn" as a function that loads a new child process, notes a family of spawn functions in DOS, and traces an early use of the egg-deposition metaphor to VMS (now OpenVMS) in 1977.
 
 ## When prompting AI
 Say what to spawn, how many, and what the limit is: a timeout, a maximum count, and what happens on failure.

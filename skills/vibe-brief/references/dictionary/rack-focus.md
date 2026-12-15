@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#lens-and-optical-effects"
     supports: "A focus shift between depths during one continuous shot"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ When several distances share one frame, a focus change can direct attention whil
 
 ## Where the name comes from
 
-Focus names what the lens renders sharp. The source explains the technique and gives no history for the word rack in this phrase.
+Focus names what the lens renders sharp.
 
 ## When prompting AI
 

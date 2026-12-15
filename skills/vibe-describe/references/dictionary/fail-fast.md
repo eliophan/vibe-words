@@ -26,7 +26,6 @@ sources:
   - title: "Jim Shore: Fail Fast (IEEE Software, 2004)"
     url: "https://martinfowler.com/ieeeSoftware/failFast.pdf"
     supports: "why immediate visible failure reduces debugging time compared to hiding errors"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -42,7 +41,7 @@ Failing fast reports the problem close to where it entered the program, making i
 
 ## Where the name comes from
 "Fail" means stop with an error, and "fast" means immediately, without delay.
-The phrase describes the goal directly: if something is going to fail, let it fail at the earliest possible moment. Its exact first coiner is not documented in the sources above.
+The phrase describes the goal directly: if something is going to fail, let it fail at the earliest possible moment.
 
 ## Example
 ```ts

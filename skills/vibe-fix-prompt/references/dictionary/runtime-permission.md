@@ -13,7 +13,6 @@ sources:
   - title: "Android documentation on requesting runtime permissions"
     url: "https://developer.android.com/training/permissions/requesting?hl=en"
     supports: "In-context permission requests, checking grants, and handling denials."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ Android requires a runtime request for certain protected capabilities. The app c
 The developer can declare that a feature needs access, and the user decides whether to allow it. The app has to account for that decision when the feature runs.
 
 ## Where the name comes from
-Runtime is the time when the app is running, and permission is the grant that allows the protected action. The source does not document the history of the phrase.
+Runtime is the time when the app is running, and permission is the grant that allows the protected action.
 
 ## When prompting AI
 Name the platform, capability, and user action that triggers the request. Give expected behavior for granted, denied, and later-revoked access.

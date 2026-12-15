@@ -16,7 +16,6 @@ sources:
   - title: "Docker on containers"
     url: "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/"
     supports: "An isolated process and the relationship between a container and its image."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A Docker image holds the files and settings used to start a container. A contain
 Applications rely on runtimes and libraries that differ between machines. Installing them directly can create conflicts between apps that need different versions. Containers start from packaged files and give each process an isolated view while sharing the host kernel.
 
 ## Where the name comes from
-A physical container keeps its contents together and apart from surrounding objects. Docker uses the word for a process with an isolated view of the surrounding system. The cited documentation does not give a naming history for this usage.
+A physical container keeps its contents together and apart from surrounding objects. Docker uses the word for a process with an isolated view of the surrounding system.
 
 ## When prompting AI
 Name the image and the ports, mounts, or settings the running process needs. Tell the AI how to verify that the process started and responds.

@@ -22,7 +22,6 @@ sources:
   - title: "Wikipedia: Infinite scrolling"
     url: "https://en.wikipedia.org/wiki/Infinite_scroll"
     supports: "Also called endless scrolling; new material is added to the bottom as the user scrolls, in contrast to pagination."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ Think of a conveyor belt that keeps bringing sushi plates as you eat. You never 
 Browsing feeds is a low-effort task, and clicking "next page" interrupts it. Loading more as the user scrolls removes that step. The trade-off: people lose their place, cannot reach the footer, and long lists use memory. NN/g says it suits some sites and not others.
 
 ## Where the name comes from
-The name describes the feel: the list seems to have no end. Wikipedia adds that it is also called endless scrolling. The sources do not name who first used the term.
+The name describes the feel: the list seems to have no end. Wikipedia adds that it is also called endless scrolling.
 
 ## When prompting AI
 Give the batch size, the trigger (a sentinel near the bottom), the loading and end states, and how a user returns to their place. Ask for a fallback "Load more" button if the footer matters.

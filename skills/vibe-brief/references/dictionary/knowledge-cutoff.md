@@ -19,7 +19,6 @@ sources:
   - title: "Anthropic: Transparency Hub"
     url: "https://www.anthropic.com/transparency"
     supports: "Anthropic lists a knowledge cutoff date per model, and says knowledge is most extensive and reliable up to that date."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A model’s cutoff is a guide to how current its built-in knowledge is. It can m
 Training uses data collected before a model is deployed. Libraries can release new versions and change their APIs while people are still using the same model.
 
 ## Where the name comes from
-"Cutoff" is the point where something is cut off, here the end of the training data. Wikipedia describes the idea. It does not give a coiner or date for the phrase.
+"Cutoff" is the point where something is cut off, here the end of the training data.
 
 ## When prompting AI
 Tell the AI the versions you use. Paste current docs for anything new. Ask it to say when it is unsure whether an API still exists. Check the model's published cutoff when it matters.

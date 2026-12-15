@@ -24,7 +24,6 @@ sources:
   - title: "Wikipedia: Multi-agent system"
     url: "https://en.wikipedia.org/wiki/Multi-agent_system"
     supports: "systems of several interacting agents"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -42,7 +41,7 @@ When they do, one agent's change can break another's work. So the real skill is 
 ## Where the name comes from
 "Parallel" is the older word from computing, where Wikipedia defines parallel computing as many calculations or processes carried out at the same time.
 It describes lines that run side by side and never meet.
-"Parallel agents" simply joins that idea to agents. No single coiner is documented.
+"Parallel agents" simply joins that idea to agents.
 
 ## When prompting AI
 Say how to split the work, such as one agent per folder, and say what each may touch.

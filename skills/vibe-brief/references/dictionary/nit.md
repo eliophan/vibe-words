@@ -27,7 +27,6 @@ sources:
   - title: "Wiktionary: nit"
     url: "https://en.wiktionary.org/wiki/nit"
     supports: "nit as a minor shortcoming"
-status: reviewed
 updated: 2026-12-15
 ---
 

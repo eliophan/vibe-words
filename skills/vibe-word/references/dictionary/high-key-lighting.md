@@ -17,7 +17,6 @@ sources:
   - title: "High-key lighting"
     url: "https://en.wikipedia.org/wiki/High-key_lighting"
     supports: "Low contrast between brighter and darker areas"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ A bright source on its own can still make a strong shadow. Light reaching severa
 
 ## Where the name comes from
 
-In a common prompt, high suggests a bright look. The sources use the phrase without documenting its history.
+In a common prompt, high suggests a bright look.
 
 ## When prompting AI
 

@@ -17,7 +17,6 @@ sources:
   - title: "Playwright: Auto-waiting"
     url: "https://playwright.dev/docs/actionability"
     supports: "Playwright performs actionability checks and auto-waits for them to pass before acting; fails with TimeoutError if checks do not pass within the timeout"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,6 @@ Fixed sleeps are either too short, and fail, or too long, and waste time. Waitin
 
 ## Where the name comes from
 The tool waits automatically, so the test does not need to say how long.
-The cited page uses the title "Auto-waiting" and does not trace the term.
 
 ## When prompting AI
 Say "use auto-waiting, no fixed sleeps" and ask for assertions that retry until the condition is true.

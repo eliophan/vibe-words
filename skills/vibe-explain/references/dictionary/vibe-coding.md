@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Vibe coding"
     url: "https://en.wikipedia.org/wiki/Vibe_coding"
     supports: "definition as AI-assisted development guided by natural language prompts and results; coined in February 2025 by Andrej Karpathy; named Collins Dictionary Word of the Year for 2025"
-status: reviewed
 updated: 2026-12-15
 ---
 

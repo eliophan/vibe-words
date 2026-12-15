@@ -14,7 +14,6 @@ sources:
   - title: "OpenAI image generation guide"
     url: "https://developers.openai.com/api/docs/guides/image-generation"
     supports: "Transparent output and supported PNG or WebP formats"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ The file needs to record which pixels let the layer below show through. White an
 
 ## Where the name comes from
 
-Transparent means you can see through it. Background is the area behind the subject. The source does not date the phrase.
+Transparent means you can see through it. Background is the area behind the subject.
 
 ## When prompting AI
 

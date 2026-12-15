@@ -21,7 +21,6 @@ sources:
   - title: "Nielsen Norman Group: Visual hierarchy in UX"
     url: "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
     supports: "breathing room helps hierarchy"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ A screen with no empty areas gives the eye no place to rest and no signs of what
 Space makes groups visible, and makes the important element easy to find. The root problem is that attention needs contrast, and empty space is the cheapest way to make it.
 
 ## Where the name comes from
-Negative space is the area around and between the subjects of an image. In graphic design it is also called white space. The name "negative space" refers to the space around the subject. The sources do not document when the name began.
+Negative space is the area around and between the subjects of an image. In graphic design it is also called white space. The name "negative space" refers to the space around the subject.
 
 ## When prompting AI
 Ask for spacing in numbers (padding, margin, gap) from a scale such as 8, 16, 24, 48. Say which groups need more space between them. Do not ask only for "more space".

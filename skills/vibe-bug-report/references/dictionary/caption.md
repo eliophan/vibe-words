@@ -16,7 +16,6 @@ sources:
   - title: "Wiktionary, caption"
     url: "https://en.wiktionary.org/wiki/caption"
     supports: "Defines the noun as a short explanation attached to an illustration or picture."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Think of the line under a photo in a family album that says where it was taken. 
 An image can show an event without telling readers its date, location, or significance. A short line can supply the missing fact while the reader is looking at the picture.
 
 ## Where the name comes from
-In this sense, the source uses “caption” for text attached to an illustration or picture. The cited source does not document the history of this use.
+In this sense, “caption” means text attached to an illustration or picture.
 
 ## When prompting AI
 Say where the caption will appear, what the audience can already see, and which extra fact it needs. Give a length limit and ground any names or dates in a source.

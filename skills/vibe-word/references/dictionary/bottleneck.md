@@ -15,7 +15,6 @@ sources:
   - title: "Wikipedia, Bottleneck (engineering)"
     url: "https://en.wikipedia.org/wiki/Bottleneck_(engineering)"
     supports: "A capacity constraint and the metaphor of liquid flowing through a narrow bottle neck."
-status: reviewed
 updated: 2026-12-15
 ---
 

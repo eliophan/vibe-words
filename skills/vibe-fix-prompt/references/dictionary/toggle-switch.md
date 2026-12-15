@@ -17,7 +17,6 @@ sources:
   - title: "NN/g: Toggle-Switch Guidelines"
     url: "https://www.nngroup.com/articles/toggle-switch-guidelines/"
     supports: "Toggle switches are digital on/off switches that choose between two mutually exclusive options, always have a default value, and should give immediate results."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ A light switch is either on or off, never half. A toggle is that switch on a scr
 Many settings are yes or no. A checkbox plus a Save button asks for an extra step and hides the result. A toggle copies a real switch, so people know it acts right away. NN/g adds that it must always have a default state and its label should say clearly what "on" means.
 
 ## Where the name comes from
-"Toggle" means to switch between two states. NN/g opens with the example of a kettle switch to explain it. The page does not document the word's history.
+"Toggle" means to switch between two states. NN/g opens with the example of a kettle switch to explain it.
 
 ## When prompting AI
 Say what "on" means, the default, whether it saves immediately, and the label text. Ask for correct accessibility roles. Do not use a toggle where the user must press a button to apply the change.

@@ -24,7 +24,6 @@ sources:
   - title: "Apple Human Interface Guidelines: Typography"
     url: "https://developer.apple.com/design/human-interface-guidelines/typography"
     supports: "text styles include leading; loose leading helps wide columns"
-status: reviewed
 updated: 2026-12-15
 ---
 

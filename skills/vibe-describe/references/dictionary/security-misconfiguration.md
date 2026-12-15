@@ -19,7 +19,6 @@ sources:
   - title: "OWASP Top 10:2025, A02 Security Misconfiguration"
     url: "https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/"
     supports: "second in the 2025 list; 100% of tested applications had some form; a system, application or cloud service set up incorrectly from a security perspective; examples: missing hardening, improper cloud permissions, unnecessary features enabled, default accounts and passwords unchanged, error handling that reveals stack traces"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Software ships with defaults that make it easy to start: debug on, sample accoun
 OWASP says all tested applications had some form of misconfiguration, and the category moved up in the 2025 list as software has become more configurable. Cloud services add many more switches.
 
 ## Where the name comes from
-The name says that the configuration is wrong in a way that matters for security. OWASP uses "Security Misconfiguration" as a Top 10 category title. The page does not say who first used the phrase.
+The name says that the configuration is wrong in a way that matters for security. OWASP uses "Security Misconfiguration" as a Top 10 category title.
 
 ## When prompting AI
 Ask for a production checklist separate from the dev setup. List debug mode, default accounts, error output, permissions, open ports, and storage access.

@@ -18,7 +18,6 @@ sources:
   - title: "Jest Documentation: Snapshot Testing"
     url: "https://jestjs.io/docs/snapshot-testing"
     supports: "definition; rendering a component, comparing against a stored reference snapshot file, and failing on unexpected diffs"
-status: reviewed
 updated: 2026-12-15
 confused_with:
   - slug: visual-regression-test
@@ -37,7 +36,7 @@ The trade-off is that large snapshots break on harmless changes, tempting people
 
 ## Where the name comes from
 "Snapshot" comes from photography: a quick picture capturing how something looks at one moment in time.
-Jest uses the name for tests that compare output with a stored snapshot. The cited source does not trace where the phrase started in software testing.
+Jest uses the name for tests that compare output with a stored snapshot.
 
 ## When prompting AI
 Ask for "small inline snapshot tests" for deterministic outputs like serialized JSON, CLI output, or small UI components.

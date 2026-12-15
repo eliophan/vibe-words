@@ -16,7 +16,6 @@ sources:
   - title: "Responsive design — Tailwind CSS"
     url: "https://tailwindcss.com/docs/responsive-design"
     supports: "Documents viewport thresholds where responsive utility rules take effect."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A breakpoint gives the page a specific width at which to change a rule. Think of
 At some widths, a flexible arrangement runs out of room. A threshold lets the design move to another arrangement at a predictable point.
 
 ## Where the name comes from
-Point names the threshold. Break describes the switch from one set of rules to another. The source does not trace the phrase's history.
+Point names the threshold. Break describes the switch from one set of rules to another.
 
 ## When prompting AI
 Give exact widths and say what happens on each side. Ask the AI to check the width just below the threshold and the threshold itself.

@@ -6,7 +6,7 @@ A dictionary of precise English words for working with AI, shipped as Markdown e
 
 - Before writing or editing an entry, read `docs/authoring.md`.
 - Every claim in an entry rests on a source you opened and read. Cite only those sources, and write only what they support. When no real source supports a claim, cut the claim.
-- An entry moves from `draft` to `reviewed` only after a different model or person has checked it against its sources. Only Elio promotes an entry to `verified`.
+- Entries carry no review status. Write the body for the reader, without notes about sources or your own research.
 - Prose in the repository is English. Other languages belong only in `evals/cases.json` and test fixtures; `npm run check` enforces this.
 
 ## Generated files

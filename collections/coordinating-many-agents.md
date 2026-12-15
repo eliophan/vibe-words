@@ -4,7 +4,6 @@ slug: coordinating-many-agents
 summary: How several agents share a task, and the limits that keep them safe.
 level: intermediate
 terms: [orchestration-agents, parallel-agents, swarm-agents, guardrails, human-in-the-loop]
-status: reviewed
 updated: 2026-12-15
 ---
 

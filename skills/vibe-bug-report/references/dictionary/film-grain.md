@@ -17,7 +17,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Fine grain in an example prompt"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ Film records images through tiny light-sensitive structures. A grain cue helps r
 
 ## Where the name comes from
 
-Film names the medium where the texture comes from. Grain describes its fine, particle-like appearance. The sources do not date the phrase.
+Film names the medium where the texture comes from. Grain describes its fine, particle-like appearance.
 
 ## When prompting AI
 

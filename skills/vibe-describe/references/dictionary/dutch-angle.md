@@ -14,7 +14,6 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Sideways camera slant and its effect on the horizon"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +27,7 @@ A sideways roll changes all the level lines in the view. Moving where the camera
 
 ## Where the name comes from
 
-Canted means slanted. The source uses Dutch angle without documenting the origin of Dutch in this name.
+Canted means slanted.
 
 ## When prompting AI
 

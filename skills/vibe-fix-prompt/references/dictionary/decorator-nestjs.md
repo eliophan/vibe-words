@@ -21,7 +21,6 @@ sources:
   - title: "NestJS, Modules"
     url: "https://docs.nestjs.com/modules"
     supports: "The Module decorator attaches metadata used to organize Nest applications."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ Decorators such as `@Controller()` tell Nest how to treat a class, while a custo
 The framework needs to know which classes and methods handle requests and which arguments to pass them. Keeping those rules in distant registration code can make them harder to match with the affected class or method. A decorator puts the framework instruction next to that code.
 
 ## Where the name comes from
-To *decorate* something is to add something to it. Here the addition is framework information or behavior attached to a declaration. The NestJS guides document examples of those additions. The history of this framework label is not documented there.
+To *decorate* something is to add something to it. Here the addition is framework information or behavior attached to a declaration.
 
 ## When prompting AI
 Name the decorator target, the information it declares or extracts, and the framework behavior you expect when it runs.

@@ -19,7 +19,6 @@ sources:
   - title: "Azure Architecture Center, Autoscaling"
     url: "https://learn.microsoft.com/en-us/azure/architecture/best-practices/auto-scaling"
     supports: "Defines scaling out and in as changing instance count and scaling up and down as resizing a resource."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ Imagine making the main oven bigger so it can bake more trays at the same time. 
 Some work depends on one process or one shared state store. Splitting that work across instances can require changing how the application works. A larger instance can add capacity when a resource on that instance is the measured constraint.
 
 ## Where the name comes from
-Vertical means moving to a larger resource size. Azure also calls this scaling up. The naming history of the direction metaphor is not documented in the source.
+Vertical means moving to a larger resource size. Azure also calls this scaling up.
 
 ## When prompting AI
 Specify the resource that is saturated and the exact size change. Ask how to measure the result and whether the change requires a restart.

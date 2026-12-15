@@ -17,7 +17,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Flare examples in generated video"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ Bright light can bounce between glass surfaces. Those extra paths can add shapes
 
 ## Where the name comes from
 
-Lens names the part where the effect forms. Flare describes a sudden or conspicuous brightness. The sources do not date the phrase.
+Lens names the part where the effect forms. Flare describes a sudden or conspicuous brightness.
 
 ## When prompting AI
 

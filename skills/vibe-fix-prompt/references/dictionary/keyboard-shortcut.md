@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia: Keyboard shortcut"
     url: "https://en.wikipedia.org/wiki/Keyboard_shortcut"
     supports: "A keyboard shortcut, also hotkey or key binding, is a software-based assignment of an action to one or more keys on a computer keyboard."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A shortcut across a field gets you there faster than the road. A keyboard shortc
 Moving the hand to the mouse and finding a button takes time, and for frequent actions it adds up. Keyboard users and people who cannot use a mouse also need a route. The shortcut gives a fast path without removing the slower, discoverable one.
 
 ## Where the name comes from
-Wikipedia lists the alternative names hotkey and key binding. The word shortcut means a quicker route. The page does not give a date or coiner for the phrase.
+Wikipedia lists the alternative names hotkey and key binding. The word shortcut means a quicker route.
 
 ## When prompting AI
 List the keys and the actions, say when they must be ignored (for example while typing), and ask for them to be visible in tooltips or a help dialog. Check for clashes with browser shortcuts.

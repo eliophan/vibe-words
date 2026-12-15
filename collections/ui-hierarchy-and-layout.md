@@ -4,7 +4,6 @@ slug: ui-hierarchy-and-layout
 summary: "How to decide what gets attention, and how to place things so the page looks ordered."
 level: beginner
 terms: ["information-hierarchy", "visual-weight", "optical-center", "negative-space", "proximity-design", "alignment-layout", "grid-layout"]
-status: reviewed
 updated: 2026-12-15
 ---
 

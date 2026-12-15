@@ -19,7 +19,6 @@ sources:
   - title: "MDN: backdrop-filter"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter"
     supports: "backdrop-filter blurs the area behind an element, and the element needs to be at least partly transparent for the effect to show."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ Think of a bathroom window with frosted glass. You can see light and shapes behi
 Flat screens have no real depth, yet people use depth to tell which thing is in front. Designers need a cheap way to say "this panel is above that background". A blurred, translucent layer does that while still letting the background colors show through. The cost is that text sits on a changing background, so readability depends on what is behind it.
 
 ## Where the name comes from
-The name joins "glass" and "morphism", the ending used by the earlier name neumorphism. NN/g describes the style as mimicking frosted glass and notes it has grown in popularity since 2020. The sources listed here do not document who first used the word.
+The name joins "glass" and "morphism", the ending used by the earlier name neumorphism. NN/g describes the style as mimicking frosted glass and notes it has grown in popularity since 2020.
 
 ## When prompting AI
 Ask for the blur, not only transparency: name the blur radius, the background opacity and the border. Say what sits behind the panel, because the effect needs a colorful or detailed background to be visible. Add a minimum text contrast, such as 4.5:1, so the AI does not trade readability for looks.

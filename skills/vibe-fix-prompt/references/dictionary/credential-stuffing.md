@@ -19,7 +19,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Credential Stuffing Prevention"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html"
     supports: "table: brute force tests many passwords against one account; credential stuffing tests username/password pairs from another site's breach; password spraying tests one weak password against many accounts; MFA is the best defense"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Many people reuse one password across sites, and large lists of leaked pairs cir
 OWASP separates three related attacks. Brute force tries many passwords on one account. Credential stuffing tries leaked pairs. Password spraying tries one weak password on many accounts. Because the traffic can come from many places, a limit that counts only one IP does not stop it.
 
 ## Where the name comes from
-"Credentials" are the username and password. "Stuffing" describes pushing a large pile of them into a login form. The OWASP page defines the attack but does not say who coined the name or when.
+"Credentials" are the username and password. "Stuffing" describes pushing a large pile of them into a login form.
 
 ## When prompting AI
 Ask for limits per account and per IP, the same error message for every failure, failed-login logging with an alert, and MFA. Name the login route and the number of tries allowed.

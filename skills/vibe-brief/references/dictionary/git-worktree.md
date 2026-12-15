@@ -14,7 +14,6 @@ sources:
   - title: "Git, git worktree"
     url: "https://git-scm.com/docs/git-worktree"
     supports: "A repository can have multiple working trees, each with its own checked-out files."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Two tasks can need different revisions and uncommitted edits at the same time. S
 
 ## Where the name comes from
 
-Work refers to the editable checkout. Tree refers to the hierarchy of files. The source does not document the history of the term.
+Work refers to the editable checkout. Tree refers to the hierarchy of files.
 
 ## When prompting AI
 

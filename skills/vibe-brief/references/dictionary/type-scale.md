@@ -20,7 +20,6 @@ sources:
   - title: "MDN Web Docs: CSS fonts"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Fonts"
     supports: "CSS properties for font size and weight"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ When each person picks sizes by eye, you get 14px, 15px, 16px and 17px in the sa
 A scale limits the choices, so sizes mean something: a bigger step reads as more important. It also makes the design easy to change in one place.
 
 ## Where the name comes from
-The history of the phrase is not documented in the sources used here. The parts are plain: "type" is the letters and "scale" is an ordered set of sizes.
+The parts are plain: "type" is the letters and "scale" is an ordered set of sizes.
 Apple's text styles use font size, weight and leading together to express a typographic hierarchy.
 
 ## When prompting AI

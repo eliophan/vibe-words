@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: SOLID"
     url: "https://en.wikipedia.org/wiki/SOLID"
     supports: "five principles; introduced by Robert C. Martin in his 2000 paper Design Principles and Design Patterns; acronym coined around 2004 by Michael Feathers"
-status: reviewed
 updated: 2026-12-15
 ---
 

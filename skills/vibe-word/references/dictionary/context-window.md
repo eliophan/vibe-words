@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Large language model"
     url: "https://en.wikipedia.org/wiki/Large_language_model"
     supports: "background on how models process text as tokens"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,6 @@ So the window is a hard budget, and choosing what goes in it is part of the skil
 ## Where the name comes from
 Here "context" is the material available to the model as it answers.
 A "window" is a way to picture the limited view, like looking through a frame.
-The cited sources describe the term's meaning without tracing its coinage.
 
 ## When prompting AI
 Say "context window" when the input is large, and ask the AI to choose what to read first.

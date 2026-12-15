@@ -16,7 +16,6 @@ sources:
   - title: "Wiktionary, Constraint"
     url: "https://en.wiktionary.org/wiki/constraint"
     supports: "Defines a constraint as a restriction."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A constraint narrows the solutions that are allowed. It is like choosing a sofa 
 A request can describe the goal while leaving the practical limits implicit. An AI can then meet the visible goal by using time, space, or access that the project cannot spare.
 
 ## Where the name comes from
-Constraint means a restriction. The same word describes restrictions in ordinary usage. The cited source does not document when software teams adopted it.
+Constraint means a restriction. The same word describes restrictions in ordinary usage.
 
 ## When prompting AI
 Give the exact limit and name the files or actions it applies to. Ask the AI to flag any conflict with the requested outcome before making changes.

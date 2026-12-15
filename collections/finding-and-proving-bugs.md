@@ -4,7 +4,6 @@ slug: finding-and-proving-bugs
 summary: How to hunt for bugs you did not think of, turn them into repeatable proof, and verify the fix for real.
 level: intermediate
 terms: [edge-case, invariant, property-based-test, fuzzing, counterexample, replay-seed, reproduce, verify-empirically]
-status: reviewed
 updated: 2026-12-15
 ---
 

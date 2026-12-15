@@ -24,7 +24,6 @@ sources:
   - title: "Nielsen Norman Group: Visual hierarchy in UX"
     url: "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
     supports: "scale, colour and contrast steer attention"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ People notice differences in size and contrast. Two elements can take up the sam
 
 ## Where the name comes from
 Wikipedia defines visual weight as a visual force from contrast of light among the elements, and says it prevails in the balance of an image. It cites Rudolph Arnheim for the idea that visual weight and direction have the most influence on balance.
-The word "weight" is a physical image borrowed for how strongly an element attracts attention. The page does not name who first used it.
+The word "weight" is a physical image borrowed for how strongly an element attracts attention.
 
 ## When prompting AI
 Name the heavy element and the side that feels empty. Ask the AI to balance by size, contrast or position, and to check the result on mobile where columns stack.

@@ -19,7 +19,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: File Upload"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html"
     supports: "principles: list allowed extensions, validate the file type and do not trust the Content-Type header, change the filename to an application-generated one, set filename and size limits, allow only authorized users, store files on a different server or outside the webroot, scan with antivirus or sandbox"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ A file's name, type and size all come from the sender and can be false. OWASP sa
 Stored carelessly, a file can run as code, overwrite another file, fill the disk or trick another user's browser. The cheat sheet's list covers each risk: a short list of allowed extensions, a generated filename, size limits, authorized users only, and a storage location away from the web root.
 
 ## Where the name comes from
-The name is the plain meaning of its parts: protecting the file upload feature. "File Upload Protection" is a heading on the OWASP cheat sheet. The history of the phrase is not documented in the source.
+The name is the plain meaning of its parts: protecting the file upload feature. "File Upload Protection" is a heading on the OWASP cheat sheet.
 
 ## When prompting AI
 Give the allowed types, the size limit, and where files go. Ask for a generated filename, a check of the file's real type, and access control on download.

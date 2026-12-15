@@ -13,7 +13,6 @@ sources:
   - title: "Android documentation on splash screens"
     url: "https://developer.android.com/develop/ui/views/launch/splash-screen"
     supports: "The startup window, its icon and background, and when it appears."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ On Android, the system can show the app icon and a background as the app opens. 
 The operating system has to start the app and prepare its first window before the app can draw its UI. The launch screen gives visible feedback during that gap.
 
 ## Where the name comes from
-Splash describes the brief visual appearance. Screen is what the user sees during launch. The source does not document the history of the phrase.
+Splash describes the brief visual appearance. Screen is what the user sees during launch.
 
 ## When prompting AI
 Name the launch screen and the first usable screen. Ask for a cold-launch check that looks for duplicate logo screens.

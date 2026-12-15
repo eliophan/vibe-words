@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Infinite loop"
     url: "https://en.wikipedia.org/wiki/Infinite_loop"
     supports: "definition of an infinite loop as a sequence of instructions that loops endlessly because the terminating condition is absent or never met"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ An infinite loop is code that keeps repeating the same steps forever because its
 Loops rely on state changing on every pass until a stop condition is reached. If a variable is never updated, a retry has no maximum attempt count, or a UI effect updates the very state that triggers it, the exit condition can never be satisfied.
 
 ## Where the name comes from
-The phrase combines "infinite" (without end) and "loop" (a repeating sequence of instructions). It is a foundational term in computer programming; the cited source does not document a single coiner or date.
+The phrase combines "infinite" (without end) and "loop" (a repeating sequence of instructions). It is a foundational term in computer programming.
 
 ## When prompting AI
 When asking for retries, polling, or recursive code, require an explicit exit condition and a hard upper bound (such as `maxAttempts = 5` or a `maxDepth` limit). In React or similar UI frameworks, ask the AI to check effect dependencies so state updates do not retrigger the same effect endlessly.

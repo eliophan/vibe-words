@@ -22,7 +22,6 @@ sources:
   - title: "OpenAI: Why language models hallucinate"
     url: "https://openai.com/index/why-language-models-hallucinate/"
     supports: "text prediction and incentives to guess when uncertain"
-status: reviewed
 updated: 2026-12-15
 confused_with:
   - slug: hallucinated-dependency

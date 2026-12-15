@@ -15,7 +15,6 @@ sources:
   - title: "Wikipedia, Social proof"
     url: "https://en.wikipedia.org/wiki/Social_proof"
     supports: "Describes how people copy others’ actions in uncertain situations; credits the term to Cialdini (1984), marked citation needed."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Think of choosing a restaurant when one has a line and the others are empty. See
 Before trying a product, people have limited information about how it will work for them. Other people's experience can help them judge the decision.
 
 ## Where the name comes from
-“Social” points to other people. “Proof” refers to evidence that can influence a judgment about what is good or acceptable. The cited source credits the term to Robert Cialdini’s 1984 book *Influence*, but marks that claim as needing a citation, so treat it as unconfirmed.
+“Social” points to other people. “Proof” refers to evidence that can influence a judgment about what is good or acceptable. The term is often credited to Robert Cialdini’s 1984 book *Influence*, but that credit is unconfirmed.
 
 ## When prompting AI
 Provide approved quotes, ratings, or user counts and name where they may appear. Ask the AI to keep any attribution and date attached to the evidence.

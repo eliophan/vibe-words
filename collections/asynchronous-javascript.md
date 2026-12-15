@@ -4,7 +4,6 @@ slug: "asynchronous-javascript"
 summary: "How JavaScript starts work, handles results, and schedules the next step."
 level: "beginner"
 terms: ["asynchronous", "callback", "promise", "async-await", "promise-all", "event-loop", "microtask"]
-status: reviewed
 updated: 2026-12-15
 ---
 

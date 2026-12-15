@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Don't repeat yourself"
     url: "https://en.wikipedia.org/wiki/Don%27t_repeat_yourself"
     supports: "statement 'Every piece of knowledge must have a single, unambiguous, authoritative representation within a system'; formulated by Andy Hunt and Dave Thomas in The Pragmatic Programmer (1999)"
-status: reviewed
 updated: 2026-12-15
 ---
 

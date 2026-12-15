@@ -31,7 +31,6 @@ sources:
   - title: "OWASP Cheat Sheet: Input Validation"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html"
     supports: "stripping suspicious characters can change meaning and is not parameterization or output encoding"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -49,7 +48,6 @@ For most text, the better tool is not sanitizing at all: use output encoding so 
 
 ## Where the name comes from
 MDN defines sanitization as the process of removing unsafe features from a string of HTML, so the word means making data safe by cleaning it.
-The sources I opened do not record who first used "sanitize" for data, or the word's older history, so that is not documented here.
 
 ## When prompting AI
 Say where the data goes (HTML page, SQL query, shell command, log), because each place needs a different treatment.

@@ -16,7 +16,6 @@ sources:
   - title: "Mockaroo, Random Data Generator"
     url: "https://www.mockaroo.com/"
     supports: "Shows generating artificial sample records with chosen types and formats."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Mock data lets you work with realistic shapes and values before you have real re
 Real data can arrive late, carry private information, or lack important cases. Depending on it makes tests hard to repeat and design demos hard to share.
 
 ## Where the name comes from
-Mock means an imitation, and data is the information being imitated. The cited source demonstrates the practice and does not document the phrase's history.
+Mock means an imitation, and data is the information being imitated.
 
 ## When prompting AI
 Give the field names and types, the number of rows, and the unusual cases to include. Say whether the same records must be generated each time.

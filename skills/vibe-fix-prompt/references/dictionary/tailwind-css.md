@@ -17,7 +17,6 @@ sources:
   - title: "Tailwind CSS Docs: Styling with utility classes"
     url: "https://tailwindcss.com/docs/styling-with-utility-classes"
     supports: "explains styling components by combining single-purpose presentational utility classes directly in markup"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ Tailwind CSS is a utility-first CSS framework where you style elements by placin
 Large hand-written CSS files accumulate unused rules, naming collisions, and hidden side effects where editing one class breaks another page. Keeping small, predictable utilities right on the element makes styles local, consistent, and safe to delete when a component is removed.
 
 ## Where the name comes from
-A "tailwind" is a wind blowing in the same direction you are traveling, making progress faster. The official docs use the name "Tailwind CSS" for the framework, though the cited page does not document the naming story.
+A "tailwind" is a wind blowing in the same direction you are traveling, making progress faster. The official docs use the name "Tailwind CSS" for the framework.
 
 ## When prompting AI
 State the Tailwind version used in your project and ask the AI to stick to your configured theme tokens instead of arbitrary brackets like `p-[13px]`. Specify responsive prefixes (`sm:`, `md:`, `lg:`) and dark-mode classes if the screen supports them.

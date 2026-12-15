@@ -20,7 +20,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Shallow focus isolates the subject"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ A frame can contain several competing details. Keeping a narrow range of distanc
 
 ## Where the name comes from
 
-Depth means distance into the scene. Shallow says that the sharp part spans a small range. The sources do not date the phrase.
+Depth means distance into the scene. Shallow says that the sharp part spans a small range.
 
 ## When prompting AI
 

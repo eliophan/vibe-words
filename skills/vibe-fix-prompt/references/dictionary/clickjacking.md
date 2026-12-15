@@ -22,7 +22,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Clickjacking Defense"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Clickjacking_Defense_Cheat_Sheet.html"
     supports: "also known as UI redress attacks; three mechanisms: X-Frame-Options or CSP frame-ancestors headers, SameSite cookies, and JavaScript frame-busters"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -35,7 +34,7 @@ Browsers let a page embed another page in a frame. If your site allows being fra
 MDN says the defense is to disallow or restrict framing. The `frame-ancestors` directive controls which pages may embed yours, and `X-Frame-Options` is the older, less detailed header.
 
 ## Where the name comes from
-The word joins "click" and "hijacking": your click is taken over and used for something you did not intend. OWASP also lists the name "UI redress attack". The sources do not say who coined "clickjacking".
+The word joins "click" and "hijacking": your click is taken over and used for something you did not intend.
 
 ## When prompting AI
 Ask for response headers, not a script: `frame-ancestors` and `X-Frame-Options`. Name any page that must be framed, such as an embeddable widget, so it can be allowed on purpose.

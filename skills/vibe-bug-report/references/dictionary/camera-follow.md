@@ -13,7 +13,6 @@ sources:
   - title: "Phaser: Cameras"
     url: "https://docs.phaser.io/phaser/concepts/cameras"
     supports: "Documents automatic scrolling to follow a target, optional dead zones and smoothing, and bounds for camera scrolling."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ As the player crosses a level, the camera changes which part of the world the sc
 A level can extend beyond the screen, so a fixed view may lose the player. If the view copies every little movement exactly, it can also make the scene hard to read. Following rules let the view show the space the player needs while keeping it steady during smaller movements.
 
 ## Where the name comes from
-Camera means the view into the world, and follow describes how that view moves with a target. The source documents this wording in Phaser's camera API. The history of the phrase is undocumented in that source.
+Camera means the view into the world, and follow describes how that view moves with a target.
 
 ## When prompting AI
 Name the target, which axes the camera follows, the screen area where it can stay still, and the level bounds. Say how the camera should handle a respawn or another sudden move.

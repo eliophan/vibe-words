@@ -28,7 +28,6 @@ sources:
   - title: "MDN Web Docs: CSS box alignment"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_alignment"
     supports: "how CSS aligns boxes in containers"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -42,7 +41,7 @@ Apple says people assume aligned items are related to each other, so alignment a
 
 ## Where the name comes from
 Wikipedia describes alignment (also called range) in typesetting and layout as the setting of text flow or image placement relative to a page, column, table cell or tab.
-The word comes from lining things up along a line. The sources do not document a specific coiner.
+The word comes from lining things up along a line.
 Do not confuse it with CSS align-items, which is one tool for alignment in code.
 
 ## When prompting AI

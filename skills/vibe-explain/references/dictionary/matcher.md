@@ -17,7 +17,6 @@ sources:
   - title: "Jest: Using Matchers"
     url: "https://jestjs.io/docs/using-matchers"
     supports: "expect returns an expectation object; matchers like toBe and toEqual compare values; toBe uses Object.is for exact equality, toEqual for object values"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +30,7 @@ Picking the wrong matcher gives false failures or tests that cannot fail.
 
 ## Where the name comes from
 A matcher tests whether a value matches what you expect.
-The cited Jest page defines the word for its API; it does not say who first used it.
+Jest uses the word for this part of its API.
 
 ## When prompting AI
 Name the matcher you want per check, such as toEqual for objects or toBeCloseTo for decimals, and avoid vague ones like toBeTruthy.

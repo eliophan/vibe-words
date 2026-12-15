@@ -5,7 +5,6 @@ summary: Interaction and motion words that make an interface feel clear and smoo
 level: intermediate
 terms: [affordance, empty-state, progressive-disclosure, focus-state, touch-target, layout-shift, easing]
 path: { track: web, step: 2 }
-status: reviewed
 updated: 2026-12-15
 ---
 

@@ -20,7 +20,6 @@ sources:
   - title: "GitHub Docs: Asking GitHub Copilot questions in your IDE"
     url: "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide"
     supports: "Lists an Ask mode for answers to coding questions and code suggestions, next to Agent and Plan modes."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,7 @@ Sometimes you want to understand something before changing it. An AI that edits 
 A mode built for questions keeps the risk low. It lets you learn about the code first and decide on a change later.
 
 ## Where the name comes from
-The name is plain: you ask, and the AI answers. The GitHub docs list "Ask" as one of several modes. They do not say who chose the name or when.
+The name is plain: you ask, and the AI answers. The GitHub docs list "Ask" as one of several modes.
 
 ## Example
 "In ask mode: why does `useCart` re-render on every keystroke? Point to the lines. Suggest a fix, but do not edit files."

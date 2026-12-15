@@ -18,7 +18,6 @@ sources:
   - title: "MDN, Error.stack"
     url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/stack"
     supports: "A trace of the call stack, including the active calls around an error."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ An error message describes what failed. The call chain helps locate how the prog
 
 ## Where the name comes from
 
-Stack refers to the calls active in order. Trace is the record that shows them. The source does not document the history of the term.
+Stack refers to the calls active in order. Trace is the record that shows them.
 
 ## When prompting AI
 

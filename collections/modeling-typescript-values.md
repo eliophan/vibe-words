@@ -4,7 +4,6 @@ slug: "modeling-typescript-values"
 summary: "How to represent alternatives, check incoming data, and reuse type information."
 level: "intermediate"
 terms: ["union-type", "discriminated-union", "type-narrowing", "type-guard", "unknown-typescript", "any-typescript", "generics", "utility-types"]
-status: reviewed
 updated: 2026-12-15
 ---
 

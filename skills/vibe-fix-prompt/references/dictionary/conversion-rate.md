@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Conversion rate optimization"
     url: "https://en.wikipedia.org/wiki/Conversion_rate_optimization"
     supports: "conversion rate optimization (CRO) as systematically raising that percentage without buying more traffic"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,6 @@ Measuring the conversion rate lets you improve results from the visitors you alr
 
 ## Where the name comes from
 "Conversion" refers to turning ("converting") a casual visitor into a lead, subscriber, or paying customer, and "rate" is the proportion who do so.
-The exact first use of the phrase "conversion rate" in marketing is not documented in the sources cited here.
 
 ## Example
 If 2,000 unique visitors open your landing page this week and 60 of them start a free trial, your conversion rate is `60 / 2,000 = 3%`.

@@ -24,7 +24,6 @@ sources:
   - title: "Wiktionary: flaky"
     url: "https://en.wiktionary.org/wiki/flaky"
     supports: "informal meaning of flaky as unreliable"
-status: reviewed
 updated: 2026-12-15
 confused_with:
   - slug: heisenbug
@@ -46,7 +45,6 @@ The deeper harm is to trust: once a team gets used to rerunning red builds, real
 ## Where the name comes from
 "Flaky" means unreliable, like a friend who often cancels plans.
 A flaky test is unreliable because the same code can give different results across runs.
-The cited sources use the phrase without tracing its coinage.
 
 ## When prompting AI
 Say "flaky test" and give the failure rate and the error you see.

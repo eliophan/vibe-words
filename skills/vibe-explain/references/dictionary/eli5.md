@@ -19,7 +19,6 @@ sources:
   - title: "Wiktionary: ELI5"
     url: "https://en.wiktionary.org/wiki/ELI5"
     supports: "acronym of 'explain like I'm five (years old)' used as internet slang to ask for a very easy-to-understand explanation"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,7 @@ Saying "ELI5" gives both sides permission to start from the simplest mental mode
 
 ## Where the name comes from
 ELI5 is an acronym of the phrase "explain like I'm five (years old)."
-Wiktionary labels it internet slang. The cited source does not say where or when it was first used.
+Wiktionary labels it internet slang.
 
 ## Example
 "ELI5 how a database index speeds up a query: it is like the index at the back of a textbook, so you jump straight to page 214 instead of reading every page from page 1."

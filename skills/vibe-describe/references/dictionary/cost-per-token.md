@@ -16,7 +16,6 @@ sources:
   - title: "Claude Platform Docs, Pricing"
     url: "https://platform.claude.com/docs/en/about-claude/pricing"
     supports: "Model prices are listed per million tokens (MTok), with separate rates for input and output tokens."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ AI providers often price usage by how much the model reads and writes. Input and
 Reading input and producing output both take computing power. Metering tokens lets a provider charge more for requests that use more of those resources. The same request can cost different amounts on different models.
 
 ## Where the name comes from
-The name states the unit: cost for each token. Provider pricing pages quote it as a price per million tokens, shown as MTok on the Claude pricing page. The page does not document where the phrase came from.
+The name states the unit: cost for each token. Provider pricing pages quote it as a price per million tokens, shown as MTok on the Claude pricing page.
 
 ## When prompting AI
 Give the number of requests, input size and output size, and ask for a cost estimate using input and output prices separately. Ask for the cheaper model that still passes your quality check. Cut input by sending only the files that matter.

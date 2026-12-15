@@ -22,7 +22,6 @@ sources:
   - title: "Wikipedia: Focus (computing)"
     url: "https://en.wikipedia.org/wiki/Focus_(computing)"
     supports: "meaning of focus in computing"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,8 +34,8 @@ Many people use a keyboard or devices that act like one, because of a preference
 Without a visible mark they are lost: they press keys and cannot tell what will happen. The browser draws a default ring so they can see, and removing it takes away their map.
 
 ## Where the name comes from
-"Focus" here is the computer term for the element that receives input. Wikipedia describes this meaning of focus in computing.
-The CSS :focus-visible selector, per MDN, applies when the browser decides a focus indicator is helpful, for example during keyboard use. The sources do not document who first called it a "state".
+"Focus" here is the computer term for the element that receives input.
+The CSS :focus-visible selector, per MDN, applies when the browser decides a focus indicator is helpful, for example during keyboard use.
 
 ## When prompting AI
 Ask for a visible `:focus-visible` style and test it using Tab and Shift+Tab. Choose an outline colour that stays visible against each background.

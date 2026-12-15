@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Placeholder"
     url: "https://en.wikipedia.org/wiki/Placeholder"
     supports: "general meaning of a placeholder as a stand-in symbol, text, or value used in computing and writing"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +31,7 @@ A placeholder is a stand-in value—such as `YOUR_API_KEY`, `example@example.com
 When building a form, template, or example, you often do not have the real user data or secret key yet. A stand-in lets you show the expected shape and format without hardcoding someone's private information. The trouble starts when temporary stand-ins blend in with real code and get deployed by mistake.
 
 ## Where the name comes from
-The word is a plain English compound of "place" and "holder": something that holds a place open for what comes later. Its earliest documented coinage is not traced in the cited sources.
+The word is a plain English compound of "place" and "holder": something that holds a place open for what comes later.
 
 ## When prompting AI
 Tell the AI whether placeholders are allowed. For production code, say "use environment variables from `.env.example`, with no hardcoded placeholder strings or mock data," and ask it to fail loudly at startup if a real value is missing.

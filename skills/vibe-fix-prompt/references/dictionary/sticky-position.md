@@ -20,7 +20,6 @@ sources:
   - title: "MDN: position"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
     supports: "Sticky elements are placed in normal flow, then offset relative to the nearest scrolling ancestor using top, right, bottom or left."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ Think of a name tag you stick to a wall once you walk past it. A sticky element 
 Long pages hide the controls the reader needs, such as a table header or a section title. A fixed bar always stays, but it covers content and leaves normal layout. Sticky solves this by staying in normal flow until the moment it would scroll away.
 
 ## Where the name comes from
-The word is plain English: the element "sticks" to the edge when scrolling reaches it. MDN uses the value name `sticky` and describes the behavior, but does not document who proposed the name.
+The word is plain English: the element "sticks" to the edge when scrolling reaches it.
 
 ## When prompting AI
 Give the edge and offset (`top: 0`) and name the scrolling container. Ask the AI to check that no ancestor has `overflow: hidden` or `auto`, which changes what the element sticks to. Add a z-index if it must stay above other content.

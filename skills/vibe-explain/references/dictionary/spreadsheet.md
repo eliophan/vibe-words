@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Spreadsheet"
     url: "https://en.wikipedia.org/wiki/Spreadsheet"
     supports: "definition as a computer application or electronic document for computation, organization, analysis, and storage of data in tabular cells, developed from paper accounting worksheets, and the older ledger use of “spread sheet”"
-status: reviewed
 updated: 2026-12-15
 ---
 

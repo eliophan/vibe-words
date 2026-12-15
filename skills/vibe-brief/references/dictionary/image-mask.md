@@ -13,7 +13,6 @@ sources:
   - title: "Hugging Face Diffusers inpainting guide"
     url: "https://huggingface.co/docs/diffusers/using-diffusers/inpaint"
     supports: "A mask selects the region to repaint"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ An instruction like “change the label” can leave its exact edge unclear. A m
 
 ## Where the name comes from
 
-"Mask" refers to covering or screening parts of the image during an operation. The source does not document the history of the term.
+"Mask" refers to covering or screening parts of the image during an operation.
 
 ## When prompting AI
 

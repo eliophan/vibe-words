@@ -15,7 +15,6 @@ sources:
   - title: "Wikipedia, Glossary of video game terms"
     url: "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms"
     supports: "Describes racing catch-up adjustments and the image of a stretched rubber band"
-status: reviewed
 updated: 2026-12-15
 ---
 

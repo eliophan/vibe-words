@@ -19,7 +19,6 @@ sources:
   - title: "GitHub REST API documentation, Using pagination"
     url: "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api"
     supports: "Pages are smaller groups of results, with links such as next and previous."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A long list can be read one page at a time, like a book. An API can return 50 ro
 The size of a result set can grow independently of what a user can read or a client can hold. Sending everything adds database work, network traffic, and memory use even when only the first few items are needed.
 
 ## Where the name comes from
-Pagination divides results into pages, like a book divides its text. The GitHub API uses links such as next and previous to move between pages. The naming history is not documented in the source.
+Pagination divides results into pages, like a book divides its text. The GitHub API uses links such as next and previous to move between pages.
 
 ## When prompting AI
 Give the page size and a stable sort order. Say whether the consumer needs numbered pages or a next-page cursor, and what should happen if rows change between requests.

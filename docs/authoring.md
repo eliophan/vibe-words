@@ -1,6 +1,6 @@
 # Writing a vibe-words entry
 
-Read this before writing or reviewing any entry. Every agent that drafts entries reads this same file.
+Read this before writing or editing any entry. Every agent that writes entries reads this same file.
 
 ## What vibe-words is
 
@@ -11,7 +11,7 @@ A word belongs on the learning path only if a vibe coder would put it in a promp
 
 - Everyone starts with `core`. Learners give the AI context, define the change and permissions, check the patch, debug with evidence, then learn to work with agent tools, protect boundaries, and save their work.
 - Then each learner takes the track for what they build: `web`, `backend`, `app`, `game`, `ai-image-video`, `ai-writing-marketing`, `ai-data-analysis`.
-- A track is a few collections with `path: { track: <track>, step: <n> }`. The learning path decides what the site teaches in order. The skills bundle every eligible entry, on a path or not.
+- A track is a few collections with `path: { track: <track>, step: <n> }`. The learning path decides what the site teaches in order. The skills bundle every entry, on a path or not.
 - Entries outside the path stay in `dictionary/` as reference. Move one onto the path by adding it to a path collection, not by copying it.
 - Keep the optional field tracks small, around 14 to 30 words. In Core, include a word when it helps the learner complete a step of the coding workflow.
 
@@ -43,17 +43,18 @@ Write in plain English, with short sentences and common words. The skills transl
 
 - `short_definition`: one sentence, at most 25 words. Do not use the term to define itself.
 - `example_prompt`: a prompt someone could paste into an AI today. It must contain the term or an alias. Be concrete: name files, numbers and the condition that shows the work is done.
-- `vague_phrases`: two or three things people actually type when they do not know the term. `vibe-fix-prompt`, `vibe-describe` and `vibe-coach` match against these.
+- `vague_phrases`: two or three things people actually type when they do not know the term. `vibe-fix-prompt`, `vibe-describe` and `vibe-word` search these.
 - `ai_mistake`: what an AI does wrong when the term is missing. Make it specific and plausible.
 - `sources`: real pages you opened. Add `supports:` to say which claim each one backs. Run `npm run sources` to confirm every URL answers.
 - `ipa`: only if you checked it. Otherwise leave it out or set `verified: false`.
-- `status: draft` until a different reviewer has checked the entry against its sources.
 
 ## Body sections, in this order
 
+Write the body for the reader: state what is true, and keep your research out of it. Sources belong in `sources`, so the body never mentions them or you (`npm run check` rejects "I opened", "the cited source" and "the sources do not say").
+
 1. `## Explanation`. What it means, in 2 to 5 sentences, with one everyday comparison (an elevator button, a desk, a smoke alarm).
 2. `## Why it exists`. The root problem. What goes wrong in the world without this idea, and why that problem appears at all. Go one level deeper than the symptom. "Tests fail randomly" is a symptom. "The test depends on timing it does not control" is the cause.
-3. `## Where the name comes from`. Where the word itself comes from: its parts, who coined it and when, or the image it borrows. Every fact here needs a source in `sources`. If no source explains the name, describe the plain meaning of its parts and say that the history is not documented. Never invent a coiner or a date.
+3. `## Where the name comes from`. Where the word itself comes from: its parts, who coined it and when, or the image it borrows. Every fact here needs a source in `sources`. If no source explains the name, describe the plain meaning of its parts and stop there. Never invent a coiner or a date.
 4. `## Example`. Optional. Short code or a concrete scenario.
 5. `## When prompting AI`. How saying this word changes what an AI does, and what to add next to it (numbers, names, constraints).
 
@@ -61,12 +62,12 @@ Write in plain English, with short sentences and common words. The skills transl
 
 - `npm run check` passes.
 - `npm run sources` passes.
-- After promoting or editing a reviewed entry, `npm run build` has rewritten `skills/*/references/` and the result is committed. `npm run check` fails until it is.
-- A different model or person has read the sources and agrees with the definition, the root cause and the origin. Only then is the entry promoted from `draft` to `reviewed`. Elio spot-checks before `verified`.
+- `npm run build` has rewritten `skills/*/references/` and the result is committed. `npm run check` fails until it is.
+- Someone other than the writer has opened the sources and agrees with the definition, the root cause and the origin.
 
-## Common review failures
+## Common faults
 
-The pilot review sent back all 12 first drafts. These were the repeated faults:
+The first 12 entries all came back with at least one of these:
 
 - The definition overclaims: "always", "forever", "only", or one subtype presented as the whole idea.
 - The origin states a coiner, date or image that no listed source supports, or calls a later use "the first".

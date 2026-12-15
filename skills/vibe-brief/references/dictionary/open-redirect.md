@@ -19,7 +19,6 @@ sources:
   - title: "OWASP Cheat Sheet Series: Unvalidated Redirects and Forwards"
     url: "https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html"
     supports: "possible when an app accepts untrusted input that decides the redirect URL; attackers can launch phishing and steal credentials; the link looks trustworthy because the server name matches; an approved destination ID is preferable to accepting arbitrary URLs; refers to CWE-601 on open redirects"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -32,7 +31,7 @@ Redirecting after login is useful, so apps take the destination from the URL. Th
 OWASP explains that attackers use it for phishing, and the link looks trustworthy because the server name is the real one. The page prefers an approved destination ID over accepting arbitrary URLs.
 
 ## Where the name comes from
-"Open" means anyone can choose the destination. The OWASP page uses the title "Unvalidated Redirects and Forwards" and the term "open redirect" in its references to CWE-601. It does not say who first used the shorter name.
+"Open" means anyone can choose the destination. The OWASP page uses the title "Unvalidated Redirects and Forwards" and the term "open redirect" in its references to CWE-601.
 
 ## When prompting AI
 Ask for redirect targets to be either relative paths on your own site or picked from a fixed list. Give examples to reject: `https://evil.example` and `//evil.example`.

@@ -5,7 +5,6 @@ summary: Set a goal and give the agent the project context it needs.
 level: beginner
 terms: [vibe-coding, prompt-llm, system-prompt, agents-md, token-llm, context-window, context-compaction]
 path: { track: core, step: 1 }
-status: reviewed
 updated: 2026-12-15
 ---
 

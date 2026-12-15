@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Smoke testing (software)"
     url: "https://en.wikipedia.org/wiki/Smoke_testing_(software)"
     supports: "definition; etymology from plumbing smoke leak tests and electronics hardware testing (Kaner, Bach, Pettichord: plug in a new board and check for smoke)"
-status: reviewed
 updated: 2026-12-15
 ---
 

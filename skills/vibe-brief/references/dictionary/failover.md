@@ -21,7 +21,6 @@ sources:
   - title: "PostgreSQL Documentation: Failover"
     url: "https://www.postgresql.org/docs/current/warm-standby-failover.html"
     supports: "promoting a standby server when the primary database server fails"
-status: reviewed
 updated: 2026-12-15
 ---
 

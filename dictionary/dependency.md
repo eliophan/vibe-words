@@ -22,7 +22,6 @@ sources:
   - title: "Wikipedia: Dependency hell"
     url: "https://en.wikipedia.org/wiki/Dependency_hell"
     supports: "explains software dependencies and how conflicting or deep dependency chains cause version problems"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -33,7 +32,7 @@ A dependency is any external package or library that your code relies on to work
 Reusing open-source packages lets small teams ship complex software quickly without reinventing parsers, HTTP clients, or UI primitives. Tracking every dependency explicitly in a manifest and lockfile ensures builds are reproducible and lets security scanners warn you when a package has a known vulnerability.
 
 ## Where the name comes from
-"Dependency" comes from the plain English word meaning something you rely on. In software engineering, it refers to one piece of code requiring another to compile or run; the cited sources do not record a single coiner.
+"Dependency" comes from the plain English word meaning something you rely on. In software engineering, it refers to one piece of code requiring another to compile or run.
 
 ## When prompting AI
 Tell the AI whether adding a new dependency is allowed ("use zero new dependencies" or "prefer built-in APIs"). When adding one, ask whether it belongs in runtime `dependencies` or `devDependencies`.

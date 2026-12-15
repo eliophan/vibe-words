@@ -19,7 +19,6 @@ sources:
   - title: "Claude Code Docs: How Claude remembers your project"
     url: "https://code.claude.com/docs/en/memory"
     supports: "Each session begins with a fresh context window."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A fresh chat starts a new conversation instead of resuming the old one. What car
 Long chats collect wrong turns, old errors and outdated plans. These stay in context and can steer the AI badly. They also use up space in the context window. Starting again removes the clutter, at the cost of re-explaining what matters.
 
 ## Where the name comes from
-"Fresh" means new and unused; "chat" is the conversation. The sources use "fresh session" and "fresh context window" and do not document "fresh chat" as a term.
+"Fresh" means new and unused; "chat" is the conversation.
 
 ## When prompting AI
 Before leaving a chat, ask for a short summary of the goal, decisions, files and next step. Paste it into the new chat. Keep lasting facts in a rules file.

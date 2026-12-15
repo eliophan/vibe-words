@@ -13,7 +13,6 @@ sources:
   - title: "Unity Manual, Audio Mixer Inspectors"
     url: "https://docs.unity.com/en-us/engine/6000.7/manual/audio/mixer/inspectors"
     supports: "Explains Duck Volume and reducing one mixer signal in response to another"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ The dialogue signal tells the mixer to lower the music, then the music returns w
 Both signals may sound clear alone but compete when they play together. A temporary level change helps the listener hear a foreground cue while retaining the rest of the mix.
 
 ## Where the name comes from
-The background level ducks, or dips, under the foreground sound. The history of the audio term is undocumented in the source.
+The background level ducks, or dips, under the foreground sound.
 
 ## When prompting AI
 Specify which signal triggers the dip, which group gets quieter, and the depth and timing of the change.

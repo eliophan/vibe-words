@@ -17,7 +17,6 @@ sources:
   - title: "Wikipedia: Dashboard (computing)"
     url: "https://en.wikipedia.org/wiki/Dashboard_(computing)"
     supports: "defines a computing dashboard as a GUI providing at-a-glance views of data relevant to an objective or process, and traces the name to the automobile instrument panel"
-status: reviewed
 updated: 2026-12-15
 ---
 

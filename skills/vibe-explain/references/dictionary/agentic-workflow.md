@@ -16,7 +16,6 @@ sources:
   - title: "Anthropic, Building effective agents"
     url: "https://www.anthropic.com/engineering/building-effective-agents"
     supports: "Anthropic calls both workflows and agents agentic systems; workflows run LLMs and tools through predefined code paths, while agents direct their own process and tool use; it advises the simplest solution that works."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ An agentic workflow uses a language model and tools across several steps. One st
 A task such as fixing code needs information from outside the model, including the files and the results of tests. A workflow passes those results to the next step so it can act on what happened.
 
 ## Where the name comes from
-“Agentic” refers to acting on a task, and a “workflow” is a sequence of steps. Anthropic groups workflows and agents under “agentic systems.” The history of this exact phrase is not documented in the article.
+“Agentic” refers to acting on a task, and a “workflow” is a sequence of steps. Anthropic groups workflows and agents under “agentic systems.”
 
 ## When prompting AI
 Spell out the steps, the tools allowed, the check after each step and the stop rule, such as a maximum number of rounds. Say where the AI must ask you before continuing. Start with the simplest version that works.

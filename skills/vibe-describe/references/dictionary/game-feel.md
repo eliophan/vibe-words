@@ -13,7 +13,6 @@ sources:
   - title: "Wikipedia, Game feel"
     url: "https://en.wikipedia.org/wiki/Game_feel"
     supports: "Discusses the player's tactile impression and the use of the term in Steve Swink's book Game Feel"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A jump can feel crisp when it starts promptly, follows a readable arc, and lands
 Players learn controls from the link between their input and the response. If timing, movement, and feedback disagree, a working action can still feel hard to predict or control.
 
 ## Where the name comes from
-Feel describes the player's immediate impression of the interaction. Steve Swink used Game Feel as the title of his book about designing that impression. The source documents that use, while it does not establish a first coinage.
+Feel describes the player's immediate impression of the interaction. Steve Swink used Game Feel as the title of his book about designing that impression.
 
 ## When prompting AI
 Name the interaction and the feeling you want from it. Give the AI numbers for timing or motion and a comparison that can be assessed in play.

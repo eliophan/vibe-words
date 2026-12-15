@@ -19,7 +19,6 @@ sources:
   - title: "Gemini CLI: CLI reference"
     url: "https://geminicli.com/docs/cli/cli-reference/"
     supports: "Documents --approval-mode=yolo, deprecates --yolo, and lists sandboxing as a separate option."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +30,7 @@ An interactive approval stops a run until someone responds. With many repeated c
 The risk is real: the AI can be wrong, or can follow a harmful instruction hidden in text it reads.
 
 ## Where the name comes from
-YOLO is slang for "you only live once". It is used in a joking way for doing something without caution. The Gemini CLI docs use "YOLO mode" as a setting name. The sources do not say who first used it for AI tools.
+YOLO is slang for "you only live once". It is used in a joking way for doing something without caution. The Gemini CLI docs use "YOLO mode" as a setting name.
 
 ## When prompting AI
 Check active sandbox and permission settings before deciding whether to use this mode. Name the test and the files in scope, and review the resulting changes.

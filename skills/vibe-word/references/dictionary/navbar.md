@@ -16,7 +16,6 @@ sources:
   - title: "Navbar — Bootstrap"
     url: "https://getbootstrap.com/docs/5.3/components/navbar/"
     supports: "Documents navigation bars with support for links, branding, and responsive collapse."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A navbar puts common destinations together, often at the top of a page. It is li
 A site grows harder to navigate as pages multiply. If every page offers a different set of links in a different position, users have to relearn how to move around.
 
 ## Where the name comes from
-Navbar shortens navigation bar. Navigation means finding a route, and bar describes the strip containing the controls. The source does not trace the term's history.
+Navbar shortens navigation bar. Navigation means finding a route, and bar describes the strip containing the controls.
 
 ## When prompting AI
 List the destinations and their order. Specify the current-page indicator and what happens when there is too little room for every label.

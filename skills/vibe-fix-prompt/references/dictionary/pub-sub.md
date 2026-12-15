@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Publish–subscribe pattern"
     url: "https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern"
     supports: "definition; sibling of the message queue paradigm; supported by JMS, Kafka and MQTT"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +33,6 @@ The root problem is that the sender must know the receivers. Pub/sub puts a topi
 
 ## Where the name comes from
 The name is the two actions: *publish* (make a message public, as a publisher releases a book) and *subscribe* (sign up to receive it, as for a magazine).
-The sources I opened do not document who first used the term, so its history is not given here.
 
 ## When prompting AI
 Name the topic, the message shape, and each subscriber, and state whether delivery is guaranteed.

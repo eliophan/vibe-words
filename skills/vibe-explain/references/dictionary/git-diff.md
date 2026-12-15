@@ -14,7 +14,6 @@ sources:
   - title: "Git, git diff"
     url: "https://git-scm.com/docs/git-diff"
     supports: "Showing changes between the working tree, index, and commits."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ A summary can omit edits that matter. Seeing the individual changes gives a revi
 
 ## Where the name comes from
 
-Diff shortens difference, the change between two versions. The source does not document the history of the term.
+Diff shortens difference, the change between two versions.
 
 ## When prompting AI
 

@@ -18,7 +18,6 @@ sources:
   - title: "Responsive web design — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design"
     supports: "Defines responsive web design, notes Ethan Marcotte coined 'responsive design' in 2010, and explains flexible layouts and media queries."
-status: reviewed
 updated: 2026-12-15
 ---
 

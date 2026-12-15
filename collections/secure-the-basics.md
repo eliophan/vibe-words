@@ -5,7 +5,6 @@ summary: Give the agent clear limits for input, credentials, and tool access.
 level: beginner
 terms: [least-privilege, secrets-out-of-code, environment-variable, validate-at-the-boundary, authentication, authorization, prompt-injection]
 path: { track: core, step: 6 }
-status: reviewed
 updated: 2026-12-15
 ---
 

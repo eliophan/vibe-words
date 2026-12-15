@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
 import { loadCollections } from "../../../tools/collections.ts"
 import { loadDictionary } from "../../../tools/dictionary.ts"
-import { TRACKS, type Status, type Track } from "../../../tools/schema.ts"
+import { TRACKS, type Track } from "../../../tools/schema.ts"
 import { SKILLS, type SkillCopy } from "../content/skills.ts"
 
 export type Term = {
@@ -10,7 +10,6 @@ export type Term = {
   term: string
   sense?: string
   definition: string
-  status: Status
   level: string
   topics: string[]
   // The entry's own fields, most common first. Not the same as a learning-path track.
@@ -58,7 +57,7 @@ export function loadCatalog() {
   const names: Record<string, string> = Object.fromEntries(dictionary.entries.map(({ concept: c }) => [c.slug, c.term]))
   const toTerm = (slug: string): Term => {
     const e = bySlug.get(slug)!
-    return { slug, term: e.term, sense: e.sense, definition: e.short_definition, status: e.status, level: e.level, topics: e.topics, areas: e.fields, aliases: e.aliases, vague: e.vague_phrases, example: e.example_prompt, mistake: e.ai_mistake,
+    return { slug, term: e.term, sense: e.sense, definition: e.short_definition, level: e.level, topics: e.topics, areas: e.fields, aliases: e.aliases, vague: e.vague_phrases, example: e.example_prompt, mistake: e.ai_mistake,
       related: e.related, confused: e.confused_with, sources: e.sources, updated: e.updated, ipa: e.ipa?.verified ? e.ipa.value : undefined,
       sections: Object.entries(sections.get(slug) ?? {}).map(([title, body]) => ({ title, body: body ?? "" })) }
   }

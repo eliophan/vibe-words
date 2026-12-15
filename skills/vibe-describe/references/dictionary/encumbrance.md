@@ -14,7 +14,6 @@ sources:
   - title: "Baldur's Gate 3 Wiki, Encumbered"
     url: "https://bg3.wiki/wiki/Encumbered_(Condition)"
     supports: "Documents a condition caused by carried weight that reduces movement speed and jump distance"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,7 +24,7 @@ A character can move more slowly when their inventory gets heavy. It is like wal
 Without a carried-load cost, a player can take everything without choosing between supplies and loot. A penalty gives capacity an effect even before the inventory reaches a hard limit.
 
 ## Where the name comes from
-To encumber is to burden. The game uses the word for the burden of carried items and its effects. The history of this game-specific sense is undocumented in the source.
+To encumber is to burden. The game uses the word for the burden of carried items and its effects.
 
 ## When prompting AI
 Give the AI the load units, thresholds, equipped-item rules, and exact penalties. Ask for checks when picking up, dropping, and loading a saved inventory.

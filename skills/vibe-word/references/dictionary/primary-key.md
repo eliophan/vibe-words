@@ -24,7 +24,6 @@ sources:
   - title: "PostgreSQL Documentation: Constraints"
     url: "https://www.postgresql.org/docs/current/ddl-constraints.html"
     supports: "primary key uniqueness and not-null enforcement in SQL"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -38,7 +37,7 @@ Without a guaranteed unique identifier, updating or deleting one row risks chang
 A primary key gives each row an unambiguous identifier.
 
 ## Where the name comes from
-A key is an identifier. Primary means it is the identifier chosen as the table's main key. The sources do not document who first used the term.
+A key is an identifier. Primary means it is the identifier chosen as the table's main key.
 
 ## Example
 ```sql

@@ -23,7 +23,6 @@ sources:
   - title: "Wikipedia: Fine-tuning (deep learning)"
     url: "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)"
     supports: "fine-tuning adapts a model trained for one task to a more specific task; a form of transfer learning; can reduce robustness"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -41,7 +40,6 @@ The trade-off is that it needs good data, and it can reduce how well the model h
 ## Where the name comes from
 "Fine" means small and precise, and "tuning" means adjusting, as when you tune an instrument.
 So fine-tuning is making small adjustments to something that already exists.
-The sources used here do not document who first used the term for neural networks.
 
 ## When prompting AI
 Ask first whether a prompt, examples or retrieval would solve it.

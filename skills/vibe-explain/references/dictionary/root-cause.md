@@ -16,7 +16,6 @@ sources:
   - title: "Google SRE book: Postmortem culture"
     url: https://sre.google/sre-book/postmortem-culture/
     supports: "Postmortems look for contributing causes and preventive actions. More than one cause may contribute to a failure."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ Different problems can produce the same error. Acting on the message alone can h
 
 ## Where the name comes from
 
-Root is a familiar image for something beneath what we can see. Cause means what contributes to an outcome. The source does not document the history of the phrase.
+Root is a familiar image for something beneath what we can see. Cause means what contributes to an outcome.
 
 ## When prompting AI
 

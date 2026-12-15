@@ -15,7 +15,6 @@ sources:
   - title: "Introduction to CSS layout — MDN"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Introduction"
     supports: "Explains how CSS positions page elements relative to one another, their containers, and the viewport."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +25,7 @@ Layout decides how a screen's parts sit together. A page can place its filters b
 Content has to share limited space. A clear arrangement keeps related pieces close and leaves enough room for the reader to find and use them.
 
 ## Where the name comes from
-The words lay out mean to arrange things in a space. In this use, layout is the resulting arrangement. The source does not trace the history of the term.
+The words lay out mean to arrange things in a space. In this use, layout is the resulting arrangement.
 
 ## When prompting AI
 Name the parts and where they should go. Give the sizes or conditions under which the arrangement should change.

@@ -20,7 +20,6 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Motion blur as a style cue"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +33,7 @@ A frame can register light from several positions while something moves. Those p
 
 ## Where the name comes from
 
-Motion is the movement, and blur is the loss of a sharp edge. The sources show the effect without dating the name.
+Motion is the movement, and blur is the loss of a sharp edge.
 
 ## When prompting AI
 

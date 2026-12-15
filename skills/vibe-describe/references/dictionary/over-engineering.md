@@ -16,7 +16,6 @@ sources:
   - title: "Wikipedia, Overengineering"
     url: "https://en.wikipedia.org/wiki/Overengineering"
     supports: "Describes solutions made more complex than necessary for their purpose."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ Over-engineering adds more design than the problem needs. It is like buying an i
 Future needs are uncertain, so a team can spend real effort on flexibility that never gets used. That effort can make the current solution harder to understand even before any future use appears.
 
 ## Where the name comes from
-Over- means beyond what is needed, and engineering refers to designing the solution. The cited source describes the practice and does not document the word's history.
+Over- means beyond what is needed, and engineering refers to designing the solution.
 
 ## When prompting AI
 Give the actual requirements and the cases that must keep working. Name the added layers that appear unnecessary and ask the AI to verify callers before removing them.

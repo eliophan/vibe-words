@@ -18,7 +18,7 @@ Stop the guessing loop. Gather evidence, then write one clear bug report for the
    - **Evidence:** console output, server logs, a stack trace, a screenshot, or the failing test output. Ask the user to paste it, not to describe it.
    - **Environment:** browser or device, and what changed just before it broke, if they know.
 2. If the AI has already tried fixes, list them and what each one did. This stops the agent from repeating them.
-3. Read `references/index.md` and open the entries that fit, such as reproduce, minimal reproduction, stack trace, regression, flaky test, and root cause. Use their "When prompting AI" sections.
+3. Search `references/index.md` for the terms that fit (grep, case-insensitive; the file is too large to read whole) and open their entries, such as reproduce, minimal reproduction, stack trace, regression, flaky test, and root cause. Use their "When prompting AI" sections.
 4. Write the report. Keep the user's evidence exact: copy error messages and logs as given. Never invent a log line, a cause, or a file name. A suspected cause goes under Hypothesis, marked as a guess.
 
 ## The report

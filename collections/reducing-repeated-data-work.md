@@ -4,7 +4,6 @@ slug: reducing-repeated-data-work
 summary: "Keep data requests small, reuse connections and results, and control when copies can be served."
 level: intermediate
 terms: ["pagination", "n-plus-one-query", "connection-pooling", "caching", "cache-invalidation", "cdn"]
-status: reviewed
 updated: 2026-12-15
 ---
 

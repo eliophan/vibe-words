@@ -13,7 +13,6 @@ sources:
   - title: "Riot Games, Peeking into VALORANT's Netcode"
     url: "https://www.riotgames.com/en/news/peeking-valorants-netcode"
     supports: "Discusses simulation time steps and how 128-tick servers affect network gameplay"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +23,7 @@ A 60 Hz server aims to run 60 steps of game logic every second. It is like using
 A multiplayer server needs a common cadence for advancing positions and checking actions. Larger intervals delay some decisions, while smaller intervals require more simulation work per second.
 
 ## Where the name comes from
-A tick is one step of the simulation. The rate counts those steps over time. The history of the phrase is undocumented in the source.
+A tick is one step of the simulation. The rate counts those steps over time.
 
 ## When prompting AI
 Specify the intended simulation rate, the CPU budget, and the separate snapshot or packet rates if they differ. Measure actual server step timing under load.

@@ -19,7 +19,6 @@ sources:
   - title: "Wikipedia: Theme (computing)"
     url: "https://en.wikipedia.org/wiki/Theme_(computing)"
     supports: "defines a computing theme as a preset package of graphical appearance details—such as colors and shapes for controls—used to customize software look and feel"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ In software, a theme is a coordinated bundle of visual choices—colors, fonts, 
 Hardcoding colors and font sizes inside every component makes an app drift visually as it grows and turns dark mode or white-label branding into a massive find-and-replace chore. Centralizing visual choices into a theme keeps every screen consistent and easy to restyle.
 
 ## Where the name comes from
-"Theme" comes from the general English word for a unifying motif or consistent style. Wikipedia documents its computing sense as a preset graphical appearance package; the cited article does not document the first software product to use the term.
+"Theme" comes from the general English word for a unifying motif or consistent style. Wikipedia documents its computing sense as a preset graphical appearance package.
 
 ## When prompting AI
 Point the AI to your theme file or CSS custom properties (`--bg`, `--fg`, `--accent`) and instruct it never to hardcode raw hex colors in components. If you support light and dark themes, ask it to check contrast ratios in both modes.

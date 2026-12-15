@@ -19,7 +19,6 @@ sources:
   - title: "MDN, HTTP caching"
     url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching"
     supports: "How an HTTP cache stores and reuses a response, and the distinction between fresh and stale responses."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A value can change in the original store while an older copy stays in the cache.
 The cache and the data it copies are separate stores. Updating one does not update the other, and a cached answer can stay wrong until it expires or gets checked. Invalidation gives the system a way to act when the change happens.
 
 ## Where the name comes from
-A cache holds a reusable copy. To invalidate the copy is to withdraw permission to reuse it as-is. RFC 9111 uses the term for removing a stored response or marking it for validation. The naming history is not documented there.
+A cache holds a reusable copy. To invalidate the copy is to withdraw permission to reuse it as-is. RFC 9111 uses the term for removing a stored response or marking it for validation.
 
 ## When prompting AI
 Name the successful write that triggers invalidation and all cached keys affected by it. Say what the next read must return and whether brief staleness is acceptable.

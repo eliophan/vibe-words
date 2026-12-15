@@ -21,7 +21,6 @@ sources:
   - title: "Apache Spark documentation: DataFrame"
     url: "https://spark.apache.org/docs/latest/api/python/reference/pyspark.sql/api/pyspark.sql.DataFrame.html"
     supports: "defines Spark DataFrame as a distributed collection grouped into named columns"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -37,7 +36,6 @@ Check the types after loading because a date or number can still be read as text
 
 ## Where the name comes from
 "Data" names the values and "frame" describes the structure that holds them in rows and columns.
-The history of the name is undocumented in these sources.
 
 ## Example
 ```python

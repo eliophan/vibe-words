@@ -5,7 +5,6 @@ summary: Database words that help an AI design tables and queries that hold up.
 level: beginner
 terms: [schema, migration, primary-key, foreign-key, database-index, transaction, orm, n-plus-one-query]
 path: { track: backend, step: 1 }
-status: reviewed
 updated: 2026-12-15
 ---
 

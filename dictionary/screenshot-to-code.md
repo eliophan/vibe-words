@@ -16,7 +16,6 @@ sources:
   - title: "GitHub: abi/screenshot-to-code"
     url: "https://github.com/abi/screenshot-to-code"
     supports: "A project that converts screenshots, mockups and designs into code (HTML, Tailwind, React, Vue) using AI."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ Describing a layout in words is slow and loses detail. A picture carries the lay
 One picture leaves gaps such as interactions and how the layout changes at other screen widths. Give those details in the prompt.
 
 ## Where the name comes from
-The name states the direction of the conversion: from screenshot to code. The cited repository uses the name for its project. It does not say whether it coined the phrase.
+The name states the direction of the conversion: from screenshot to code. The open-source project of the same name uses it.
 
 ## When prompting AI
 Name the framework and styling system. Say what the picture cannot show: breakpoints, states, real data. Check the result against the image and in a browser.

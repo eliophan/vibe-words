@@ -27,7 +27,6 @@ sources:
   - title: "Microsoft archive blog (dross): Happy 10th birthday Cross-Site Scripting! (2009-12-15)"
     url: "https://learn.microsoft.com/en-ca/archive/blogs/dross/happy-10th-birthday-cross-site-scripting"
     supports: "a small group of Microsoft security engineers settled on the name Cross Site Scripting in January 2000"
-status: reviewed
 updated: 2026-12-15
 ---
 

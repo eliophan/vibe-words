@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: CAP theorem"
     url: "https://en.wikipedia.org/wiki/CAP_theorem"
     supports: "definition of CAP consistency, availability, and partition tolerance; Brewer's 1999 paper with Armando Fox, 2000 PODC conjecture, and Gilbert and Lynch's 2002 proof"
-status: reviewed
 updated: 2026-12-15
 ---
 

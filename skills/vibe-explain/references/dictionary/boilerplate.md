@@ -21,7 +21,6 @@ sources:
   - title: "Wikipedia: Boilerplate text"
     url: "https://en.wikipedia.org/wiki/Boilerplate_text"
     supports: "etymology from rolled steel boiler plates applied to syndicated metal printing plates"
-status: reviewed
 updated: 2026-12-15
 ---
 

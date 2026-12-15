@@ -21,7 +21,6 @@ sources:
   - title: "Semantic Versioning 2.0.0"
     url: "https://semver.org/"
     supports: "An incompatible change to the public API requires a major version increase after 1.0.0"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -35,7 +34,6 @@ The root problem is that providers and users change on different schedules. Nami
 
 ## Where the name comes from
 The image is plain: something that worked now *breaks*. Wikipedia describes changing a system in a way that does not allow backward compatibility as "breaking" backward compatibility, and notes it usually brings costs.
-The sources I opened do not document who first used the exact phrase "breaking change".
 
 ## When prompting AI
 Ask the AI to list possible breaking changes before editing, and set rules: "do not remove or rename public fields".

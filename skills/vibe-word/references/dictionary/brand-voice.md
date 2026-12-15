@@ -24,7 +24,6 @@ sources:
   - title: "HubSpot: Craft your best brand voice"
     url: "https://blog.hubspot.com/marketing/brand-voice"
     supports: "brand voice as a company's personality and values expressed across communications to build trust"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -40,7 +39,7 @@ Defining the voice gives every writer and prompt the same personality targets an
 
 ## Where the name comes from
 The phrase combines "brand" (the identity of a product or company) with "voice" (the distinctive way a person speaks or writes).
-It borrows the metaphor of a human speaking voice that stays recognizable across conversations; the exact origin of the marketing phrase is not documented in the sources cited here.
+It borrows the metaphor of a human speaking voice that stays recognizable across conversations.
 
 ## Example
 Mailchimp's public guide describes its voice as plainspoken, genuine, and dryly humorous—preferring clarity over hype and avoiding fluffy metaphors.

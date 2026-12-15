@@ -22,7 +22,6 @@ sources:
   - title: "MDN Web Docs: Subresource Integrity implementation"
     url: "https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/SRI"
     supports: "examples of script tags with integrity (sha384) and crossorigin=anonymous attributes; how to generate a hash with openssl"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -35,7 +34,7 @@ Loading a script from another host means trusting that host forever. If an attac
 MDN names this a supply chain attack. SRI turns "trust the host" into "trust this exact file".
 
 ## Where the name comes from
-A "subresource" is a file a page loads in addition to the page itself, such as a script or stylesheet. "Integrity" means the file is unchanged. The MDN pages use the name; they do not say who proposed it.
+A "subresource" is a file a page loads in addition to the page itself, such as a script or stylesheet. "Integrity" means the file is unchanged.
 
 ## When prompting AI
 Ask for exact version URLs, never "latest", plus the `integrity` and `crossorigin` attributes. Remind the AI that a hash must be regenerated when you change the version.

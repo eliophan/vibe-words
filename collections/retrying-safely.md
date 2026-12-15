@@ -4,7 +4,6 @@ slug: retrying-safely
 summary: How to repeat a request safely and avoid overloading a server.
 level: intermediate
 terms: [idempotent, exponential-backoff, race-condition]
-status: reviewed
 updated: 2026-12-15
 ---
 

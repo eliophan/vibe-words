@@ -17,7 +17,6 @@ sources:
   - title: "Linux manual, socket"
     url: "https://man7.org/linux/man-pages/man2/socket.2.html"
     supports: "A socket as an endpoint for communication."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +27,7 @@ After they open a WebSocket connection, a client and server can each send messag
 With ordinary polling, a server has to wait for the next request to report new information. Frequent polls increase traffic, while slow polls delay updates. A persistent two-way connection lets either side send an update when there is something new.
 
 ## Where the name comes from
-*Web* describes its use between web clients and servers. A *socket* is an endpoint for network communication. RFC 6455 describes the opening handshake and the two-way connection. It does not document the history of the name.
+*Web* describes its use between web clients and servers. A *socket* is an endpoint for network communication. RFC 6455 describes the opening handshake and the two-way connection.
 
 ## When prompting AI
 Specify the message shapes, how to detect a dropped connection, and what should happen to messages during reconnect.

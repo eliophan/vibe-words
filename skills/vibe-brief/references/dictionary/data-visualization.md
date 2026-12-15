@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Data and information visualization"
     url: "https://en.wikipedia.org/wiki/Data_and_information_visualization"
     supports: "definition as designing and creating graphic or visual representations of quantitative and qualitative data to help an audience explore, understand, and spot patterns, trends, and relationships"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,7 @@ Visual encoding lets people inspect the shape of the data before drawing conclus
 ## Where the name comes from
 
 The phrase pairs "data" with "visualization" (making something visible to the eye).
-It is commonly shortened to "data viz"; the cited source does not document when the phrase was first coined.
+It is commonly shortened to "data viz".
 
 ## When prompting AI
 

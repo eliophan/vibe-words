@@ -21,7 +21,6 @@ sources:
   - title: "NVIDIA NeMo Guardrails: Overview"
     url: "https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/overview"
     supports: "a library for programmable safety and security controls on LLM and agentic applications, with input and output checks"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -39,7 +38,6 @@ External checks, whether ordinary code rules or separate safety classifiers, do 
 ## Where the name comes from
 A guard rail is a physical barrier along a road or stair that stops people from reaching a dangerous edge, as Wikipedia describes.
 The AI term borrows this image: a boundary that prevents going somewhere dangerous without stopping normal movement.
-The sources used here do not document who first applied it to AI.
 
 ## When prompting AI
 List each limit as a testable rule: which commands, which paths, which words.

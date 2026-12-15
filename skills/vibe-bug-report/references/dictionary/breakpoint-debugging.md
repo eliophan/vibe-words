@@ -25,7 +25,6 @@ sources:
   - title: "Wikipedia: Debugging"
     url: "https://en.wikipedia.org/wiki/Debugging"
     supports: "interactive debugging pauses execution to inspect state"
-status: reviewed
 updated: 2026-12-16
 ---
 
@@ -39,7 +38,6 @@ Pausing freezes the real state at the moment of the problem, so you can ask new 
 
 ## Where the name comes from
 A breakpoint is a point where the program breaks, meaning it stops, in its run.
-The cited sources describe what breakpoints do but do not trace where the word came from.
 
 ## When prompting AI
 Name the file, line and the variable you want inspected, and say which tool to use, such as Chrome DevTools or a Node inspector. Ask for the values at the pause, not a guess.

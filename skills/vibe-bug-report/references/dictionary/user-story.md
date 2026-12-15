@@ -16,7 +16,6 @@ sources:
   - title: "Atlassian, User stories"
     url: "https://www.atlassian.com/agile/project-management/user-stories"
     supports: "Defines user stories and describes the role, goal, and benefit format."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A user story describes a need from the person's point of view. It is like saying
 Feature lists tend to name screens and controls. When the reason for a feature is missing, a team can build every item on the list and still miss the user's goal.
 
 ## Where the name comes from
-User names the person with the need, and story means a short account of what they want and why. The cited source does not document the phrase's history.
+User names the person with the need, and story means a short account of what they want and why.
 
 ## When prompting AI
 Give the role, the action they want to take, and the benefit. Ask for separate acceptance criteria if you also need a way to check the result.

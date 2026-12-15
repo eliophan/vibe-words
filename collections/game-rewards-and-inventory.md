@@ -4,7 +4,6 @@ slug: game-rewards-and-inventory
 summary: "How item quality, random rewards, and resource limits shape what players earn and keep."
 level: intermediate
 terms: ["loot-gradient", "variable-ratio-rewards", "pity-timer", "encumbrance", "economy-sink", "duping"]
-status: reviewed
 updated: 2026-12-15
 ---
 

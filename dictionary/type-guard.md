@@ -16,7 +16,6 @@ sources:
   - title: "TypeScript Handbook, Narrowing"
     url: "https://www.typescriptlang.org/docs/handbook/2/narrowing.html"
     supports: "Built-in guards and user-defined predicates used to narrow types."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -27,7 +26,7 @@ A type guard checks a property of a runtime value and gives TypeScript evidence 
 An input can have more than one possible shape where it enters a function. Using a shape-specific property before checking the value can crash, and guessing the type bypasses the check. A guard connects a real runtime test to what TypeScript will allow next.
 
 ## Where the name comes from
-*Type* names the property being checked, and *guard* describes the condition protecting a branch of code. The handbook describes guard expressions and predicates. The history of the label is not documented there.
+*Type* names the property being checked, and *guard* describes the condition protecting a branch of code.
 
 ## When prompting AI
 Describe every condition the function must verify and include a malformed input that it must reject.

@@ -18,7 +18,6 @@ sources:
   - title: "Wikipedia: Performance indicator"
     url: "https://en.wikipedia.org/wiki/Performance_indicator"
     supports: "definition of a performance indicator or key performance indicator (KPI) as a performance measurement used to evaluate success in achieving defined objectives"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -37,7 +36,6 @@ Picking a small set of KPIs ties daily decisions to a shared definition of succe
 ## Where the name comes from
 
 KPI is an initialism for "key performance indicator": a measurement ("indicator") of how well work is doing ("performance") that matters most ("key").
-The cited source does not document who coined the phrase or when it first appeared.
 
 ## When prompting AI
 

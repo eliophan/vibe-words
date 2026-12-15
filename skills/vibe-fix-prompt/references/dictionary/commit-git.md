@@ -19,7 +19,6 @@ sources:
   - title: "Pro Git on branches"
     url: "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell"
     supports: "A commit stores a pointer to a snapshot of the staged content, the author, the message, and its parent commits."
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -30,7 +29,7 @@ A Git commit stores a snapshot of the staged content. It is like filing a dated 
 Working files change each time someone saves them. The files alone lose earlier states and the reasons behind them. A commit records a selected state so the team can compare it with earlier work and refer to it by ID.
 
 ## Where the name comes from
-To commit something to a record is to put it on record. The Git command does that for the staged state of a project. The cited documentation does not give a naming history for this usage.
+To commit something to a record is to put it on record. The Git command does that for the staged state of a project.
 
 ## When prompting AI
 Name the files to stage, the checks to run, and the scope of the message. Give the AI a clear boundary around any unrelated edits.

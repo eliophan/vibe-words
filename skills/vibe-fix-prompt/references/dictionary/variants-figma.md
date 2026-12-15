@@ -18,7 +18,6 @@ sources:
   - title: "Figma Help: Create and use variants"
     url: "https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants"
     supports: "defines variants as a way to group similar components with slight differences—like button states, sizes, and modes—into one container with properties and values"
-status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +28,7 @@ Variants are the different versions of a single UI component—such as a button'
 Real interfaces need small visual and behavioral variations of the same building block across many screens. Treating every combination as an independent component multiplies maintenance work and causes styles to drift out of sync.
 
 ## Where the name comes from
-"Variant" is an everyday English word for a slightly different form of the same thing. Figma Help uses it for grouped component versions with configurable properties; the cited source does not document the term's wider history in UI engineering.
+"Variant" is an everyday English word for a slightly different form of the same thing. Figma Help uses it for grouped component versions with configurable properties.
 
 ## When prompting AI
 List every variant axis and its allowed values—for example, `variant: "primary" | "secondary" | "destructive"` and `size: "sm" | "md" | "lg"`—plus the default value. This guides the AI to build one reusable component with strict types instead of copy-pasted lookalikes.

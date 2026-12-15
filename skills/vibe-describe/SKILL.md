@@ -12,7 +12,7 @@ Help the user say what they see. Turn a vague impression of a screen into named 
 
 0. Note the language the user wrote in. Every sentence you write is in that language. Design terms and the prompt stay in English.
 1. Look at what the user gave you: a screenshot, a URL, code, or only words. If you can see the screen, describe what you actually observe. If you only have words, say that your diagnosis is a guess until you see the screen, and ask for a screenshot when it would change the answer.
-2. Read `references/index.md`. Match the user's feeling words against the `vague:` phrases, then read the entries for the likely causes. Common causes: visual hierarchy, spacing and whitespace, alignment, contrast, color palette, typography, consistency, density, and motion.
+2. Think of the design terms that could explain the feeling, then search `references/index.md` for them (grep, case-insensitive; the file is too large to read whole) and read the entries for the likely causes. To match the user's own phrase, search `references/dictionary/` for it: entries list the vague phrases people use. Common causes: visual hierarchy, spacing and whitespace, alignment, contrast, color palette, typography, consistency, density, and motion.
 3. For each likely cause, name the design term, point to where you see it on the screen (or where it is likely, if you cannot see), and give one change that would test it.
 4. Write a prompt the user can give their coding agent. Name the properties to change, not exact values, unless the user or their design system already gave the values. Mark anything you guessed.
 

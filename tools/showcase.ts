@@ -14,7 +14,7 @@ const run = promisify(execFile);
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const casesFile = join(root, 'evals', 'showcase.json');
 const outFile = join(root, 'site', 'src', 'content', 'showcase.json');
-const skillsDir = join(root, '.cache', 'drafts', 'skills');
+const skillsDir = join(root, 'skills');
 
 function fixture(withSkills: boolean): string {
   const dir = mkdtempSync(join(tmpdir(), 'vw-showcase-'));
