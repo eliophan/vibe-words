@@ -61,6 +61,7 @@ Write in plain English, with short sentences and common words. The skills transl
 
 - `npm run check` passes.
 - `npm run sources` passes.
+- After promoting or editing a reviewed entry, `npm run build` has rewritten `skills/*/references/` and the result is committed. `npm run check` fails until it is.
 - A different model or person has read the sources and agrees with the definition, the root cause and the origin. Only then is the entry promoted from `draft` to `reviewed`. Elio spot-checks before `verified`.
 
 ## Common review failures

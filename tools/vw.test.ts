@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, test } from 'node:test';
-import { renderIndex, renderLlmsTxt, selectCollections, selectEntries } from './build.ts';
+import { build, checkBundle, RELEASE_STATUS, renderIndex, renderLlmsTxt, selectCollections, selectEntries } from './build.ts';
 import { checkCollections, loadCollections, parseCollection, type CollectionFile } from './collections.ts';
 import { checkEntries, loadDictionary, parseEntry, type Entry } from './dictionary.ts';
 import { coverage, parseNotebook } from './seed.ts';
@@ -189,10 +189,26 @@ describe('the real dictionary', () => {
 describe('vw build', () => {
   const pathSet = (overrides: Overrides = {}) => collectionFile({ terms: ['retry', 'retry-storm'], status: 'verified', path: { track: 'core', step: 1 }, ...overrides });
 
-  test('a release build ships only verified entries', () => {
+  test('a release build ships reviewed and verified entries, never drafts', () => {
     const draft = entry(FILE);
-    const verified = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'verified' });
-    assert.deepEqual(selectEntries([draft, verified], 'verified').map((e) => e.concept.slug), ['retry']);
+    const reviewed = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'reviewed' });
+    const verified = entry('backoff.md', { term: 'backoff', slug: 'backoff', example_prompt: 'Back off.', status: 'verified' });
+    assert.deepEqual(selectEntries([draft, reviewed, verified], RELEASE_STATUS).map((e) => e.concept.slug), ['backoff', 'retry']);
+  });
+
+  test('the bundle check passes after a release build and fails once an entry changes', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'vw-bundle-'));
+    const paths = { root: dir, dictionary: join(dir, 'dictionary'), collections: join(dir, 'collections'), skills: join(dir, 'skills') };
+    mkdirSync(paths.dictionary);
+    mkdirSync(join(paths.skills, 'vibe-word'), { recursive: true });
+    writeFileSync(join(paths.skills, 'vibe-word', 'SKILL.md'), '---\nname: vibe-word\ndescription: d\n---\n');
+    writeFileSync(join(paths.dictionary, FILE), 'entry text');
+    const shipped = [entry(FILE, { status: 'reviewed' })];
+    assert.match(checkBundle(paths, shipped, []).join(), /out of date/);
+    build(paths, shipped, [], RELEASE_STATUS);
+    assert.deepEqual(checkBundle(paths, shipped, []), []);
+    writeFileSync(join(paths.dictionary, FILE), 'edited entry text');
+    assert.match(checkBundle(paths, shipped, []).join(), /skills\/vibe-word\/references: out of date/);
   });
 
   test('entries on no learning path ship too', () => {

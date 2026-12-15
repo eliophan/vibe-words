@@ -1,4 +1,4 @@
-import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { CollectionFile } from './collections.ts';
 import type { Entry } from './dictionary.ts';
@@ -6,7 +6,14 @@ import { COLLECTION_SIZE, FIELDS, STATUS_RANK, TRACKS, type Collection, type Sta
 
 const REPO_URL = 'https://github.com/eliophan/vibe-words/blob/main';
 
-export type BuildPaths = { root: string; dictionary: string; collections: string; skills: string; dist: string; fallback: string };
+// `dist` unset means a release build: each skill's references/ is written into the skill folder itself and committed,
+// so `npx skills add eliophan/vibe-words` installs skills that already carry the dictionary.
+export type BuildPaths = { root: string; dictionary: string; collections: string; skills: string; dist?: string; fallback?: string };
+
+// What a release ships: every entry a second reader has reviewed.
+export const RELEASE_STATUS: Status = 'reviewed';
+
+const CONTENT_LICENSE = 'Dictionary text: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from https://github.com/eliophan/vibe-words';
 
 const trackOrder = (c: Collection) => (c.path ? TRACKS.indexOf(c.path.track) : TRACKS.length);
 
@@ -36,6 +43,7 @@ export function renderIndex(entries: Entry[], collections: Collection[], minStat
     '# vibe-words index',
     '',
     `${entries.length} concepts. One line each: term, fields, topics, level, review status, aliases, vague phrases, short definition, file.`,
+    CONTENT_LICENSE,
     'Search this file first. Open a concept file only when you need its full entry.',
     'When several lines share a term, they are different meanings. Pick by context, or ask the user which one they mean.',
   ];
@@ -107,30 +115,52 @@ export function checkSkills(skillsDir: string): string[] {
   return problems;
 }
 
+const skillNames = (skillsDir: string) =>
+  readdirSync(skillsDir, { withFileTypes: true }).filter((d) => d.isDirectory() && !d.name.startsWith('_')).map((d) => d.name).sort();
+
 export function build(paths: BuildPaths, entries: Entry[], collectionFiles: CollectionFile[], minStatus: Status) {
   const selected = selectEntries(entries, minStatus);
   const collections = selectCollections(collectionFiles, selected, minStatus);
   const index = renderIndex(selected, collections, minStatus);
 
-  rmSync(paths.dist, { recursive: true, force: true });
-  const skillNames = readdirSync(paths.skills, { withFileTypes: true })
-    .filter((d) => d.isDirectory() && !d.name.startsWith('_'))
-    .map((d) => d.name)
-    .sort();
-  for (const name of skillNames) {
-    const out = join(paths.dist, 'skills', name);
-    cpSync(join(paths.skills, name), out, { recursive: true });
+  if (paths.dist) rmSync(paths.dist, { recursive: true, force: true });
+  const names = skillNames(paths.skills);
+  for (const name of names) {
+    const out = paths.dist ? join(paths.dist, 'skills', name) : join(paths.skills, name);
+    if (paths.dist) cpSync(join(paths.skills, name), out, { recursive: true });
     const refs = join(out, 'references');
-    mkdirSync(refs, { recursive: true });
-    writeFileSync(join(refs, 'index.md'), index);
+    rmSync(refs, { recursive: true, force: true });
     mkdirSync(join(refs, 'dictionary'), { recursive: true });
+    writeFileSync(join(refs, 'index.md'), index);
     for (const { file } of selected) cpSync(join(paths.dictionary, file), join(refs, 'dictionary', file));
   }
 
-  mkdirSync(paths.fallback, { recursive: true });
-  writeFileSync(join(paths.fallback, 'llms.txt'), renderLlmsTxt(selected, collections));
-  const full = selected.map(({ file }) => `<!-- dictionary/${file} -->\n${readFileSync(join(paths.dictionary, file), 'utf8').trim()}\n`);
-  writeFileSync(join(paths.fallback, 'llms-full.txt'), `# vibe-words, full dictionary\n\n${full.join('\n')}`);
+  if (paths.fallback) {
+    mkdirSync(paths.fallback, { recursive: true });
+    writeFileSync(join(paths.fallback, 'llms.txt'), renderLlmsTxt(selected, collections));
+    writeFileSync(join(paths.fallback, 'llms-full.txt'), renderLlmsFull(paths.dictionary, selected));
+  }
 
-  return { skills: skillNames, entries: selected.length, collections: collections.length };
+  return { skills: names, entries: selected.length, collections: collections.length };
+}
+
+export function renderLlmsFull(dictionaryDir: string, entries: Entry[]): string {
+  const full = entries.map(({ file }) => `<!-- dictionary/${file} -->\n${readFileSync(join(dictionaryDir, file), 'utf8').trim()}\n`);
+  return `# vibe-words, full dictionary\n\n${CONTENT_LICENSE}\n\n${full.join('\n')}`;
+}
+
+// The committed references/ in each skill must match what a release build would write now.
+export function checkBundle(paths: BuildPaths, entries: Entry[], collectionFiles: CollectionFile[]): string[] {
+  const selected = selectEntries(entries, RELEASE_STATUS);
+  const index = renderIndex(selected, selectCollections(collectionFiles, selected, RELEASE_STATUS), RELEASE_STATUS);
+  const wanted = new Map(selected.map(({ file }) => [file, readFileSync(join(paths.dictionary, file), 'utf8')]));
+  const problems: string[] = [];
+  for (const name of skillNames(paths.skills)) {
+    const refs = join(paths.skills, name, 'references');
+    const stale = () => problems.push(`skills/${name}/references: out of date. Run npm run build and commit the result.`);
+    if (!existsSync(join(refs, 'index.md')) || readFileSync(join(refs, 'index.md'), 'utf8') !== index) { stale(); continue; }
+    const shipped = existsSync(join(refs, 'dictionary')) ? readdirSync(join(refs, 'dictionary')) : [];
+    if (shipped.length !== wanted.size || shipped.some((file) => wanted.get(file) !== readFileSync(join(refs, 'dictionary', file), 'utf8'))) stale();
+  }
+  return problems;
 }

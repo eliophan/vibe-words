@@ -8,24 +8,34 @@ export const routeHref = (route: string) => (route === "overview" || !route ? `$
 
 export const routeFromPath = (path: string) => path.slice(BASE.length).replace(/^\/+|\/+$/g, "") || "overview"
 
-const PAGE_TITLES: Record<string, string> = {
-  overview: "", start: "Quick start", elsewhere: "Other skill sets", phrasebook: "Phrasebook", "mixed-up": "Mixed-up words", sentences: "Prompt sentences",
+export const SITE_DESCRIPTION = "An English dictionary and seven skills for building software with AI coding agents."
+
+const PAGES: Record<string, [title: string, description: string]> = {
+  overview: ["", SITE_DESCRIPTION],
+  start: ["Quick start", "Install the vibe-words skills and use them on a real task with your AI coding agent."],
+  elsewhere: ["Other skill sets", "Skill sets and workflows for AI coding agents that are worth knowing, with install commands."],
+  phrasebook: ["Phrasebook", "What you would say, and the precise word that says it, for prompting AI coding agents."],
+  "mixed-up": ["Mixed-up words", "Pairs of technical words that are easy to confuse, and the one thing that tells them apart."],
+  sentences: ["Prompt sentences", "Short sentences that steer an AI coding agent, grouped by when to say them."],
 }
 
-// Every route the site serves, with its page title.
-export function routesOf(catalog: Catalog): { route: string; title: string }[] {
-  const routes: { route: string; title: string }[] = Object.entries(PAGE_TITLES).map(([route, title]) => ({ route, title }))
-  for (const skill of catalog.skills) routes.push({ route: `skills/${skill.name}`, title: `/${skill.name}` })
-  routes.push({ route: "vocabulary/all", title: "All words" })
+export type RouteInfo = { route: string; title: string; description: string; canonical: string }
+
+// Every route the site serves. A word on several lists has one canonical page, under All words.
+export function routesOf(catalog: Catalog): RouteInfo[] {
+  const routes: RouteInfo[] = Object.entries(PAGES).map(([route, [title, description]]) => ({ route, title, description, canonical: route }))
+  const add = (route: string, title: string, description: string, canonical = route) => routes.push({ route, title, description, canonical })
+  for (const skill of catalog.skills) add(`skills/${skill.name}`, `/${skill.name}`, skill.tagline)
+  add("vocabulary/all", "All words", "Every word in the vibe-words dictionary, with a plain definition.")
   const seen = new Set<string>()
   for (const track of catalog.tracks) {
-    routes.push({ route: `vocabulary/${track.id}`, title: `${track.label} words` })
+    add(`vocabulary/${track.id}`, `${track.label} words`, track.description)
     for (const term of track.steps.flatMap(step => step.terms)) {
-      routes.push({ route: `vocabulary/${track.id}/${term.slug}`, title: term.term })
-      if (!seen.has(term.slug)) { seen.add(term.slug); routes.push({ route: `vocabulary/all/${term.slug}`, title: term.term }) }
+      add(`vocabulary/${track.id}/${term.slug}`, term.term, term.definition, `vocabulary/all/${term.slug}`)
+      if (!seen.has(term.slug)) { seen.add(term.slug); add(`vocabulary/all/${term.slug}`, term.term, term.definition) }
     }
   }
-  for (const term of catalog.reference) routes.push({ route: `vocabulary/all/${term.slug}`, title: term.term })
+  for (const term of catalog.reference) add(`vocabulary/all/${term.slug}`, term.term, term.definition)
   return routes
 }
 

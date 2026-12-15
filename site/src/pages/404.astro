@@ -1,0 +1,32 @@
+---
+import "../styles/global.css"
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found · vibe-words</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>
+      let saved;
+      try { saved = localStorage.getItem("vibe-words-theme") } catch {}
+      const theme = saved === "light" || saved === "dark" ? saved : matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.classList.toggle("dark", theme === "dark");
+      document.documentElement.style.colorScheme = theme;
+    </script>
+  </head>
+  <body>
+    <main class="not-found es">
+      <h1>Page not found</h1>
+      <p class="es-lead">There is no page at this address. It may have moved when every page got its own address.</p>
+      <nav class="es-end" aria-label="Where to go">
+        <p><span aria-hidden="true">→</span> <a href="/">Overview</a></p>
+        <p><span aria-hidden="true">→</span> <a href="/vocabulary/all">All words</a></p>
+        <p><span aria-hidden="true">→</span> <a href="/phrasebook">Phrasebook</a></p>
+      </nav>
+    </main>
+  </body>
+</html>

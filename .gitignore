@@ -5,3 +5,5 @@ node_modules/
 evals/runs/
 site/.astro/
 site/dist/
+dist/
+fallback/

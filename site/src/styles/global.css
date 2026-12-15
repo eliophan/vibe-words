@@ -833,3 +833,6 @@ html[data-route-pending] #main { visibility: hidden; }
 .to-top:active { transform: scale(0.96); }
 @media (hover: hover) and (pointer: fine) { .to-top:hover { background: var(--muted); } }
 @media (prefers-reduced-motion: reduce) { .to-top { transition: none; } }
+
+/* Page not found. */
+.not-found { max-width: 600px; margin: 0 auto; padding: 96px 24px; }

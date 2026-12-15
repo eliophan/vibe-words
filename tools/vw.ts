@@ -1,7 +1,7 @@
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { build, checkSkills, type BuildPaths } from './build.ts';
+import { build, checkBundle, checkSkills, RELEASE_STATUS, type BuildPaths } from './build.ts';
 import { checkCollections, loadCollections, type CollectionFile } from './collections.ts';
 import { loadDictionary, type Entry } from './dictionary.ts';
 import { runEval, type EvalCase } from './eval.ts';
@@ -15,10 +15,9 @@ const paths: BuildPaths = {
   dictionary: join(root, 'dictionary'),
   collections: join(root, 'collections'),
   skills: join(root, 'skills'),
-  dist: join(root, 'dist'),
-  fallback: join(root, 'fallback'),
 };
-const draftPaths: BuildPaths = { ...paths, dist: join(root, '.cache', 'drafts'), fallback: join(root, '.cache', 'drafts', 'fallback') };
+const drafts = join(root, '.cache', 'drafts');
+const draftPaths: BuildPaths = { ...paths, dist: drafts, fallback: join(drafts, 'fallback') };
 const notebookText = join(root, 'seed', 'notebook-301.txt');
 const notebookJson = join(root, 'seed', 'notebook-301.json');
 
@@ -49,17 +48,22 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
     help: 'Validate every entry, collection, skill and the links between them.',
     run() {
       const { entries, collections } = loadOrFail();
+      const stale = checkBundle(paths, entries, collections).filter(inScope);
+      if (stale.length && !scope) {
+        for (const m of stale) console.error(m);
+        process.exit(1);
+      }
       console.log(`ok: ${entries.length} entries, ${collections.length} collections, 0 problems`);
     },
   },
   build: {
-    help: 'Build the skills and fallback files with every verified entry. --drafts includes drafts.',
+    help: 'Write every reviewed entry into each skill\'s references/ (commit the result). --drafts builds everything, drafts included, into .cache/drafts/.',
     run(args) {
       const { entries, collections } = loadOrFail();
-      const drafts = args.includes('--drafts');
-      const minStatus = drafts ? 'draft' : 'verified';
-      const result = build(drafts ? draftPaths : paths, entries, collections, minStatus);
-      console.log(`built ${result.skills.join(', ')} with ${result.entries} entries and ${result.collections} collections (${minStatus === 'verified' ? 'verified only' : 'drafts included'})`);
+      const withDrafts = args.includes('--drafts');
+      const minStatus = withDrafts ? 'draft' : RELEASE_STATUS;
+      const result = build(withDrafts ? draftPaths : paths, entries, collections, minStatus);
+      console.log(`built ${result.skills.join(', ')} with ${result.entries} entries and ${result.collections} collections (${withDrafts ? 'drafts included, in .cache/drafts/' : `${RELEASE_STATUS} and up, in skills/*/references/`})`);
     },
   },
   seed: {
@@ -117,7 +121,7 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
       const only = flag('--only')?.split(',');
       const cases = (JSON.parse(readFileSync(join(root, 'evals', 'cases.json'), 'utf8')) as EvalCase[]).filter((c) => !only || only.includes(c.id));
       const outDir = join(root, 'evals', 'runs', new Date().toISOString().replace(/[:.]/g, '-'));
-      const result = await runEval(cases, join(draftPaths.dist, 'skills'), outDir, flag('--model'));
+      const result = await runEval(cases, join(drafts, 'skills'), outDir, flag('--model'));
       console.log(`\n${result.summary}\nDetails: ${outDir}`);
     },
   },
@@ -131,7 +135,7 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
       for (const name of skills) {
         const destination = join(target, name);
         rmSync(destination, { recursive: true, force: true });
-        cpSync(join(draftPaths.dist, 'skills', name), destination, { recursive: true });
+        cpSync(join(drafts, 'skills', name), destination, { recursive: true });
       }
       console.log('installed into .claude/skills/. Open Claude Code in this repo to use the skills.');
     },

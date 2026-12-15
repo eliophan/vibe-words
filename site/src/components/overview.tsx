@@ -136,6 +136,7 @@ export function Overview({ tracks, skills, total, onNavigate }: Props) {
         <p><span aria-hidden="true">→</span> <a {...link("start")}>Quick start</a></p>
         <p><span aria-hidden="true">→</span> <a {...link("vocabulary/all")}>{total ? `All ${total} words` : "All words"}</a></p>
       </nav>
+      <p className="es-note es-license">Code under MIT, dictionary text under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a>. Source on <a href="https://github.com/eliophan/vibe-words" rel="noreferrer">GitHub</a>.</p>
     </article>
   )
 }

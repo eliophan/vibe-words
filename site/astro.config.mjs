@@ -29,6 +29,9 @@ function catalogModule() {
 }
 
 export default defineConfig({
+  site: 'https://vibe-words.com',
+  trailingSlash: 'never',
+  build: { format: 'directory' },
   integrations: [react()],
   vite: { plugins: [tailwind(), catalogModule()] },
 });
