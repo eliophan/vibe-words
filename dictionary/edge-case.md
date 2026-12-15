@@ -1,7 +1,7 @@
 ---
 term: edge case
 slug: edge-case
-aliases: [boundary case]
+aliases: [boundary case, edge-case handling, edge case handling]
 fields: [testing-debugging, vibe-coding, backend-database, frontend-ui]
 topics: [correctness, test-design]
 level: beginner

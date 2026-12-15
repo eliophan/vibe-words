@@ -1,7 +1,7 @@
 ---
 term: few-shot prompting
 slug: few-shot-prompting
-aliases: [few-shot, in-context examples, n-shot prompting]
+aliases: [few-shot, in-context examples, n-shot prompting, example input/output, input-output example]
 fields: [ai-agents, vibe-coding]
 topics: [prompting, llm-basics]
 level: beginner
@@ -11,6 +11,7 @@ vague_phrases:
   - show the AI an example of what I want
   - make it copy this format
   - give it a sample first
+  - show what goes in and what comes out
 ai_mistake: Without examples, an AI picks its own format, so each answer looks different. With bad examples, it copies their mistakes exactly.
 related: [prompt-llm, chain-of-thought, fine-tuning, context-window]
 confused_with:

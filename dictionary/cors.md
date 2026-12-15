@@ -1,7 +1,7 @@
 ---
 term: CORS
 slug: cors
-aliases: [Cross-Origin Resource Sharing]
+aliases: [Cross-Origin Resource Sharing, CORS error]
 fields: [security, frontend-ui, backend-database]
 topics: [browser-security, http]
 level: intermediate

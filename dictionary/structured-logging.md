@@ -11,7 +11,10 @@ vague_phrases:
   - "make the logs searchable by field"
   - "put request IDs and timing in every log"
 ai_mistake: "The AI adds readable messages with variable wording that a log query cannot filter reliably."
-related: [observability, distributed-tracing]
+related: [observability, distributed-tracing, logs]
+confused_with:
+  - slug: logs
+    difference: Logs are any event records a system emits, while structured logging formats those records with consistent named fields so tools can query them.
 sources:
   - title: "Google Cloud on structured logging"
     url: "https://cloud.google.com/logging/docs/structured-logging"

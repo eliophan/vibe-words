@@ -12,7 +12,10 @@ vague_phrases:
   - undo the first query if the second query fails
   - all-or-nothing database update
 ai_mistake: Without being told to use a transaction, an AI runs related INSERT and UPDATE queries one by one, leaving half-finished, corrupted data if a query or network call fails midway.
-related: [acid, isolation-level, idempotent, race-condition]
+related: [acid, isolation-level, idempotent, race-condition, atomicity]
+confused_with:
+  - slug: atomicity
+    difference: A transaction is the database mechanism that groups operations into a unit of work, while atomicity is the all-or-nothing property that a transaction helps provide.
 english_example: "Because both writes ran inside one transaction, the crash rolled everything back and no money disappeared."
 sources:
   - title: "Wikipedia: Database transaction"
