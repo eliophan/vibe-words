@@ -7,3 +7,4 @@ site/.astro/
 site/dist/
 dist/
 fallback/
+.vercel
