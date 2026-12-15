@@ -1,7 +1,7 @@
 ---
 term: validate at the boundary
 slug: validate-at-the-boundary
-aliases: [input validation, validate at the trust boundary]
+aliases: [input validation, validation, validate at the trust boundary]
 fields: [security, backend-database, vibe-coding]
 topics: [input-handling, trust-boundary]
 level: beginner
