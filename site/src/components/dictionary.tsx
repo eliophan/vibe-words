@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react"
-import { BookOpen, ChevronRight, MessageSquare, Moon, PanelLeft, Search, Sun, Terminal, type LucideIcon } from "lucide-react"
+import { ChevronRight, Moon, PanelLeft, Search, Sun } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Command, CommandDialog, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command"
 import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet"
@@ -8,8 +8,6 @@ import { PromptExample } from "@/components/prompt-example"
 import type { Page } from "@/lib/catalog"
 
 type Theme = "light" | "dark"
-
-const pageIcons: Partial<Record<string, LucideIcon>> = { core: BookOpen, setup: Terminal, coaching: MessageSquare }
 
 function pageLink(page: string, entry?: string) {
   return entry ? `#${page}/${entry}` : `#${page}`
@@ -27,6 +25,10 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
   const [sectionId, entryId] = route.split("/")
   const selected = [...pages, ...lessons].find(page => page.id === sectionId) ?? pages[0]
   const groups = selected.id === "core" ? lessons : [selected]
+  const navigationGroups = [
+    { label: "Get started", links: pages },
+    { label: "Core path", links: lessons },
+  ]
   const searchGroups = [...lessons, ...pages.filter(page => page.id !== "core")]
 
   useEffect(() => {
@@ -88,25 +90,19 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
     <>
       <a href="#core" className="wordmark" onClick={event => { event.preventDefault(); navigate("core") }}>vibe-words</a>
       <nav aria-label="Library" className="library-nav">
-        <div className="nav-group">
-          {pages.map(page => {
-            const Icon = pageIcons[page.id]
-            return (
-              <a key={page.id} href={pageLink(page.id)} aria-current={selected.id === page.id ? "page" : undefined}
-                onClick={event => { event.preventDefault(); navigate(page.id) }}>
-                {Icon && <Icon aria-hidden="true" />}
-                {page.label}
-              </a>
-            )
-          })}
-        </div>
-        <div className="nav-group">
-          <p>Core path</p>
-          {lessons.map(lesson => (
-            <a key={lesson.id} href={pageLink(lesson.id)} aria-current={selected.id === lesson.id ? "page" : undefined}
-              onClick={event => { event.preventDefault(); navigate(lesson.id) }}>{lesson.label}</a>
-          ))}
-        </div>
+        {navigationGroups.map(({ label, links }) => (
+          <div className="nav-group" key={label}>
+            <p>{label}</p>
+            <ul role="list" aria-label={label}>
+              {links.map(page => (
+                <li key={page.id}>
+                  <a href={pageLink(page.id)} aria-current={selected.id === page.id ? "page" : undefined}
+                    onClick={event => { event.preventDefault(); navigate(page.id) }}>{page.label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </nav>
     </>
   )
