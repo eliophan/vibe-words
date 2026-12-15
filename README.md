@@ -24,7 +24,7 @@ Run `npm run check --prefix site` to type-check the site and `npm run build --pr
 
 - `dictionary/<slug>.md` holds one concept per file, in a flat folder. It is the source of truth. Each entry lists its `fields` and `topics` in frontmatter, so one term can belong to many.
 - `collections/<slug>.md` holds curated learning sets: an ordered list of terms with a short intro. One term can be in many collections.
-- `skills/` holds the authored skills (`setup`, `word`, `fix-prompt`, `coach`).
+- `skills/` holds the authored skills (`vibe-fix-prompt`, `vibe-word`, `vibe-explain`, `vibe-describe`, `vibe-brief`, `vibe-bug-report`, `vibe-coach`).
 - `dist/skills/` holds installable skills with the verified dictionary bundled. It is generated.
 - `fallback/` holds `llms.txt` and `llms-full.txt` for tools without skills. It is generated.
 - `seed/` holds the 301-term Vietnamese notebook that seeds the term list.

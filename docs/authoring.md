@@ -43,7 +43,7 @@ Write in plain English, with short sentences and common words. The skills transl
 
 - `short_definition`: one sentence, at most 25 words. Do not use the term to define itself.
 - `example_prompt`: a prompt someone could paste into an AI today. It must contain the term or an alias. Be concrete: name files, numbers and the condition that shows the work is done.
-- `vague_phrases`: two or three things people actually type when they do not know the term. `fix-prompt` matches against these.
+- `vague_phrases`: two or three things people actually type when they do not know the term. `vibe-fix-prompt`, `vibe-describe` and `vibe-coach` match against these.
 - `ai_mistake`: what an AI does wrong when the term is missing. Make it specific and plausible.
 - `sources`: real pages you opened. Add `supports:` to say which claim each one backs. Run `npm run sources` to confirm every URL answers.
 - `ipa`: only if you checked it. Otherwise leave it out or set `verified: false`.

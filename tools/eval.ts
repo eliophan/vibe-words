@@ -6,13 +6,13 @@ import { promisify } from 'node:util';
 
 const run = promisify(execFile);
 
-export type EvalCase = { id: string; skill: 'word' | 'fix-prompt'; lang: string; input: string; expect: string[] };
+export type EvalCase = { id: string; skill: 'vibe-word' | 'vibe-fix-prompt'; lang: string; input: string; expect: string[] };
 
 type Arm = 'skill' | 'baseline';
 
 const BASELINE_PROMPT: Record<EvalCase['skill'], (input: string) => string> = {
-  'word': (input) => `What is the precise English technical term for this? Explain it. ${input}`,
-  'fix-prompt': (input) => `Rewrite this into a better prompt for an AI coding agent: ${input}`,
+  'vibe-word': (input) => `What is the precise English technical term for this? Explain it. ${input}`,
+  'vibe-fix-prompt': (input) => `Rewrite this into a better prompt for an AI coding agent: ${input}`,
 };
 
 export function hitsExpected(output: string, expect: string[]): boolean {

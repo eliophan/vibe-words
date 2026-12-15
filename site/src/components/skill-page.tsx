@@ -30,7 +30,7 @@ export function SkillPage({ skill, skills, words, onNavigate }: Props) {
         <section aria-labelledby="sk-changes">
           <h2 id="sk-changes">What it returns</h2>
           <p>
-            This request went to {model} with <span className="es-cmd">/{skill.name}</span>. The answer is below as returned.
+            This request went to {model} with <span className="es-cmd">{showcase.command ?? `/${skill.name}`}</span>. The answer is below as returned.
             Dictionary words in it light up as you reach them; each one links to its entry.
           </p>
           <figure className="es-fig es-request">

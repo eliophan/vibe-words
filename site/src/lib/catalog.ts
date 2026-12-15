@@ -28,7 +28,8 @@ export type Term = {
 
 export type Step = { slug: string; number: number; title: string; summary: string; intro: string; terms: Term[] }
 export type TrackPage = { id: Track; label: string; description: string; steps: Step[] }
-export type Showcase = { before: string; after: string; input: string; baseline: string; model: string; date: string }
+// `command` is set when the answer was recorded under an earlier skill name.
+export type Showcase = { before: string; after: string; input: string; baseline: string; model: string; date: string; command?: string }
 export type SkillPage = SkillCopy & { showcase?: Showcase }
 
 const TRACK_COPY: Record<Track, { label: string; description: string }> = {
@@ -53,6 +54,12 @@ export function loadCatalog() {
   const sections = new Map(dictionary.entries.map(({ concept: c, sections }) => [c.slug, sections]))
   // Every entry's name, so a word page can name an entry that is not on the learning path.
   const names: Record<string, string> = Object.fromEntries(dictionary.entries.map(({ concept: c }) => [c.slug, c.term]))
+  const toTerm = (slug: string): Term => {
+    const e = bySlug.get(slug)!
+    return { slug, term: e.term, sense: e.sense, definition: e.short_definition, status: e.status, level: e.level, topics: e.topics, aliases: e.aliases, vague: e.vague_phrases, example: e.example_prompt, mistake: e.ai_mistake,
+      related: e.related, confused: e.confused_with, sources: e.sources, updated: e.updated, ipa: e.ipa?.verified ? e.ipa.value : undefined,
+      sections: Object.entries(sections.get(slug) ?? {}).map(([title, body]) => ({ title, body: body ?? "" })) }
+  }
   const tracks: TrackPage[] = TRACKS.map(id => ({
     id,
     ...TRACK_COPY[id],
@@ -66,20 +73,22 @@ export function loadCatalog() {
         summary: c.summary,
         intro,
         terms: c.terms.map(slug => {
-          const e = bySlug.get(slug)
-          if (!e) throw new Error(`collections/${c.slug}.md lists a missing entry: ${slug}`)
-          return { slug, term: e.term, sense: e.sense, definition: e.short_definition, status: e.status, level: e.level, topics: e.topics, aliases: e.aliases, vague: e.vague_phrases, example: e.example_prompt, mistake: e.ai_mistake,
-            related: e.related, confused: e.confused_with, sources: e.sources, updated: e.updated, ipa: e.ipa?.verified ? e.ipa.value : undefined,
-            sections: Object.entries(sections.get(slug) ?? {}).map(([title, body]) => ({ title, body: body ?? "" })) }
+          if (!bySlug.has(slug)) throw new Error(`collections/${c.slug}.md lists a missing entry: ${slug}`)
+          return toTerm(slug)
         }),
       })),
   })).filter(track => track.steps.length)
+
+  // Entries on no learning path, A to Z. They are listed under All words only.
+  const onPath = new Set(sets.collections.filter(({ collection: c }) => c.path).flatMap(({ collection: c }) => c.terms))
+  const reference: Term[] = dictionary.entries.map(({ concept: c }) => c.slug).filter(slug => !onPath.has(slug))
+    .map(toTerm).sort((a, b) => a.term.localeCompare(b.term, "en", { sensitivity: "base" }))
 
   let showcase: (Showcase & { skill: string })[] = []
   try { showcase = JSON.parse(readFileSync(resolve(process.cwd(), "src/content/showcase.json"), "utf8")) } catch {}
   const skills: SkillPage[] = SKILLS.map(skill => ({ ...skill, showcase: showcase.find(s => s.skill === skill.name) }))
 
-  return { tracks, skills, names }
+  return { tracks, reference, skills, names }
 }
 
 export type Catalog = ReturnType<typeof loadCatalog>

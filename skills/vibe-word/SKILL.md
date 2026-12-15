@@ -1,10 +1,10 @@
 ---
-name: word
-description: Look up a precise technical or AI term in the vibe-words dictionary and explain it plainly in the user's own language, including why the concept exists and where its name comes from. Use when the user types /word or $word, asks what a term means, or describes something without knowing its name, such as "the thing where retrying doesn't charge twice".
+name: vibe-word
+description: Look up a precise technical or AI term in the vibe-words dictionary and explain it plainly in the user's own language, including why the concept exists and where its name comes from. Use when the user types /vibe-word or $vibe-word, asks what a term means, or describes something without knowing its name, such as "the thing where retrying doesn't charge twice".
 license: MIT
 ---
 
-# word
+# vibe-word
 
 Find the right English term for what the user asked about and explain it so a learner can use it in their next prompt.
 
@@ -33,12 +33,12 @@ Translate the entry's meaning. Do not translate word by word.
 
 Use these parts, in this order, with labels in the user's language:
 
-1. The term in bold (with its sense, if it has one), then the level, then the fields from the `fields:` list only, as in `**idempotent** · beginner · backend-database, vibe-coding`. Do not list topics on this line. Use the same header for a "closest entry" when the exact term is missing.
+1. The term in bold (with its sense, if it has one), then the pronunciation only if the entry has `ipa` with `verified: true`, then the level, then the fields from the `fields:` list only, as in `**idempotent** · beginner · backend-database, vibe-coding`. Do not list topics on this line. Use the same header for a "closest entry" when the exact term is missing.
 2. Meaning: one sentence.
 3. Plain explanation: 2 to 4 short sentences with the entry's everyday comparison.
 4. Why it exists: the root problem, from the "Why it exists" section.
 5. Where the name comes from: from the "Where the name comes from" section.
-6. Example prompt: the entry's `example_prompt` in a code block, ready to copy.
+6. Vague versus precise: one of the entry's `vague_phrases` as the way people say it without the word, then the entry's `example_prompt` in a code block, ready to copy.
 7. Common AI mistake: from `ai_mistake`.
 8. Do not confuse with: each `confused_with` term and its difference, if any.
 9. Related: the `related` terms.
@@ -51,6 +51,6 @@ Keep it short. A learner should finish reading in under a minute.
 
 ## Example
 
-User: `/word the thing where retrying a payment doesn't charge the card twice`
+User: `/vibe-word the thing where retrying a payment doesn't charge the card twice`
 
 The answer names **idempotent**, explains it with the elevator button comparison, says it exists because a sender cannot tell whether a request arrived and must retry, says Benjamin Peirce coined the word in 1870 from Latin *idem* + *potent*, then shows the example prompt in English.

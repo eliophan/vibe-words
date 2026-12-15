@@ -1,10 +1,10 @@
 ---
-name: fix-prompt
-description: Rewrite a vague prompt, written in any language, into a precise English prompt that uses the right technical terms from the vibe-words dictionary, and teach the user the new terms. Use when the user types /fix-prompt or $fix-prompt, asks to improve or translate a prompt for an AI, or pastes a request that is too vague to act on well.
+name: vibe-fix-prompt
+description: Check and rewrite a prompt, written in any language, into a precise English prompt that uses the right technical terms from the vibe-words dictionary, and teach the user the new terms. Also translates prompts from Vietnamese or any other language into English while keeping technical terms exact. Use when the user types /vibe-fix-prompt or $vibe-fix-prompt, asks to improve, review, or translate a prompt for an AI, or pastes a request that is too vague to act on well.
 license: MIT
 ---
 
-# fix-prompt
+# vibe-fix-prompt
 
 Turn the user's prompt into one an AI will act on correctly, and teach the words that made the difference. Return the better prompt. Do not carry out the task inside it.
 
@@ -22,20 +22,25 @@ Turn the user's prompt into one an AI will act on correctly, and teach the words
 6. If a key fact is missing and guessing would change the prompt a lot (which bug, which file, which service), ask up to 3 short questions instead of guessing. You may still show a draft prompt with placeholders.
 7. Check each instruction in the copyable prompt against the user's goal, constraints, or evidence. Keep verification steps that measure the stated behavior. Move any additional behavior to an optional question outside the prompt.
 
-Never invent sources, file names, or APIs the user did not mention.
+Never invent sources, file names, or APIs the user did not mention. Never invent numbers either: if the user says "make the button stand out", do not write "8px corners". Name the property and leave the value as a placeholder or a question.
+
+If the prompt was not written in English, this is also a translation. Translate the meaning, not word by word. For each technical term in the improved prompt, say in one line why that English word was chosen over the literal translation.
+
+If the user only has a feeling about how a screen looks ("it looks cheap", "something is off") and no request yet, suggest `/vibe-describe` instead.
 
 ## Layout
 
 1. Improved prompt, in a code block, ready to copy.
 2. What changed and why, as a table with columns: original wording, new wording, reason. Column headers and reasons are in the user's language.
-3. New terms: 1 to 3 terms from the dictionary that the prompt now uses. For each, one line on what it means and one line on why the concept exists.
-4. Assumptions and questions, only if there are any.
+3. Word choices, only when the prompt was translated: each technical term and why it was chosen.
+4. New terms: 1 to 3 terms from the dictionary that the prompt now uses. For each, one line on what it means and one line on why the concept exists.
+5. Assumptions and questions, only if there are any.
 
 Mark any suggested term whose own entry has `status: draft`. Report the status of each entry you actually used.
 
 ## Example
 
-User: `/fix-prompt make sure payments don't get charged twice when the network fails`
+User: `/vibe-fix-prompt make sure payments don't get charged twice when the network fails`
 
 Improved prompt:
 

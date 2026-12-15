@@ -27,10 +27,13 @@ const TRACK_SUMMARY: Record<string, string> = {
 }
 
 const SKILL_LINES: Record<string, string> = {
-  setup: "reads the project instructions, finds relevant checks, and drafts a first prompt. It leaves open decisions for you and only inspects by default.",
-  coach: "uses your prompt, diff, or check results to suggest one next step. It teaches up to two words, treats unseen checks as unconfirmed, and asks before changing files.",
-  "fix-prompt": "rewrites a request from any language into clear English, keeps it within scope, and adds a result you can check. It explains new terms in your language.",
-  word: "looks up the English term for a description in any language. It explains the term in your language and gives you an example prompt. If the dictionary has no match, it says “not in vibe-words yet”.",
+  "vibe-fix-prompt": "checks a request before you send it and rewrites it, from any language, into precise English. It keeps to what you asked and explains each new term in your language.",
+  "vibe-word": "finds the English term for something you can only describe, explains it in your language, and gives you an example prompt. If the dictionary has no match, it says “not in vibe-words yet”.",
+  "vibe-explain": "re-tells a jargon-heavy AI answer in plain words and lists the terms in it worth learning.",
+  "vibe-describe": "turns a feeling such as “it looks cheap” into named design properties and a prompt that changes only those.",
+  "vibe-brief": "asks a few questions, then writes a brief with the goal, steps, acceptance criteria, and what is out of scope.",
+  "vibe-bug-report": "collects what happened, what you expected, the steps, and the logs, and writes one report the agent can fix from.",
+  "vibe-coach": "stays on for the conversation and adds at most one short tip when you used a vague phrase.",
 }
 
 export function Overview({ tracks, skills, onNavigate }: Props) {
@@ -47,7 +50,7 @@ export function Overview({ tracks, skills, onNavigate }: Props) {
     const word = bySlug.get(slug)
     return word?.vague[i] && word.mistake ? [{ word, phrase: word.vague[i] }] : []
   })
-  const recording = skills.find(s => s.name === "fix-prompt")?.showcase
+  const recording = skills.find(s => s.name === "vibe-fix-prompt")?.showcase
   const rewrite = recording?.after.match(/```\n?([\s\S]*?)```/)?.[1]?.trim()
   // The wall shows the first few words of each track, mixed together, so it stays the same size as the dictionary grows.
   const byTrack = [...Map.groupBy(words, w => w.track).values()].map(list => list.slice(0, WALL_PER_TRACK))
@@ -57,9 +60,9 @@ export function Overview({ tracks, skills, onNavigate }: Props) {
     <article className="overview es">
       <header className="es-hero">
         <h1>vibe-words</h1>
-        <p>An English dictionary and four skills for building software with AI coding agents. Learn the words for describing a problem, asking for a change, and checking the result.</p>
+        <p>An English dictionary and seven skills for building software with AI coding agents. Learn the words for describing a problem, asking for a change, and checking the result.</p>
         <CopyBlock text="npx skills@latest add eliophan/vibe-words" />
-        <p className="es-note">Adds /setup, /coach, /fix-prompt, and /word to your coding agent. Not available yet: the repository is private, so <a {...link("start")}>Quick start</a> covers building from source.</p>
+        <p className="es-note">Adds /vibe-fix-prompt, /vibe-word, /vibe-explain, /vibe-describe, /vibe-brief, /vibe-bug-report, and /vibe-coach to your coding agent. Not available yet: the repository is private, so <a {...link("start")}>Quick start</a> covers building from source.</p>
         {words.length > 0 && <WordWall sample={sample} label={`${words.length} words · ${byTrack.length} tracks`} link={word => link(wordRoute(word))}
           allLink={link("vocabulary/all")} allLabel={`→ all ${words.length} words`} />}
         <p>Start with what you can already describe. Each dictionary entry gives you a definition, an example prompt, and a mistake to watch for. The skills help you find and use those words while you work.</p>
@@ -74,7 +77,7 @@ export function Overview({ tracks, skills, onNavigate }: Props) {
             rows={rows.map(({ word, phrase }) => ({ key: word.slug, phrase, term: <a {...link(wordRoute(word))}>{word.term}</a> }))} />
           <p>Without the word, the agent fills the gap with a guess. Each entry records the guess it tends to make:</p>
           {rows.map(({ word }) => <p key={word.slug}><W slug={word.slug} />. {word.mistake}</p>)}
-          <p>If you can describe something and want to know what it's called, try <S name="word" />.</p>
+          <p>If you can describe something and want to know what it's called, try <S name="vibe-word" />.</p>
         </section>
       )}
 
@@ -91,7 +94,7 @@ export function Overview({ tracks, skills, onNavigate }: Props) {
       {recording && rewrite && (
         <section aria-labelledby="es-rewrite">
           <h2 id="es-rewrite">A search prompt, rewritten</h2>
-          <p>Someone typed <q>{recording.input}</q> and ran it through <S name="fix-prompt" />. This is the prompt it wrote, exactly as returned.</p>
+          <p>Someone typed <q>{recording.input}</q> and ran it through <a className="es-cmd" {...link("skills/vibe-fix-prompt")}>{recording.command ?? "/vibe-fix-prompt"}</a>. This is the prompt it wrote, exactly as returned.</p>
           <Reveal className="es-fig" label="the rewritten prompt">
             <div className="es-prose-mono">
               {(() => { let n = 0; return rewrite.split(/\n\s*\n/).map(paragraph => <p key={paragraph}><Emphasize text={paragraph} spans={HIGHLIGHTS} next={() => n++} /></p>) })()}
