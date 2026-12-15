@@ -227,7 +227,7 @@ export default function Dictionary({ initialRoute }: { initialRoute: string }) {
             : page === "elsewhere" ? <Elsewhere onNavigate={navigate} />
             : <Overview tracks={tracks} skills={skills} total={everyWord.length} onNavigate={navigate} />}
           <footer className="es-footer">
-            By <a href="https://x.com/eliophan" rel="noreferrer">Elio on X</a> · Source on <a href="https://github.com/eliophan/vibe-words" rel="noreferrer">GitHub</a> · Code under MIT, text under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a>.
+            By <a href="https://x.com/eliophan" rel="noreferrer">Elio on X</a> · Source on <a href="https://github.com/eliophan/vibe-words" rel="noreferrer">GitHub</a>
           </footer>
         </main>
       </div>
