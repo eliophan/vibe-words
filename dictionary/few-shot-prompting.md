@@ -17,7 +17,7 @@ confused_with:
   - slug: fine-tuning
     difference: Few-shot prompting puts examples in one prompt and changes nothing in the model, while fine-tuning trains the model on many examples.
   - slug: zero-shot-prompting
-    difference: Few-shot puts a few worked examples in the prompt, while zero-shot gives the model no examples at all.
+    difference: Few-shot includes a few worked examples in the prompt. Zero-shot uses a prompt without worked examples.
 english_example: "Two few-shot examples were enough to make it output valid JSON."
 sources:
   - title: "Brown et al.: Language Models are Few-Shot Learners (arXiv:2005.14165)"

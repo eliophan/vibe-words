@@ -19,12 +19,12 @@ sources:
   - title: "Google, Machine Learning Glossary"
     url: "https://developers.google.com/machine-learning/glossary"
     supports: "Lists numbers, text, images, video and audio as different modalities."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-A multimodal model works with more than one kind of input or output. You can give it a picture and a question, and it answers in text. It is like a person who can read a chart and hear you describe it at the same time.
+A multimodal model can work with several kinds of data as inputs, outputs or both. For example, a model might take a photo and a written question and respond in text. Think of a person who reads a chart while listening to someone describe it.
 
 ## Why it exists
 Real tasks mix kinds of information. A bug report has a screenshot, a log and a sentence. A model limited to text forces you to describe the picture in words and lose detail. Handling several kinds together removes that step.

@@ -1,7 +1,7 @@
 ---
 term: "deep research"
 slug: deep-research
-aliases: ["deep research mode", "research mode"]
+aliases: ["deep research mode"]
 fields: ["ai-agents", "ai-writing-marketing"]
 topics: ["agents", "research"]
 level: intermediate
@@ -16,7 +16,7 @@ sources:
   - title: "OpenAI, Introducing deep research"
     url: "https://openai.com/index/introducing-deep-research/"
     supports: "Deep research in ChatGPT is an agentic capability that conducts multi-step research on the internet, finding, analyzing and synthesizing many online sources into a report; it can take many minutes."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,10 +24,10 @@ updated: 2026-12-15
 Deep research is a mode where the AI plans a search, reads many pages, and writes a report with sources. It works for longer than a normal chat reply. Think of a research assistant who goes to the library for an afternoon instead of answering from memory.
 
 ## Why it exists
-Hard questions need several searches, where each result changes the next one. A single reply cannot do that. A mode that loops, reads and compares sources can cover more ground than a person would in the same time.
+On a hard question, each source can raise a new question or point to a better source. Research tools can follow those leads, compare what they find and cite the evidence in a report.
 
 ## Where the name comes from
-OpenAI introduced "deep research" as the name of a ChatGPT capability in February 2025. Other products use similar names for similar modes. The name describes the depth of the work: many steps, many sources.
+“Deep” refers to the amount of investigation, and “research” means looking for evidence. OpenAI introduced a ChatGPT feature with this name in February 2025. The announcement does not document the history of the phrase.
 
 ## When prompting AI
 State the question, the scope, the number of options, and the format of the report. Ask for citations for each claim. Then open the sources yourself for anything that matters, because a report can still be wrong.

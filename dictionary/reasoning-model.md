@@ -5,8 +5,8 @@ aliases: ["reasoning language model", "large reasoning model", "RLM", "LRM"]
 fields: ["ai-agents", "vibe-coding"]
 topics: ["llm-basics", "reasoning"]
 level: intermediate
-short_definition: "A language model trained to work through several steps of reasoning before it gives its answer."
-example_prompt: "Use a reasoning model for this task: find why the total in checkout.ts is off by 1 cent. Work through the rounding steps, then give the fixed function and one test that fails before the fix."
+short_definition: "A language model trained to work through intermediate steps on tasks that need reasoning."
+example_prompt: "Use a reasoning model for this task: find why the total in checkout.ts is off by 1 cent. Show the rounding calculation, give the fixed function, and add one test that fails before the fix and passes after it."
 vague_phrases:
   - "the AI that thinks before answering"
   - "a smarter model for hard problems"
@@ -16,18 +16,18 @@ sources:
   - title: "Wikipedia, Reasoning model"
     url: "https://en.wikipedia.org/wiki/Reasoning_model"
     supports: "Reasoning language models or large reasoning models are LLMs trained to solve tasks that need several steps of reasoning, and tend to do better on logic, math and programming tasks than standard LLMs."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-A reasoning model spends effort on intermediate steps before it answers. It is like a student who writes out the working on scratch paper instead of blurting a number. It tends to do better on logic, math and programming problems that need several steps.
+A reasoning model is trained to carry out intermediate steps before answering. Think of a student working through a problem on scratch paper before handing in a result. The extra steps can help with hard logic, math and coding problems.
 
 ## Why it exists
 Some problems cannot be solved in one jump. A model that answers directly may skip a step and sound sure anyway. Training a model to work through the steps, and to revisit earlier ones, gives it room to catch its own slips on hard tasks.
 
 ## Where the name comes from
-The name says what the model is built to do: reason through a task. Wikipedia also lists the names reasoning language model and large reasoning model. The page excerpt does not credit one person or date for the term.
+“Reasoning” refers to working through a problem in steps. The cited source also uses “reasoning language model” and “large reasoning model.” The history of the term is not documented there.
 
 ## When prompting AI
-Use one for hard, multi-step tasks, and keep simple lookups for a faster model. State the task, the facts it needs and the check that shows success. Expect slower and more costly replies than a standard model.
+State the task, the facts it needs and how to check the answer. For code, ask for a test or a concise account of the cause. The added processing can take more time and increase cost.

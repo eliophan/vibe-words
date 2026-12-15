@@ -16,18 +16,18 @@ sources:
   - title: "Wikipedia, Large language model"
     url: "https://en.wikipedia.org/wiki/Large_language_model"
     supports: "An LLM is a machine learning model, typically a neural network, trained on a vast amount of text; it can generate, summarize, translate and analyze text and is the basis of chatbots like ChatGPT, Claude and Gemini."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-An LLM, or large language model, is a model trained on a huge amount of text so it can work with language. You give it text and it writes text back. Think of a very well-read autocomplete that has learned patterns of writing, not a search engine with stored answers.
+LLM stands for large language model. It learns patterns from a large amount of text and can use them to generate text. Think of autocomplete trained on enough writing to carry a pattern across a paragraph.
 
 ## Why it exists
 Writing rules by hand for every language task does not scale: translation, summaries, questions, code. A model trained on a large amount of text learns patterns that carry across many tasks, so one model can be asked to do all of them.
 
 ## Where the name comes from
-The name describes the thing: a "language model" predicts and generates language, and "large" refers to the size of the model and its training text. Wikipedia lists the abbreviation LLM and the typical training on a vast amount of text. It does not give a single coiner for the name.
+“LLM” is short for “large language model.” “Large” refers to the scale of the model, and “language” names the data it learns to work with. The history of the name is not documented in the cited source.
 
 ## When prompting AI
-Remember the model works from patterns in text, not from lookup. Give it the facts it needs inside the prompt, state the format you want, and ask it to say when it is unsure. Check any claim that matters against a source.
+Give the model the facts it needs and state the format you want. When a task depends on current facts, provide sources or specify which lookup tools to use. Check important claims against those sources.

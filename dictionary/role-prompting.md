@@ -14,9 +14,9 @@ ai_mistake: "Without a role, an AI gives a general answer that covers everything
 related: ["system-prompt", "prompt-llm", "target-audience-persona"]
 sources:
   - title: "Claude Docs, System prompts (Give Claude a role)"
-    url: "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/system-prompts"
-    supports: "Setting a role in the system prompt focuses the model's behavior and tone for your use case; even one sentence makes a difference."
-status: draft
+    url: "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#give-claude-a-role"
+    supports: "Recommends setting a role in the system prompt to focus Claude's behavior and tone."
+status: reviewed
 updated: 2026-12-15
 ---
 

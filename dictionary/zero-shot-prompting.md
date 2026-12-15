@@ -5,8 +5,8 @@ aliases: ["zero-shot", "zero shot"]
 fields: ["ai-agents", "vibe-coding"]
 topics: ["prompting", "llm-basics"]
 level: beginner
-short_definition: "Asking a model to do a task using only instructions, with no worked examples in the prompt."
-example_prompt: "Zero-shot: classify each review below as positive, negative or neutral. Reply with one word per review and no examples or explanation."
+short_definition: "Asking a model to do a task without giving it any worked examples in the prompt."
+example_prompt: "Zero-shot: classify each review in reviews.txt as positive, negative or neutral. Return one label per line in the same order."
 vague_phrases:
   - "just ask the AI without showing it how"
   - "no examples, only instructions"
@@ -14,12 +14,12 @@ ai_mistake: "Told to follow a format with no example, an AI invents its own layo
 related: ["few-shot-prompting", "prompt-llm"]
 confused_with:
   - slug: few-shot-prompting
-    difference: "Zero-shot gives the model no examples, while few-shot puts a few worked examples in the prompt."
+    difference: "Zero-shot uses a prompt without worked examples. Few-shot includes a few worked examples."
 sources:
   - title: "Prompt Engineering Guide, Zero-Shot Prompting"
     url: "https://www.promptingguide.ai/techniques/zeroshot"
     supports: "Large models can do tasks from instructions alone; zero-shot ability is improved by instruction tuning and RLHF."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
