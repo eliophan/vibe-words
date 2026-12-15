@@ -472,6 +472,26 @@
 @media (hover: hover) and (pointer: fine) { .es-go a:hover, .es-end a:hover { text-decoration-color: var(--es-faint); } }
 .es-end { margin-top: 64px; }
 .es-end p + p { margin-top: 6px; }
+.es-footer {
+  max-width: 34rem;
+  margin-inline: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--docs-rule);
+  color: color-mix(in srgb, var(--foreground) 50%, var(--background));
+  font: 400 13.5px/1.6 "Inter Variable", system-ui, sans-serif;
+  letter-spacing: -0.005em;
+}
+.es-footer a {
+  color: color-mix(in srgb, var(--foreground) 74%, var(--background));
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, var(--foreground) 40%, var(--background));
+  transition: text-decoration-color 150ms ease, color 150ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .es-footer a:hover { color: var(--foreground); text-decoration-color: currentColor; }
+}
 
 /* On dark pages a light marker would wash out light text, so the marker is a deeper amber there. */
 .dark .es { --es-mark: oklch(0.6 0.12 72 / 0.5); }
@@ -616,7 +636,7 @@
 @media (hover: hover) and (pointer: fine) { .es-code button:hover { color: var(--foreground); background: color-mix(in oklch, var(--foreground) 8%, transparent); } }
 
 @media (prefers-reduced-motion: reduce) { .es *, .es *::before { transition: none !important; } }
-@media (max-width: 700px) { .es { padding-inline: 4px; } .es h2 { margin-top: 52px; } }
+@media (max-width: 700px) { .es, .es-footer { padding-inline: 4px; } .es h2 { margin-top: 52px; } }
 
 html[data-route-pending] #main { visibility: hidden; }
 
