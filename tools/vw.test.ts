@@ -7,6 +7,7 @@ import { build, checkBundle, renderIndex, renderLlmsTxt, selectCollections, sort
 import { checkCollections, loadCollections, parseCollection, type CollectionFile } from './collections.ts';
 import { checkEntries, loadDictionary, parseEntry, type Entry } from './dictionary.ts';
 import { hitsExpected, inUserLanguage } from './eval.ts';
+import { checkPatterns, loadPatterns, parsePatterns } from './patterns.ts';
 import { checkEnglishProse, findNonEnglish } from './prose.ts';
 
 const root = join(import.meta.dirname, '..');
@@ -334,5 +335,54 @@ describe('collections', () => {
     const { collections, problems } = loadCollections(join(root, 'collections'));
     assert.deepEqual(problems, []);
     assert.deepEqual(checkCollections(collections, loadDictionary(join(root, 'dictionary')).entries), []);
+  });
+});
+
+describe('patterns', () => {
+  const entries = () => [entry(FILE), entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.' })];
+  const collections = () => [collectionFile()];
+
+  test('parses groups, metadata, and 4-part sentences', () => {
+    const md = `# Prompt patterns\n\n## Ask nicely\ncollection: retries\nnote: Keep it concise.\n\n### Add jitter to retries.\n- meaning: Randomize wait times between retries.\n- when: Clients hammer the server at once.\n- ai_does: Adds randomized backoff instead of fixed delays.\n- words: [retry, retry-storm]\n`;
+    const { groups, problems } = parsePatterns('prompt-patterns.md', md);
+    assert.deepEqual(problems, []);
+    assert.equal(groups.length, 1);
+    assert.equal(groups[0]!.id, 'ask-nicely');
+    assert.equal(groups[0]!.collection, 'retries');
+    assert.equal(groups[0]!.note, 'Keep it concise.');
+    assert.deepEqual(groups[0]!.rows[0], {
+      say: 'Add jitter to retries.',
+      meaning: 'Randomize wait times between retries.',
+      when: 'Clients hammer the server at once.',
+      aiDoes: 'Adds randomized backoff instead of fixed delays.',
+      words: ['retry', 'retry-storm'],
+    });
+    assert.deepEqual(checkPatterns('prompt-patterns.md', groups, entries(), collections()), []);
+  });
+
+  test('rejects missing when, duplicate sentences, unknown fields, and broken links', () => {
+    const md = `## Group A\n\n### First sentence.\n- unknown: x\n\n### Second sentence.\n- when: Valid when.\n- words: [missing-slug, retry, retry]\n\n### First sentence.\n- when: Duplicate.\n`;
+    const { groups, problems } = parsePatterns('prompt-patterns.md', md);
+    const msgs = [...problems, ...checkPatterns('prompt-patterns.md', groups, entries(), collections())].map((p) => p.message).join('\n');
+    assert.match(msgs, /unknown sentence field "unknown"/);
+    assert.match(msgs, /missing "- when:"/);
+    assert.match(msgs, /duplicate sentence "First sentence\."/);
+    assert.match(msgs, /missing entry "missing-slug"/);
+    assert.match(msgs, /lists word "retry" twice/);
+  });
+
+  test('rejects missing collection link on a group', () => {
+    const md = `## Group B\ncollection: missing-set\n\n### Retry safely.\n- when: Requests fail.\n`;
+    const { groups, problems } = parsePatterns('prompt-patterns.md', md);
+    assert.deepEqual(problems, []);
+    assert.match(checkPatterns('prompt-patterns.md', groups, entries(), collections()).map((p) => p.message).join('\n'), /missing collection "missing-set"/);
+  });
+
+  test('the real prompt-patterns file passes every check', () => {
+    const { groups, problems } = loadPatterns(join(root, 'patterns', 'prompt-patterns.md'));
+    assert.deepEqual(problems, []);
+    const dict = loadDictionary(join(root, 'dictionary')).entries;
+    const cols = loadCollections(join(root, 'collections')).collections;
+    assert.deepEqual(checkPatterns('prompt-patterns.md', groups, dict, cols), []);
   });
 });

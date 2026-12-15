@@ -13,7 +13,9 @@ vague_phrases:
   - security review before we build
 ai_mistake: An AI writes the feature, then adds generic security tips at the end, without asking what is worth protecting or where untrusted data enters the system.
 related: [defense-in-depth, least-privilege, never-trust-client-input, owasp-top-10]
-confused_with: []
+confused_with:
+  - slug: red-team
+    difference: Threat modeling maps assets, data flows, and trust boundaries to catalog risks; red teaming actively simulates an adversary probing your system or plan to exploit weaknesses.
 english_example: "The threat model showed that the share link was the weakest point, so we made it expire."
 sources:
   - title: "MDN Web Docs: Threat modeling"

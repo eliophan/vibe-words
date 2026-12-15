@@ -5,6 +5,7 @@ import { build, checkBundle, checkSkills, type BuildPaths } from './build.ts';
 import { checkCollections, loadCollections, type CollectionFile } from './collections.ts';
 import { loadDictionary, type Entry } from './dictionary.ts';
 import { runEval, type EvalCase } from './eval.ts';
+import { checkPatterns, loadPatterns } from './patterns.ts';
 import { checkEnglishProse } from './prose.ts';
 import { TRACKS } from './schema.ts';
 
@@ -27,9 +28,11 @@ const inScope = (path: string) => !scope || scope.has(basename(path.split(':')[0
 function loadOrFail(): { entries: Entry[]; collections: CollectionFile[] } {
   const dictionary = loadDictionary(paths.dictionary);
   const { collections, problems: collectionProblems } = loadCollections(paths.collections);
+  const patterns = loadPatterns(join(root, 'patterns', 'prompt-patterns.md'));
   const messages = [
     ...dictionary.problems.map((p) => `dictionary/${p.file}: ${p.message}`),
     ...[...collectionProblems, ...checkCollections(collections, dictionary.entries)].map((p) => `collections/${p.file}: ${p.message}`),
+    ...[...patterns.problems, ...checkPatterns('prompt-patterns.md', patterns.groups, dictionary.entries, collections)].map((p) => `patterns/${p.file}: ${p.message}`),
     ...checkSkills(paths.skills),
     ...checkEnglishProse(root),
   ].filter(inScope);

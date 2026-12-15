@@ -40,7 +40,7 @@ const fullTitle = documentTitle(title)
     {fonts.map(href => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
     <script is:inline>
       // Links from before every page had its own path used "#route". Send them to the path.
-      if (/^#(start|elsewhere|phrasebook|mixed-up|sentences|skills\/|vocabulary\/)/.test(location.hash)) {
+      if (/^#(start|elsewhere|phrasebook|mixed-up|sentences|collections|skills\/|vocabulary\/)/.test(location.hash)) {
         location.replace(location.pathname.replace(/\/?$/, "/") + location.hash.slice(1));
       }
       const requested = new URLSearchParams(location.search).get("theme");

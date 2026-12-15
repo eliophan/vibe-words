@@ -20,7 +20,10 @@ sources:
   - title: "Google, Prompt design strategies"
     url: "https://ai.google.dev/gemini-api/docs/prompting-strategies"
     supports: "Recommends placing role definitions (persona) in system instructions or the start of a prompt, with role examples."
-updated: 2026-12-15
+  - title: "Wharton Generative AI Labs, Prompting Science Report 4: Playing Pretend: Expert Personas Don't Improve Factual Accuracy"
+    url: "https://arxiv.org/abs/2512.05858"
+    supports: "Evaluating six models on GPQA Diamond and MMLU-Pro, expert personas generally did not improve factual accuracy relative to no persona, though personas may still alter output tone."
+updated: 2026-12-16
 ---
 
 ## Explanation
@@ -34,3 +37,4 @@ The name is plain: you assign a role in the prompt. The Claude documentation des
 
 ## When prompting AI
 Name the role and the task, then add limits: what to check, what to ignore, and the output format. A role does not replace facts, so still give the files or data it needs.
+A December 2025 Wharton study evaluating six models on graduate-level multiple-choice benchmarks (GPQA Diamond and MMLU-Pro) found that expert personas generally did not improve factual accuracy compared with no persona, though personas can still shape tone and focus.

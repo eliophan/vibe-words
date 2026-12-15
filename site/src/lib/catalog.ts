@@ -2,8 +2,11 @@ import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
 import { loadCollections } from "../../../tools/collections.ts"
 import { loadDictionary } from "../../../tools/dictionary.ts"
+import { checkPatterns, loadPatterns, type Sentence, type SentenceGroup } from "../../../tools/patterns.ts"
 import { TRACKS, type Track } from "../../../tools/schema.ts"
 import { SKILLS, type SkillCopy } from "../content/skills.ts"
+
+export type { Sentence, SentenceGroup }
 
 export type Term = {
   slug: string
@@ -27,6 +30,18 @@ export type Term = {
   ipa?: string
 }
 
+export type CollectionPage = {
+  slug: string
+  title: string
+  summary: string
+  level: string
+  intro: string
+  terms: string[]
+  track?: Track
+  trackLabel?: string
+  step?: number
+  sentenceGroup?: { id: string; title: string }
+}
 export type Step = { slug: string; number: number; title: string; summary: string; intro: string; terms: Term[] }
 export type TrackPage = { id: Track; label: string; description: string; steps: Step[] }
 // `command` is set when the answer was recorded under an earlier skill name.
@@ -48,7 +63,13 @@ export function loadCatalog() {
   const repo = resolve(process.cwd(), "..")
   const dictionary = loadDictionary(resolve(repo, "dictionary"))
   const sets = loadCollections(resolve(repo, "collections"))
-  const problems = [...dictionary.problems, ...sets.problems]
+  const patterns = loadPatterns(resolve(repo, "patterns/prompt-patterns.md"))
+  const problems = [
+    ...dictionary.problems,
+    ...sets.problems,
+    ...patterns.problems,
+    ...checkPatterns("prompt-patterns.md", patterns.groups, dictionary.entries, sets.collections),
+  ]
   if (problems.length) throw new Error(problems.map(({ file, message }) => `${file}: ${message}`).join("\n"))
 
   const bySlug = new Map(dictionary.entries.map(({ concept: c }) => [c.slug, c]))
@@ -89,22 +110,34 @@ export function loadCatalog() {
   try { showcase = JSON.parse(readFileSync(resolve(process.cwd(), "src/content/showcase.json"), "utf8")) } catch {}
   const skills: SkillPage[] = SKILLS.map(skill => ({ ...skill, showcase: showcase.find(s => s.skill === skill.name) }))
 
-  return { tracks, reference, skills, names, sentences: loadSentences(resolve(repo, "patterns/prompt-patterns.md")) }
+  const groupByCollection = new Map(patterns.groups.filter(g => g.collection).map((g, i) => [g.collection!, { id: g.id, title: g.title, order: i }]))
+  const collections: CollectionPage[] = sets.collections
+    .map(({ collection: c, intro }) => {
+      const group = groupByCollection.get(c.slug)
+      return {
+        slug: c.slug,
+        title: c.title,
+        summary: c.summary,
+        level: c.level,
+        intro,
+        terms: c.terms,
+        ...(c.path ? { track: c.path.track, trackLabel: TRACK_COPY[c.path.track].label, step: c.path.step } : {}),
+        ...(group ? { sentenceGroup: { id: group.id, title: group.title } } : {}),
+      }
+    })
+    .sort((a, b) => {
+      const ga = groupByCollection.get(a.slug)?.order
+      const gb = groupByCollection.get(b.slug)?.order
+      if (ga !== undefined || gb !== undefined) return (ga ?? 999) - (gb ?? 999)
+      if (a.track || b.track) {
+        if (!a.track) return 1
+        if (!b.track) return -1
+        return TRACKS.indexOf(a.track) - TRACKS.indexOf(b.track) || (a.step ?? 0) - (b.step ?? 0)
+      }
+      return a.title.localeCompare(b.title, "en", { sensitivity: "base" })
+    })
+
+  return { tracks, reference, skills, names, sentences: patterns.groups, collections }
 }
 
 export type Catalog = ReturnType<typeof loadCatalog>
-
-export type SentenceGroup = { title: string; rows: { say: string; when: string }[] }
-
-// patterns/prompt-patterns.md: one "## group" heading per table of "| Say | Use it when |" rows.
-function loadSentences(file: string): SentenceGroup[] {
-  const groups: SentenceGroup[] = []
-  for (const line of readFileSync(file, "utf8").split("\n")) {
-    if (line.startsWith("## ")) groups.push({ title: line.slice(3).trim(), rows: [] })
-    else if (line.startsWith("|") && groups.length) {
-      const [say, when] = line.split("|").slice(1, 3).map(cell => cell.trim())
-      if (say && when && say !== "Say" && !/^-+$/.test(say)) groups.at(-1)!.rows.push({ say, when })
-    }
-  }
-  return groups.filter(group => group.rows.length)
-}

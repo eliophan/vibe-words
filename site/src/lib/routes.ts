@@ -4,7 +4,11 @@ import type { Catalog } from "@/lib/catalog"
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, "")
 
-export const routeHref = (route: string) => (route === "overview" || !route ? `${BASE}/` : `${BASE}/${route}`)
+export const routeHref = (route: string) => {
+  const [path = "", hash] = route.split("#")
+  const href = path === "overview" || !path ? `${BASE}/` : `${BASE}/${path}`
+  return hash ? `${href}#${hash}` : href
+}
 
 export const routeFromPath = (path: string) => path.slice(BASE.length).replace(/^\/+|\/+$/g, "") || "overview"
 
@@ -16,7 +20,8 @@ const PAGES: Record<string, [title: string, description: string]> = {
   elsewhere: ["Other skill sets", "Skill sets and workflows for AI coding agents that are worth knowing, with install commands."],
   phrasebook: ["Phrasebook", "What you would say, and the precise word that says it, for prompting AI coding agents."],
   "mixed-up": ["Mixed-up words", "Pairs of technical words that are easy to confuse, and the one thing that tells them apart."],
-  sentences: ["Prompt sentences", "Short sentences that steer an AI coding agent, grouped by when to say them."],
+  sentences: ["Prompt sentences", "Short sentences for steering an AI coding agent, plus a set for talking with teammates, linked to dictionary words."],
+  collections: ["Collections", "Curated sets of words grouped by goal or topic, in the order to learn them."],
 }
 
 export type RouteInfo = { route: string; title: string; description: string; canonical: string }
@@ -26,6 +31,7 @@ export function routesOf(catalog: Catalog): RouteInfo[] {
   const routes: RouteInfo[] = Object.entries(PAGES).map(([route, [title, description]]) => ({ route, title, description, canonical: route }))
   const add = (route: string, title: string, description: string, canonical = route) => routes.push({ route, title, description, canonical })
   for (const skill of catalog.skills) add(`skills/${skill.name}`, `/${skill.name}`, skill.tagline)
+  for (const c of catalog.collections) add(`collections/${c.slug}`, c.title, c.summary)
   add("vocabulary/all", "All words", "Every word in the vibe-words dictionary, with a plain definition.")
   const seen = new Set<string>()
   for (const track of catalog.tracks) {

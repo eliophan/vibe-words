@@ -684,7 +684,7 @@ html[data-route-pending] #main { visibility: hidden; }
 .skill-essay header .es-code { margin: 24px 0 28px; }
 
 /* Phrasebook: what you would say, struck through, then the word. */
-.phrasebook h2, .mixed-up h2, .sentences h2 { margin-top: 44px; }
+.phrasebook h2, .mixed-up h2, .sentences h2, .collections h2 { margin-top: 44px; }
 .pb-list { display: grid; gap: 10px; margin-top: 14px; }
 .pb-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .pb-said { color: var(--es-faint); text-decoration-thickness: 1px; text-decoration-color: color-mix(in oklch, var(--es-faint) 70%, transparent); }
@@ -700,10 +700,24 @@ html[data-route-pending] #main { visibility: hidden; }
 @media (hover: hover) and (pointer: fine) { .mu-names a:hover { text-decoration-color: var(--es-faint); } }
 .mu-or { color: var(--es-faint); font: 13px var(--docs-mono); font-style: normal; padding-inline: 4px; }
 
-/* Prompt sentences: the sentence to copy, then when to say it. */
-.st-row { margin-top: 18px; }
+/* Prompt sentences: the sentence to copy, then meaning, when, AI behavior, and linked words. */
+.st-jump { margin-top: 24px; color: var(--es-faint); font-size: 13.5px; line-height: 1.9; }
+.st-jump a { text-decoration-color: transparent; }
+@media (hover: hover) and (pointer: fine) { .st-jump a:hover { text-decoration-color: var(--es-faint); } }
+.st-group-link { margin-top: 8px !important; color: var(--es-faint); font-size: 14px; }
+.st-row { margin-top: 22px; }
 .st-row .es-code pre { font-size: 13.5px; }
-.st-when { margin-top: 6px !important; color: var(--es-faint); font-size: 14.5px; }
+.st-meta, .st-words { margin-top: 6px !important; color: var(--es-faint); font-size: 14px; line-height: 1.55; }
+.st-meta + .st-meta, .st-meta + .st-words { margin-top: 3px !important; }
+.st-meta strong, .st-words strong { color: var(--es-text); font-weight: 500; }
+
+/* Collections: open essay list of curated word sets, no cards. */
+.col-list { display: grid; gap: 18px; margin-top: 16px; }
+.col-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.col-head a { color: var(--foreground); font: 500 18px/1.4 var(--es-serif); text-decoration-color: transparent; }
+@media (hover: hover) and (pointer: fine) { .col-head a:hover { text-decoration-color: var(--es-faint); } }
+.col-meta { color: var(--es-faint); font: 12.5px var(--docs-mono); }
+.col-summary { margin-top: 2px !important; font-size: 14.5px; color: var(--es-text); }
 
 /* See it: a frontend word shown without and with the idea. */
 .word-page { --wd-fill: color-mix(in oklch, var(--foreground) 9%, var(--background)); --wd-solid: color-mix(in oklch, var(--foreground) 24%, var(--background)); --wd-rule: color-mix(in oklch, var(--foreground) 22%, transparent); --wd-accent: oklch(0.7 0.15 75); }

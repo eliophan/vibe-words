@@ -13,6 +13,9 @@ vague_phrases:
   - "help us learn from this failure"
 ai_mistake: "The AI blames the last person to deploy and omits the missing check that let the bad release proceed."
 related: [incident-ops, observability]
+confused_with:
+  - slug: pre-mortem
+    difference: A postmortem reviews a real incident after it happened; a pre-mortem imagines a failure before launch so you can prevent it.
 sources:
   - title: "Google SRE on postmortem culture"
     url: "https://sre.google/sre-book/postmortem-culture/"
@@ -20,7 +23,7 @@ sources:
   - title: "Wiktionary on post mortem"
     url: "https://en.wiktionary.org/wiki/post_mortem"
     supports: "Literal meaning of post mortem as after death."
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## Explanation

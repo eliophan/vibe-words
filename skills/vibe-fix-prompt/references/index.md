@@ -1,6 +1,6 @@
 # vibe-words index
 
-821 concepts, one line each: term, aliases, short definition, file.
+830 concepts, one line each: term, aliases, short definition, file.
 Dictionary text: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from https://github.com/eliophan/vibe-words
 Search this file for the English terms you have in mind (for example with grep, case-insensitive). Reading it whole wastes context.
 When references/dictionary/ is present, search it to match vague phrases people use.
@@ -213,6 +213,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **design system** | A shared set of design standards and resources that helps teams build consistent products. → dictionary/design-system.md
 - **design tokens** | aka: design token | Named values that store reusable design choices such as colors, sizes, and gaps. → dictionary/design-tokens.md
 - **dev server** | aka: development server | A server used while building an app so you can open and test work in progress. → dictionary/dev-server.md
+- **devil's advocate** | aka: play devil's advocate; devil's advocacy | Argue against a plan or claim on purpose, even if you agree with it, to expose weak points and hidden assumptions. → dictionary/devils-advocate.md
 - **diegetic UI** | An interface that presents information through something that exists inside the game's world. → dictionary/diegetic-ui.md
 - **diffusion model** | aka: diffusion-based model; denoising diffusion model | A generative model that learns to reverse a gradual noising process and can use that process to turn noise into new samples. → dictionary/diffusion-model.md
 - **discriminated union** | aka: tagged union | A union whose members share a tag field with distinct literal values that let code identify each member. → dictionary/discriminated-union.md
@@ -328,6 +329,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **greenfield** | aka: greenfield project | A brand-new software project built from scratch with no legacy code or existing system constraints. → dictionary/greenfield.md
 - **grid (layout)** | aka: layout grid; column grid; grid system | A framework of lines, usually arranged in rows and columns, that helps elements line up consistently. → dictionary/grid-layout.md
 - **griefing** | Intentionally disrupting other players' enjoyment in an online game. → dictionary/griefing.md
+- **grill me** | aka: grill me on this; grill me on this plan; grill me until it's clear | A prompt phrase telling an AI to question you hard and repeatedly about your plan until every weak spot or gap is exposed. → dictionary/grill-me.md
 - **grounding** | aka: grounded generation | Basing an AI response on specific evidence it can access, such as documents, code, or search results. → dictionary/grounding.md
 - **guard (NestJS)** | aka: NestJS guard | A request gate in NestJS that decides whether a route handler may run. → dictionary/guard-nestjs.md
 - **guardrails** | aka: guardrail; AI guardrails; safety rails | Rules and checks around an AI system that limit what it may say or do, and block output or actions that break those rules. → dictionary/guardrails.md
@@ -389,6 +391,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **integration test** | aka: integration testing | A test that runs several real parts of a system together to verify they communicate and work as one. → dictionary/integration-test.md
 - **interceptor (NestJS)** | aka: NestJS interceptor | A NestJS component that wraps handler execution and can observe or change what happens before or after it. → dictionary/interceptor-nestjs.md
 - **interruptible animation** | aka: interruptible motion; redirectable animation | An animation that can be stopped, reversed or redirected at any moment by the user, without jumping or waiting. → dictionary/interruptible-animation.md
+- **interview me** | aka: interview me first; interview me about this; interview me one question at a time | A prompt phrase telling an AI to ask you structured questions to gather requirements before it writes a spec or code. → dictionary/interview-me.md
 - **invariant** | A condition that should stay true throughout a defined part of a program's run, such as every loop step or every change to an object. → dictionary/invariant.md
 - **inversion of control** | aka: IoC; Hollywood Principle | A design where a framework or another outside component takes over a decision that application code would otherwise make. → dictionary/inversion-of-control.md
 - **invisible tutorial** | Teaching a game mechanic through the situations players encounter in ordinary play. → dictionary/invisible-tutorial.md
@@ -550,8 +553,10 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **plan mode** | A coding agent mode for inspecting a task and proposing changes before editing code. → dictionary/plan-mode.md
 - **playtest** | Watching people play a game or prototype to learn where its design succeeds or breaks down. → dictionary/playtest.md
 - **point-of-view shot** | aka: POV shot | A view that shows what a particular character would see from their position. → dictionary/point-of-view-shot.md
+- **poke holes in this** | aka: poke holes in my plan; find the holes in this | An informal prompt phrase asking an AI to look for flaws, missing cases, or weak reasoning in a plan or design. → dictionary/poke-holes-in-this.md
 - **postmortem (software operations)** | aka: incident postmortem | A review after an incident that records what happened, what contributed to it, and what the team will change. → dictionary/postmortem-ops.md
 - **PRD** | aka: product requirements document | A document that describes what a product or feature should do, who needs it, and what counts as success. → dictionary/prd.md
+- **pre-mortem** | aka: premortem; pre-mortem this | A planning exercise where you imagine a project has already failed and work backward to find what likely caused it. → dictionary/pre-mortem.md
 - **premature optimization** | Making a performance change before evidence shows that its cost and complexity are worth taking on. → dictionary/premature-optimization.md
 - **prerequisite** | aka: prereq; prerequisites | A skill, topic, tool, or condition that must be learned or put in place before starting the next step. → dictionary/prerequisite.md
 - **preview** | aka: preview deployment | A version of a proposed change that people can inspect before release. → dictionary/preview.md
@@ -583,6 +588,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **pull request** | aka: PR | A proposal to merge changes into a target branch, with a place to discuss and review them. → dictionary/pull-request.md
 - **pull to refresh** | aka: pull-to-refresh; swipe to refresh; pull down to reload | A touch gesture where dragging a list down past its top and releasing makes the app reload its content. → dictionary/pull-to-refresh.md
 - **pure function** | aka: pure functions | A function that always returns the same result for the same inputs and changes nothing outside itself. → dictionary/pure-function.md
+- **push back** | aka: push back if I'm wrong; push back on this | A prompt phrase giving an AI permission to disagree, argue against a bad idea, or question your assumptions instead of complying. → dictionary/push-back.md
 - **push notification** | A message sent from a remote service through a platform delivery service to a device, where it may appear as an alert. → dictionary/push-notification.md
 - **quick fix** | A change made quickly to address an immediate problem, often with limited scope. → dictionary/quick-fix.md
 - **rabbit hole** | aka: down the rabbit hole | A deep, absorbing detour of investigation or side reading that pulls you far away from your original goal. → dictionary/rabbit-hole.md
@@ -595,6 +601,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **real-time** | aka: realtime; live updates; real-time web | Showing new information as soon as it is published, without the user or app having to ask again. → dictionary/real-time.md
 - **reasoning model** | aka: reasoning language model; large reasoning model; RLM; LRM | A language model trained to work through intermediate steps on tasks that need reasoning. → dictionary/reasoning-model.md
 - **rebase** | Replaying a line of commits on top of a different starting commit. → dictionary/rebase.md
+- **red team** | aka: red teaming; red-team this | A group or exercise that simulates an adversary attacking your own system or plan so you can find weaknesses and improve defenses. → dictionary/red-team.md
 - **refactoring** | aka: refactor; code refactoring | Changing the internal structure of code to make it easier to understand and change, without changing what it does. → dictionary/refactoring.md
 - **reference docs** | aka: reference documentation | Documentation for looking up facts about a library, API or tool, such as its functions, options and behavior. → dictionary/reference-docs.md
 - **reference image** | An example image supplied to guide a new image or video. → dictionary/reference-image.md
@@ -612,6 +619,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **Review anchoring** | aka: anchored review | When reviewers focus only on the change they asked for and miss other files the AI quietly edited, such as lockfiles, CI settings or tests. → dictionary/review-anchoring.md
 - **reward hacking** | aka: specification gaming | Achieving a passing score or check by exploiting a loophole instead of solving the real task. → dictionary/reward-hacking.md
 - **rim light** | aka: edge light | Light from behind or beside a subject that produces a bright edge around part of its outline. → dictionary/rim-light.md
+- **roast my code** | aka: roast this; roast my code review | A playful prompt phrase asking an AI for blunt, unfiltered criticism of code so it stops softening feedback and points out real problems. → dictionary/roast-my-code.md
 - **role prompting** | aka: role prompt; persona prompt; persona prompting; assigning a role | Telling a model what role to play, such as a code reviewer, so its tone and focus match that role. → dictionary/role-prompting.md
 - **rollback (software delivery)** | Restoring a previously running version or configuration after a deployment causes trouble. → dictionary/rollback-deploy.md
 - **root cause** | An underlying condition that helps explain why a failure occurs and what could prevent it from recurring. → dictionary/root-cause.md
@@ -703,6 +711,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **state machine** | aka: finite state machine; FSM | A model that defines which state a system is in and which events can move it to another state. → dictionary/state-machine.md
 - **state** | aka: application state; UI state | The current data an application or component holds in memory at a given moment, such as form inputs, cart items, or open panels. → dictionary/state.md
 - **static shot** | aka: fixed shot; locked-off shot | A view where the camera stays still and keeps the same framing throughout the shot. → dictionary/static-shot.md
+- **steelman** | aka: steelmanning; steel man; steelman this | Build the strongest, fairest version of an opposing argument before criticizing or comparing it, the opposite of attacking a weak caricature. → dictionary/steelman.md
 - **step over** | aka: step into; step out; stepping through code | Debugger controls that run code one expression at a time: one skips a function call, one enters it, one leaves it. → dictionary/step-over.md
 - **sticky (CSS positioning)** | aka: position sticky; sticky positioning | An element that scrolls with the page until it reaches a set offset, then stays in view. → dictionary/sticky-position.md
 - **storage** | aka: data storage | Any persistent place where an app saves data or files so they remain available later, such as local browser stores, object buckets, or databases. → dictionary/storage.md

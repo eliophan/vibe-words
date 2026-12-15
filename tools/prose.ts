@@ -3,7 +3,7 @@ import { join, relative } from 'node:path';
 
 // Authored prose is English-only. Non-English text belongs only in data whose
 // purpose is other languages: evals/cases.json and test fixtures.
-export const ENGLISH_ONLY = ['README.md', 'docs', 'skills', 'dictionary', 'collections'];
+export const ENGLISH_ONLY = ['README.md', 'docs', 'skills', 'dictionary', 'collections', 'patterns'];
 
 const NON_ENGLISH =
   /[\p{Script=Han}\p{Script=Devanagari}\p{Script=Thai}\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Arabic}\p{Script=Cyrillic}ăâđêôơưĩũạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/iu;

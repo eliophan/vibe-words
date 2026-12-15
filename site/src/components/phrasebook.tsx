@@ -1,9 +1,9 @@
 // Three ways into the dictionary that start from what the reader already has:
 // a phrase they would say, two words they mix up, or a sentence they want the AI to follow.
-import { useState } from "react"
+import { Fragment, useState } from "react"
 import type { Navigate } from "@/components/dictionary"
-import { CopyBlock, linker, wordRoute } from "@/components/essay"
-import type { SentenceGroup } from "@/lib/catalog"
+import { CopyBlock, WordLink, linker, wordRoute } from "@/components/essay"
+import type { CollectionPage, SentenceGroup } from "@/lib/catalog"
 import type { Word } from "@/lib/words"
 
 const AREAS: [string, string][] = [
@@ -17,7 +17,7 @@ function byArea<T>(items: T[], area: (item: T) => string) {
   return AREAS.map(([id, label]) => ({ id, label, items: items.filter(item => area(item) === id) })).filter(group => group.items.length)
 }
 
-function Filter({ value, onChange, placeholder, label }: { value: string; onChange: (v: string) => void; placeholder: string; label: string }) {
+export function Filter({ value, onChange, placeholder, label }: { value: string; onChange: (v: string) => void; placeholder: string; label: string }) {
   return (
     <div className="es-filters" role="search" aria-label={label}>
       <label className="es-search">
@@ -28,7 +28,7 @@ function Filter({ value, onChange, placeholder, label }: { value: string; onChan
   )
 }
 
-function Count({ shown, total, noun, onClear }: { shown: number; total: number; noun: string; onClear: () => void }) {
+export function Count({ shown, total, noun, onClear }: { shown: number; total: number; noun: string; onClear: () => void }) {
   return (
     <p className="es-count" role="status">
       {shown === total ? `${total} ${noun}` : `${shown} of ${total} ${noun}`}
@@ -112,25 +112,87 @@ export function MixedUp({ words, onNavigate }: { words: Word[]; onNavigate: Navi
   )
 }
 
-export function Sentences({ groups }: { groups: SentenceGroup[] }) {
+export function Sentences({ groups, words, collections, onNavigate }: {
+  groups: SentenceGroup[]; words: Word[]; collections: CollectionPage[]; onNavigate: Navigate
+}) {
+  const link = linker(onNavigate)
+  const [query, setQuery] = useState("")
+  const bySlug = new Map(words.map(word => [word.slug, word]))
+  const byCollection = new Map(collections.map(c => [c.slug, c]))
   const total = groups.reduce((n, group) => n + group.rows.length, 0)
+  const needle = query.trim().toLowerCase()
+  const shownGroups = groups.map(group => {
+    if (!needle) return group
+    const groupMatch = group.title.toLowerCase().includes(needle)
+    const rows = groupMatch ? group.rows : group.rows.filter(row => {
+      const linked = row.words.flatMap(slug => {
+        const w = bySlug.get(slug)
+        return w ? [w.term, w.slug, ...w.aliases] : [slug]
+      })
+      return [row.say, row.meaning ?? "", row.when, row.aiDoes ?? "", ...linked].some(t => t.toLowerCase().includes(needle))
+    })
+    return { ...group, rows }
+  }).filter(group => group.rows.length > 0)
+  const shown = shownGroups.reduce((n, group) => n + group.rows.length, 0)
+
   return (
     <article className="es sentences">
       <header>
         <h1>Prompt sentences</h1>
-        <p className="es-lead">{total} short sentences that steer an AI agent. They are not words to look up, just things worth saying at the right moment. Copy one into your next prompt.</p>
+        <p className="es-lead">{total} short sentences for steering an AI agent, plus a set for talking with teammates. Copy one into your next prompt, or open the linked words to learn the idea behind it.</p>
       </header>
-      {groups.map(group => (
-        <section key={group.title} aria-label={group.title}>
-          <h2>{group.title}</h2>
-          {group.rows.map(row => (
-            <div className="st-row" key={row.say}>
-              <CopyBlock text={row.say} />
-              <p className="st-when">{row.when}</p>
-            </div>
+      <Filter value={query} onChange={setQuery} placeholder={`Filter ${total} sentences, e.g. "devil's advocate", "blast radius", "assumption"`} label="Filter sentences" />
+      <Count shown={shown} total={total} noun="sentences" onClear={() => setQuery("")} />
+      {!needle && (
+        <nav className="st-jump" aria-label="Jump to group">
+          {groups.map((group, i) => (
+            <Fragment key={group.id}>
+              {i > 0 && <span aria-hidden="true"> · </span>}
+              <a {...link(`sentences#${group.id}`)}>{group.title}</a>
+            </Fragment>
           ))}
-        </section>
-      ))}
+        </nav>
+      )}
+      {shownGroups.map(group => {
+        const col = group.collection ? byCollection.get(group.collection) : undefined
+        return (
+          <section key={group.id} aria-labelledby={group.id}>
+            <h2 id={group.id}>{group.title}</h2>
+            {group.note && <p className="es-note">{group.note}</p>}
+            {col && (
+              <p className="st-group-link">
+                Learn the words in order: <a {...link(`collections/${col.slug}`)}>{col.title}</a> ({col.terms.length} words)
+              </p>
+            )}
+            {group.rows.map(row => {
+              const linkedWords = row.words.flatMap(slug => {
+                const w = bySlug.get(slug)
+                return w ? [w] : []
+              })
+              return (
+                <div className="st-row" key={row.say}>
+                  <CopyBlock text={row.say} />
+                  {row.meaning && <p className="st-meta"><strong>Means:</strong> {row.meaning}</p>}
+                  <p className="st-meta"><strong>When:</strong> {row.when}</p>
+                  {row.aiDoes && <p className="st-meta"><strong>AI does:</strong> {row.aiDoes}</p>}
+                  {linkedWords.length > 0 && (
+                    <p className="st-words">
+                      <strong>Words:</strong>{" "}
+                      {linkedWords.map((word, i) => (
+                        <Fragment key={word.slug}>
+                          {i > 0 && ", "}
+                          <WordLink word={word} link={link(wordRoute(word))} />
+                        </Fragment>
+                      ))}
+                    </p>
+                  )}
+                </div>
+              )
+            })}
+          </section>
+        )
+      })}
+      {!shown && <p>No sentence matches. Try fewer words, or clear the filter.</p>}
     </article>
   )
 }

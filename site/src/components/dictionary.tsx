@@ -10,6 +10,7 @@ import { VocabularyPage, topicLabel } from "@/components/vocabulary-page"
 import { WordPage } from "@/components/word-page"
 import { QuickStart } from "@/components/guides"
 import { MixedUp, Phrasebook, Sentences } from "@/components/phrasebook"
+import { CollectionDetailPage, CollectionsPage } from "@/components/collections-page"
 import { Elsewhere } from "@/components/elsewhere"
 
 // Shown once the reader has scrolled about a screen down.
@@ -41,24 +42,30 @@ import { allWords, referenceWords, REFERENCE, trackWords } from "@/lib/words"
 type Theme = "light" | "dark"
 export type Navigate = (route: string) => void
 
-const PAGES = ["overview", "start", "phrasebook", "mixed-up", "sentences", "elsewhere"] as const
+const PAGES = ["overview", "start", "phrasebook", "mixed-up", "sentences", "collections", "elsewhere"] as const
 type Page = (typeof PAGES)[number]
 
 type View =
   | { kind: "page"; page: Page }
   | { kind: "skill"; name: string }
+  | { kind: "collection"; slug: string }
   | { kind: "vocabulary"; track: string; term?: string }
 
 function parse(route: string, catalog: Catalog): View {
-  const [section, id, term] = route.split("/")
+  const [path = ""] = route.split("#")
+  const [section, id, term] = path.split("/")
   if (section === "skills" && catalog.skills.some(s => s.name === id)) return { kind: "skill", name: id }
+  if (section === "collections" && id && catalog.collections.some(c => c.slug === id)) return { kind: "collection", slug: id }
   if (section === "vocabulary" && (id === "all" || catalog.tracks.some(t => t.id === id))) return { kind: "vocabulary", track: id, term }
-  const page = PAGES.find(p => p === route)
+  const page = PAGES.find(p => p === path)
   return { kind: "page", page: page ?? "overview" }
 }
 
 const viewRoute = (view: View) =>
-  view.kind === "skill" ? `skills/${view.name}` : view.kind === "vocabulary" ? `vocabulary/${view.track}` : view.page
+  view.kind === "skill" ? `skills/${view.name}`
+    : view.kind === "collection" ? "collections"
+      : view.kind === "vocabulary" ? `vocabulary/${view.track}`
+        : view.page
 
 const TITLES = new Map(routesOf(catalogData).map(({ route, title }) => [route, title]))
 
@@ -74,6 +81,7 @@ export default function Dictionary({ initialRoute }: { initialRoute: string }) {
   const searchTrigger = useRef<HTMLButtonElement>(null)
   const menuTrigger = useRef<HTMLButtonElement>(null)
   const moveFocus = useRef(false)
+  const targetHash = useRef<string | undefined>(undefined)
   const view = parse(route, catalog)
   const current = viewRoute(view)
 
@@ -81,7 +89,7 @@ export default function Dictionary({ initialRoute }: { initialRoute: string }) {
     { label: "Get started", links: [{ route: "overview", label: "Overview" }, { route: "start", label: "Quick start" }, { route: "elsewhere", label: "Other skill sets" }] },
     { label: "Skills", links: skills.map(s => ({ route: `skills/${s.name}`, label: `/${s.name}` })) },
     { label: "Say it right", links: [{ route: "phrasebook", label: "Phrasebook" }, { route: "mixed-up", label: "Mixed-up words" }, { route: "sentences", label: "Prompt sentences" }] },
-    { label: "Vocabulary", links: [{ route: "vocabulary/all", label: "All words" }, ...tracks.map(t => ({ route: `vocabulary/${t.id}`, label: t.label }))] },
+    { label: "Vocabulary", links: [{ route: "vocabulary/all", label: "All words" }, { route: "collections", label: "Collections" }, ...tracks.map(t => ({ route: `vocabulary/${t.id}`, label: t.label }))] },
   ]
   const words = useMemo(() => allWords(tracks), [tracks])
   // All words also lists the entries that are on no learning path.
@@ -90,7 +98,10 @@ export default function Dictionary({ initialRoute }: { initialRoute: string }) {
   useLayoutEffect(() => {
     setTheme(document.documentElement.classList.contains("dark") ? "dark" : "light")
     // Back and forward buttons.
-    const sync = () => setRoute(routeFromPath(location.pathname))
+    const sync = () => {
+      targetHash.current = location.hash ? location.hash.slice(1) : undefined
+      setRoute(routeFromPath(location.pathname))
+    }
     window.addEventListener("popstate", sync)
     return () => window.removeEventListener("popstate", sync)
   }, [])
@@ -98,6 +109,12 @@ export default function Dictionary({ initialRoute }: { initialRoute: string }) {
   useEffect(() => { document.title = documentTitle(TITLES.get(route) ?? "") }, [route])
 
   useEffect(() => {
+    if (targetHash.current) {
+      const hash = targetHash.current
+      targetHash.current = undefined
+      requestAnimationFrame(() => document.getElementById(hash)?.scrollIntoView())
+      return
+    }
     if (!moveFocus.current) return
     requestAnimationFrame(() => {
       main.current?.focus({ preventScroll: true })
@@ -133,12 +150,21 @@ export default function Dictionary({ initialRoute }: { initialRoute: string }) {
   const navigate: Navigate = next => {
     setMobileOpen(false)
     setSearchOpen(false)
-    moveFocus.current = true
-    if (next !== route) {
+    const [nextPath = "overview", hash] = next.split("#")
+    const nextRoute = nextPath || "overview"
+    if (nextRoute !== route) {
+      targetHash.current = hash
+      moveFocus.current = !hash
       history.pushState(null, "", routeHref(next))
-      setRoute(next)
+      setRoute(nextRoute)
       return
     }
+    if (hash) {
+      history.pushState(null, "", routeHref(next))
+      document.getElementById(hash)?.scrollIntoView()
+      return
+    }
+    if (location.hash) history.pushState(null, "", routeHref(nextRoute))
     main.current?.focus({ preventScroll: true })
     window.scrollTo({ top: 0 })
     moveFocus.current = false
@@ -173,6 +199,7 @@ export default function Dictionary({ initialRoute }: { initialRoute: string }) {
   )
 
   const skill = view.kind === "skill" ? skills.find(s => s.name === view.name) : undefined
+  const collection = view.kind === "collection" ? catalog.collections.find(c => c.slug === view.slug) : undefined
   const track = view.kind === "vocabulary" ? tracks.find(t => t.id === view.track) : undefined
   const page = view.kind === "page" ? view.page : undefined
   // A word page belongs to the list it was opened from, so previous and next stay in that list.
@@ -210,6 +237,7 @@ export default function Dictionary({ initialRoute }: { initialRoute: string }) {
       <div className="docs-main">
         <main className="reading-column" id="main" ref={main} tabIndex={-1}>
           {skill ? <SkillPage key={skill.name} skill={skill} skills={skills} words={words} onNavigate={navigate} />
+            : collection ? <CollectionDetailPage key={collection.slug} collection={collection} words={everyWord} onNavigate={navigate} />
             : view.kind === "vocabulary" && list && listWord ? (
               <WordPage key={listWord.slug} word={listWord} list={list.words} listRoute={list.route} listLabel={list.label}
                 words={everyWord} names={catalog.names} onNavigate={navigate} />
@@ -223,7 +251,8 @@ export default function Dictionary({ initialRoute }: { initialRoute: string }) {
             : page === "start" ? <QuickStart onNavigate={navigate} />
             : page === "phrasebook" ? <Phrasebook words={everyWord} onNavigate={navigate} />
             : page === "mixed-up" ? <MixedUp words={everyWord} onNavigate={navigate} />
-            : page === "sentences" ? <Sentences groups={catalog.sentences} />
+            : page === "sentences" ? <Sentences groups={catalog.sentences} words={everyWord} collections={catalog.collections} onNavigate={navigate} />
+            : page === "collections" ? <CollectionsPage collections={catalog.collections} words={everyWord} onNavigate={navigate} />
             : page === "elsewhere" ? <Elsewhere onNavigate={navigate} />
             : <Overview tracks={tracks} skills={skills} total={everyWord.length} onNavigate={navigate} />}
           <footer className="es-footer">
@@ -271,6 +300,14 @@ export default function Dictionary({ initialRoute }: { initialRoute: string }) {
                 <CommandItem key={s.name} value={`/${s.name}`} keywords={[s.title, s.tagline]}
                   onSelect={() => navigate(`skills/${s.name}`)}>
                   <code>/{s.name}</code><span className="search-hint">{s.tagline}</span>
+                </CommandItem>
+              ))}
+            </CommandGroup>
+            <CommandGroup heading="Collections">
+              {catalog.collections.map(c => (
+                <CommandItem key={c.slug} value={`collection ${c.title} ${c.slug}`} keywords={[c.summary, ...c.terms]}
+                  onSelect={() => navigate(`collections/${c.slug}`)}>
+                  <span>{c.title}</span><span className="search-hint">{c.terms.length} words</span>
                 </CommandItem>
               ))}
             </CommandGroup>
