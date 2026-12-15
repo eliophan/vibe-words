@@ -26,6 +26,11 @@ sources:
     supports: "informal meaning of flaky as unreliable"
 status: reviewed
 updated: 2026-12-15
+confused_with:
+  - slug: heisenbug
+    difference: "A flaky test is a test that gives mixed results; a heisenbug is a bug whose behavior changes when you observe it."
+  - slug: fragile-test
+    difference: "A fragile test fails when the code changes in a harmless way; a flaky test fails on the same code between runs."
 ---
 
 ## Explanation

@@ -1,6 +1,7 @@
 ---
 term: "breakpoint"
 slug: breakpoint
+sense: "layout"
 fields: ["frontend-ui"]
 topics: ["layout", "mobile"]
 level: beginner

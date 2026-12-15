@@ -20,6 +20,9 @@ sources:
     supports: "definition; rendering a component, comparing against a stored reference snapshot file, and failing on unexpected diffs"
 status: reviewed
 updated: 2026-12-15
+confused_with:
+  - slug: visual-regression-test
+    difference: "A visual regression test compares screenshots of the rendered page; a snapshot test usually compares stored text or data output."
 ---
 
 ## Explanation
