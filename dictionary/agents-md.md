@@ -1,6 +1,7 @@
 ---
 term: "AGENTS.md"
 slug: agents-md
+aliases: [CLAUDE.md]
 fields: [vibe-coding, ai-agents]
 topics: [coding-workflow, project-instructions]
 related: [system-prompt, context-window]
@@ -13,6 +14,9 @@ sources:
   - title: "AGENTS.md specification"
     url: "https://agents.md/"
     supports: "A Markdown file for instructions that coding agents need to work in a repository."
+  - title: "Claude Code Docs: How Claude remembers your project"
+    url: "https://code.claude.com/docs/en/memory"
+    supports: "CLAUDE.md is the file Claude Code reads for persistent project instructions, and it can sit alongside or work with AGENTS.md."
 status: reviewed
 updated: 2026-12-15
 ---

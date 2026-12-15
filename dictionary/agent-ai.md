@@ -2,7 +2,7 @@
 term: agent
 slug: agent-ai
 sense: AI systems
-aliases: [AI agent, coding agent, agentic AI]
+aliases: [AI agent, coding agent, agentic AI, agentic]
 fields: [ai-agents, vibe-coding]
 topics: [agents, llm-basics]
 level: beginner

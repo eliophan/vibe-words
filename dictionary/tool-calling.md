@@ -1,7 +1,7 @@
 ---
 term: tool calling
 slug: tool-calling
-aliases: [function calling, tool use]
+aliases: [function calling, tool use, tool call]
 fields: [ai-agents, vibe-coding]
 topics: [agents, llm-basics]
 level: intermediate
