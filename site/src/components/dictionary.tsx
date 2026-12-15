@@ -197,9 +197,9 @@ export default function Dictionary(catalog: Catalog) {
                 fields={[...tracks.map(t => ({ id: t.id, label: t.label })), REFERENCE]} />
             )
             : page === "start" ? <QuickStart onNavigate={navigate} />
-            : page === "reference/checking" ? <HowChecked words={words} />
+            : page === "reference/checking" ? <HowChecked words={everyWord} />
             : page === "reference/ai" ? <ForAiTools words={words} />
-            : <Overview tracks={tracks} skills={skills} onNavigate={navigate} />}
+            : <Overview tracks={tracks} skills={skills} total={everyWord.length} onNavigate={navigate} />}
         </main>
       </div>
       <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>

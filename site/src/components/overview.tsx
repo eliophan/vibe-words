@@ -5,7 +5,8 @@ import { allWords } from "@/lib/words"
 import type { Navigate } from "@/components/dictionary"
 import { CopyBlock, Emphasize, Reveal, Swap, WordLink, WordWall, linker, wordRoute } from "@/components/essay"
 
-type Props = { tracks: TrackPage[]; skills: SkillPage[]; onNavigate: Navigate }
+// `total` counts every dictionary word; `tracks` holds only the learning path.
+type Props = { tracks: TrackPage[]; skills: SkillPage[]; total: number; onNavigate: Navigate }
 
 // [slug, which recorded vague phrase]. The phrase and the AI mistake are quoted from each entry.
 const ROWS: [string, number][] = [["layout-shift", 0], ["race-condition", 1], ["idempotent", 0], ["debounce", 0]]
@@ -36,7 +37,7 @@ const SKILL_LINES: Record<string, string> = {
   "vibe-coach": "stays on for the conversation and adds at most one short tip when you used a vague phrase.",
 }
 
-export function Overview({ tracks, skills, onNavigate }: Props) {
+export function Overview({ tracks, skills, total, onNavigate }: Props) {
   const words = useMemo(() => allWords(tracks), [tracks])
   const bySlug = useMemo(() => new Map(words.map(w => [w.slug, w])), [words])
   const link = linker(onNavigate)
@@ -63,8 +64,8 @@ export function Overview({ tracks, skills, onNavigate }: Props) {
         <p>An English dictionary and seven skills for building software with AI coding agents. Learn the words for describing a problem, asking for a change, and checking the result.</p>
         <CopyBlock text="npx skills@latest add eliophan/vibe-words" />
         <p className="es-note">Adds /vibe-fix-prompt, /vibe-word, /vibe-explain, /vibe-describe, /vibe-brief, /vibe-bug-report, and /vibe-coach to your coding agent. Not available yet: the repository is private, so <a {...link("start")}>Quick start</a> covers building from source.</p>
-        {words.length > 0 && <WordWall sample={sample} label={`${words.length} words · ${byTrack.length} tracks`} link={word => link(wordRoute(word))}
-          allLink={link("vocabulary/all")} allLabel={`→ all ${words.length} words`} />}
+        {words.length > 0 && <WordWall sample={sample} label={`${total} words · ${byTrack.length} tracks`} link={word => link(wordRoute(word))}
+          allLink={link("vocabulary/all")} allLabel={`→ all ${total} words`} />}
         <p>Start with what you can already describe. Each dictionary entry gives you a definition, an example prompt, and a mistake to watch for. The skills help you find and use those words while you work.</p>
         <p className="es-go"><span aria-hidden="true">→</span> <a {...link("vocabulary/core")}>Start with Core</a></p>
       </header>
@@ -133,7 +134,7 @@ export function Overview({ tracks, skills, onNavigate }: Props) {
 
       <nav className="es-end" aria-label="Where to start">
         <p><span aria-hidden="true">→</span> <a {...link("start")}>Quick start</a></p>
-        <p><span aria-hidden="true">→</span> <a {...link("vocabulary/all")}>{words.length ? `All ${words.length} words` : "All words"}</a></p>
+        <p><span aria-hidden="true">→</span> <a {...link("vocabulary/all")}>{total ? `All ${total} words` : "All words"}</a></p>
         <p><span aria-hidden="true">→</span> <a {...link("reference/checking")}>How words are checked</a></p>
       </nav>
     </article>

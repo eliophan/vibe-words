@@ -671,3 +671,9 @@ html[data-route-pending] #main { visibility: hidden; }
   
 }
 
+
+/* The install command on a skill page wraps only at spaces, so the skill name is never split. */
+.skill-essay header .es-code { margin-top: 24px; }
+.skill-essay header .es-code pre { overflow-wrap: normal; }
+.es-nowrap { white-space: nowrap; }
+.skill-essay header .es-note { margin-bottom: 28px; }

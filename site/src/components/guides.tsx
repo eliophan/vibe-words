@@ -70,13 +70,13 @@ export function QuickStart({ onNavigate }: { onNavigate: Navigate }) {
 }
 
 export function HowChecked({ words }: { words: Word[] }) {
-  // Said only while it is true of every word on the path.
+  // Said only while it is true of every word in the dictionary.
   const allRead = words.length > 0 && words.every(word => word.status !== "draft")
   return (
     <article className="es">
       <header>
         <h1>How words are checked</h1>
-        <p className="es-lead">Each entry is checked against real sources before it reaches the learning path.</p>
+        <p className="es-lead">Each entry is checked against real sources before it is marked reviewed.</p>
       </header>
       <p><strong>Automatic checks.</strong> Every entry must have a valid format, links between entries that resolve, and source URLs that answer.</p>
       {allRead && <p><strong>A second reader.</strong> A different model or person read the sources for each of the {words.length} words here and agreed with the definition, the root cause, and where the name comes from.</p>}
@@ -101,11 +101,11 @@ export function ForAiTools({ words }: { words: Word[] }) {
       </header>
 
       <h2><code>/vocabulary.json</code></h2>
-      <p>Every learning-path word with its field, step, level, and topics. Use it to search or filter the words in your own tools.</p>
+      <p>Every dictionary word with its definition, aliases, level, and topics. Words on a learning path also carry their track and step.</p>
       {example && <CopyBlock text={example} />}
 
       <h2><code>llms.txt</code> and <code>llms-full.txt</code></h2>
-      <p>For tools without skills. <code>llms.txt</code> is a short index, and <code>llms-full.txt</code> holds the whole learning path in one file. Both are written by the build into <code>fallback/</code>, or <code>.cache/drafts/fallback/</code> for a <code>--drafts</code> build.</p>
+      <p>For tools without skills. <code>llms.txt</code> is a short index, and <code>llms-full.txt</code> holds the whole dictionary in one file. Both are written by the build into <code>fallback/</code>, or <code>.cache/drafts/fallback/</code> for a <code>--drafts</code> build.</p>
 
       <h2>Skills</h2>
       <p>Each skill folder bundles the dictionary it needs under <code>references/</code>, so an agent can look words up without the network.</p>

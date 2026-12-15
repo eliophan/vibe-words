@@ -64,12 +64,13 @@ export function Reveal({ label, className = "es-fig", children }: { label: React
   )
 }
 
-export function CopyBlock({ text }: { text: string }) {
+// `view` shows the text differently (for example with parts that must not wrap); the copy is always `text`.
+export function CopyBlock({ text, view }: { text: string; view?: React.ReactNode }) {
   const [copied, setCopied] = useState(false)
   const copy = async () => { try { await navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 1400) } catch {} }
   return (
     <div className="es-code">
-      <pre>{text}</pre>
+      <pre>{view ?? text}</pre>
       <button type="button" onClick={copy} aria-label="Copy">{copied ? "[copied]" : "[copy]"}</button>
       <span className="sr-only" role="status">{copied ? "Copied." : ""}</span>
     </div>

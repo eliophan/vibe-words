@@ -18,6 +18,9 @@ export function SkillPage({ skill, skills, words, onNavigate }: Props) {
       <header>
         <h1><span className="es-cmd">/{skill.name}</span></h1>
         <p className="es-lead">{skill.tagline}</p>
+        <CopyBlock text={`npx skills@latest add eliophan/vibe-words --skill ${skill.name}`}
+          view={<>npx skills@latest add eliophan/vibe-words --skill <span className="es-nowrap">{skill.name}</span></>} />
+        <p className="es-note">Installs only this skill. Not available yet: the repository is private until the first release.</p>
         {skill.covers.map(line => <p key={line} className="es-cover">{line}.</p>)}
       </header>
 
