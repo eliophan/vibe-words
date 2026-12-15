@@ -29,7 +29,7 @@ export function QuickStart({ onNavigate }: { onNavigate: Navigate }) {
       <header>
         <h1>Quick start</h1>
         <p className="es-lead">Seven skills for building with an AI coding agent: plan the feature, sharpen each request, report what breaks, and understand the answers. Three more help any time.</p>
-        <CopyBlock text={INSTALL} />
+        <CopyBlock command text={INSTALL} />
         <p className="es-note">Not available yet: the repository is private until the first release. Until then, build the skills from source.</p>
       </header>
 

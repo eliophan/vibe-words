@@ -622,10 +622,14 @@
 
 /* Code block with a [copy] control. */
 .es-code { position: relative; border-radius: 12px; background: var(--es-fill); }
-.es-code pre { padding: 18px 20px; padding-right: 72px; color: var(--foreground); font: 13px/1.7 var(--docs-mono); white-space: pre-wrap; overflow-wrap: anywhere; }
-.es-code button { position: absolute; top: 10px; right: 10px; min-height: 32px; padding: 0 8px; color: var(--es-faint); font: 11.5px var(--docs-mono); border-radius: 6px; transition: color 150ms ease, transform 120ms ease; }
+.es-code pre { padding: 18px 20px; padding-right: 56px; color: var(--foreground); font: 13px/1.7 var(--docs-mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.es-code button { position: absolute; top: 10px; right: 10px; display: grid; place-items: center; width: 32px; height: 32px; color: var(--es-faint); border-radius: 8px; transition: color 150ms ease, background-color 150ms ease, transform 120ms ease; }
+.es-code.es-command { display: flex; align-items: center; }
+.es-code.es-command pre { flex: 1; min-width: 0; padding-right: 56px; white-space: pre; overflow: hidden; text-overflow: ellipsis; }
+.es-code.es-command button { top: 50%; translate: 0 -50%; }
+.es-prompt { color: var(--es-faint); user-select: none; }
 .es-code button:active { transform: scale(0.96); }
-@media (hover: hover) and (pointer: fine) { .es-code button:hover { color: var(--foreground); } }
+@media (hover: hover) and (pointer: fine) { .es-code button:hover { color: var(--foreground); background: color-mix(in oklch, var(--foreground) 8%, transparent); } }
 
 @media (prefers-reduced-motion: reduce) { .es *, .es *::before { transition: none !important; } }
 @media (max-width: 700px) { .es { padding-inline: 4px; } .es h2 { margin-top: 52px; } }
@@ -674,6 +678,4 @@ html[data-route-pending] #main { visibility: hidden; }
 
 /* The install command on a skill page wraps only at spaces, so the skill name is never split. */
 .skill-essay header .es-code { margin-top: 24px; }
-.skill-essay header .es-code pre { overflow-wrap: normal; }
-.es-nowrap { white-space: nowrap; }
 .skill-essay header .es-note { margin-bottom: 28px; }

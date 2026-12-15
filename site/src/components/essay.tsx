@@ -2,6 +2,7 @@
 // One narrow column of soft text; centered mono figures with a [ bracket ] label; each figure plays one effect
 // when it scrolls into view. Every word is readable before, during, and after an effect.
 import { Fragment, useEffect, useRef, useState } from "react"
+import { Check, Copy } from "lucide-react"
 import type { Word } from "@/lib/words"
 import type { Navigate } from "@/components/dictionary"
 
@@ -65,13 +66,15 @@ export function Reveal({ label, className = "es-fig", children }: { label: React
 }
 
 // `view` shows the text differently (for example with parts that must not wrap); the copy is always `text`.
-export function CopyBlock({ text, view }: { text: string; view?: React.ReactNode }) {
+// A shell command sits on one line with a "$" prompt and is cut with an ellipsis when it is too long;
+// the copy button always copies the full text.
+export function CopyBlock({ text, command = false }: { text: string; command?: boolean }) {
   const [copied, setCopied] = useState(false)
   const copy = async () => { try { await navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 1400) } catch {} }
   return (
-    <div className="es-code">
-      <pre>{view ?? text}</pre>
-      <button type="button" onClick={copy} aria-label="Copy">{copied ? "[copied]" : "[copy]"}</button>
+    <div className={command ? "es-code es-command" : "es-code"}>
+      <pre title={command ? text : undefined}>{command && <span className="es-prompt" aria-hidden="true">$ </span>}{text}</pre>
+      <button type="button" onClick={copy} aria-label={copied ? "Copied" : "Copy"}>{copied ? <Check size={15} /> : <Copy size={15} />}</button>
       <span className="sr-only" role="status">{copied ? "Copied." : ""}</span>
     </div>
   )
