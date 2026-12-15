@@ -1,4 +1,4 @@
-import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build, checkSkills, type BuildPaths } from './build.ts';
@@ -53,12 +53,17 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
     },
   },
   build: {
-    help: 'Generate dist/skills and fallback/ from verified entries. --drafts writes a build with unreviewed entries to .cache/drafts/.',
+    help: 'Build the learning path. --drafts includes drafts. --reference builds all eligible terms in a separate .cache directory.',
     run(args) {
       const { entries, collections } = loadOrFail();
       const drafts = args.includes('--drafts');
+      const reference = args.includes('--reference');
       const minStatus = drafts ? 'draft' : 'verified';
-      const result = build(drafts ? draftPaths : paths, entries, collections, minStatus);
+      const referenceDist = join(root, '.cache', drafts ? 'reference-drafts' : 'reference');
+      const output = reference
+        ? { ...paths, dist: referenceDist, fallback: join(referenceDist, 'fallback') }
+        : drafts ? draftPaths : paths;
+      const result = build(output, entries, collections, minStatus, reference ? 'reference' : 'learning-path');
       console.log(`built ${result.skills.join(', ')} with ${result.entries} entries and ${result.collections} collections (${minStatus === 'verified' ? 'verified only' : 'drafts included'})`);
     },
   },
@@ -125,12 +130,15 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
     help: 'Build with drafts and install the skills into .claude/skills/ of this repo for local testing.',
     run() {
       const { entries, collections } = loadOrFail();
-      build(draftPaths, entries, collections, 'draft');
+      const { skills } = build(draftPaths, entries, collections, 'draft');
       const target = join(root, '.claude', 'skills');
-      rmSync(target, { recursive: true, force: true });
       mkdirSync(target, { recursive: true });
-      for (const name of readdirSync(join(draftPaths.dist, 'skills'))) cpSync(join(draftPaths.dist, 'skills', name), join(target, name), { recursive: true });
-      console.log('installed into .claude/skills/. Open Claude Code in this repo and try /word or /fix-prompt.');
+      for (const name of skills) {
+        const destination = join(target, name);
+        rmSync(destination, { recursive: true, force: true });
+        cpSync(join(draftPaths.dist, 'skills', name), destination, { recursive: true });
+      }
+      console.log('installed into .claude/skills/. Open Claude Code in this repo to use the skills.');
     },
   },
 };

@@ -2,13 +2,15 @@
 
 An open dictionary of the precise English words people need when working with AI, plus skills that teach you to use them. Each entry explains the term plainly, why the idea exists, where the name comes from, and how naming it changes what an AI does.
 
-Status: private, Phase 1 pilot. See `PLAN.md` and `docs/BUILD-CORE.md`.
+Start with Core if you want to get better at directing a coding agent. Set up a task, give it context and acceptance criteria, then check the diff and test results. The field tracks provide vocabulary for the kind of project you're building.
+
+Status: private pilot. See [learner setup](docs/setup.md) and [the project build notes](docs/BUILD-CORE.md).
 
 ## Layout
 
 - `dictionary/<slug>.md` holds one concept per file, in a flat folder. It is the source of truth. Each entry lists its `fields` and `topics` in frontmatter, so one term can belong to many.
 - `collections/<slug>.md` holds curated learning sets: an ordered list of terms with a short intro. One term can be in many collections.
-- `skills/` holds the authored skills (`word`, `fix-prompt`).
+- `skills/` holds the authored skills (`setup`, `word`, `fix-prompt`, `coach`).
 - `dist/skills/` holds installable skills with the verified dictionary bundled. It is generated.
 - `fallback/` holds `llms.txt` and `llms-full.txt` for tools without skills. It is generated.
 - `seed/` holds the 301-term Vietnamese notebook that seeds the term list.
@@ -25,7 +27,8 @@ Status: private, Phase 1 pilot. See `PLAN.md` and `docs/BUILD-CORE.md`.
 | `npm run sources` | Open every source URL and report dead links. |
 | `npm run stats` | Show the learning path per track (sets, words, reviewed) and how many entries are reference only. |
 | `npm run build` | Regenerate `dist/` and `fallback/` from verified entries on the learning path. |
-| `npm run try` | Install the skills, drafts included, into `.claude/skills/` so you can run `/word` and `/fix-prompt` in Claude Code inside this repo. |
+| `npm run build -- --drafts --reference` | Preview the complete authored dictionary in `.cache/reference-drafts/`. |
+| `npm run try` | Install all four skills with the learning path, including drafts, into `.claude/skills/` inside this repo. |
 | `npm run eval` | Run every case in `evals/cases.json` through `claude -p`, once with the skills and once without. Results go to `evals/runs/`. Add `-- --model haiku` or `-- --only id1,id2`. |
 
 `check` and `sources` accept `-- --files slug1,slug2` to report only on those entries and collections, which lets several writers work in parallel.

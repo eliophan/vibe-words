@@ -1,13 +1,12 @@
 ---
-title: Work with agents
+title: Give an agent the right tools
 slug: work-with-agents
-summary: How AI agents act on your project, and how to keep them safe.
+summary: Choose which tools and permissions an agent needs for the task.
 level: intermediate
-terms: [agent-ai, tool-calling, mcp, subagent, human-in-the-loop, guardrails, prompt-injection]
-path: { track: core, step: 2 }
+terms: [agent-ai, tool-calling, mcp, tool-approval, human-in-the-loop, guardrails, subagent]
+path: { track: core, step: 3 }
 status: reviewed
 updated: 2026-12-15
 ---
 
-An agent is a model that can act. Tool calling and MCP are how it reaches files and services, and subagents split the work.
-Human in the loop and guardrails keep control with you. Prompt injection comes last because it is the main way an agent gets turned against you.
+Give the agent enough access to read the code and run relevant checks. Ask it to pause before actions that need a human decision. Delegate independent work once you can state what each agent owns.

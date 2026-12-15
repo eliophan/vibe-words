@@ -11,7 +11,7 @@ Find the right English term for what the user asked about and explain it so a le
 ## Steps
 
 0. Note the language the user wrote in, or the one they asked for. Every sentence you write is in that language. Only the term itself and the example prompt stay in English.
-1. Read `references/index.md`. Each concept line holds a term (with its sense when one word has several meanings), fields, topics, level, aliases, vague phrases, a short definition, and the entry's file. The Collections section at the end lists curated learning sets in order.
+1. Read `references/index.md`. Each concept line holds a term (with its sense when one word has several meanings), fields, topics, level, review status, aliases, vague phrases, a short definition, and the entry's file. The Collections section at the end lists curated learning sets in order.
 2. Match the input against terms, aliases, vague phrases, and definitions. The input may be in any language and may only describe the idea.
    - One clear match: use it.
    - Several plausible matches: pick the most likely, and list up to 4 others in one line at the end.
@@ -45,7 +45,7 @@ Use these parts, in this order, with labels in the user's language:
 10. Learn next: if the term is in a collection, name the collection and the term that comes after it there.
 11. Source: the first source title and URL.
 
-If the index says the build includes unreviewed drafts, end with one line saying this entry is not reviewed yet.
+Read the matched entry's `status`. If it is `draft`, say the entry is still a draft. If it is `reviewed`, describe it as reviewed and awaiting final verification when status matters.
 
 Keep it short. A learner should finish reading in under a minute.
 

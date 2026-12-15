@@ -210,8 +210,17 @@ describe('vw build', () => {
   });
 
   test('a draft build warns readers in the index', () => {
-    assert.match(renderIndex([entry(FILE)], [], 'draft'), /includes unreviewed drafts/);
-    assert.doesNotMatch(renderIndex([], [], 'verified'), /unreviewed/);
+    const index = renderIndex([entry(FILE)], [], 'draft');
+    assert.match(index, /includes drafts/);
+    assert.match(index, /status: draft/);
+    assert.doesNotMatch(renderIndex([entry(FILE, { status: 'reviewed' })], [], 'draft'), /includes drafts/);
+  });
+
+  test('a reference build includes off-path terms and respects the review threshold', () => {
+    const verified = entry('retry.md', { term: 'retry', slug: 'retry', example_prompt: 'Retry the call.', status: 'verified' });
+    const draft = entry(FILE);
+    assert.deepEqual(selectEntries([verified, draft], [], 'draft', 'reference').map((e) => e.concept.slug), ['retry-storm', 'retry']);
+    assert.deepEqual(selectEntries([verified, draft], [], 'verified', 'reference').map((e) => e.concept.slug), ['retry']);
   });
 
   test('llms.txt lists a multi-field entry under each of its fields', () => {

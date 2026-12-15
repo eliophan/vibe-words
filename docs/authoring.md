@@ -9,11 +9,11 @@ A word belongs on the learning path only if a vibe coder would put it in a promp
 
 ## The learning path
 
-- Everyone takes the `core` track: talking to AI, agents, asking for changes, testing, debugging, security, shipping.
+- Everyone starts with `core`. Learners give the AI context, define the change, choose tools and permissions, check the patch, debug with evidence, protect boundaries, and save the work.
 - Then each learner takes the track for what they build: `web`, `backend`, `app`, `game`, `ai-image-video`, `ai-writing-marketing`, `ai-data-analysis`.
-- A track is a few collections with `path: { track: <track>, step: <n> }`. Only these collections, and the entries in them, ship in the skills and `llms.txt`.
+- A track is a few collections with `path: { track: <track>, step: <n> }`. The default build ships eligible entries from those collections. The reference build includes all eligible dictionary entries.
 - Entries outside the path stay in `dictionary/` as reference. Move one onto the path by adding it to a path collection, not by copying it.
-- Keep tracks small: about 14 to 30 words each. Add a word only if it beats a word already there.
+- Keep the optional field tracks small, around 14 to 30 words. In Core, include a word when it helps the learner complete a step of the coding workflow.
 
 ## One file, one concept
 
@@ -32,7 +32,7 @@ A collection is a curated learning set at `collections/<slug>.md`: a title, a on
 - Order matters. Each term should prepare the reader for the next one.
 - One entry can appear in many collections.
 - Topics are tags anyone can add. Collections are hand-picked paths. Make a collection when a set of terms tells a story worth learning in one sitting, the way a designer learns typography words together.
-- `npm run stats` lists entries that are in no collection yet.
+- `npm run stats` reports the number of terms on each track and the number of reference entries.
 
 ## The reader
 

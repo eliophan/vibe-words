@@ -1,13 +1,12 @@
 ---
-title: Talk to AI
+title: Give the AI useful context
 slug: talk-to-ai
-summary: The words that explain what an AI model sees and why it gets things wrong.
+summary: Set a goal and give the agent the project context it needs.
 level: beginner
-terms: [vibe-coding, prompt-llm, system-prompt, token-llm, context-window, hallucination, grounding]
+terms: [vibe-coding, prompt-llm, system-prompt, agents-md, token-llm, context-window, context-compaction]
 path: { track: core, step: 1 }
 status: reviewed
 updated: 2026-12-15
 ---
 
-Start here. Vibe coding names the way you work. A prompt and a system prompt are what you give the model.
-Tokens are the units the model reads, and the context window is the limit on how many it can see at once. Hallucination is what goes wrong, and grounding is the first fix.
+Start by turning your goal into a clear prompt shaped by system and repository instructions. Because tokens fill the context window, save decisions and checks before context compaction so the next turn can pick them up.

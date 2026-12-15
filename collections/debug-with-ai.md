@@ -1,13 +1,12 @@
 ---
-title: Debug with AI
+title: Debug with evidence
 slug: debug-with-ai
-summary: Words that turn "it's broken" into a bug an AI can actually fix.
-level: intermediate
-terms: [reproduce, assertion, invariant, verify-empirically, rubber-duck-debugging, works-on-my-machine, structured-logging]
+summary: Reproduce failures, follow the evidence, and test the fix.
+level: beginner
+terms: [reproduce, stack-trace, structured-logging, assertion, verify-empirically, hallucination, grounding]
 path: { track: core, step: 5 }
 status: reviewed
 updated: 2026-12-15
 ---
 
-Start by reproducing the bug so you can observe the failure and check the fix. Assertions and invariants state what must be true.
-Verify empirically asks the AI to run things instead of guessing. Rubber duck debugging helps you find flaws by explaining the problem step by step. "Works on my machine" names a common trap, and structured logging gives you evidence to share.
+Give the agent a reproducible failure, the stack trace, and the smallest relevant logs. Ask it to ground its explanation in that evidence and verify the fix with the same reproduction and a check that can fail.

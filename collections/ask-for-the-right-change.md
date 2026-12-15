@@ -1,13 +1,12 @@
 ---
-title: Ask for the right change
+title: Define the change
 slug: ask-for-the-right-change
-summary: Words that set the size and shape of the change you ask an AI for.
+summary: Describe the result, the cases it covers, and what the agent can change.
 level: beginner
-terms: [refactoring, breaking-change, happy-path, edge-case, scope-creep, yak-shaving, technical-debt]
-path: { track: core, step: 3 }
+terms: [specification, happy-path, edge-case, acceptance-criteria, out-of-scope, minimal-change, plan-mode]
+path: { track: core, step: 2 }
 status: reviewed
 updated: 2026-12-15
 ---
 
-First say what kind of change you want: a refactor keeps behavior, a breaking change does not.
-Then name the cases that matter: the happy path and the edge cases. Scope creep and yak shaving name how a task drifts, and technical debt names the cost of shortcuts left behind.
+Start by naming the behavior you want. Give one successful example and one edge case. Turn them into acceptance criteria, set the scope, and ask for a plan before a change that is hard to review.

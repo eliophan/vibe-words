@@ -17,9 +17,10 @@ Turn the user's prompt into one an AI will act on correctly, and teach the words
 4. For each term you plan to use, open its entry in `references/dictionary/` and follow its "When prompting AI" section.
 5. Write the improved prompt in English.
    - Keep the user's intent. Do not add requirements they did not ask for.
-   - Mark anything you assumed with `[assumption: ...]` inside the prompt.
-   - Add a way to check the result when the user's goal implies one.
+   - Keep unconfirmed behavior outside the copyable prompt. For example, a request to debounce search leaves navigation, cancellation, and component lifecycle policy open. Use a neutral placeholder for missing project facts.
+   - For coding tasks, ask the target agent to inspect the relevant code and project instructions first, keep edits in scope, and return the diff and checks. Name a concrete acceptance check when the goal supplies enough information. Use a placeholder when the check depends on a missing fact.
 6. If a key fact is missing and guessing would change the prompt a lot (which bug, which file, which service), ask up to 3 short questions instead of guessing. You may still show a draft prompt with placeholders.
+7. Check each instruction in the copyable prompt against the user's goal, constraints, or evidence. Keep verification steps that measure the stated behavior. Move any additional behavior to an optional question outside the prompt.
 
 Never invent sources, file names, or APIs the user did not mention.
 
@@ -30,7 +31,7 @@ Never invent sources, file names, or APIs the user did not mention.
 3. New terms: 1 to 3 terms from the dictionary that the prompt now uses. For each, one line on what it means and one line on why the concept exists.
 4. Assumptions and questions, only if there are any.
 
-If the index says the build includes unreviewed drafts, end with one line saying the terms come from entries not reviewed yet.
+Mark any suggested term whose own entry has `status: draft`. Report the status of each entry you actually used.
 
 ## Example
 
@@ -39,7 +40,7 @@ User: `/fix-prompt make sure payments don't get charged twice when the network f
 Improved prompt:
 
 ```
-Make the POST /payments endpoint idempotent. Accept an Idempotency-Key header; if a request arrives with a key we have already processed, do not charge again and return the stored response. [assumption: payments are stored in Postgres] Add a test that sends the same request twice and asserts exactly one charge.
+Find the payment creation path and make retries of the same payment request idempotent. Follow the project's existing request identity and storage conventions. Ask me before choosing a new API contract if none exists. Add a regression test that retries the same request after an ambiguous network failure and observes exactly one charge. Share the diff and the test result.
 ```
 
-What changed: "don't get charged twice" became "idempotent" with a named key, and a test was added so the result can be checked. New term: **idempotent**, which exists because a client cannot tell whether a failed request actually ran, so it must be safe to send again.
+What changed: "don't get charged twice" became "idempotent" using the project's existing request identity conventions. The regression test checks that retrying produces one charge even when the first response is lost.
