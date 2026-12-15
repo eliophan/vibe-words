@@ -317,14 +317,15 @@
   width: 32px;
   height: 32px;
   flex: none;
-  border: 1px solid #576164;
-  border-radius: 6px;
-  background: #1b2528;
-  color: #88dcf6;
-  box-shadow: inset 0 0 0 2px #344246, 0 1px 2px #0002;
+  border-radius: 7px;
 }
 
-.home-mark svg { width: 17px; height: 17px; }
+.home-mark .logo { width: 32px; height: 32px; }
+.logo-ink { fill: var(--foreground); }
+/* On the dark square of the light theme, a deeper amber keeps the light "w" readable. */
+.logo-mark { fill: oklch(0.7 0.15 75); }
+.dark .logo-mark { fill: oklch(0.86 0.15 88); }
+.logo-w { fill: var(--background); font-family: "Newsreader Variable", Georgia, serif; font-style: italic; font-weight: 600; font-size: 28px; }
 
 .toolbar .header-control {
   border-radius: 999px;

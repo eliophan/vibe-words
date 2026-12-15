@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react"
-import { ArrowRight, Menu, Moon, Search, Sun, Terminal } from "lucide-react"
+import { ArrowRight, Menu, Moon, Search, Sun } from "lucide-react"
+import { Logo } from "@/components/logo"
 import { Button } from "@/components/ui/button"
 import { Command, CommandDialog, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command"
 import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet"
@@ -9,7 +10,7 @@ import { VocabularyPage, topicLabel } from "@/components/vocabulary-page"
 import { WordPage } from "@/components/word-page"
 import { ForAiTools, HowChecked, QuickStart } from "@/components/guides"
 import type { Catalog } from "@/lib/catalog"
-import { allWords, trackWords } from "@/lib/words"
+import { allWords, referenceWords, REFERENCE, trackWords } from "@/lib/words"
 
 type Theme = "light" | "dark"
 export type Navigate = (route: string) => void
@@ -53,6 +54,8 @@ export default function Dictionary(catalog: Catalog) {
     { label: "Reference", links: [{ route: "reference/checking", label: "How words are checked" }, { route: "reference/ai", label: "For AI tools" }] },
   ]
   const words = useMemo(() => allWords(tracks), [tracks])
+  // All words also lists the entries that are on no learning path.
+  const everyWord = useMemo(() => [...words, ...referenceWords(catalog.reference)], [words, catalog.reference])
 
   // Layout effects run before the first paint after hydration, so the right page replaces the server's Overview unseen.
   useLayoutEffect(() => {
@@ -147,7 +150,7 @@ export default function Dictionary(catalog: Catalog) {
   const page = view.kind === "page" ? view.page : undefined
   // A word page belongs to the list it was opened from, so previous and next stay in that list.
   const list = view.kind === "vocabulary"
-    ? track ? { words: trackWords(track), route: `vocabulary/${track.id}`, label: track.label } : { words, route: "vocabulary/all", label: "All words" }
+    ? track ? { words: trackWords(track), route: `vocabulary/${track.id}`, label: track.label } : { words: everyWord, route: "vocabulary/all", label: "All words" }
     : undefined
   const listWord = view.kind === "vocabulary" && view.term ? list?.words.find(w => w.slug === view.term) : undefined
 
@@ -160,7 +163,7 @@ export default function Dictionary(catalog: Catalog) {
         </a>
         <div className="toolbar">
           <a className="home-mark" aria-label="vibe-words overview" {...link("overview")}>
-            <Terminal aria-hidden="true" />
+            <Logo />
           </a>
           <div className="toolbar-actions">
             {themeButton}
@@ -185,13 +188,13 @@ export default function Dictionary(catalog: Catalog) {
           {skill ? <SkillPage key={skill.name} skill={skill} skills={skills} words={words} onNavigate={navigate} />
             : view.kind === "vocabulary" && list && listWord ? (
               <WordPage key={listWord.slug} word={listWord} list={list.words} listRoute={list.route} listLabel={list.label}
-                words={words} names={catalog.names} onNavigate={navigate} />
+                words={everyWord} names={catalog.names} onNavigate={navigate} />
             )
             : track ? <VocabularyPage key={track.id} title={track.label} description={track.description} words={trackWords(track)} route={`vocabulary/${track.id}`} onNavigate={navigate} />
             : view.kind === "vocabulary" ? (
-              <VocabularyPage key="all" title="All words" words={words} route="vocabulary/all" onNavigate={navigate}
-                description="Every word on the learning path, from every track, in one place."
-                fields={tracks.map(t => ({ id: t.id, label: t.label }))} />
+              <VocabularyPage key="all" title="All words" words={everyWord} route="vocabulary/all" onNavigate={navigate}
+                description="Every word in the dictionary. Learning-path words come first, in path order, then the rest from A to Z."
+                fields={[...tracks.map(t => ({ id: t.id, label: t.label })), REFERENCE]} />
             )
             : page === "start" ? <QuickStart onNavigate={navigate} />
             : page === "reference/checking" ? <HowChecked words={words} />
@@ -203,7 +206,7 @@ export default function Dictionary(catalog: Catalog) {
         <SheetContent side="left" className="mobile-sidebar">
           <SheetTitle className="sr-only">Navigation</SheetTitle>
           <div className="drawer-heading">
-            <span className="home-mark" aria-hidden="true"><Terminal /></span>
+            <span className="home-mark" aria-hidden="true"><Logo /></span>
           </div>
           {navigation}
           <div className="drawer-actions">
@@ -253,6 +256,16 @@ export default function Dictionary(catalog: Catalog) {
                 )))}
               </CommandGroup>
             ))}
+            <CommandGroup heading="More words">
+              {catalog.reference.map(term => (
+                <CommandItem key={`ref-${term.slug}`} value={`ref ${term.term} ${term.slug}`}
+                  keywords={[term.definition, ...term.topics.map(topicLabel), ...term.aliases, ...term.vague]}
+                  onSelect={() => navigate(`vocabulary/all/${term.slug}`)}>
+                  <span>{term.term}</span>
+                  {term.sense && <span className="search-hint">{term.sense}</span>}
+                </CommandItem>
+              ))}
+            </CommandGroup>
           </CommandList>
         </Command>
       </CommandDialog>

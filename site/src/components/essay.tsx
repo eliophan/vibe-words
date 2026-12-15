@@ -19,7 +19,8 @@ export function linker(onNavigate: Navigate) {
   })
 }
 
-export const wordRoute = (word: Word) => `vocabulary/${word.track}/${word.slug}`
+// A word on no learning path opens under All words.
+export const wordRoute = (word: Word) => `vocabulary/${word.track === "reference" ? "all" : word.track}/${word.slug}`
 
 // A link to a word. On hover or focus, a small note shows one thing people say for it, struck through, then the definition.
 export function WordLink({ word, link, className, style, children }: {

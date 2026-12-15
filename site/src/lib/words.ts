@@ -18,6 +18,12 @@ export function allWords(tracks: TrackPage[]): Word[] {
   return [...bySlug.values()]
 }
 
+// Dictionary entries on no learning path. They live under All words with their own filter.
+export const REFERENCE = { id: "reference", label: "Not on a path" }
+export function referenceWords(terms: Term[]): Word[] {
+  return terms.map(term => ({ ...term, track: REFERENCE.id, trackLabel: "", fields: [REFERENCE.id] }))
+}
+
 const STOP = new Set("the a an and or but to of in on at for with when what that this it its is are was be my i me we our you your so too way very do does dont don't not no make makes get gets have has just".split(" "))
 const tokens = (text: string) => text.toLowerCase().split(/[^a-z0-9.+#-]+/).filter(t => t.length > 2 && !STOP.has(t))
 

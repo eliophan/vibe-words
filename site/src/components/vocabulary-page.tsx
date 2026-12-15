@@ -58,7 +58,7 @@ export function VocabularyPage({ title, description, words, route, onNavigate, f
       </div>
 
       <p className="es-count" role="status">
-        {shown.length === words.length ? `${words.length} words, in learning order` : `${shown.length} of ${words.length} words`}
+        {shown.length === words.length ? fields ? `${words.length} words` : `${words.length} words, in learning order` : `${shown.length} of ${words.length} words`}
         {filtered && <> · <button type="button" onClick={clear}>clear filters</button></>}
       </p>
 
@@ -76,7 +76,7 @@ export function VocabularyPage({ title, description, words, route, onNavigate, f
           ))}
         </ol>
       ) : (
-        <p>No word matches. Try fewer filters, or ask <a className="es-cmd" {...link("skills/word")}>/word</a> to find it.</p>
+        <p>No word matches. Try fewer filters, or ask <a className="es-cmd" {...link("skills/vibe-word")}>/vibe-word</a> to find it.</p>
       )}
     </article>
   )

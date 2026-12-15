@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>.ink{fill:#18181b}.w{fill:#fafaf9}@media (prefers-color-scheme: dark){.ink{fill:#f4f4f5}.w{fill:#111113}}</style>
+  <rect x="0.5" y="0.5" width="31" height="31" rx="7" class="ink"/>
+  <rect x="6" y="15.5" width="20" height="8.5" rx="1" fill="#f6c945"/>
+  <text x="16" y="23" text-anchor="middle" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="28" class="w">w</text>
+</svg>
