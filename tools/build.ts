@@ -15,6 +15,9 @@ export const RELEASE_STATUS: Status = 'reviewed';
 
 const CONTENT_LICENSE = 'Dictionary text: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from https://github.com/eliophan/vibe-words';
 
+// Skills that only search index.md and never open an entry. They ship without references/dictionary/.
+const INDEX_ONLY = new Set(['vibe-coach']);
+
 const trackOrder = (c: Collection) => (c.path ? TRACKS.indexOf(c.path.track) : TRACKS.length);
 
 const onPath = (collections: CollectionFile[]) => collections.filter((c) => c.collection.path !== undefined);
@@ -42,7 +45,7 @@ export function renderIndex(entries: Entry[], collections: Collection[], minStat
   const lines = [
     '# vibe-words index',
     '',
-    `${entries.length} concepts. One line each: term, fields, topics, level, review status, aliases, vague phrases, short definition, file.`,
+    `${entries.length} concepts. One line each: term, fields, topics, aliases, vague phrases, short definition, file. Draft entries are marked draft.`,
     CONTENT_LICENSE,
     'Search this file first. Open a concept file only when you need its full entry.',
     'When several lines share a term, they are different meanings. Pick by context, or ask the user which one they mean.',
@@ -56,8 +59,7 @@ export function renderIndex(entries: Entry[], collections: Collection[], minStat
       `**${label(c)}**`,
       `fields: ${c.fields.join(', ')}`,
       `topics: ${c.topics.join(', ')}`,
-      c.level,
-      `status: ${c.status}`,
+      c.status === 'draft' ? 'draft' : '',
       c.aliases.length ? `aka: ${c.aliases.join('; ')}` : '',
       c.vague_phrases.length ? `vague: ${c.vague_phrases.map((v) => `"${v}"`).join('; ')}` : '',
       c.short_definition,
@@ -130,8 +132,10 @@ export function build(paths: BuildPaths, entries: Entry[], collectionFiles: Coll
     if (paths.dist) cpSync(join(paths.skills, name), out, { recursive: true });
     const refs = join(out, 'references');
     rmSync(refs, { recursive: true, force: true });
-    mkdirSync(join(refs, 'dictionary'), { recursive: true });
+    mkdirSync(refs, { recursive: true });
     writeFileSync(join(refs, 'index.md'), index);
+    if (INDEX_ONLY.has(name)) continue;
+    mkdirSync(join(refs, 'dictionary'));
     for (const { file } of selected) cpSync(join(paths.dictionary, file), join(refs, 'dictionary', file));
   }
 
@@ -160,6 +164,7 @@ export function checkBundle(paths: BuildPaths, entries: Entry[], collectionFiles
     const stale = () => problems.push(`skills/${name}/references: out of date. Run npm run build and commit the result.`);
     if (!existsSync(join(refs, 'index.md')) || readFileSync(join(refs, 'index.md'), 'utf8') !== index) { stale(); continue; }
     const shipped = existsSync(join(refs, 'dictionary')) ? readdirSync(join(refs, 'dictionary')) : [];
+    if (INDEX_ONLY.has(name)) { if (shipped.length) stale(); continue; }
     if (shipped.length !== wanted.size || shipped.some((file) => wanted.get(file) !== readFileSync(join(refs, 'dictionary', file), 'utf8'))) stale();
   }
   return problems;

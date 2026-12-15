@@ -29,4 +29,4 @@ One or two lines, in the user's language, after a separator:
 
 > Tip: "the page jumps when images load" → **layout shift**. Next time: "Fix the layout shift on the product page by reserving space for images."
 
-The term stays in English. The example sentence is in English and uses the user's own situation. If the entry is still a draft, add "(draft entry)".
+The term stays in English. The example sentence is in English and uses the user's own situation. If the index line is marked draft, add "(draft entry)".

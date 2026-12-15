@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, test } from 'node:test';
@@ -201,11 +201,15 @@ describe('vw build', () => {
     mkdirSync(paths.dictionary);
     mkdirSync(join(paths.skills, 'vibe-word'), { recursive: true });
     writeFileSync(join(paths.skills, 'vibe-word', 'SKILL.md'), '---\nname: vibe-word\ndescription: d\n---\n');
+    mkdirSync(join(paths.skills, 'vibe-coach'));
+    writeFileSync(join(paths.skills, 'vibe-coach', 'SKILL.md'), '---\nname: vibe-coach\ndescription: d\n---\n');
     writeFileSync(join(paths.dictionary, FILE), 'entry text');
     const shipped = [entry(FILE, { status: 'reviewed' })];
     assert.match(checkBundle(paths, shipped, []).join(), /out of date/);
     build(paths, shipped, [], RELEASE_STATUS);
     assert.deepEqual(checkBundle(paths, shipped, []), []);
+    assert.deepEqual(readdirSync(join(paths.skills, 'vibe-word', 'references', 'dictionary')), [FILE]);
+    assert.deepEqual(readdirSync(join(paths.skills, 'vibe-coach', 'references')), ['index.md']);
     writeFileSync(join(paths.dictionary, FILE), 'edited entry text');
     assert.match(checkBundle(paths, shipped, []).join(), /skills\/vibe-word\/references: out of date/);
   });
@@ -226,7 +230,7 @@ describe('vw build', () => {
   test('a draft build warns readers in the index', () => {
     const index = renderIndex([entry(FILE)], [], 'draft');
     assert.match(index, /includes drafts/);
-    assert.match(index, /status: draft/);
+    assert.match(index, /\| draft \|/);
     assert.doesNotMatch(renderIndex([entry(FILE, { status: 'reviewed' })], [], 'draft'), /includes drafts/);
   });
 

@@ -2,7 +2,7 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 // Authored prose is English-only. Non-English text belongs only in data whose
-// purpose is other languages: seed/, evals/cases.json, and test fixtures.
+// purpose is other languages: evals/cases.json and test fixtures.
 export const ENGLISH_ONLY = ['README.md', 'docs', 'skills', 'dictionary', 'collections'];
 
 const NON_ENGLISH =
