@@ -398,13 +398,134 @@
   line-height: 1.65;
 }
 
-.entry-section { margin-top: 36px; }
-.entry-section > h2 {
-  margin: 0 0 12px;
-  font-size: 18px;
-  font-weight: 600;
-  letter-spacing: -0.028em;
+.home-intro {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: clamp(24px, 4vw, 54px);
+  padding: 22px 0 76px;
 }
+
+.home-intro h1 {
+  margin-bottom: 18px;
+  font-size: clamp(36px, 4.15vw, 54px);
+  line-height: 1.04;
+}
+
+.home-intro .page-description { font-size: 16px; }
+
+.home-install { margin-top: 22px; }
+.home-install > p {
+  margin-bottom: 7px;
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+.home-install .prompt-example { border-radius: 5px; }
+
+.home-prompt-index a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 0;
+  color: var(--muted-foreground);
+  font: 11px/1.6 var(--docs-mono);
+}
+
+.home-prompt-index li + li { border-top: 1px solid var(--docs-rule); }
+.home-prompt-index svg { width: 11px; height: 11px; flex: none; }
+.home-prompt-index code { color: #1463a7; }
+.dark .home-prompt-index code { color: #80c9ff; }
+
+.home-library-heading { padding-bottom: 24px; }
+.home-library-heading h2,
+.home-lesson-heading h3 {
+  font-size: 19px;
+  font-weight: 620;
+  letter-spacing: -0.025em;
+}
+
+.home-library-heading h2 span {
+  margin-inline-start: 4px;
+  color: var(--muted-foreground);
+  font: 12px var(--docs-mono);
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+
+.home-library-heading p,
+.home-lesson-heading p {
+  margin-top: 6px;
+  color: var(--muted-foreground);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.home-lesson {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(20px, 4vw, 52px);
+  padding: 28px 0;
+  border-top: 1px solid var(--docs-rule);
+}
+
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.home-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 7px;
+  border: 1px solid var(--docs-rule);
+  border-radius: 14px;
+  background: var(--background);
+  box-shadow: 0 1px 2px #0001;
+}
+
+.dark .home-card { background: #161618; }
+
+.home-card-art {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.72;
+  border: 1px solid #272a2b;
+  border-radius: 8px;
+  background: radial-gradient(ellipse at 50% 0%, #232626, #111213 72%);
+  color: #7bdbff;
+}
+
+.home-card-art svg {
+  width: clamp(23px, 3vw, 36px);
+  height: auto;
+  filter: drop-shadow(0 0 5px #41bcf060);
+}
+
+.home-card-text { padding: 10px 5px 6px; }
+.home-card-text h4 { font-size: 14px; font-weight: 620; }
+.home-card-text p {
+  margin-top: 4px;
+  color: var(--muted-foreground);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.home-card:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .home-card:hover { border-color: color-mix(in srgb, var(--muted-foreground) 40%, var(--docs-rule)); }
+  .home-prompt-index a:hover code,
+  .home-lesson-heading a:hover { text-decoration: underline; text-underline-offset: 3px; }
+}
+
+.entry-section { margin-top: 36px; }
 
 .entry {
   display: grid;
@@ -421,7 +542,7 @@
   outline-offset: 4px;
 }
 
-.entry-copy :is(h2, h3) {
+.entry-copy h2 {
   margin-bottom: 5px;
   font-size: 16px;
   font-weight: 620;
@@ -473,6 +594,8 @@
   :root { --docs-sidebar-width: 192px; }
   .reading-column { padding-inline: 30px; }
   .entry { gap: 22px; }
+  .home-intro, .home-lesson { grid-template-columns: minmax(0, 1fr); }
+  .home-prompt-index { display: none; }
 }
 
 @media (max-width: 700px) {
@@ -484,6 +607,18 @@
   .toolbar .header-control { min-width: 44px; height: 44px; }
   .reading-column { padding: 32px 20px 56px; }
   .entry { gap: 13px; grid-template-columns: minmax(0, 1fr); }
+  .home-intro { padding: 8px 0 48px; }
+  .home-intro h1 { text-wrap: balance; }
+  .home-title-break { display: none; }
+  .home-lesson { gap: 16px; padding-block: 22px; }
+  .home-cards { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .home-card {
+    display: grid;
+    grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+  }
+  .home-card-text { padding: 3px 3px 3px 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button"
 import { Command, CommandDialog, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command"
 import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet"
 import { PromptExample } from "@/components/prompt-example"
+import { DictionaryHome } from "@/components/dictionary-home"
 import type { Page } from "@/lib/catalog"
 
 type Theme = "light" | "dark"
@@ -22,8 +23,12 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
   const menuTrigger = useRef<HTMLButtonElement>(null)
   const moveFocus = useRef(false)
   const [sectionId, entryId] = route.split("/")
-  const selected = [...pages, ...lessons].find(page => page.id === sectionId) ?? pages[0]
-  const groups = selected.id === "core" ? lessons : [selected]
+  const entryLesson = sectionId === "core" && entryId
+    ? lessons.find(lesson => lesson.entries.some(entry => entry.slug === entryId))
+    : undefined
+  const selected = entryLesson ?? [...pages, ...lessons].find(page => page.id === sectionId) ?? pages[0]
+  const isHome = selected.id === "core"
+  const installCommand = pages.find(page => page.id === "setup")?.entries.find(entry => entry.slug === "install")?.prompt
   const navigationGroups = [
     { label: "Get started", links: pages },
     { label: "Core path", links: lessons },
@@ -148,24 +153,25 @@ export default function Dictionary({ pages, lessons }: { pages: Page[]; lessons:
       </header>
       <aside className="desktop-sidebar">{navigation}</aside>
       <div className="docs-main">
-        <main className="reading-column" id="main" ref={main} tabIndex={-1}>
-          <h1>{selected.label}</h1>
-          <p className="page-description">{selected.description}</p>
-          {groups.map(group => (
-            <section className="entry-section" key={group.id} aria-labelledby={selected.id === "core" ? `label-${group.id}` : undefined}>
-              {selected.id === "core" && <h2 id={`label-${group.id}`}>{group.label}</h2>}
-              {group.entries.map(entry => (
+      <main className="reading-column" id="main" ref={main} tabIndex={-1}>
+        {isHome ? <DictionaryHome lessons={lessons} installCommand={installCommand} /> : (
+          <>
+            <h1>{selected.label}</h1>
+            <p className="page-description">{selected.description}</p>
+            <div className="entry-section">
+              {selected.entries.map(entry => (
                 <article className="entry" id={`entry-${entry.slug}`} key={entry.slug} tabIndex={-1}>
                   <div className="entry-copy">
-                    {selected.id === "core" ? <h3>{entry.title}</h3> : <h2>{entry.title}</h2>}
+                    <h2>{entry.title}</h2>
                     <p>{entry.summary}</p>
                     {entry.cue && <p className="entry-cue">Use when you mean “{entry.cue}”.</p>}
                   </div>
                   <PromptExample value={entry.prompt} label={entry.title} />
                 </article>
               ))}
-            </section>
-          ))}
+            </div>
+          </>
+        )}
         </main>
       </div>
       <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>

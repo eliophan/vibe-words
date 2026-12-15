@@ -120,7 +120,7 @@ export function loadCatalog() {
   }))
   const core: Page = {
     id: "core",
-    label: "Core",
+    label: "Home",
     description: "Precise words for working with a coding agent, from the first prompt to the final check.",
     entries: lessons.flatMap(({ entries }) => entries),
   }
