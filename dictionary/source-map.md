@@ -17,13 +17,13 @@ sources:
   - title: "Chrome DevTools: Debug your original code with source maps"
     url: "https://developer.chrome.com/docs/devtools/javascript/source-maps"
     supports: "source maps map original code to the minified or compiled code that runs; DevTools shows the original in the Sources panel"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 
 ## Explanation
-A browser runs compiled or minified code, but you wrote readable code. A source map is a lookup table between the two.
-With it, DevTools shows your own files and lines, even though the browser runs the other version.
+A browser runs compiled or minified code, but you wrote readable code. A source map is a lookup table between the two, so DevTools shows your own files and lines while the browser runs the compiled version.
+It is like an index in a translated book that points each passage back to the page in the original.
 
 ## Why it exists
 Build tools shrink and rewrite code to make it small and fast. The result is hard to read, and error positions point to places in a file you never wrote.

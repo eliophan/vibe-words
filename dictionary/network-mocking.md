@@ -17,7 +17,7 @@ sources:
   - title: "Playwright: Mock APIs"
     url: "https://playwright.dev/docs/mock"
     supports: "page.route intercepts a request and fulfills it with custom data; no requests to the real API are made"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

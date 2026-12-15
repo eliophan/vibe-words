@@ -20,7 +20,7 @@ sources:
   - title: "Playwright: Visual comparisons"
     url: "https://playwright.dev/docs/test-snapshots"
     supports: "toHaveScreenshot generates reference screenshots on first run and compares later runs against them; rendering varies by OS, settings and hardware"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

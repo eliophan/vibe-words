@@ -17,7 +17,7 @@ sources:
   - title: "Wikipedia: Characterization test"
     url: "https://en.wikipedia.org/wiki/Characterization_test"
     supports: "describes actual behavior of existing software to protect legacy code against unintended changes; also called Golden Master Testing; term coined by Michael Feathers"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

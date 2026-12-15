@@ -17,7 +17,7 @@ sources:
   - title: "xUnit Patterns: Assertion Roulette"
     url: "http://xunitpatterns.com/Assertion%20Roulette.html"
     supports: "it is hard to tell which of several assertions within the same test method caused a test failure"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

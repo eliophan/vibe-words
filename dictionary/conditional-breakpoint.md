@@ -20,7 +20,7 @@ sources:
   - title: "Chrome DevTools: Pause your code with breakpoints"
     url: "https://developer.chrome.com/docs/devtools/javascript/breakpoints"
     supports: "conditional line-of-code breakpoint pauses on an exact line only when a condition is true; useful in loops"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

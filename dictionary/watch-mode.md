@@ -17,7 +17,7 @@ sources:
   - title: "Vitest: Command Line Interface"
     url: "https://vitest.dev/guide/cli.html"
     supports: "vitest enters watch mode in development and run mode in CI or non-interactive terminals; vitest run performs a single run without watch mode"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

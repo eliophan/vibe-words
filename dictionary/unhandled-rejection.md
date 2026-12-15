@@ -17,7 +17,7 @@ sources:
   - title: "MDN: Window unhandledrejection event"
     url: "https://developer.mozilla.org/en-US/docs/Web/API/Window/unhandledrejection_event"
     supports: "event sent to the global scope when a Promise with no rejection handler is rejected; useful for debugging and fallback handling"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

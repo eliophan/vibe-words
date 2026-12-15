@@ -19,8 +19,8 @@ confused_with:
 sources:
   - title: "Martin Fowler: Unit Test"
     url: "https://martinfowler.com/bliki/UnitTest.html"
-    supports: "sociable unit tests use real collaborators; difference from solitary tests"
-status: draft
+    supports: "sociable unit tests use real collaborators; difference from solitary tests; Jay Fields came up with the terms solitary and sociable"
+status: reviewed
 updated: 2026-12-16
 ---
 
@@ -34,7 +34,7 @@ The cost is that a bug in a collaborator can fail the test, so failures can poin
 
 ## Where the name comes from
 "Sociable" means the unit mixes with others. It contrasts with "solitary".
-The cited page introduces the pair but does not give a date for it.
+The cited Fowler page credits Jay Fields with coming up with the terms "solitary" and "sociable", though it does not give a date.
 
 ## When prompting AI
 Say "sociable test" and "no mocks" so the AI uses real objects. Name the one or two real services or boundaries that should still be replaced, such as the network or the clock.

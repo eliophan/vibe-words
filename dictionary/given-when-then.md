@@ -18,7 +18,7 @@ sources:
   - title: "Martin Fowler: Given When Then"
     url: "https://martinfowler.com/bliki/GivenWhenThen.html"
     supports: "style of representing tests; developed by Daniel Terhorst-North and Chris Matts as part of Behavior-Driven Development; given sets up state, when is the action, then is the expected outcome"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

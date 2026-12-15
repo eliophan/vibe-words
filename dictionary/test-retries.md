@@ -17,7 +17,7 @@ sources:
   - title: "Playwright: Test retries"
     url: "https://playwright.dev/docs/test-retries"
     supports: "failing tests are retried until they pass or until the maximum number of retries; by default failing tests are not retried; useful when a test is flaky"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

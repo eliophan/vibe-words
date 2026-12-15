@@ -17,7 +17,7 @@ sources:
   - title: "Playwright: Auto-waiting"
     url: "https://playwright.dev/docs/actionability"
     supports: "Playwright performs actionability checks and auto-waits for them to pass before acting; fails with TimeoutError if checks do not pass within the timeout"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

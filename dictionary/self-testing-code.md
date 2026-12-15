@@ -18,7 +18,7 @@ sources:
   - title: "Martin Fowler: Self Testing Code"
     url: "https://martinfowler.com/bliki/SelfTestingCode.html"
     supports: "writing comprehensive automated tests with the functional software; run a single command; confident the tests illuminate bugs"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

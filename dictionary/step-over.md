@@ -16,8 +16,8 @@ related: ["breakpoint-debugging", "stack-trace", "debug"]
 sources:
   - title: "Chrome DevTools: JavaScript debugging reference"
     url: "https://developer.chrome.com/docs/devtools/javascript/reference"
-    supports: "step over runs a function without entering it; step into enters a function call to investigate it"
-status: draft
+    supports: "step over runs a function without entering it; step into enters a function call; step out finishes the current function"
+status: reviewed
 updated: 2026-12-16
 ---
 

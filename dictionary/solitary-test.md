@@ -5,7 +5,7 @@ aliases: ["solitary unit test"]
 fields: ["testing-debugging"]
 topics: ["test-design", "test-isolation"]
 level: advanced
-short_definition: "A unit test that replaces every collaborator of the code under test with a test double, so only that one unit runs."
+short_definition: "A unit test that replaces collaborators of the code under test with test doubles, so only that one unit runs."
 example_prompt: "Write a solitary test for Order.price() in src/order.ts: replace Product and Customer with test doubles so a bug in those classes cannot fail this test."
 vague_phrases:
   - "test this class on its own"
@@ -19,8 +19,8 @@ confused_with:
 sources:
   - title: "Martin Fowler: Unit Test"
     url: "https://martinfowler.com/bliki/UnitTest.html"
-    supports: "solitary versus sociable unit tests; solitary tests use test doubles for collaborators so a fault elsewhere does not fail the test"
-status: draft
+    supports: "solitary versus sociable unit tests; solitary tests use test doubles for collaborators so a fault elsewhere does not fail the test; Jay Fields came up with the terms"
+status: reviewed
 updated: 2026-12-16
 ---
 
@@ -33,8 +33,8 @@ If a unit test uses real collaborators, a bug in any of them can fail it, and th
 Solitary tests make the failure local. The cost is that doubles can differ from the real thing, so some integration tests are still needed.
 
 ## Where the name comes from
-The cited page contrasts solitary tests, which isolate the unit, with sociable tests, which let it talk to real collaborators.
-The page does not say who coined the pair or when.
+"Solitary" means working alone, contrasting with "sociable" tests that use real collaborators.
+The cited Fowler page credits Jay Fields with coming up with the terms "solitary" and "sociable", though it does not give a date.
 
 ## When prompting AI
 State which style you want per test. Say which collaborators to replace and why, and ask for at least one sociable or integration test so the real parts are also checked.

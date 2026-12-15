@@ -18,7 +18,7 @@ sources:
   - title: "Git documentation: git-bisect"
     url: "https://git-scm.com/docs/git-bisect"
     supports: "uses binary search to find the commit that introduced a bug; you mark a known bad and a known good commit"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

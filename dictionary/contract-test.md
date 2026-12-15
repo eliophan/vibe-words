@@ -5,7 +5,7 @@ aliases: ["consumer-driven contract test"]
 fields: ["testing-debugging", "backend-database"]
 topics: ["automated-testing", "integration"]
 level: advanced
-short_definition: "A test that checks that a test double behaves like the real external service it replaces, run separately from the normal test suite."
+short_definition: "A test that checks that a test double behaves like the real external service it replaces, often run separately from the normal suite."
 example_prompt: "Our tests use a fake Stripe client in tests/fakes/stripe.ts. Write a contract test that sends the same 3 requests to the fake and to the Stripe test API and fails if the responses differ in shape. Run it nightly, not on every commit."
 vague_phrases:
   - "make sure our fake matches the real API"
@@ -17,7 +17,7 @@ sources:
   - title: "Martin Fowler: Contract Test"
     url: "https://martinfowler.com/bliki/ContractTest.html"
     supports: "test doubles raise the question of whether they match the real service; contract tests check the doubles return the same results as the external service; need not run in the regular pipeline"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

@@ -17,7 +17,7 @@ sources:
   - title: "Playwright: Isolation"
     url: "https://playwright.dev/docs/browser-contexts"
     supports: "each test runs in an isolated clean-slate browser context with its own storage and cookies; isolation improves reproducibility and prevents cascading failures"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

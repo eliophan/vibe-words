@@ -1,5 +1,5 @@
 ---
-term: "breakpoint (debugging)"
+term: "breakpoint"
 slug: breakpoint-debugging
 sense: "debugging"
 aliases: ["line-of-code breakpoint", "debugger breakpoint"]
@@ -25,7 +25,7 @@ sources:
   - title: "Wikipedia: Debugging"
     url: "https://en.wikipedia.org/wiki/Debugging"
     supports: "interactive debugging pauses execution to inspect state"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

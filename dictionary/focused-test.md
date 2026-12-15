@@ -17,7 +17,7 @@ sources:
   - title: "Vitest: Test API reference"
     url: "https://vitest.dev/api/"
     supports: "the only option and test.only alias run this test as the only one in a suite; skip and todo options also exist"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

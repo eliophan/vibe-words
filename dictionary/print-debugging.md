@@ -17,7 +17,7 @@ sources:
   - title: "Wikipedia: Debugging"
     url: "https://en.wikipedia.org/wiki/Debugging"
     supports: "print debugging or tracing watches print statements that show flow of execution and data; sometimes called printf debugging"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

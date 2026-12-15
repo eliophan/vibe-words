@@ -17,7 +17,7 @@ sources:
   - title: "Jest: Timer Mocks"
     url: "https://jestjs.io/docs/timer-mocks"
     supports: "native timer functions depend on real time elapsing; Jest can swap them for functions that control the passage of time with jest.useFakeTimers() and restore them with jest.useRealTimers()"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

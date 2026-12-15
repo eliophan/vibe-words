@@ -17,7 +17,7 @@ sources:
   - title: "pytest: How to parametrize fixtures and test functions"
     url: "https://docs.pytest.org/en/stable/how-to/parametrize.html"
     supports: "pytest.mark.parametrize defines multiple sets of arguments for a test function"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

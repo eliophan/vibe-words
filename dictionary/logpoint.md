@@ -20,7 +20,7 @@ sources:
   - title: "Chrome DevTools: Pause your code with breakpoints"
     url: "https://developer.chrome.com/docs/devtools/javascript/breakpoints"
     supports: "logpoints log a message to the Console without pausing execution and without cluttering code with console.log calls"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

@@ -17,7 +17,7 @@ sources:
   - title: "Wikipedia: Exit status"
     url: "https://en.wikipedia.org/wiki/Exit_status"
     supports: "integer number made available to the parent of a terminated process; also called exit code or exit value"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

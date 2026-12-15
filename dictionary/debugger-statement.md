@@ -23,7 +23,7 @@ sources:
   - title: "Chrome DevTools: Pause your code with breakpoints"
     url: "https://developer.chrome.com/docs/devtools/javascript/breakpoints"
     supports: "debugger in code is equivalent to a line-of-code breakpoint set in your code"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

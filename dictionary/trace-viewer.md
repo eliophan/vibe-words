@@ -17,7 +17,7 @@ sources:
   - title: "Playwright: Trace viewer"
     url: "https://playwright.dev/docs/trace-viewer"
     supports: "GUI tool to explore recorded traces after the script has run; useful for debugging tests that fail on CI"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

@@ -17,7 +17,7 @@ sources:
   - title: "pytest: How to monkeypatch/mock modules and environments"
     url: "https://docs.pytest.org/en/stable/how-to/monkeypatch.html"
     supports: "monkeypatch fixture safely sets or deletes an attribute, dictionary item or environment variable, or modifies sys.path, for code that depends on global settings or cannot easily be tested"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

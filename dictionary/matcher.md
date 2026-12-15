@@ -17,7 +17,7 @@ sources:
   - title: "Jest: Using Matchers"
     url: "https://jestjs.io/docs/using-matchers"
     supports: "expect returns an expectation object; matchers like toBe and toEqual compare values; toBe uses Object.is for exact equality, toEqual for object values"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

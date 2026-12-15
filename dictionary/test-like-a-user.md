@@ -17,7 +17,7 @@ sources:
   - title: "Testing Library: Guiding Principles"
     url: "https://testing-library.com/docs/guiding-principles/"
     supports: "the more your tests resemble the way your software is used, the more confidence they can give you; utilities deal with DOM nodes, not component instances"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

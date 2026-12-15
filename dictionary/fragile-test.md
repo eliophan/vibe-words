@@ -20,7 +20,7 @@ sources:
   - title: "xUnit Patterns: Fragile Test"
     url: "http://xunitpatterns.com/Fragile%20Test.html"
     supports: "a test fails to compile or run when the system under test is changed in ways that do not affect the part the test is exercising"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

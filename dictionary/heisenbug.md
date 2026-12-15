@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Heisenbug"
     url: "https://en.wikipedia.org/wiki/Heisenbug"
     supports: "definition; pun on Heisenberg and the observer effect; earliest known appearance in 1983, used by Jim Gray in 1985"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

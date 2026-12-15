@@ -1,7 +1,7 @@
 ---
 term: "exploratory testing"
 slug: exploratory-testing
-aliases: ["ad hoc testing"]
+aliases: ["unscripted testing"]
 fields: ["testing-debugging", "dev-slang"]
 topics: ["manual-testing", "test-design"]
 level: beginner
@@ -17,7 +17,7 @@ sources:
   - title: "Wikipedia: Exploratory testing"
     url: "https://en.wikipedia.org/wiki/Exploratory_testing"
     supports: "simultaneous learning, test design and test execution; term coined by Cem Kaner in 1984"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 
