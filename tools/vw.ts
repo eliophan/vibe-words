@@ -1,4 +1,4 @@
-import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build, checkBundle, checkSkills, RELEASE_STATUS, type BuildPaths } from './build.ts';
@@ -6,7 +6,6 @@ import { checkCollections, loadCollections, type CollectionFile } from './collec
 import { loadDictionary, type Entry } from './dictionary.ts';
 import { runEval, type EvalCase } from './eval.ts';
 import { checkEnglishProse } from './prose.ts';
-import { parseNotebook } from './seed.ts';
 import { TRACKS } from './schema.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -18,8 +17,6 @@ const paths: BuildPaths = {
 };
 const drafts = join(root, '.cache', 'drafts');
 const draftPaths: BuildPaths = { ...paths, dist: drafts, fallback: join(drafts, 'fallback') };
-const notebookText = join(root, 'seed', 'notebook-301.txt');
-const notebookJson = join(root, 'seed', 'notebook-301.json');
 
 // `--files a,b` limits check and sources to those dictionary or collection slugs, so parallel writers see only their own problems.
 const scopeFlag = process.argv.indexOf('--files');
@@ -64,14 +61,6 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
       const minStatus = withDrafts ? 'draft' : RELEASE_STATUS;
       const result = build(withDrafts ? draftPaths : paths, entries, collections, minStatus);
       console.log(`built ${result.skills.join(', ')} with ${result.entries} entries and ${result.collections} collections (${withDrafts ? 'drafts included, in .cache/drafts/' : `${RELEASE_STATUS} and up, in skills/*/references/`})`);
-    },
-  },
-  seed: {
-    help: 'Parse seed/notebook-301.txt into seed/notebook-301.json.',
-    run() {
-      const candidates = parseNotebook(readFileSync(notebookText, 'utf8'));
-      writeFileSync(notebookJson, `${JSON.stringify(candidates, null, 2)}\n`);
-      console.log(`wrote ${candidates.length} candidates to seed/notebook-301.json`);
     },
   },
   stats: {

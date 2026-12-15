@@ -1,12 +1,11 @@
 import assert from 'node:assert/strict';
-import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, test } from 'node:test';
 import { build, checkBundle, RELEASE_STATUS, renderIndex, renderLlmsTxt, selectCollections, selectEntries } from './build.ts';
 import { checkCollections, loadCollections, parseCollection, type CollectionFile } from './collections.ts';
 import { checkEntries, loadDictionary, parseEntry, type Entry } from './dictionary.ts';
-import { coverage, parseNotebook } from './seed.ts';
 import { hitsExpected, inUserLanguage } from './eval.ts';
 import { checkEnglishProse, findNonEnglish } from './prose.ts';
 
@@ -244,26 +243,6 @@ describe('vw build', () => {
     const shipped = selectEntries([verified, draft], 'verified');
     assert.deepEqual(selectCollections([set], shipped, 'verified'), []);
     assert.deepEqual(selectCollections([set], [verified, draft], 'draft')[0]?.terms, ['retry', 'retry-storm']);
-  });
-});
-
-describe('vw seed', () => {
-  const candidates = parseNotebook(readFileSync(join(root, 'seed', 'notebook-301.txt'), 'utf8'));
-
-  test('reads all 301 notebook items', () => {
-    assert.equal(candidates.length, 301);
-    assert.equal(candidates.filter((c) => c.target === 'prompt-pattern').length, 18);
-  });
-
-  test('drops page-break artifacts from glosses', () => {
-    const gloss = (term: string) => candidates.find((c) => c.term === term)?.gloss_vi;
-    assert.equal(gloss('mutation testing'), '(removed)');
-    assert.equal(gloss('silhouette readability'), '(removed)');
-  });
-
-  test('counts a notebook term as covered through an alias', () => {
-    const { done } = coverage(candidates, [entry('idempotent.md', { term: 'idempotent', slug: 'idempotent', aliases: ['idempotency'], example_prompt: 'Make it idempotent.' })]);
-    assert.deepEqual(done.map((c) => c.term), ['idempotency']);
   });
 });
 
