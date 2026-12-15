@@ -1,12 +1,12 @@
 ---
 term: "project context"
 slug: project-context
-aliases: ["project background", "project brief"]
+aliases: ["project background"]
 fields: [vibe-coding, ai-agents]
 topics: [context-management, project-instructions]
 level: beginner
-short_definition: "Background facts about a project that an AI needs but cannot see in one file, such as its goal, tech stack, users and constraints."
-example_prompt: "Project context: a B2B invoicing app for small shops, Next.js 15 with Postgres, users are non-technical, and all money amounts are stored in cents. Now add a refund button to src/app/invoices/[id]/page.tsx."
+short_definition: "Background about a project, such as its goal, users, tools and constraints, that helps an AI understand the task."
+example_prompt: "Project context: a B2B invoicing app for small shops, Next.js 15 with Postgres, users are non-technical, and all money amounts are stored in cents. Add a refund button to src/app/invoices/[id]/page.tsx that confirms the amount in currency format before opening the existing refund flow."
 vague_phrases:
   - "tell the AI what my project is about"
   - "give the AI the big picture"
@@ -16,7 +16,7 @@ sources:
   - title: "Claude Code Docs: How Claude remembers your project"
     url: "https://code.claude.com/docs/en/memory"
     supports: "CLAUDE.md files hold persistent instructions for a project, and the place to write down what you would otherwise re-explain."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,10 +25,10 @@ Project context is the background of your work: what you are building, for whom,
 Think of briefing a new teammate on their first day.
 
 ## Why it exists
-An AI sees only the files and messages it is given. Decisions made in meetings, in your head or in old chats are invisible. Without them the AI fills gaps with common defaults, which may be wrong for you.
+An AI can read the files and messages it has access to. It may miss decisions made in meetings or discussions it cannot see. Without them the AI fills gaps with common defaults, which may be wrong for you.
 
 ## Where the name comes from
 It combines "project" with "context", the information around the task. The cited page does not document this phrase.
 
 ## When prompting AI
-Write the goal, users, stack, hard constraints and what is out of scope in a few lines. Save the lasting parts in a rules file so every session loads them.
+Write the goal, users, stack, hard constraints and what is out of scope in a few lines. Put lasting facts in a rules file your tool loads.

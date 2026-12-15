@@ -1,7 +1,7 @@
 ---
 term: "ask mode"
 slug: ask-mode
-aliases: ["chat mode", "Ask"]
+aliases: ["Ask"]
 fields: [vibe-coding, ai-agents]
 topics: [coding-tools, permissions]
 level: beginner
@@ -20,14 +20,14 @@ sources:
   - title: "GitHub Docs: Asking GitHub Copilot questions in your IDE"
     url: "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide"
     supports: "Lists an Ask mode for answers to coding questions and code suggestions, next to Agent and Plan modes."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-Ask mode is the "talk to me" setting of an AI coding tool. You ask a question about your code or about programming, and the AI answers and may suggest code. You choose what to copy or apply.
+In GitHub Copilot Chat, Ask mode answers questions about coding or your codebase and can suggest code. You choose which suggestions to apply.
 Think of asking a senior colleague a question at their desk, versus handing them your keyboard.
-Some tools call this mode "chat" or "ask". Names vary, so check what your tool actually does in that mode.
+Look for the question-and-answer option in your tool. Its name and available actions can vary.
 
 ## Why it exists
 Sometimes you want to understand something before changing it. An AI that edits files right away can change code you did not mean to touch, and you must then undo it.
@@ -40,4 +40,4 @@ The name is plain: you ask, and the AI answers. The GitHub docs list "Ask" as on
 "In ask mode: why does `useCart` re-render on every keystroke? Point to the lines. Suggest a fix, but do not edit files."
 
 ## When prompting AI
-State the mode and the limit, for example "answer only, no file edits". Name the files to read. Ask for the answer in a form you can check, such as line numbers or a short snippet. Switch to agent mode when you are ready for the AI to make the change.
+Select Ask mode in the tool if available. State the limit in your prompt, for example "answer only, no file edits". Name the files to read. Ask for the answer in a form you can check, such as line numbers or a short snippet. Switch to agent mode when you are ready for the AI to make the change.

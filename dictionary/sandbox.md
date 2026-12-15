@@ -5,8 +5,8 @@ aliases: ["sandboxing"]
 fields: [security, ai-agents, vibe-coding]
 topics: [isolation, permissions]
 level: intermediate
-short_definition: "A restricted environment where a program runs with limited access to files, network and other resources, so mistakes stay contained."
-example_prompt: "Run the generated install script inside a sandbox with no network access and write access only to ./tmp. Show me what it tried to read before I run it for real."
+short_definition: "A restricted environment that limits a program’s access to resources such as files and the network."
+example_prompt: "Check whether the sandbox can block network access and allow writes only to ./tmp. If it can, run scripts/smoke.sh there and report any blocked action."
 vague_phrases:
   - "a safe place to try things"
   - "run it without risking my computer"
@@ -18,18 +18,18 @@ sources:
     supports: "A sandbox runs software in a restricted operating system environment that controls the resources it can use."
   - title: "Claude Code Docs: Bash sandboxing"
     url: "https://code.claude.com/docs/en/sandboxing"
-    supports: "A sandbox is a set of limits the operating system puts on a running program; it is off until enabled and is not a full security boundary."
-status: draft
+    supports: "Claude Code's Bash sandbox restricts shell commands and their child processes. Built-in tools such as Read and Edit have separate permission rules."
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-A sandbox is a fenced area for running code. Inside it, the program can only touch what the fence allows, for example one folder and no network. If the code is buggy or hostile, the damage stays inside the fence.
+A sandbox is a fenced area for running code. Inside it, the program can only touch what the fence allows, for example one folder and no network. The restrictions reduce what buggy or hostile code can affect.
 Think of a child's sandpit: play freely, and the mess does not reach the house.
 
 ## Why it exists
 Running code you did not write, or code an AI just generated, can delete files, leak secrets or call servers. You cannot check every line first. A sandbox gives the program only the access it needs, so a mistake has limited effect.
-A sandbox is a limit, not a guarantee. Setup errors and escapes exist, and the Claude Code docs say their sandbox is not a security boundary.
+Check what the sandbox actually covers. Claude Code’s Bash sandbox covers shell commands and child processes. Its built-in Read and Edit tools follow separate permission rules.
 
 ## Where the name comes from
 The name borrows the image of a children's sandbox, a contained place for play. The Wikipedia page describes how sandboxes work but does not document who first used the word for computing.

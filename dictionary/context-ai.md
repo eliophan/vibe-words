@@ -20,16 +20,16 @@ sources:
   - title: "Claude Docs: Context windows"
     url: "https://platform.claude.com/docs/en/build-with-claude/context-windows"
     supports: "The context window is all the text a model can reference when generating a response, including the response itself."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-Context is what is in front of the AI at the moment it answers. It is the text it was given: your messages, files it read, rules and tool results. The AI has no other view of your project.
+Context is what is in front of the AI at the moment it answers. It is the text it was given: your messages, files it read, rules and tool results. A coding agent may use tools to gather more context before answering.
 Think of a desk. The AI can only work with the papers on it.
 
 ## Why it exists
-A language model does not look up your project by itself. It works from the text in its input. If the facts it needs are missing, it fills the gap with likely guesses. If too much unrelated text is there, the useful part gets harder to find.
+A model works from the input the tool supplies for that turn. If the facts it needs are missing, it may guess. If too much unrelated text is there, the useful part gets harder to find.
 So the quality of an answer depends strongly on what you put in context.
 
 ## Where the name comes from

@@ -6,7 +6,7 @@ aliases: ["chat session", "agent session"]
 fields: [vibe-coding, ai-agents]
 topics: [coding-workflow, context-management]
 level: beginner
-short_definition: "One continuous run of work with an AI tool, holding its conversation history, files it read and actions it took."
+short_definition: "A period of work in an AI tool that can group related messages, tool actions and results."
 example_prompt: "Summarize this session in 8 bullets: what we changed, which files, which tests passed, and what is left. I will paste it into a new session."
 vague_phrases:
   - "this whole conversation with the AI"
@@ -20,16 +20,16 @@ sources:
   - title: "Claude Code Docs: Common workflows"
     url: "https://code.claude.com/docs/en/common-workflows"
     supports: "Sessions can be found later and linked to a pull request."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-A session is one stretch of work with an AI tool. It begins when you start a chat or run the tool, and holds everything said and done in it. The AI sees this history as its context.
-Think of one meeting with a colleague: they remember the meeting while it lasts, and the next meeting starts from notes.
+A session is one stretch of work with an AI tool. It starts when you open a new chat or run. Some tools, including Claude Code, let you resume earlier sessions. The tool may use only part of a long history when it assembles the next request.
+Think of a meeting with notes you can refer back to when you reconvene.
 
 ## Why it exists
-The AI needs a place to keep the thread of a task: your goal, what it read, what it tried. A session is that place. Its size is limited by the context window, so a long session fills up. The tool starts the next session fresh, and only saved files carry knowledge over.
+The AI needs a place to keep the thread of a task: your goal, what it read, what it tried. A session is that place. The stored history can outgrow what fits in a model request. A new session can start with its own history while still loading project instructions or saved memory.
 
 ## Where the name comes from
 "Session" is a general computing word for a period of interaction. The cited docs use it for a run of the tool but do not trace the word's origin.

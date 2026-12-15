@@ -1,10 +1,12 @@
 ---
 term: "AGENTS.md"
 slug: agents-md
-aliases: [CLAUDE.md]
 fields: [vibe-coding, ai-agents]
 topics: [coding-workflow, project-instructions]
-related: [system-prompt, context-window]
+related: [system-prompt, context-window, rules-file]
+confused_with:
+  - slug: claude-md
+    difference: "AGENTS.md is a shared convention for coding agents, while CLAUDE.md is a Claude Code instruction file with its own loading rules."
 level: beginner
 short_definition: "A Markdown file that gives coding agents project instructions such as build commands, tests, and conventions."
 example_prompt: "Read the closest AGENTS.md before editing the parser. Use its test command and report the result."
@@ -16,7 +18,7 @@ sources:
     supports: "A Markdown file for instructions that coding agents need to work in a repository."
   - title: "Claude Code Docs: How Claude remembers your project"
     url: "https://code.claude.com/docs/en/memory"
-    supports: "CLAUDE.md is the file Claude Code reads for persistent project instructions, and it can sit alongside or work with AGENTS.md."
+    supports: "Claude Code can read AGENTS.md in supported sessions and can be configured to load it alongside CLAUDE.md."
 status: reviewed
 updated: 2026-12-15
 ---

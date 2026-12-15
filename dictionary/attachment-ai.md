@@ -17,20 +17,20 @@ sources:
   - title: "Visual Studio Code Docs: Chat context"
     url: "https://code.visualstudio.com/docs/chat/copilot-chat-context"
     supports: "You can attach context to a prompt, such as files, folders, editor selections, pasted stack traces and terminal output."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-An attachment is something added to your message: a file, an image, a log, or a selection of code. The AI receives it along with your words.
+An attachment is something added to your message: a file, an image, a log, or a selection of code. The tool can make it available alongside your words. How much it can read depends on the tool and the file type.
 It works like attaching a document to an email.
 
 ## Why it exists
-Some information is too long or too visual to type. Logs, screenshots and big files carry facts that your own description would lose. An attachment moves them into the AI's context exactly as they are.
+Some information is too long or too visual to type. Logs, screenshots and big files carry facts that your own description would lose. An attachment gives the AI something concrete to read when the tool supports it.
 It still uses context space, and not every model can read every file type.
 
 ## Where the name comes from
-The word comes from email and chat apps, where you "attach" a file to a message. The cited page does not trace the word.
+To attach means to add something to your message. The cited page does not trace the term.
 
 ## When prompting AI
 Say what each attachment is and what to look for. Attach the relevant part, not the whole log. Ask the AI to confirm what it could read.

@@ -5,7 +5,7 @@ aliases: ["context degradation"]
 fields: [ai-agents, vibe-coding]
 topics: [context-management, llm-basics]
 level: intermediate
-short_definition: "The drop in an AI's accuracy and recall as the amount of text in its context grows."
+short_definition: "A drop in a model's ability to recall or use relevant information as its context grows."
 example_prompt: "Context rot is hurting this chat: it is over 150 messages and you are repeating mistakes. Summarize the current goal, decisions and open bugs in 10 lines so I can start a fresh chat."
 vague_phrases:
   - "the AI gets worse the longer we talk"
@@ -19,20 +19,19 @@ sources:
   - title: "Anthropic: Effective context engineering for AI agents"
     url: "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
     supports: "LLMs lose focus at a certain point and have a finite attention budget that each new token uses up."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-Context rot means a model does worse as its context gets longer. Facts it handled well early on get missed or mixed up later. A big window does not remove this.
+As input grows, a model can miss or mix up facts it handled well in a shorter prompt. This can happen even when everything fits in the context window.
 Think of a desk piled so high that you cannot find the paper you need.
 
 ## Why it exists
-Anthropic describes a limited "attention budget": each added token uses some of it. The more text there is, the thinner the attention on any one part. So a long session full of old output and dead ends makes the useful facts harder to use.
-The sources describe the effect and this model of it. They do not claim a single proven cause.
+Anthropic describes model attention as a limited budget. A long session can bury key facts among old output and abandoned plans. Models vary in how well they handle that extra text.
 
 ## Where the name comes from
 "Rot" borrows the image of something decaying over time. Anthropic's context-window docs use the phrase "context rot" for this effect. The sources do not say who coined it.
 
 ## When prompting AI
-Keep context small and relevant. Start a fresh chat for a new task, or compact the session with a summary. Put the key facts and the current goal near the end of your message.
+Keep context small and relevant. Start a fresh chat for a new task, or compact the session with a summary.

@@ -1,7 +1,7 @@
 ---
 term: "screenshot-to-code"
 slug: screenshot-to-code
-aliases: ["screenshot to code", "image-to-code"]
+aliases: ["screenshot to code"]
 fields: [vibe-coding, frontend-ui]
 topics: [ui-generation, multimodal]
 level: beginner
@@ -16,7 +16,7 @@ sources:
   - title: "GitHub: abi/screenshot-to-code"
     url: "https://github.com/abi/screenshot-to-code"
     supports: "A project that converts screenshots, mockups and designs into code (HTML, Tailwind, React, Vue) using AI."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,7 +26,7 @@ Think of handing a builder a photo of a house and asking for a plan.
 
 ## Why it exists
 Describing a layout in words is slow and loses detail. A picture carries the layout at once. Models that accept images can use it directly.
-A picture does not show everything. It cannot show code behavior, responsive rules or exact sizes, so the AI has to guess those.
+One picture leaves gaps such as interactions and how the layout changes at other screen widths. Give those details in the prompt.
 
 ## Where the name comes from
 The name states the direction of the conversion: from screenshot to code. The cited repository uses the name for its project. It does not say whether it coined the phrase.

@@ -5,8 +5,8 @@ aliases: ["llms.txt file"]
 fields: [ai-agents, vibe-coding]
 topics: [documentation, context-management]
 level: intermediate
-short_definition: "A proposed Markdown file at a website's root that gives AI models brief background and links to the site's most useful pages."
-example_prompt: "Fetch https://example.com/llms.txt first, then read only the linked pages about webhooks. Quote the page you used for each answer."
+short_definition: "A Markdown file that gives AI tools a brief guide and links to useful pages on a website or part of it."
+example_prompt: "Read https://platform.claude.com/llms.txt. Follow the links on prompt caching and cite the page that explains when cached content expires."
 vague_phrases:
   - "a summary of the site made for AI"
   - "docs in a form the AI can read easily"
@@ -15,20 +15,20 @@ related: [reference-docs, context-ai, agents-md, grounding]
 sources:
   - title: "llms.txt proposal"
     url: "https://llmstxt.org/"
-    supports: "A proposal to add a Markdown /llms.txt file to websites with brief background, guidance and links to detailed markdown files, in a format that is human and machine readable."
-status: draft
+    supports: "The proposal describes Markdown guidance and links at the site root or a subpath."
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-llms.txt is a plain Markdown file placed at the top of a website. It tells an AI what the site is about and which pages matter, with links. It is a proposal, not a formal web standard.
+The llms.txt proposal gives websites a standard filename and Markdown format for guiding AI tools to relevant pages. A site can put the file at its root or under a path such as /docs/ to cover that part of the site.
 Think of the table of contents and a short welcome note at the front of a manual.
 
 ## Why it exists
 Web pages are full of menus, scripts and layout that make them noisy for an AI to read. A coding agent that needs a library's docs wastes context on that clutter. A short file made for AI points straight to clean pages.
 
 ## Where the name comes from
-"LLM" means large language model, and ".txt" is a text file. The proposal's page names the file /llms.txt. I did not verify the date or full history of the proposal beyond what the page states.
+"LLM" means large language model, and ".txt" is a text file. The cited proposal uses that name for the file.
 
 ## When prompting AI
 Give the URL of the llms.txt, or ask the AI to check whether the site has one. Then name which linked pages to read, so it does not load them all.

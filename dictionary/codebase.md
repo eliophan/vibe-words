@@ -1,7 +1,7 @@
 ---
 term: "codebase"
 slug: codebase
-aliases: ["code base", "source tree"]
+aliases: ["code base"]
 fields: [vibe-coding, dev-slang]
 topics: [coding-workflow, version-control]
 level: beginner
@@ -19,12 +19,12 @@ sources:
   - title: "Wikipedia: Codebase"
     url: "https://en.wikipedia.org/wiki/Codebase"
     supports: "A codebase is a collection of source code maintained as a unit, often stored in a repository, and a repository may hold files that are not source code."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-The codebase is all the source code of a project. It includes every file a developer writes to build the software, taken together as one thing.
+The codebase is all the source code of a project. A repository may hold the codebase alongside things like generated output and revision history.
 Think of all the pages of a book, as opposed to one page.
 
 ## Why it exists

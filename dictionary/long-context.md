@@ -1,12 +1,12 @@
 ---
 term: "long context"
 slug: long-context
-aliases: ["large context window", "long-context model"]
+aliases: ["long context capability"]
 fields: [ai-agents, vibe-coding]
 topics: [llm-basics, context-management]
 level: intermediate
 short_definition: "A model's ability to take a very large amount of text in a single request, within a large context window."
-example_prompt: "Use the long context to read all of docs/api/ at once, then list every endpoint that lacks a rate limit. Cite the file for each. If something is unclear, say so, do not guess."
+example_prompt: "Use the long context to compare docs/api/orders.md and docs/api/refunds.md. Cite both files for any difference in how they document rate limits."
 vague_phrases:
   - "can the AI read my whole project at once"
   - "paste the entire document"
@@ -15,8 +15,8 @@ related: [context-window, context-rot, context-compaction, token-llm]
 sources:
   - title: "Claude Docs: Context windows"
     url: "https://platform.claude.com/docs/en/build-with-claude/context-windows"
-    supports: "A larger context window lets the model handle more complex and lengthy prompts; as token count grows, accuracy and recall degrade."
-status: draft
+    supports: "A larger context window can handle longer inputs, and accuracy and recall can degrade as token counts grow."
+status: reviewed
 updated: 2026-12-15
 ---
 

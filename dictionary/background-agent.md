@@ -22,20 +22,19 @@ sources:
   - title: "Visual Studio Code Docs: AI in VS Code"
     url: "https://code.visualstudio.com/docs/agents/overview"
     supports: "Describes background sessions and juggling concurrent tasks in one repository."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-A background agent is an AI agent you start and then leave. It reads code, edits files and runs tests on its own, while you work on something else. When it is done, you review what it changed.
+A background agent keeps working after you switch away from its session. It might research a repository, edit files or run tests. GitHub Copilot can do this in the cloud, and VS Code also supports background sessions in its Chat view.
 Think of giving a task to a colleague who works at another desk and sends you the result later.
 
 ## Why it exists
-An agent can take many minutes on a task. If you must watch it, your time is blocked. Letting it run apart from your own work means you can start several tasks and review them when they finish.
-This works only if the task is clear enough that the agent does not need you in the middle.
+An agent can take many minutes on a task. Some steps, such as running tests, take time without needing input. A background session lets you switch to another task during that time. Some tools still pause for approval or clarification.
 
 ## Where the name comes from
-"Background" comes from computing, where a background task runs without holding your attention or your screen. Tools apply the word to agents. The sources do not document who first used "background agent".
+"Background" here means work that can continue while your attention is elsewhere. The cited docs use the term without tracing its origin.
 
 ## When prompting AI
 Write the goal, the files in scope, the test or check that proves it is done, and what to hand back, such as a pull request. Say what it must not do, because you will not be there to stop it.

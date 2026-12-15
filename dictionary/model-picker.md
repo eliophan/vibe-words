@@ -6,7 +6,7 @@ fields: [vibe-coding, ai-agents]
 topics: [coding-tools, llm-basics]
 level: beginner
 short_definition: "A control in an AI tool where you choose which AI model answers your request."
-example_prompt: "I am switching the model picker to a smaller, faster model for renaming variables in src/utils/. Use a larger model only if a change touches more than three files."
+example_prompt: "I selected a faster model in the model picker. Rename orderAmt to orderAmount in src/utils/total.ts and its callers, then run the tests for that module."
 vague_phrases:
   - "the dropdown where I pick the AI"
   - "switch to a better model"
@@ -19,7 +19,7 @@ sources:
   - title: "Visual Studio Code Docs: AI in VS Code"
     url: "https://code.visualstudio.com/docs/agents/overview"
     supports: "You can choose models from multiple providers."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,10 +28,10 @@ A model picker is the menu or dropdown where you choose the AI model for a chat 
 Think of choosing between a bicycle, a car and a truck for different trips.
 
 ## Why it exists
-No single model is best at everything. Larger models are often better at hard problems but slower and costlier. Small models are quick for simple edits. A picker lets you match the model to the task instead of using one for everything.
+No single model is best at everything. A model that responds quickly may suit simple edits, while another may handle harder reasoning better. A picker lets you match the model to the task instead of using one for everything.
 
 ## Where the name comes from
 You "pick" a model from a list. The sources describe switching models but do not document the name "model picker".
 
 ## When prompting AI
-Choose the model before a long task, not in the middle, because switching can change how the AI treats earlier context. Do not ask the AI which model it is; read it from the picker.
+Use the picker to select an available model for your task. Check the picker when you need to confirm your selection.

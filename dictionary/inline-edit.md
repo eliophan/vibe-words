@@ -1,7 +1,6 @@
 ---
 term: "inline edit"
 slug: inline-edit
-aliases: ["inline chat", "edit selection"]
 fields: [vibe-coding]
 topics: [coding-tools, ai-assistance]
 level: beginner
@@ -16,12 +15,12 @@ sources:
   - title: "Visual Studio Code Docs: Inline chat"
     url: "https://code.visualstudio.com/docs/chat/inline-chat"
     supports: "Inline chat generates code or makes edits directly in the editor, is scoped to the active editor's code, and suits quick targeted edits."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-An inline edit is a small request made at the exact spot in your code. You select some code, type what you want, and the AI changes that part. You see the change next to the old code and accept or reject it.
+An inline edit is a small request made at the exact spot in your code. In VS Code, you can request an edit in inline chat and review the proposed change next to your code. Other tools may use a different interface or allow edits beyond the selection.
 Think of a teacher correcting one sentence in your essay with a red pen, instead of rewriting the page.
 
 ## Why it exists

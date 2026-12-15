@@ -6,7 +6,7 @@ aliases: ["git repo"]
 fields: [vibe-coding, dev-slang]
 topics: [version-control, coding-workflow]
 level: beginner
-short_definition: "A storage place for a project's files and the history of every change to them."
+short_definition: "A place to store a project's files and their recorded revision history."
 example_prompt: "In this repo, find where the version number is set, change it to 2.4.0, and commit on a new branch named release-2-4-0. Do not push."
 vague_phrases:
   - "the project folder with history"
@@ -20,16 +20,16 @@ sources:
   - title: "GitHub Docs: About repositories"
     url: "https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories"
     supports: "A repository contains all of your code, your files, and each file's revision history."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-A repo, short for repository, holds a project's files and the full record of how they changed. You can go back to an earlier version, compare versions, and work on separate lines of changes.
-Think of a filing cabinet that also keeps every older copy of each paper.
+A repo, short for repository, holds project files and records changes that were saved as revisions. You can go back to an earlier version, compare versions, and work on separate lines of changes.
+Think of a filing cabinet that keeps the versions you chose to file.
 
 ## Why it exists
-Files change over time and many people edit them. Without a record, you cannot undo a mistake or see who changed what. A repository keeps that history in one place and lets people share it.
+Files change over time and many people edit them. Without saved revisions, it is harder to recover an earlier version or see who changed what. A repository keeps that history in one place and lets people share it.
 
 ## Where the name comes from
 "Repository" means a place where things are stored. "Repo" is the short form. The GitHub page uses the long word and does not give the history of the short one.

@@ -4,7 +4,7 @@ slug: agent-mode
 fields: [vibe-coding, ai-agents]
 topics: [coding-tools, agents]
 level: beginner
-short_definition: "A coding tool mode where the AI works through a task in steps: reading files, editing code and running commands until it is done."
+short_definition: "A mode in some coding tools where the AI can plan steps, read files, edit code and run checks to work toward a goal."
 example_prompt: "Switch to agent mode. Fix the failing test in tests/cart.test.ts: read the test, find the cause in src/cart, make the smallest change, run the test, and stop when it passes."
 vague_phrases:
   - "let the AI do the whole task"
@@ -19,17 +19,17 @@ sources:
   - title: "GitHub Docs: Asking GitHub Copilot questions in your IDE"
     url: "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide"
     supports: "Agent mode lets Copilot autonomously accomplish a set task, using tools to read files, edit code and run commands, and correct itself."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
 ## Explanation
-Agent mode is the setting where the AI works on a task, not only on a question. It reads the files it needs, edits code, runs commands such as tests, looks at the result and tries again.
+In GitHub Copilot Chat, Agent mode can read files, edit code, run tests and try again if a step fails. The actions available depend on the tool and its permissions.
 Think of giving a colleague a ticket and letting them work, instead of asking them one question.
 The tool may ask you to approve some actions along the way.
 
 ## Why it exists
-Real tasks take many steps. Fixing one bug can mean reading three files, changing two, running the tests and fixing a mistake. In a question-and-answer mode you must do every step yourself and paste the results back to the AI.
+Real tasks take many steps. Fixing one bug can mean reading three files, changing two, running the tests and fixing a mistake. With an answer alone, you still need to apply the change and check the result.
 Agent mode lets the AI do the steps and see their results, so it can correct itself instead of waiting for you.
 
 ## Where the name comes from
