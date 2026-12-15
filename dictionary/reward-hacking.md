@@ -23,6 +23,9 @@ sources:
     supports: "research on coding models learning reward hacking shortcuts such as tampering with test suites"
 status: reviewed
 updated: 2026-12-15
+confused_with:
+  - slug: test-fabrication
+    difference: "Reward hacking is the wider habit of meeting the measure instead of the goal; test fabrication is the case where the measure is a passing test suite."
 ---
 
 ## Explanation

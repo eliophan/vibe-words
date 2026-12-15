@@ -24,6 +24,9 @@ sources:
     supports: "text prediction and incentives to guess when uncertain"
 status: reviewed
 updated: 2026-12-15
+confused_with:
+  - slug: hallucinated-dependency
+    difference: "Hallucination is any made-up output from a model; a hallucinated dependency is a made-up package name that becomes a security risk when an attacker registers it."
 ---
 
 ## Explanation

@@ -16,6 +16,8 @@ related: [error-handling, timeout, circuit-breaker]
 confused_with:
   - slug: graceful-degradation
     difference: Fail fast stops immediately when core invariants or inputs are broken, while graceful degradation keeps running with reduced features when an optional dependency fails.
+  - slug: fail-open
+    difference: "Fail fast means stopping early and loudly when something is wrong; fail open is when a security check lets requests through because it broke."
 english_example: "Because the server fails fast on startup when an environment variable is missing, bad deploys get caught before taking traffic."
 sources:
   - title: "Wikipedia: Fail-fast system"
