@@ -1,7 +1,7 @@
 ---
 term: authentication
 slug: authentication
-aliases: [authn, verifying identity]
+aliases: [authn, auth, verifying identity]
 fields: [security, backend-database, vibe-coding]
 topics: [identity, access-control]
 level: beginner
