@@ -1,0 +1,29 @@
+---
+import "../styles/global.css"
+import Dictionary from "../components/dictionary"
+import { loadCatalog } from "../lib/catalog"
+
+const catalog = loadCatalog()
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A small reference for working with AI coding agents." />
+    <title>vibe-words</title>
+    <script is:inline>
+      const requested = new URLSearchParams(location.search).get("theme");
+      let saved;
+      try { saved = localStorage.getItem("vibe-words-theme") } catch {}
+      const theme = [requested, saved].find(value => value === "light" || value === "dark")
+        ?? (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.classList.toggle("dark", theme === "dark");
+      document.documentElement.style.colorScheme = theme;
+    </script>
+  </head>
+  <body>
+    <Dictionary client:load {...catalog} />
+  </body>
+</html>

@@ -6,6 +6,20 @@ Start with Core if you want to get better at directing a coding agent. Set up a 
 
 Status: private pilot. See [learner setup](docs/setup.md) and [the project build notes](docs/BUILD-CORE.md).
 
+## Website preview
+
+Run these commands from the repository root. The site requires Node.js 22.23.4 or later.
+
+```sh
+npm ci
+npm ci --prefix site
+npm run dev --prefix site
+```
+
+Open the local URL printed by Astro. The preview reads 13 reviewed Core terms from `dictionary/` and includes examples for Setup and Coaching. The reusable shadcn/ui components live in `site/src/components/ui/`.
+
+Run `npm run check --prefix site` to type-check the site and `npm run build --prefix site` to build it into `site/dist/`.
+
 ## Layout
 
 - `dictionary/<slug>.md` holds one concept per file, in a flat folder. It is the source of truth. Each entry lists its `fields` and `topics` in frontmatter, so one term can belong to many.
