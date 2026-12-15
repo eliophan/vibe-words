@@ -16,7 +16,7 @@ sources:
   - title: "Refactoring Catalog: Extract Function"
     url: "https://refactoring.com/catalog/extractFunction.html"
     supports: "Shows the refactoring of turning a code fragment into a named function called from the original place; also known as Extract Method, and is the inverse of Inline Function."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

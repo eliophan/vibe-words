@@ -2,7 +2,7 @@
 term: "sticky"
 slug: sticky-position
 sense: CSS positioning
-aliases: ["position sticky", "sticky header"]
+aliases: ["position sticky", "sticky positioning"]
 fields: ["frontend-ui"]
 topics: ["layout", "scrolling"]
 level: beginner
@@ -20,7 +20,7 @@ sources:
   - title: "MDN: position"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
     supports: "Sticky elements are placed in normal flow, then offset relative to the nearest scrolling ancestor using top, right, bottom or left."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -2,7 +2,7 @@
 term: "inline"
 slug: inline-element
 sense: CSS layout
-aliases: ["inline element", "display inline", "inline-block"]
+aliases: ["inline element", "display inline"]
 fields: ["frontend-ui"]
 topics: ["layout", "html-css-basics"]
 level: beginner
@@ -17,7 +17,7 @@ sources:
   - title: "MDN: Block and inline layout in normal flow"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_display/Block_and_inline_layout_in_normal_flow"
     supports: "Explains how block and inline elements behave when they are part of the normal flow."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

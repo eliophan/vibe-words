@@ -19,7 +19,7 @@ sources:
   - title: "Wikipedia: Lazy loading"
     url: "https://en.wikipedia.org/wiki/Lazy_loading"
     supports: "Lazy loading, also known as asynchronous loading, defers initialization of an object until it is needed."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

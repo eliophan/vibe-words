@@ -17,7 +17,7 @@ sources:
   - title: "NN/g: Toggle-Switch Guidelines"
     url: "https://www.nngroup.com/articles/toggle-switch-guidelines/"
     supports: "Toggle switches are digital on/off switches that choose between two mutually exclusive options, always have a default value, and should give immediate results."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

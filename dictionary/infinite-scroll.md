@@ -22,7 +22,7 @@ sources:
   - title: "Wikipedia: Infinite scrolling"
     url: "https://en.wikipedia.org/wiki/Infinite_scroll"
     supports: "Also called endless scrolling; new material is added to the bottom as the user scrolls, in contrast to pagination."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

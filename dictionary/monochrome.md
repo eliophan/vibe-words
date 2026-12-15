@@ -16,7 +16,7 @@ sources:
   - title: "Wikipedia: Monochrome"
     url: "https://en.wikipedia.org/wiki/Monochrome"
     supports: "Says a monochrome or monochromatic image, object or palette is composed of one color or values of one color, and that grayscale is a separate case."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

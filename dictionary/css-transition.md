@@ -2,7 +2,7 @@
 term: "transition"
 slug: css-transition
 sense: CSS
-aliases: ["CSS transition", "hover transition", "ease transition"]
+aliases: ["CSS transition"]
 fields: ["frontend-ui"]
 topics: ["motion", "html-css-basics"]
 level: beginner
@@ -20,7 +20,7 @@ sources:
   - title: "MDN: Using CSS transitions"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transitions/Using_CSS_transitions"
     supports: "CSS transitions control animation speed when changing CSS properties, so changes take place over a period of time instead of immediately, following a customizable acceleration curve."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

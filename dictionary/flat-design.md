@@ -22,7 +22,7 @@ sources:
   - title: "NN/g: Flat Design: Its Origins, Its Problems, and Why Flat 2.0 Is Better for Users"
     url: "https://www.nngroup.com/articles/flat-design/"
     supports: "Says flat design became popular around 2012 and that missing signifiers on clickable elements is a major usability problem."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

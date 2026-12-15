@@ -1,7 +1,7 @@
 ---
 term: authorization
 slug: authorization
-aliases: [authz, access control, permissions check, permission level]
+aliases: [authz, access control, permissions check]
 fields: [security, backend-database, vibe-coding]
 topics: [identity, access-control]
 level: beginner

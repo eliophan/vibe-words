@@ -19,7 +19,7 @@ sources:
   - title: "Wikipedia: Flat design"
     url: "https://en.wikipedia.org/wiki/Flat_design"
     supports: "Calls flat design a minimalist design language that uses simple elements, typography and flat colors."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,8 +32,8 @@ Screens fill up because each stakeholder adds one more thing. Every extra elemen
 ## Where the name comes from
 "Minimal" comes from "minimum", the smallest amount. Wikipedia describes minimalism as an art movement from the post-World War II era that reduces art to its essentials. Its use as a word for interface style is not documented in the sources listed here.
 
-## When prompting AI
-"Minimal" is vague, so turn it into limits: how many colors, how many font sizes, which elements to keep and which to cut. Say what must stay, such as field labels and error messages.
-
 ## Example
 "One accent color, two font sizes, 24px spacing, no images, no card shadows."
+
+## When prompting AI
+"Minimal" is vague, so turn it into limits: how many colors, how many font sizes, which elements to keep and which to cut. Say what must stay, such as field labels and error messages.

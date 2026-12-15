@@ -2,7 +2,7 @@
 term: "fixed"
 slug: fixed-position
 sense: CSS positioning
-aliases: ["position fixed", "fixed header"]
+aliases: ["position fixed", "fixed positioning"]
 fields: ["frontend-ui"]
 topics: ["layout", "scrolling"]
 level: beginner
@@ -20,7 +20,7 @@ sources:
   - title: "MDN: position"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
     supports: "A fixed element is removed from normal flow, takes no space in the layout, and is positioned relative to the viewport for visual media."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

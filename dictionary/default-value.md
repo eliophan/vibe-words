@@ -19,7 +19,7 @@ sources:
   - title: "MDN: Default parameters"
     url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters"
     supports: "Default function parameters initialize named parameters with default values if no value or undefined is passed."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -2,7 +2,7 @@
 term: "gradient"
 slug: gradient-color
 sense: color blend
-aliases: ["color gradient", "linear gradient"]
+aliases: ["color gradient", "CSS gradient"]
 fields: ["frontend-ui", "ai-image-video"]
 topics: ["color", "visual-style"]
 level: beginner
@@ -17,7 +17,7 @@ sources:
   - title: "MDN: <gradient>"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/gradient"
     supports: "A CSS gradient is a progressive transition between two or more colors, is a special type of image, and has no intrinsic size."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -15,8 +15,8 @@ related: ["adaptive-layout", "grid-layout", "max-width"]
 sources:
   - title: "Android Developers: Support multi-window mode"
     url: "https://developer.android.com/develop/ui/compose/layouts/adaptive/support-multi-window-mode"
-    supports: "Split-screen mode fills the screen with two apps, side by side or one above the other, and users can drag the divider to resize them."
-status: draft
+    supports: "Multi-window mode lets two apps appear side by side or one above the other in split-screen mode."
+status: reviewed
 updated: 2026-12-15
 ---
 

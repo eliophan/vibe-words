@@ -19,7 +19,7 @@ sources:
   - title: "MDN: Window confirm()"
     url: "https://developer.mozilla.org/en-US/docs/Web/API/Window/confirm"
     supports: "window.confirm() asks the browser to display a dialog and wait until the user confirms or cancels."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

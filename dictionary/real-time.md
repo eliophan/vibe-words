@@ -16,7 +16,7 @@ sources:
   - title: "Wikipedia: Real-time web"
     url: "https://en.wikipedia.org/wiki/Real-time_web"
     supports: "The real-time web uses technologies that let users receive information as soon as it is published, rather than checking a source periodically for updates; benefits include user engagement and reduced server load."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

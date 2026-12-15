@@ -16,7 +16,7 @@ sources:
   - title: "Carbon Design System: Data table usage"
     url: "https://carbondesignsystem.com/components/data-table/usage/"
     supports: "Users can select rows with checkboxes and perform a single action or batch actions against the selected items."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

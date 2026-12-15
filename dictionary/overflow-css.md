@@ -2,7 +2,7 @@
 term: "overflow"
 slug: overflow-css
 sense: content that does not fit
-aliases: ["overflowing", "scrollable", "scroll container", "text overflow"]
+aliases: ["overflowing", "CSS overflow"]
 fields: ["frontend-ui"]
 topics: ["layout", "scrolling"]
 level: beginner
@@ -17,7 +17,7 @@ sources:
   - title: "MDN: overflow"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow"
     supports: "The overflow property sets what happens when content does not fit in the element's padding box, with values such as visible, hidden, clip, scroll and auto."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

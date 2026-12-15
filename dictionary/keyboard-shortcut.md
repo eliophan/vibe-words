@@ -16,7 +16,7 @@ sources:
   - title: "Wikipedia: Keyboard shortcut"
     url: "https://en.wikipedia.org/wiki/Keyboard_shortcut"
     supports: "A keyboard shortcut, also hotkey or key binding, is a software-based assignment of an action to one or more keys on a computer keyboard."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

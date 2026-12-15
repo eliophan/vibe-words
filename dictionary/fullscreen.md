@@ -16,7 +16,7 @@ sources:
   - title: "MDN: Fullscreen API"
     url: "https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API"
     supports: "The Fullscreen API presents an element and its descendants using the user's entire screen, removing all browser interface and other applications until fullscreen is shut off."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

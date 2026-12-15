@@ -2,7 +2,7 @@
 term: "drawer"
 slug: navigation-drawer
 sense: slide-in menu
-aliases: ["navigation drawer", "side drawer", "side menu", "hamburger menu"]
+aliases: ["navigation drawer", "side drawer", "side menu"]
 fields: ["frontend-ui"]
 topics: ["navigation", "mobile-ui"]
 level: beginner
@@ -17,7 +17,7 @@ sources:
   - title: "Android Developers: Navigation drawer"
     url: "https://developer.android.com/develop/ui/compose/components/drawer"
     supports: "The navigation drawer is a slide-in menu that lets users navigate to various sections of an app, opened by swiping from the side or tapping a menu icon."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

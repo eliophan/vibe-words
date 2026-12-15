@@ -15,8 +15,8 @@ related: ["push-notification", "interruptible-animation", "high-contrast"]
 sources:
   - title: "MDN: Autoplay guide for media and Web Audio APIs"
     url: "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay"
-    supports: "Autoplaying audio on page load can be an unwelcome surprise, should be used carefully, and browsers often provide autoplay blocking; blocking is not applied to video without an audio track."
-status: draft
+    supports: "Autoplaying audio on page load can be an unwelcome surprise, should be used carefully, and browsers often provide autoplay blocking; blocking is not applied to media without an audio track or with a muted audio track."
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -24,7 +24,7 @@ updated: 2026-12-15
 A TV that turns on with the volume up when you enter the room is autoplay. On the web, a page starts a video or sound the moment it loads. You did not ask for it.
 
 ## Why it exists
-Authors want the media to start so people notice it. But MDN says sound that starts on page load can be an unwelcome surprise. Browsers therefore often block autoplay, and blocking is not applied to video without an audio track. The rule shifts power to the user.
+Authors want the media to start so people notice it. But MDN says sound that starts on page load can be an unwelcome surprise. Browsers therefore often block autoplay, while allowing media without an audio track or with its audio muted. The rule shifts power to the user.
 
 ## Where the name comes from
 "Auto" means by itself, and "play" is starting media. The HTML `autoplay` attribute uses this name. The MDN page documents the feature, not who first used the word.

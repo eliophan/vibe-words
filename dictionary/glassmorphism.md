@@ -19,7 +19,7 @@ sources:
   - title: "MDN: backdrop-filter"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter"
     supports: "backdrop-filter blurs the area behind an element, and the element needs to be at least partly transparent for the effect to show."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

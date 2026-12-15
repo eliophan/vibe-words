@@ -16,7 +16,7 @@ sources:
   - title: "Wikipedia: Neumorphism"
     url: "https://en.wikipedia.org/wiki/Neumorphism"
     supports: "Describes a soft, light look where elements appear to protrude from or dent into the background, sits between skeuomorphism and flat design, and the term was coined by Jason Kelly in 2019 as a mix of neo and skeuomorphism."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

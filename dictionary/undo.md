@@ -16,7 +16,7 @@ sources:
   - title: "Wikipedia: Undo"
     url: "https://en.wikipedia.org/wiki/Undo"
     supports: "Undo erases the last change done to a document, reverting it to an older state, lets users explore without fear of mistakes, and not every action, such as scrolling, is stored in the undo list."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

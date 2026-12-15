@@ -16,7 +16,7 @@ sources:
   - title: "Wikipedia: Off-by-one error"
     url: "https://en.wikipedia.org/wiki/Off-by-one_error"
     supports: "A logic error involving a number that differs from its intended value by 1, often when a loop runs one time too many or too few from using ≤ instead of < or from confusion over zero-based numbering."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

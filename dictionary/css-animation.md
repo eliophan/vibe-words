@@ -2,7 +2,7 @@
 term: "animation"
 slug: css-animation
 sense: CSS
-aliases: ["CSS animation", "keyframe animation", "keyframes"]
+aliases: ["CSS animation", "keyframe animation"]
 fields: ["frontend-ui"]
 topics: ["motion", "html-css-basics"]
 level: beginner
@@ -20,7 +20,7 @@ sources:
   - title: "MDN: Using CSS animations"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations/Using_CSS_animations"
     supports: "CSS animations animate from one style configuration to another using a style describing the animation and keyframes for start, end and optional waypoints."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -1,7 +1,7 @@
 ---
 term: "z-index"
 slug: z-index
-aliases: ["layer order", "stacking order", "overlapping elements", "overlapping"]
+aliases: ["layer order", "stacking order", "z-order"]
 fields: ["frontend-ui", "game-design"]
 topics: ["layout", "layering"]
 level: beginner
@@ -19,7 +19,7 @@ sources:
   - title: "MDN: Stacking context"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_positioned_layout/Understanding_z-index/Stacking_context"
     supports: "A stacking context is a three-dimensional model of elements along a z-axis and determines how overlapping content is layered."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

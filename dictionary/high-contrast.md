@@ -1,12 +1,12 @@
 ---
 term: "high contrast"
 slug: high-contrast
-aliases: ["strong contrast", "color contrast"]
+aliases: ["strong contrast"]
 fields: ["frontend-ui", "ai-image-video"]
 topics: ["accessibility", "color"]
 level: beginner
 short_definition: "A large difference in brightness between text or shapes and the background behind them."
-example_prompt: "Use high contrast for the muted gray captions in Card.tsx so the text has high contrast, at least 4.5:1 against the white card background, and icons at least 3:1. List the old and new color values."
+example_prompt: "Use high contrast for the muted gray captions in Card.tsx: at least 4.5:1 against the white card background, and icons at least 3:1. List the old and new color values."
 vague_phrases:
   - "make the text easier to read"
   - "the gray text is too faint"
@@ -16,7 +16,7 @@ sources:
   - title: "MDN: Color contrast"
     url: "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast"
     supports: "WCAG recommends 4.5:1 for body text (7:1 enhanced), 3:1 for large text, and 3:1 for active interface components and graphical objects."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

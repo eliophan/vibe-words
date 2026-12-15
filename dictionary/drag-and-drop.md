@@ -16,7 +16,7 @@ sources:
   - title: "MDN: HTML Drag and Drop API"
     url: "https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API"
     supports: "Lets users select draggable elements with a mouse, drag them to a droppable element and release the mouse button, with a translucent copy following the pointer."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

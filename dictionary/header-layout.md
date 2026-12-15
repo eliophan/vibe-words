@@ -17,7 +17,7 @@ sources:
   - title: "MDN: <header>"
     url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/header"
     supports: "The header element represents introductory content, typically a group of introductory or navigational aids such as headings, a logo or a search form."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

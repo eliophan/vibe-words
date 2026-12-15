@@ -2,7 +2,7 @@
 term: "gap"
 slug: gap-css
 sense: layout spacing
-aliases: ["gutter", "grid gap", "column gap", "row gap"]
+aliases: ["gutter", "grid gap"]
 fields: ["frontend-ui"]
 topics: ["layout", "spacing"]
 level: beginner
@@ -17,7 +17,7 @@ sources:
   - title: "MDN: gap"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/gap"
     supports: "gap sets the gaps, also called gutters, between rows and columns on multi-column, flex and grid containers."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

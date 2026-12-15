@@ -19,7 +19,7 @@ sources:
   - title: "Apple Human Interface Guidelines: Sheets"
     url: "https://developer.apple.com/design/human-interface-guidelines/sheets"
     supports: "A sheet helps people perform a scoped task closely related to their current context, and can be modal or non-modal on iOS and iPadOS."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

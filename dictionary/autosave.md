@@ -16,7 +16,7 @@ sources:
   - title: "Wikipedia: Autosave"
     url: "https://en.wikipedia.org/wiki/Autosave"
     supports: "Autosave is a function in many applications and games that automatically saves changes or progress to prevent data loss after a crash, freeze or user error, typically at set intervals or around events."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

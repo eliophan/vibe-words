@@ -19,7 +19,7 @@ sources:
   - title: "Android Developers: Respond to a refresh request"
     url: "https://developer.android.com/develop/ui/views/touch-and-input/swipe/respond-refresh-request"
     supports: "Android documents how an app responds to a swipe-to-refresh gesture."
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
