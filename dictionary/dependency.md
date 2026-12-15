@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Dependency hell"
     url: "https://en.wikipedia.org/wiki/Dependency_hell"
     supports: "explains software dependencies and how conflicting or deep dependency chains cause version problems"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

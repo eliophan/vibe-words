@@ -21,7 +21,7 @@ sources:
   - title: "OpenAI API Docs: Text generation"
     url: "https://developers.openai.com/api/docs/guides/text-generation"
     supports: "output token limits and how responses stop when they reach configured token budgets"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

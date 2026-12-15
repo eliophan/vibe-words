@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Server (computing)"
     url: "https://en.wikipedia.org/wiki/Server_(computing)"
     supports: "explains the client-server model where servers listen for and fulfill client requests"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Software framework"
     url: "https://en.wikipedia.org/wiki/Software_framework"
     supports: "defines a software framework, inversion of control, and how it differs from a library"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

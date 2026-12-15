@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Library (computing)"
     url: "https://en.wikipedia.org/wiki/Library_(computing)"
     supports: "defines a software library as a collection of reusable routines and resources invoked by programs"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +32,7 @@ A library is a toolbox of reusable code—like `date-fns` for dates, `zod` for v
 Complex tasks like parsing dates, handling time zones, or encrypting passwords have subtle edge cases that take years to get right. Sharing well-tested libraries lets teams build on proven solutions instead of re-implementing the same tricky utilities in every project.
 
 ## Where the name comes from
-"Library" borrows from a physical library of books that many readers can borrow from. Early computing pioneers in the 1940s and 1950s called collections of reusable subroutines "subroutine libraries", a term Wikipedia notes has stayed in use ever since.
+"Library" borrows from a physical library of books that many readers can borrow from. Wikipedia traces the idea to early computers, whose programmers kept collections of reusable subroutines called subroutine libraries.
 
 ## When prompting AI
 Tell the AI to inspect `package.json` (or your project's manifest) and reuse libraries already installed before proposing a new one. If you do want a new library, specify criteria such as small bundle size, active maintenance, or zero native binaries.

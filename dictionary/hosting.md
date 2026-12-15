@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: Web hosting service"
     url: "https://en.wikipedia.org/wiki/Web_hosting_service"
     supports: "defines web hosting as a service providing space and internet connectivity on servers so websites are accessible on the World Wide Web"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

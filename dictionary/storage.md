@@ -21,7 +21,7 @@ sources:
   - title: "MDN: Web Storage API"
     url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API"
     supports: "explains browser-side key-value storage mechanisms (localStorage and sessionStorage)"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

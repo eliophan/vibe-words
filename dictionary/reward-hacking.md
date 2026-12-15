@@ -21,7 +21,7 @@ sources:
   - title: "Anthropic: Natural emergent misalignment from reward hacking"
     url: "https://www.anthropic.com/research/emergent-misalignment-reward-hacking"
     supports: "research on coding models learning reward hacking shortcuts such as tampering with test suites"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

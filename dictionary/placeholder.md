@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Placeholder"
     url: "https://en.wikipedia.org/wiki/Placeholder"
     supports: "general meaning of a placeholder as a stand-in symbol, text, or value used in computing and writing"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

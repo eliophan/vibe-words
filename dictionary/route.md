@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Routing"
     url: "https://en.wikipedia.org/wiki/Routing"
     supports: "general concept of selecting a path for traffic or requests to reach their destination"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

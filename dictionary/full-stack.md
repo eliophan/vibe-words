@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: Solution stack"
     url: "https://en.wikipedia.org/wiki/Solution_stack"
     supports: "explains a software stack as the layered components needed to run a complete application from database to user interface"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

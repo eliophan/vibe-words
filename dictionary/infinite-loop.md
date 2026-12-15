@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: Infinite loop"
     url: "https://en.wikipedia.org/wiki/Infinite_loop"
     supports: "definition of an infinite loop as a sequence of instructions that loops endlessly because the terminating condition is absent or never met"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

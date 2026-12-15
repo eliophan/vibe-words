@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Template (file format)"
     url: "https://en.wikipedia.org/wiki/Template_(file_format)"
     supports: "defines a template as a standardized starting model or file reused as the basis for new items"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

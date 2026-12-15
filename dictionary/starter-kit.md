@@ -21,7 +21,7 @@ sources:
   - title: "Vite Docs: Getting Started"
     url: "https://vite.dev/guide/"
     supports: "official project scaffolding templates for starting frontend apps with pre-configured build tooling"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

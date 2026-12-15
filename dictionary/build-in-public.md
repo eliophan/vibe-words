@@ -15,10 +15,13 @@ ai_mistake: Asked to write a build-in-public post, an AI often writes overly pol
 related: [mvp, dogfooding, landing-page]
 english_example: "Choosing to build in public brought us our first thirty beta testers before we even had a pricing page."
 sources:
-  - title: "Buffer: Open blog"
-    url: "https://buffer.com/resources/open/"
-    supports: "Buffer's long-running public blog sharing what the company learns while building in the open"
-status: draft
+  - title: "laike9m: Does 'building in public' work?"
+    url: "https://laike9m.com/blog/no-one-builds-in-public,160/"
+    supports: "describes build in public as sharing your company's story as it unfolds, openly, and says its main purpose is to attract attention and build a community"
+  - title: "Hacker News: Does building in public work?"
+    url: "https://news.ycombinator.com/item?id=41618505"
+    supports: "developers describe building in public as sharing product development details, screenshots, and sometimes revenue, and debate whether it works"
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -26,10 +29,10 @@ updated: 2026-12-15
 To build in public means sharing the real, ongoing story of creating your app—screenshots, design choices, mistakes, and milestones—on social media, a blog, or a changelog while you are still building it. Think of a bakery with a big street-facing window where passersby watch bread being kneaded and baked before the doors even open. By launch day, people already know the product and care about how it turned out.
 
 ## Why it exists
-Working quietly for months in secret ("stealth mode") often ends in launching to silence because nobody knows you exist or gave early feedback. Sharing small updates along the way builds trust, attracts early testers, and creates accountability to keep shipping.
+Working quietly for months in secret ("stealth mode") often ends in launching to silence because nobody knows you exist or gave early feedback. Sharing small updates along the way builds an audience and brings early testers. Critics point out that it can also help copycats and turn into marketing aimed only at other founders.
 
 ## Where the name comes from
-The phrase is plain English: "build" (create a product) "in public" (openly in front of an audience). Software companies like Buffer helped pioneer radical transparency online, and indie-founder communities popularized "build in public" as a catchphrase; the cited source does not record a single coiner.
+The phrase is plain English: "build" (create a product) "in public" (openly, in front of an audience). It is common among indie founders, who share progress on social media. Who first used it as a catchphrase is not documented in the cited sources.
 
 ## When prompting AI
 Feed the AI real facts from your week—an actual commit, bug, user quote, or metric—and ask for a plain, specific build-in-public post with no hype words or fake milestones.

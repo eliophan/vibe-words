@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Front end and back end"
     url: "https://en.wikipedia.org/wiki/Frontend_and_backend"
     supports: "defines the back end as the data access and processing layer separated from the user-facing front end"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

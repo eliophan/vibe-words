@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Component-based software engineering"
     url: "https://en.wikipedia.org/wiki/Component-based_software_engineering"
     supports: "general software engineering background on decomposing systems into reusable, encapsulated components"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

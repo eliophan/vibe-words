@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: Package manager"
     url: "https://en.wikipedia.org/wiki/Package_manager"
     supports: "defines a package manager as a collection of tools that automates installing, upgrading, configuring, and removing software packages"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

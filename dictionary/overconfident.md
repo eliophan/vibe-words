@@ -20,8 +20,8 @@ sources:
     supports: "definition of overconfidence as subjective confidence greater than objective accuracy"
   - title: "arXiv: Just Ask for Calibration (Tian et al., 2023)"
     url: "https://arxiv.org/abs/2305.14975"
-    supports: "research on calibration and confidence scores in language models fine-tuned with human feedback"
-status: draft
+    supports: "reports that language models fine-tuned with human feedback can have poorly calibrated confidence, and tests ways to get better-calibrated confidence scores"
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +32,7 @@ An overconfident AI delivers a guess in the same firm, polished tone it uses for
 Language models predict plausible text and are often tuned to sound clear, decisive, and helpful. When their confidence is poorly calibrated, the tone of the answer does not match the real chance that the answer is right. Without permission to say "I don't know" or tools to check the code, the model fills gaps smoothly.
 
 ## Where the name comes from
-"Overconfident" combines "over-" (too much) with "confident" (sure of oneself). Psychology and decision research call the mismatch between felt certainty and real accuracy the overconfidence effect, and AI researchers use the same term for poorly calibrated models.
+"Overconfident" is a plain English word: "over-" (too much) plus "confident" (sure of oneself). Psychology calls the gap between felt certainty and real accuracy the overconfidence effect. AI research usually describes the same gap in models as poor calibration. "Overconfident" is an everyday description here, not a formal AI term.
 
 ## When prompting AI
 Give the model explicit permission to express uncertainty: ask it to label what it checked in files versus what it inferred. Require concrete verification steps—such as running a test or checking a specific file—before treating a confident diagnosis as settled.

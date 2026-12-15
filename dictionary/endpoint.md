@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Communication endpoint"
     url: "https://en.wikipedia.org/wiki/Communication_endpoint"
     supports: "general networking concept of an endpoint as one end of a communication channel"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

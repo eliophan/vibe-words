@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: Front end and back end"
     url: "https://en.wikipedia.org/wiki/Frontend_and_backend"
     supports: "defines the front end as the presentation layer interacting with users and contrasts it with the back end"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

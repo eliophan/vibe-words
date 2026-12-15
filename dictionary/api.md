@@ -21,7 +21,7 @@ sources:
   - title: "Wikipedia: API"
     url: "https://en.wikipedia.org/wiki/API"
     supports: "definition of an API as a connection between computers or programs and its role in hiding implementation details"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

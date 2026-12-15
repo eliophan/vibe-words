@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: API key"
     url: "https://en.wikipedia.org/wiki/API_key"
     supports: "defines an API key as a unique identifier passed to an API to authenticate a calling program, developer, or user"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

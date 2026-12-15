@@ -5,7 +5,7 @@ aliases: [agentic software engineering]
 fields: [ai-agents, vibe-coding]
 topics: [ai-coding, working-style, engineering-practices]
 level: intermediate
-short_definition: Building production software with coding agents using explicit plans, automated tests, and human review rather than casual prompting.
+short_definition: Building software with coding agents that write and run code, while an experienced engineer directs the work and checks the results.
 example_prompt: "Apply agentic engineering discipline to this billing refactor: write a short plan first, implement in small commits, run npm test after each step, and summarize the diff for my review."
 vague_phrases:
   - using coding agents with proper tests and review
@@ -17,11 +17,11 @@ english_example: "Vibe coding got the weekend demo running, and agentic engineer
 sources:
   - title: "Simon Willison: Agentic Engineering Patterns"
     url: "https://simonwillison.net/guides/agentic-engineering-patterns/"
-    supports: "documents practical coding practices and patterns for building software with coding agents"
+    supports: "collects patterns for working with coding agents, including red/green TDD, running the tests first, and not inflicting unreviewed code on collaborators"
   - title: "Simon Willison: Writing about Agentic Engineering Patterns (Feb 2026)"
     url: "https://simonwillison.net/2026/Feb/23/agentic-engineering-patterns/"
-    supports: "defines agentic engineering as building software using coding agents that can both generate and execute code, with engineering discipline"
-status: draft
+    supports: "defines agentic engineering as building software with coding agents that can both generate and execute code, and places it at the other end of the scale from vibe coding"
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -32,7 +32,7 @@ Agentic engineering is the disciplined practice of building software with AI cod
 Casual vibe coding works well for throwaway prototypes, but accepting diffs without tests or review breaks down quickly in real codebases. As coding agents gained the ability to run commands and iterate on errors, developers needed a name for rigorous, test-backed agent workflows that teams can trust in production.
 
 ## Where the name comes from
-"Agentic" refers to AI agents that can take multi-step actions (like running code and tests), and "engineering" emphasizes rigor, testing, and accountability. Simon Willison's February 2026 *Agentic Engineering Patterns* guide documents and defines the term for professional coding-agent workflows.
+"Agentic" refers to AI agents that can take many steps on their own, like running code and tests, and "engineering" stresses rigor and responsibility. Simon Willison defines the term in a February 2026 post that introduces his *Agentic Engineering Patterns* guide. He does not claim to have coined it, and who first used it is not documented in the cited sources.
 
 ## When prompting AI
 Work like a supervisor: give clear specs and out-of-scope rules, ask for a plan before big edits, require the agent to run real tests or linters to verify its own work, and review the resulting diff before merging.

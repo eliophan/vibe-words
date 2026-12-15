@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: Database"
     url: "https://en.wikipedia.org/wiki/Database"
     supports: "definition of a database as an organized collection of data stored and accessed electronically via a database management system"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

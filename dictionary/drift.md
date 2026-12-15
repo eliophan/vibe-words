@@ -1,7 +1,7 @@
 ---
 term: drift
 slug: drift
-aliases: [goal drift, prompt drift, instruction drift]
+aliases: [goal drift]
 fields: [ai-agents, vibe-coding]
 topics: [llm-reliability, coding-workflow]
 level: intermediate
@@ -21,7 +21,7 @@ sources:
   - title: "IBM: What Is Model Drift?"
     url: "https://www.ibm.com/think/topics/model-drift"
     supports: "general ML background on drift as degradation or divergence from expected behavior over time"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
