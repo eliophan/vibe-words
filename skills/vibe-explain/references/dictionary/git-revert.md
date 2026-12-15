@@ -13,11 +13,14 @@ vague_phrases:
   - "revert to the old version"
 ai_mistake: The agent resets the branch or discards current edits when the user wanted a history-preserving undo of one committed change.
 related: [commit-git, git-diff, checkpoint, rollback-deploy]
+confused_with:
+  - slug: git-reset
+    difference: Git revert adds a new commit that reverses an earlier change while keeping history intact; git reset moves the branch pointer to another commit and can rewrite history or discard local edits.
 sources:
   - title: "Git manual: git-revert"
     url: https://git-scm.com/docs/git-revert
     supports: "The command applies the reverse of earlier commits and normally records new commits. It expects a clean working tree."
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## Explanation

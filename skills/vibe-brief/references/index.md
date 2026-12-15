@@ -1,6 +1,6 @@
 # vibe-words index
 
-830 concepts, one line each: term, aliases, short definition, file.
+901 concepts, one line each: term, aliases, short definition, file.
 Dictionary text: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from https://github.com/eliophan/vibe-words
 Search this file for the English terms you have in mind (for example with grep, case-insensitive). Reading it whole wastes context.
 When references/dictionary/ is present, search it to match vague phrases people use.
@@ -41,6 +41,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **app lifecycle** | The states an app moves through as it starts, becomes active, goes into the background, and eventually stops. → dictionary/app-lifecycle.md
 - **app store review** | The process a mobile marketplace uses to assess an app submission against its rules before approving it for distribution. → dictionary/app-store-review.md
 - **arc shot** | A view made while the camera travels along a curve around a subject. → dictionary/arc-shot.md
+- **ARIA** | aka: WAI-ARIA | A standard set of attributes that expose roles, states, and live updates on custom UI controls to assistive technologies. → dictionary/aria.md
 - **ask mode** | aka: Ask | An AI coding tool mode for asking questions and getting explanations or suggested code, where you decide what gets changed. → dictionary/ask-mode.md
 - **aspect ratio** | The width of an image or video relative to its height. → dictionary/aspect-ratio.md
 - **assertion roulette** | A test smell where one test has many assertions, so when it fails you cannot tell which check failed or why. → dictionary/assertion-roulette.md
@@ -70,6 +71,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **backlighting** | aka: backlight | Lighting from behind the subject relative to the camera. → dictionary/backlighting.md
 - **backpressure** | A signal from a busy receiver that makes an upstream sender slow down or pause. → dictionary/backpressure.md
 - **badge (UI component)** | aka: status badge; notification badge | A small visual label or counter attached to an element to highlight status, category, or unread counts at a glance. → dictionary/badge.md
+- **Base64** | A reversible binary-to-text scheme converting arbitrary bytes into 64 printable ASCII characters so files survive text-only channels. → dictionary/base64.md
 - **baseline** | aka: baseline metric | An initial measurement or reference point used to compare later changes and judge their impact. → dictionary/baseline.md
 - **benchmark (performance testing)** | aka: performance benchmark; benchmarking | A repeatable test that measures performance under specified conditions so results can be compared. → dictionary/benchmark-performance.md
 - **Big O notation** | aka: Big O; O notation | A way to express an upper bound on how fast an algorithm's resource use grows as its input grows. → dictionary/big-o-notation.md
@@ -82,6 +84,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **border radius** | aka: border-radius; corner radius | The curvature applied to round the corners of an element's outer box, from sharp 90-degree edges to pills or circles. → dictionary/border-radius.md
 - **bottleneck** | A stage or resource whose limited capacity restricts how much work the whole system can finish. → dictionary/bottleneck.md
 - **bottom sheet** | aka: modal bottom sheet; action sheet | A panel that slides up from the bottom edge of the screen to show a task or options related to the current screen. → dictionary/bottom-sheet.md
+- **box model** | aka: CSS box model | The CSS layout rule wrapping every page element in four nested layers: content, padding, border, and outer margin. → dictionary/box-model.md
 - **branch (version control)** | A named reference that follows the latest commit on one line of development. → dictionary/branch-git.md
 - **brand voice** | aka: company voice; editorial voice | The steady personality and word-choice style an organization uses across all its writing, from web pages to support replies. → dictionary/brand-voice.md
 - **breadcrumb** | aka: breadcrumbs; breadcrumb trail | A horizontal trail of links showing the user's current position within a site's hierarchy, from the home page down to the active page. → dictionary/breadcrumb.md
@@ -122,12 +125,14 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **chatbot** | aka: chat bot; chatterbot | A software program that holds a conversation with a person through text or speech. → dictionary/chatbot.md
 - **checkpoint** | A saved point in a session or working state that you can return to. → dictionary/checkpoint.md
 - **cherry-pick (version control)** | aka: git cherry-pick | Applying the changes from selected existing commits to another line of development, usually as new commits. → dictionary/cherry-pick.md
+- **chunking** | aka: text chunking; document chunking | Splitting long source documents into smaller pieces before creating embeddings so retrieval fits model limits and finds focused answers. → dictionary/chunking.md
 - **churn** | aka: churn rate; customer churn; customer attrition | The proportion of customers, subscribers, or users who stop using or paying for a service during a given period. → dictionary/churn.md
 - **CI/CD** | aka: continuous integration and continuous delivery; continuous integration and continuous deployment | Practices that integrate and verify changes frequently and keep passing changes ready for release or deploy them automatically. → dictionary/ci-cd.md
 - **circuit breaker** | aka: circuit breaker pattern | A pattern that temporarily blocks calls to a failing dependency to limit repeated failures and give it time to recover. → dictionary/circuit-breaker.md
 - **cite sources** | aka: citation; source citation | Pointing readers to the specific works or records that support an assertion or supply information. → dictionary/cite-sources.md
 - **clarifying question** | A question that resolves uncertainty about what someone wants or what a request refers to. → dictionary/clarifying-question.md
 - **CLAUDE.md** | A Markdown file Claude Code reads for standing instructions about a project, a user’s workflow or an organization’s conventions. → dictionary/claude-md.md
+- **CLI** | aka: command-line interface; command line | A text-based way to operate software by typing commands and flags as lines of text instead of clicking menus. → dictionary/cli.md
 - **Clickjacking** | aka: UI redress attack | An attack that hides your site in an invisible frame on a decoy page, so a user clicks something on your site without knowing it. → dictionary/clickjacking.md
 - **clipping (collision in games)** | An unintended overlap or pass-through between objects that the game should keep apart. → dictionary/clipping-collision.md
 - **close-up** | aka: close up | A tight view in which a face, object, or detail fills much of the frame. → dictionary/close-up.md
@@ -137,6 +142,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **code smell** | aka: smell; smelly code | A surface pattern in source code that is not a bug itself but hints at a deeper design problem. → dictionary/code-smell.md
 - **codebase** | aka: code base | The whole body of source code that makes up one software project or system, maintained together as a unit. → dictionary/codebase.md
 - **cohesion** | How closely the things inside one module belong together and serve one clear purpose. → dictionary/cohesion.md
+- **cold start** | aka: serverless cold start | The extra delay on a serverless request when the provider must boot a fresh runtime and run initialization code from scratch. → dictionary/cold-start.md
 - **collision detection** | Checking whether game objects touch, overlap, or intersect along their paths. → dictionary/collision-detection.md
 - **color palette** | A selected set of colors used across a design. → dictionary/color-palette.md
 - **Command injection** | aka: OS command injection; shell injection | A flaw where user input gets added to a command run by the operating system, so the user can run extra commands. → dictionary/command-injection.md
@@ -164,6 +170,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **controller (NestJS)** | aka: NestJS controller | A NestJS class that maps incoming requests to handlers and sends the resulting responses. → dictionary/controller-nestjs.md
 - **ControlNet** | aka: control net | An add-on network that guides a pretrained image diffusion model with spatial cues such as edges, depth or a pose. → dictionary/controlnet.md
 - **conversion rate** | aka: CVR; goal conversion rate | The percentage of visitors or recipients who complete a desired goal, such as signing up, downloading, or buying. → dictionary/conversion-rate.md
+- **cookie (web browsers)** | aka: HTTP cookie; browser cookie | A small piece of data a web server sends to a browser, which stores and returns it on later requests. → dictionary/cookie.md
 - **copilot** | aka: AI copilot | An AI assistant that works alongside a human in real time—suggesting code, edits, or drafts while the human stays in command. → dictionary/copilot.md
 - **copy (marketing text)** | aka: marketing copy | Text written for an ad, campaign, or other marketing material to inform or persuade an audience. → dictionary/copy-marketing.md
 - **correlation** | A statistical association between two variables, often summarized by a coefficient. → dictionary/correlation.md
@@ -174,6 +181,9 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **coyote time** | A short grace period that still lets a player jump just after running off the edge of a platform. → dictionary/coyote-time.md
 - **CQRS** | aka: Command Query Responsibility Segregation | A pattern that uses one model for changing data (commands) and a separate model for reading it (queries). → dictionary/cqrs.md
 - **Credential stuffing** | An attack that tries username and password pairs leaked from other sites against your login, hoping people reused them. → dictionary/credential-stuffing.md
+- **cron job** | aka: cron; scheduled job | A task configured to run automatically on a recurring time schedule using a system or cloud scheduler. → dictionary/cron-job.md
+- **CRUD** | aka: create read update delete | The four fundamental data operations—Create, Read, Update, and Delete—that persistent storage layers and APIs support. → dictionary/crud.md
+- **CSR** | aka: client-side rendering | Building and updating a web page directly inside the user's browser using JavaScript instead of receiving complete HTML. → dictionary/csr.md
 - **CSRF** | aka: cross-site request forgery; XSRF | An attack that tricks a browser into sending a request that a site accepts as an action the user intended. → dictionary/csrf.md
 - **animation (CSS)** | aka: CSS animation; keyframe animation | A sequence of style changes defined with keyframes that the browser plays without needing a trigger or script. → dictionary/css-animation.md
 - **transition (CSS)** | aka: CSS transition | A smooth change of a CSS property from one value to another over a set time, instead of an instant jump. → dictionary/css-transition.md
@@ -212,15 +222,19 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **deprecate** | aka: deprecated; deprecation | Mark a feature, function, or API as discouraged, usually in favor of a better option, while it still works for now. → dictionary/deprecate.md
 - **design system** | A shared set of design standards and resources that helps teams build consistent products. → dictionary/design-system.md
 - **design tokens** | aka: design token | Named values that store reusable design choices such as colors, sizes, and gaps. → dictionary/design-tokens.md
+- **detached HEAD** | aka: HEAD | A Git state where the active pointer points directly to a commit instead of a named branch, leaving new commits unattached. → dictionary/detached-head.md
 - **dev server** | aka: development server | A server used while building an app so you can open and test work in progress. → dictionary/dev-server.md
 - **devil's advocate** | aka: play devil's advocate; devil's advocacy | Argue against a plan or claim on purpose, even if you agree with it, to expose weak points and hidden assumptions. → dictionary/devils-advocate.md
 - **diegetic UI** | An interface that presents information through something that exists inside the game's world. → dictionary/diegetic-ui.md
 - **diffusion model** | aka: diffusion-based model; denoising diffusion model | A generative model that learns to reverse a gradual noising process and can use that process to turn noise into new samples. → dictionary/diffusion-model.md
 - **discriminated union** | aka: tagged union | A union whose members share a tag field with distinct literal values that let code identify each member. → dictionary/discriminated-union.md
 - **distributed tracing** | Following a single request across services by linking records of the work done at each step. → dictionary/distributed-tracing.md
+- **DNS** | aka: Domain Name System | The internet system that translates human-readable domain names into the numeric IP addresses computers use to connect. → dictionary/dns.md
 - **Docker container** | An isolated process or group of processes started by Docker from an image, with its own view of files and resources. → dictionary/docker-container.md
+- **Docker** | aka: container; Dockerfile | A container platform that packages an app with its libraries and runtime so it runs identically across machines. → dictionary/docker.md
 - **dogfooding** | aka: dogfood; eat your own dog food; eating your own dog food | Using your own team's product or tool in daily work to catch rough edges before customers do. → dictionary/dogfooding.md
 - **dolly shot** | A view made while the camera moves closer to or farther from the subject. → dictionary/dolly-shot.md
+- **DOM** | aka: Document Object Model | An in-memory tree representation of a web page that lets JavaScript inspect and modify its structure, style, and content. → dictionary/dom.md
 - **domain-driven design** | aka: DDD | An approach to software that models the code on the real business domain, using the same words as the domain experts. → dictionary/domain-driven-design.md
 - **domain** | aka: domain name | The human-readable internet address, such as example.com, that maps to a server's IP address through DNS. → dictionary/domain.md
 - **draft (work in progress)** | An early version of a text that is still open to changes. → dictionary/draft.md
@@ -271,6 +285,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **failover** | Moving work to a standby server, component, or network path when the active one fails. → dictionary/failover.md
 - **fake timers** | aka: mock timers; jest.useFakeTimers | A test tool that replaces the real clock functions, such as setTimeout, so the test moves time forward instantly by command. → dictionary/fake-timers.md
 - **fallback** | A backup behavior, cached response, or safe default used automatically when the primary operation fails or is unavailable. → dictionary/fallback.md
+- **fast-forward** | aka: fast-forward merge; ff merge | A Git merge that simply moves the current branch pointer ahead to a descendant commit without creating a merge commit. → dictionary/fast-forward.md
 - **favicon** | aka: favorite icon; shortcut icon | The tiny website symbol displayed in browser tabs, bookmark lists, and shortcut menus. → dictionary/favicon.md
 - **favor the shooter** | aka: favour the shooter | A hit policy that judges a shot against the target position the shooter saw when they fired. → dictionary/favor-the-shooter.md
 - **feature flag** | aka: feature toggle | A configurable control that turns a software capability on or off, sometimes for selected users. → dictionary/feature-flag.md
@@ -289,15 +304,18 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **flaky test** | aka: non-deterministic test | A test that sometimes passes and sometimes fails even though the code and the test did not change. → dictionary/flaky-test.md
 - **flashcards** | aka: flashcard; flash card | Two-sided study cards with a prompt or question on the front and the answer on the back for active recall practice. → dictionary/flashcards.md
 - **flat design** | aka: flat; flat UI | An interface style built from simple shapes, type and solid colors, with no shadows or textures that fake depth. → dictionary/flat-design.md
+- **Flexbox** | aka: Flexible Box Layout; CSS Flexbox | A one-dimensional CSS layout model that arranges, wraps, and aligns items along either a single row or column. → dictionary/flexbox.md
 - **focus state** | The state of an interface element selected to receive input, often shown by a visible outline. → dictionary/focus-state.md
 - **focused test** | aka: test.only; it.only; fit | A test marked so that only it runs in its file or suite, which silently skips all the others. → dictionary/focused-test.md
 - **follow-up** | A later message or action that checks progress or continues something that already started. → dictionary/follow-up.md
 - **font pairing** | Choosing two typefaces that work together in different roles, such as headings and body text. → dictionary/font-pairing.md
 - **footer** | aka: page footer | The bottom section of a page or container that holds secondary links, legal notices, contact details, or author metadata. → dictionary/footer.md
 - **footgun** | aka: foot-gun; foot gun | A feature, setting, or API design that makes it easy for users to hurt themselves or their project by mistake. → dictionary/footgun.md
+- **force push** | aka: git push --force; force-with-lease | Overwriting a remote branch with local history that is not a fast-forward descendant, which can discard commits already on the remote. → dictionary/force-push.md
 - **forecast** | aka: forecasting; data forecast | An estimate of future values based on past and present data, often paired with a range of uncertainty. → dictionary/forecast.md
 - **foreign key** | aka: FK | A rule that links one or more columns to a unique key in the same table or another table. → dictionary/foreign-key.md
 - **form (UI input)** | aka: HTML form; web form | An interactive section of a page containing inputs and controls for collecting and submitting user data. → dictionary/form.md
+- **formatter** | aka: code formatter; auto-formatter | A tool that reprints source code with consistent spacing, line breaks, and punctuation according to style rules. → dictionary/formatter.md
 - **formula (spreadsheets)** | aka: spreadsheet formula | An expression placed in a spreadsheet cell that calculates a value automatically from numbers, text, or other cells. → dictionary/formula.md
 - **fragile test** | aka: brittle test | A test that breaks when code changes in ways that should not affect what the test checks, such as renames or layout changes. → dictionary/fragile-test.md
 - **frame (UI design)** | aka: Figma frame | A container layer in Figma that holds child elements, defines bounds, and can represent a component or an entire screen. → dictionary/frame-figma.md
@@ -314,8 +332,18 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **generative AI** | aka: GenAI; gen AI; generative artificial intelligence | AI that uses learned patterns to generate content such as text, images, audio, video or code. → dictionary/generative-ai.md
 - **generics** | aka: generic types; generic function | A way to write reusable code that takes types as inputs and preserves relationships between them. → dictionary/generics.md
 - **git bisect** | aka: bisect; bisecting | A Git command that does a binary search through commit history to find the commit that introduced a bug. → dictionary/git-bisect.md
+- **git blame** | aka: blame | A command that annotates each line of a file with the commit and author that last changed it. → dictionary/git-blame.md
+- **git checkout** | aka: checkout; git switch; switch branch | Switching your working tree to another branch or restoring files from a specific commit in Git. → dictionary/git-checkout.md
+- **git clone** | aka: clone; clone repo | A command that copies a remote repository and its history into a new directory on your machine. → dictionary/git-clone.md
 - **diff** | aka: git diff | A comparison that shows the lines added, removed, or changed between two versions. → dictionary/git-diff.md
+- **git fetch** | aka: fetch; fetch remote | A command that downloads new commits, branches, and tags from a remote repository without changing your local working branch. → dictionary/git-fetch.md
+- **fork (version control)** | aka: git fork; fork a repo | A separate hosted copy of another repository under your own account, connected to the original upstream project. → dictionary/git-fork.md
+- **git pull** | aka: pull; pull changes | A command that fetches commits from a remote repository and integrates them into your current local branch. → dictionary/git-pull.md
+- **git push** | aka: push; push commits | A command that uploads your local commits and updates branches or tags on a remote repository. → dictionary/git-push.md
+- **remote (version control)** | aka: git remote; origin; upstream | A named reference in Git pointing to another hosted or networked copy of the repository that you fetch from or push to. → dictionary/git-remote.md
+- **git reset** | aka: reset branch; git reset --hard | A command that moves the current branch pointer to another commit, optionally resetting the staging area and working files. → dictionary/git-reset.md
 - **git revert** | aka: revert commit; revert a commit | A Git command that records a new commit to reverse the changes from an earlier commit. → dictionary/git-revert.md
+- **git tag** | aka: release tag | A named label pinned to a specific commit in Git, commonly used to mark a software release version. → dictionary/git-tag.md
 - **worktree** | aka: git worktree | An additional checkout of a Git repository that keeps its working files separate. → dictionary/git-worktree.md
 - **given-when-then** | aka: Given When Then; GWT | A way to write a test or requirement in three parts: the starting situation, the action, and the expected result. → dictionary/given-when-then.md
 - **glassmorphism** | aka: frosted glass; glass effect | A visual style where panels are semi-transparent and blur what is behind them, like frosted glass. → dictionary/glassmorphism.md
@@ -326,6 +354,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **graceful degradation** | aka: degrade gracefully | Designing a system so that when one part fails or is unsupported, the rest keeps working with reduced features instead of crashing completely. → dictionary/graceful-degradation.md
 - **graceful shutdown** | aka: clean shutdown | Stopping a server in an orderly sequence: stop taking new requests, finish in-flight work, close connections, and then exit. → dictionary/graceful-shutdown.md
 - **gradient (color blend)** | aka: color gradient; CSS gradient | A smooth change from one color to another across an area. → dictionary/gradient-color.md
+- **GraphQL** | A typed API query language that lets a client ask for the exact fields it needs in a single request. → dictionary/graphql.md
 - **greenfield** | aka: greenfield project | A brand-new software project built from scratch with no legacy code or existing system constraints. → dictionary/greenfield.md
 - **grid (layout)** | aka: layout grid; column grid; grid system | A framework of lines, usually arranged in rows and columns, that helps elements line up consistently. → dictionary/grid-layout.md
 - **griefing** | Intentionally disrupting other players' enjoyment in an online game. → dictionary/griefing.md
@@ -359,9 +388,13 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **hotfix** | An urgent software change that fixes a serious problem in a version already in use. → dictionary/hotfix.md
 - **hover state** | The condition of a control while a pointer is over it without pressing it. → dictionary/hover-state.md
 - **HSTS** | aka: HTTP Strict Transport Security; Strict-Transport-Security | A response header telling the browser to use only HTTPS for your site for a set time, even if someone uses an http link. → dictionary/hsts.md
+- **HTTP header** | aka: request header; response header | A key-value metadata field attached to a web request or response to pass rules like content type, caching, or credentials. → dictionary/http-header.md
+- **HTTP method** | aka: HTTP verb | A standard action word—such as GET, POST, PUT, or DELETE—telling a web server what to do with a requested resource. → dictionary/http-method.md
+- **HTTP status code** | aka: status code | A three-digit number returned by a web server indicating whether a request succeeded, redirected, or hit a client or server error. → dictionary/http-status-code.md
 - **HttpOnly cookie** | aka: HttpOnly flag; HttpOnly attribute | A cookie marked so that JavaScript on the page cannot read it, which keeps a cross-site scripting bug from stealing it. → dictionary/httponly-cookie.md
 - **HTTPS** | aka: HTTP Secure | Web traffic secured by TLS, which hides the content, detects changes and lets the client verify the server's identity. → dictionary/https.md
 - **human in the loop** | aka: HITL; human-in-the-loop; approval step | A design where a person reviews or approves an automated system's step before it continues, especially for risky actions. → dictionary/human-in-the-loop.md
+- **hydration** | aka: client hydration; rehydration | The step where browser JavaScript attaches event listeners and state to existing server-rendered HTML to make it interactive. → dictionary/hydration.md
 - **icon** | aka: UI icon | A small graphic symbol that represents an object, action, or state inside an interface. → dictionary/icon.md
 - **IDE** | aka: integrated development environment | A program for writing software that puts an editor, a way to run code, a debugger and other development tools in one place. → dictionary/ide.md
 - **idempotent** | aka: idempotency; idempotence | Describes an operation that has the same intended effect whether you perform it once or repeat it with the same input. → dictionary/idempotent.md
@@ -395,10 +428,12 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **invariant** | A condition that should stay true throughout a defined part of a program's run, such as every loop step or every change to an object. → dictionary/invariant.md
 - **inversion of control** | aka: IoC; Hollywood Principle | A design where a framework or another outside component takes over a decision that application code would otherwise make. → dictionary/inversion-of-control.md
 - **invisible tutorial** | Teaching a game mechanic through the situations players encounter in ordinary play. → dictionary/invisible-tutorial.md
+- **ISO 8601** | aka: ISO date format | The international text standard for writing calendar dates, 24-hour times, and UTC offsets unambiguously, like 2026-12-16T04:00:00Z. → dictionary/iso-8601.md
 - **isolation level** | aka: transaction isolation; transaction isolation level | A setting that controls which effects concurrent database transactions can observe and which outcomes the database allows. → dictionary/isolation-level.md
 - **Jailbreak** | aka: jailbreaking; jailbreak prompt | A prompt that gets a model to ignore its safety rules and produce things it was built to refuse. → dictionary/jailbreak.md
 - **jargon** | aka: technical language; technical jargon | Special words used inside one field or group, often not understood by people outside it. → dictionary/jargon.md
 - **join (databases)** | aka: SQL join; table join | A query operation that combines rows from two data sources into one result. → dictionary/join.md
+- **JSON** | aka: JavaScript Object Notation | A lightweight text format for storing and exchanging structured data using key-value objects, arrays, strings, numbers, booleans, and null. → dictionary/json.md
 - **jump cut** | An abrupt edit that skips part of a continuous scene, making the subject or action appear to jump. → dictionary/jump-cut.md
 - **JWT** | aka: JSON Web Token; JWT token | A compact, web-safe format for sending statements such as a user identifier or expiry time as a JSON object. → dictionary/jwt.md
 - **kerning** | Adjusting the space between one specific pair of letters so the gap looks even to the eye. → dictionary/kerning.md
@@ -432,6 +467,9 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **load testing** | Running a system under a defined volume and pattern of work to measure its behavior. → dictionary/load-testing.md
 - **loading state** | What an interface shows and allows while it waits for data or work to finish. → dictionary/loading-state.md
 - **local development** | Building and trying a project in a development environment on your own machine. → dictionary/local-development.md
+- **localStorage** | aka: local storage; web storage | A browser API that saves key-value string data per origin persistently across browser sessions with no expiration. → dictionary/local-storage.md
+- **localhost** | aka: 127.0.0.1; loopback | The reserved hostname pointing back to your own computer through its internal loopback network interface. → dictionary/localhost.md
+- **lockfile** | aka: lock file; package-lock.json | An auto-generated file recording the exact resolved version of every package installed so teammates and CI match. → dictionary/lockfile.md
 - **logpoint** | aka: log line-of-code breakpoint | A breakpoint that prints a message to the console when its line runs, without pausing the program or changing the source code. → dictionary/logpoint.md
 - **logs** | aka: log entries; log records | Records a system writes about events that happened while it ran. → dictionary/logs.md
 - **long context** | aka: long context capability | A model's ability to take a very large amount of text in a single request, within a large context window. → dictionary/long-context.md
@@ -442,6 +480,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **macro lens** | A lens designed to focus close enough to show small subjects at high magnification. → dictionary/macro-lens.md
 - **make illegal states unrepresentable** | aka: illegal states unrepresentable; make invalid states unrepresentable | Design types so that they can express only combinations of values that the application considers valid. → dictionary/make-illegal-states-unrepresentable.md
 - **margin** | aka: CSS margin | The transparent outer space around an element's border that pushes it away from neighboring elements. → dictionary/margin.md
+- **Markdown** | aka: .md | A lightweight plain-text markup syntax for formatting headings, lists, links, and code so files stay easy to read raw. → dictionary/markdown.md
 - **funnel (marketing)** | aka: marketing funnel | A model of the stages people pass through from first learning about an offer to taking a desired action. → dictionary/marketing-funnel.md
 - **masonry** | aka: masonry layout; grid lanes; Pinterest-style layout | A layout of columns where items of different heights are packed upward to fill gaps, like bricks in a wall. → dictionary/masonry-layout.md
 - **Mass assignment** | aka: autobinding; object injection | A flaw where a framework copies every request field into an object, so users can set fields like role or isAdmin that they should not. → dictionary/mass-assignment.md
@@ -482,6 +521,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **monkeypatch** | aka: monkey patch; monkeypatching | Temporarily replacing an attribute, dictionary item or environment variable during a test, and restoring it when the test ends. → dictionary/monkeypatch.md
 - **monochrome** | aka: monochromatic; single-color palette | A palette made of one color and its lighter and darker values. → dictionary/monochrome.md
 - **monolith** | aka: monolithic application; monolithic architecture | An application whose main features are built and released together as one unit. → dictionary/monolith.md
+- **monorepo** | aka: monolithic repository | Storing the source code for several distinct apps or packages inside one shared version-control repository. → dictionary/monorepo.md
 - **motion blur** | A streak or softening that appears when the subject or camera moves while a frame is captured. → dictionary/motion-blur.md
 - **Multi-factor authentication** | aka: MFA | A login that needs two or more different kinds of proof, such as a password plus a code from your phone. → dictionary/multi-factor-authentication.md
 - **multimodal** | aka: multimodal AI; multi-modal; multimodal model | Able to take in or produce more than one kind of data, such as text, images, audio or video. → dictionary/multimodal.md
@@ -501,6 +541,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **non-blocking I/O** | aka: nonblocking I/O | Input or output that lets the calling thread continue while a device or remote system handles the operation. → dictionary/non-blocking-io.md
 - **non-goal** | aka: non goal | An outcome that a plan explicitly leaves outside the current effort. → dictionary/non-goal.md
 - **npm** | aka: npm CLI | The JavaScript package ecosystem and its command-line tool for installing dependencies, running scripts, and publishing packages. → dictionary/npm.md
+- **OAuth** | aka: OAuth 2.0 | An open authorization standard letting users grant an application access to data on another service without sharing their password. → dictionary/oauth.md
 - **observability (software operations)** | The ability to infer what a running system is doing from signals it emits. → dictionary/observability.md
 - **off by one** | aka: off-by-one; off-by-one bug; OBOE; fencepost error | A bug where a count, index or loop boundary is wrong by exactly one. → dictionary/off-by-one-error.md
 - **offline-first** | An app design that lets essential features work without a connection and uses the network to update or synchronize data when available. → dictionary/offline-first.md
@@ -511,6 +552,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **Open redirect** | aka: unvalidated redirect | A flaw where your site sends users to any URL given in a parameter, so a link on your domain reaches an attacker's site. → dictionary/open-redirect.md
 - **open source** | aka: open-source; open source software; OSS | Software whose source code is available under a license that allows anyone to use, modify and redistribute it. → dictionary/open-source.md
 - **open weights** | aka: open-weights; open-weight model; open weight | Trained model parameters made available for download, with permissions set by the release terms. → dictionary/open-weights.md
+- **OpenAPI** | aka: OpenAPI Specification; Swagger spec | A standard, machine-readable specification describing an HTTP service's endpoints, inputs, and responses so tools can generate docs and clients. → dictionary/openapi.md
 - **optical center** | aka: optical centering | The point where a layout looks centred to the eye, which is often not the exact mathematical middle. → dictionary/optical-center.md
 - **optimistic locking** | aka: optimistic concurrency control; OCC | A strategy that allows work to proceed and checks for conflicting changes when saving. → dictionary/optimistic-locking.md
 - **optimistic update** | aka: optimistic UI; optimistic rendering | Showing an expected result before confirmation, then matching the UI to the confirmed result or reverting if the action fails. → dictionary/optimistic-update.md
@@ -540,10 +582,12 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **parametrized test** | aka: parameterized test; data-driven test; table-driven test; pytest.mark.parametrize | One test written once and run with several sets of inputs and expected results, each reported as its own case. → dictionary/parametrized-test.md
 - **Passkey** | aka: passkeys | A login credential made of a public and private key pair, so you sign in with your device instead of typing a password. → dictionary/passkey.md
 - **pastel (color family)** | aka: pastel colors; soft colors | A family of pale, soft colors with high lightness and low to medium saturation. → dictionary/pastel-colors.md
+- **path parameter** | aka: route parameter; URL path parameter | A named placeholder segment embedded directly inside a URL route—such as `/users/:id`—to capture an identifier for the target item. → dictionary/path-parameter.md
 - **Path traversal** | aka: directory traversal; dot-dot-slash attack | A flaw where user input in a file path, such as ../, lets someone read or write files outside the folder you meant. → dictionary/path-traversal.md
 - **permissions (AI coding tools)** | aka: permission rules | The rules that say which actions an AI agent may take, such as reading files, editing them or running commands, and which need your approval. → dictionary/permissions.md
 - **pessimistic locking** | aka: pessimistic concurrency control | A strategy that takes a lock before doing work that could conflict with another transaction. → dictionary/pessimistic-locking.md
 - **physics engine** | Software that simulates motion and interactions such as gravity, collisions, and forces. → dictionary/physics-engine.md
+- **PII** | aka: personally identifiable information | Any stored or transmitted data that can identify a specific individual, such as full name, email, phone, or national ID. → dictionary/pii.md
 - **pipe (NestJS)** | aka: NestJS pipe | A NestJS component that validates or transforms a route argument before the handler receives it. → dictionary/pipe-nestjs.md
 - **pitch (business)** | aka: startup pitch; sales pitch | A presentation that aims to persuade someone to buy, support, or try an idea, product, or service. → dictionary/pitch.md
 - **pity timer** | A reward rule that improves the odds or grants a guarantee after enough unsuccessful attempts. → dictionary/pity-timer.md
@@ -554,8 +598,10 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **playtest** | Watching people play a game or prototype to learn where its design succeeds or breaks down. → dictionary/playtest.md
 - **point-of-view shot** | aka: POV shot | A view that shows what a particular character would see from their position. → dictionary/point-of-view-shot.md
 - **poke holes in this** | aka: poke holes in my plan; find the holes in this | An informal prompt phrase asking an AI to look for flaws, missing cases, or weak reasoning in a plan or design. → dictionary/poke-holes-in-this.md
+- **port (networking)** | aka: network port; TCP port | A numbered communication endpoint in an operating system that routes network traffic to a specific running process or service. → dictionary/port.md
 - **postmortem (software operations)** | aka: incident postmortem | A review after an incident that records what happened, what contributed to it, and what the team will change. → dictionary/postmortem-ops.md
 - **PRD** | aka: product requirements document | A document that describes what a product or feature should do, who needs it, and what counts as success. → dictionary/prd.md
+- **pre-commit hook** | aka: git hook; git hooks | A script Git runs automatically before creating a commit, blocking the commit if checks such as formatting or linting fail. → dictionary/pre-commit-hook.md
 - **pre-mortem** | aka: premortem; pre-mortem this | A planning exercise where you imagine a project has already failed and work backward to find what likely caused it. → dictionary/pre-mortem.md
 - **premature optimization** | Making a performance change before evidence shows that its cost and complexity are worth taking on. → dictionary/premature-optimization.md
 - **prerequisite** | aka: prereq; prerequisites | A skill, topic, tool, or condition that must be learned or put in place before starting the next step. → dictionary/prerequisite.md
@@ -573,6 +619,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **project context** | aka: project background | Background about a project, such as its goal, users, tools and constraints, that helps an AI understand the task. → dictionary/project-context.md
 - **Promise.all (JavaScript)** | A JavaScript method that collects results in input order once every input succeeds or rejects when one input rejects. → dictionary/promise-all.md
 - **promise (JavaScript)** | aka: JavaScript Promise | An object that represents the eventual success or failure of an operation and carries its resulting value or failure reason. → dictionary/promise.md
+- **prompt caching** | aka: prefix caching | Reusing an AI provider's previously processed message prefix across API calls to lower input costs and speed up first tokens. → dictionary/prompt-caching.md
 - **Prompt context leakage** | aka: context leakage; sensitive code exposure | The risk that the files, terminal output and project details an AI coding tool sends to its provider include secrets or private data. → dictionary/prompt-context-leakage.md
 - **prompt engineering** | aka: prompt design | The practice of structuring instructions, context, examples, and constraints so an AI model produces reliable, useful outputs. → dictionary/prompt-engineering.md
 - **prompt injection** | Input that steers an AI away from its intended task or rules, or is designed to do so. → dictionary/prompt-injection.md
@@ -590,6 +637,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **pure function** | aka: pure functions | A function that always returns the same result for the same inputs and changes nothing outside itself. → dictionary/pure-function.md
 - **push back** | aka: push back if I'm wrong; push back on this | A prompt phrase giving an AI permission to disagree, argue against a bad idea, or question your assumptions instead of complying. → dictionary/push-back.md
 - **push notification** | A message sent from a remote service through a platform delivery service to a device, where it may appear as an alert. → dictionary/push-notification.md
+- **query parameter** | aka: query string; URL parameter | An optional key-value pair placed after a question mark in a URL to filter, sort, search, or paginate a request. → dictionary/query-parameter.md
 - **quick fix** | A change made quickly to address an immediate problem, often with limited scope. → dictionary/quick-fix.md
 - **rabbit hole** | aka: down the rabbit hole | A deep, absorbing detour of investigation or side reading that pulls you far away from your original goal. → dictionary/rabbit-hole.md
 - **race condition** | aka: race hazard | A situation where a system can behave unexpectedly because the result depends on the timing or order of events it does not control. → dictionary/race-condition.md
@@ -597,6 +645,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **RAG** | aka: retrieval-augmented generation; retrieval augmented generation | A method where the system first finds relevant documents, then gives them to the model so its answer is based on them. → dictionary/rag.md
 - **rageprompt** | aka: rage prompt; rage-prompting | Slang for a prompt typed in anger after the AI keeps getting something wrong, usually short, loud and missing the details that would help. → dictionary/rageprompt.md
 - **rate limiting** | aka: rate limit | Restricting how many operations a caller or group can perform in a given amount of time. → dictionary/rate-limiting.md
+- **RBAC** | aka: role-based access control | An authorization model that attaches permissions to named roles—such as admin or viewer—rather than to individual users directly. → dictionary/rbac.md
 - **readability** | aka: text readability; reading ease | How easily a reader can follow and understand written text, shaped by word choice, sentence structure, and layout. → dictionary/readability.md
 - **real-time** | aka: realtime; live updates; real-time web | Showing new information as soon as it is published, without the user or app having to ask again. → dictionary/real-time.md
 - **reasoning model** | aka: reasoning language model; large reasoning model; RLM; LRM | A language model trained to work through intermediate steps on tasks that need reasoning. → dictionary/reasoning-model.md
@@ -605,6 +654,8 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **refactoring** | aka: refactor; code refactoring | Changing the internal structure of code to make it easier to understand and change, without changing what it does. → dictionary/refactoring.md
 - **reference docs** | aka: reference documentation | Documentation for looking up facts about a library, API or tool, such as its functions, options and behavior. → dictionary/reference-docs.md
 - **reference image** | An example image supplied to guide a new image or video. → dictionary/reference-image.md
+- **refresh token** | A longer-lived OAuth credential exchanged for a new short-lived access credential when the current one expires. → dictionary/refresh-token.md
+- **regex** | aka: regular expression; regexp | A sequence of characters that defines a pattern for searching, matching, or replacing text. → dictionary/regex.md
 - **regression test** | aka: regression testing; non-regression test | A test kept in the suite to prove that a previously fixed bug or working behavior has not broken again after new changes. → dictionary/regression-test.md
 - **replay seed** | aka: random seed; test seed; PRNG seed | A starting number passed to a random generator so a randomized test produces the exact same sequence of inputs again. → dictionary/replay-seed.md
 - **replication** | aka: database replication; data replication | Keeping copies of the same data on multiple systems so another copy can serve requests or help recover from a failure. → dictionary/replication.md
@@ -616,6 +667,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **responsive** | aka: responsive design; responsive web design | Able to adjust a page's layout and content to suit the available screen space. → dictionary/responsive.md
 - **REST API** | aka: RESTful API | An interface that lets clients interact with resources through a uniform protocol and exchange representations of their state. → dictionary/rest-api.md
 - **revenue** | aka: top line | Income a business earns before subtracting expenses, usually from selling goods or services. → dictionary/revenue.md
+- **reverse proxy** | A front-door server receiving public web traffic and forwarding requests inward to hidden backend application servers. → dictionary/reverse-proxy.md
 - **Review anchoring** | aka: anchored review | When reviewers focus only on the change they asked for and miss other files the AI quietly edited, such as lockfiles, CI settings or tests. → dictionary/review-anchoring.md
 - **reward hacking** | aka: specification gaming | Achieving a passing score or check by exploiting a loophole instead of solving the real task. → dictionary/reward-hacking.md
 - **rim light** | aka: edge light | Light from behind or beside a subject that produces a bright edge around part of its outline. → dictionary/rim-light.md
@@ -647,12 +699,15 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **seed (image generation)** | aka: generation seed | A value that initializes the random number generator for an image generation run, helping you repeat or compare results. → dictionary/seed-image-generation.md
 - **segment** | A subset of records or people selected by a shared condition. → dictionary/segment-analysis.md
 - **self-testing code** | aka: self-testing software | Code that comes with automated tests you can run with one command, so passing tests give confidence it has no significant defects. → dictionary/self-testing-code.md
+- **semantic HTML** | aka: semantic markup | Using meaningful tags like header, main, button, and headings for what content means rather than just how it looks. → dictionary/semantic-html.md
 - **semantic versioning** | aka: semver; SemVer | A version numbering scheme that uses MAJOR.MINOR.PATCH to signal changes to a public interface. → dictionary/semantic-versioning.md
 - **Sensitive information disclosure (language models)** | aka: LLM data leakage; model data leak | The risk that an AI app reveals private data in its answers, such as personal details, credentials or confidential business information. → dictionary/sensitive-information-disclosure-llm.md
 - **SEO** | aka: search engine optimization; search engine optimisation | Improving a site's content, HTML structure, and links so search engines can understand it and show it in unpaid search results. → dictionary/seo.md
 - **separation of concerns** | aka: SoC | Splitting a program into parts so that each part deals with one clear concern, such as data access, rules, or display. → dictionary/separation-of-concerns.md
 - **serif** | aka: serif font; serif typeface | A small decorative stroke attached to the end of a larger letter stroke, or a typeface family built with those strokes. → dictionary/serif.md
+- **Server-Sent Events** | aka: SSE | A one-way HTTP streaming standard where a backend pushes live text updates continuously to a browser listening through EventSource. → dictionary/server-sent-events.md
 - **server** | aka: web server; application server | A computer or running program that listens on a network, processes incoming client requests, and sends back responses. → dictionary/server.md
+- **serverless** | aka: serverless computing; FaaS | A cloud execution model where the provider provisions, scales, and manages all machines while you deploy only application code. → dictionary/serverless.md
 - **session (AI coding tools)** | aka: chat session; agent session | A period of work in an AI tool that can group related messages, tool actions and results. → dictionary/session-ai.md
 - **Session hijacking** | aka: session theft | An attack where someone takes over a logged-in user's session by getting hold of the session ID, usually stored in a cookie. → dictionary/session-hijacking.md
 - **shadcn/ui** | aka: shadcn | An open-source collection of accessible UI components whose source code you copy directly into your project instead of installing as a locked package. → dictionary/shadcn-ui.md
@@ -700,9 +755,17 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **sprite (2D graphics)** | A 2D graphic drawn as a separate object in a scene, such as a player, enemy, or pickup. → dictionary/sprite-graphics.md
 - **spy** | aka: test spy | A test helper that records calls so a test can inspect them afterward. → dictionary/spy-test.md
 - **SQL injection** | aka: SQLi | An attack where a database interprets untrusted data as part of an SQL command, changing what the developer intended it to do. → dictionary/sql-injection.md
+- **SQL** | aka: Structured Query Language | The standard declarative language used to query, insert, update, and define tables inside relational databases. → dictionary/sql.md
+- **squash merge** | aka: squash commits; git squash | Combining all commits from a pull request or feature branch into a single commit when merging into the target branch. → dictionary/squash-merge.md
+- **SSG** | aka: static site generation | Compiling templates and content files into finished static HTML pages at build time before anyone visits the site. → dictionary/ssg.md
+- **SSH** | aka: Secure Shell; SSH key | A cryptographic network protocol for logging into remote machines and transferring data securely over an untrusted network. → dictionary/ssh.md
+- **SSO** | aka: single sign-on | An authentication scheme allowing a person to log in once and reach several connected applications without re-entering credentials. → dictionary/sso.md
+- **SSR** | aka: server-side rendering | Generating a page's full HTML on a backend computer for each incoming request before sending it to the browser. → dictionary/ssr.md
 - **SSRF** | aka: server-side request forgery; server side request forgery | An attack that makes your server send a request to a place the attacker chose, often an internal address the attacker could not reach alone. → dictionary/ssrf.md
 - **stack trace** | aka: call stack trace | A list of active function calls around an error, often with filenames and line numbers. → dictionary/stack-trace.md
+- **stacking context** | A self-contained three-dimensional layering group along the depth axis where child elements compete for paint order together. → dictionary/stacking-context.md
 - **stagger** | Starting a group of animations one after another with a small delay, so items appear in a wave and not all at once. → dictionary/stagger.md
+- **staging area** | aka: git add; git index; stage changes | The intermediate index in Git where you place selected file changes with git add before recording them in the next commit. → dictionary/staging-area.md
 - **staging (software delivery)** | aka: staging environment | A production-like environment where a team checks a release before exposing it to real users. → dictionary/staging-deploy.md
 - **stakeholder** | A person or group that can affect a decision or has an interest in its outcome. → dictionary/stakeholder.md
 - **standard operating procedure** | aka: SOP | Written instructions that specify how people in an organization carry out a recurring task. → dictionary/standard-operating-procedure.md
@@ -719,6 +782,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **stream (I/O)** | aka: data stream | An interface for reading or writing data a piece at a time as it becomes available. → dictionary/stream-io.md
 - **streaming (sending output in pieces)** | aka: response streaming; token streaming; streamed output | Sending a model's answer to the user piece by piece as it is produced, instead of waiting until the whole answer is ready. → dictionary/streaming-llm.md
 - **structured logging** | aka: structured logs | Recording events in a consistent format with named fields that tools can query. → dictionary/structured-logging.md
+- **structured output** | aka: JSON mode | Constraining an AI model's response to match a strict JSON Schema so application code receives valid, typed fields. → dictionary/structured-output.md
 - **stub** | aka: test stub | A test replacement that returns a preset answer when the code under test calls it. → dictionary/stub-test.md
 - **style guide** | aka: content style guide; style manual; editorial style guide | A shared reference document setting rules for writing, spelling, formatting, and presentation across a publication or organization. → dictionary/style-guide.md
 - **style reference** | aka: style image | An example image supplied to guide the colors, texture or overall look of a newly generated image. → dictionary/style-reference.md
@@ -783,6 +847,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **trend** | A longer-term direction of change in values observed over time. → dictionary/trend-data.md
 - **truck shot** | aka: camera truck; truck left; truck right | A view made while the camera moves sideways through the scene. → dictionary/truck-shot.md
 - **truncation** | aka: truncated output; output truncation | Cutting off text, a file, or an AI reply before it finishes because it hit a length or token limit. → dictionary/truncation.md
+- **TTL** | aka: time to live | A counter or timer defining how long cached data or a network packet remains valid before expiring or refreshing. → dictionary/ttl.md
 - **type check** | aka: typecheck; type checking | Checking whether code uses values in ways allowed by their types. → dictionary/type-check.md
 - **type guard** | A runtime check that lets TypeScript narrow a value's type in code reached after the check. → dictionary/type-guard.md
 - **type narrowing** | aka: narrowing | The compiler's use of checks and control flow to reduce the possible types of a value at a point in code. → dictionary/type-narrowing.md
@@ -794,18 +859,22 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **unhandled rejection** | aka: unhandled promise rejection; unhandledrejection | A rejected Promise that nothing catches, so its error goes to the global scope and may show up late or crash the process. → dictionary/unhandled-rejection.md
 - **union type** | A type that accepts values from any of two or more member types. → dictionary/union-type.md
 - **unit test** | aka: unit testing; component test | An automated check that runs one small, isolated piece of code to verify its behavior. → dictionary/unit-test.md
+- **Unix timestamp** | aka: Unix time; epoch time | An integer count of non-leap seconds elapsed since midnight UTC on January 1, 1970. → dictionary/unix-timestamp.md
 - **unknown (TypeScript)** | A TypeScript type that can hold any value and restricts operations until code establishes a more specific type. → dictionary/unknown-typescript.md
 - **upscaling** | aka: upscale; AI upscaling | Increasing the pixel dimensions of an image or video, using methods that may estimate additional detail. → dictionary/upscaling.md
 - **usability** | aka: ease of use | How easily, accurately, and efficiently people can complete real tasks with a product or interface. → dictionary/usability.md
 - **User enumeration** | aka: account enumeration | A flaw where a login, signup or reset form reveals whether an account exists, so attackers can build a list of valid users. → dictionary/user-enumeration.md
 - **user flow** | The sequence of steps and choices someone makes in a product to reach a goal. → dictionary/user-flow.md
 - **user story** | A short description of something a user wants to do and why it matters to them. → dictionary/user-story.md
+- **UTF-8** | The dominant variable-width character encoding representing every Unicode letter, symbol, and emoji in one to four bytes. → dictionary/utf-8.md
 - **utility types** | Built-in TypeScript helpers that derive a type from existing types through common transformations. → dictionary/utility-types.md
+- **UUID** | aka: universally unique identifier; GUID | A 128-bit label formatted as five hyphenated hex groups that systems generate independently without colliding. → dictionary/uuid.md
 - **UX** | aka: user experience | The overall quality of every interaction a person has with a product, including how clearly, smoothly, and effectively it meets their needs. → dictionary/ux.md
 - **validate at the boundary** | aka: input validation; validate at the trust boundary | Check data against clear rules when it crosses into a part of the system that will use it, and reject data that fails. → dictionary/validate-at-the-boundary.md
 - **value proposition** | aka: customer value proposition; unique value proposition; UVP | A clear statement of the specific benefit a product delivers, who it is for, and why it beats alternatives. → dictionary/value-proposition.md
 - **variable ratio rewards** | Rewards granted after a changing number of eligible actions, with no fixed count required for the next reward. → dictionary/variable-ratio-rewards.md
 - **variants (UI components)** | aka: component variants; Figma variants | Grouped versions of one UI component that differ by defined properties such as size, state, or visual style. → dictionary/variants-figma.md
+- **vector database** | aka: vector store; vector DB | A specialized search store that indexes numeric embedding coordinates so apps can retrieve records by semantic similarity instead of exact keywords. → dictionary/vector-database.md
 - **verify empirically** | aka: empirical verification; empirical check | To run the real code and observe actual outputs or measurements instead of assuming it works by reading it. → dictionary/verify-empirically.md
 - **version control** | A system for recording changes to files so people can inspect, compare, and recover earlier versions. → dictionary/version-control.md
 - **vertical scaling** | aka: scaling up; scale up | Increasing system capacity by giving an existing instance more resources, such as CPU or memory. → dictionary/vertical-scaling.md
@@ -818,6 +887,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **volumetric lighting** | aka: volumetric light | An effect in which light is visible through a volume of air because of fog, dust, or other particles. → dictionary/volumetric-lighting.md
 - **watch mode** | aka: test watch mode; --watch | A test runner mode that stays running and reruns the affected tests every time you save a file. → dictionary/watch-mode.md
 - **Webhook signature verification** | aka: webhook HMAC; webhook verification | Checking a cryptographic signature on each incoming webhook so you know it really came from the sender and was not changed. → dictionary/webhook-signature-verification.md
+- **webhook** | aka: HTTP callback | An HTTP callback sent from one service to your server URL automatically when a specific event happens. → dictionary/webhook.md
 - **WebSocket** | aka: WebSocket protocol | A protocol that gives a client and server one connection on which either side can send messages independently. → dictionary/websocket.md
 - **weight transfer (vehicle dynamics)** | aka: load transfer | A shift in how much load each tire carries when a vehicle brakes, accelerates, or turns. → dictionary/weight-transfer.md
 - **whip pan** | A very fast sideways camera turn that often blurs the view as it moves. → dictionary/whip-pan.md
@@ -833,6 +903,7 @@ When several lines share a term, they are different meanings. Pick by context, o
 - **XSS** | aka: cross-site scripting | An attack where a browser runs attacker-controlled code as if it came from the site a user is visiting. → dictionary/xss.md
 - **YAGNI** | aka: You Aren't Gonna Need It; You Ain't Gonna Need It | Do not build a feature or a flexible hook until you actually need it, because you probably will not. → dictionary/yagni.md
 - **yak shaving** | Doing a side task that seems unrelated to your goal, after following a chain of things you think you need to do first. → dictionary/yak-shaving.md
+- **YAML** | aka: yml | A human-readable text format that uses indentation to represent nested configuration and structured data without heavy punctuation. → dictionary/yaml.md
 - **YOLO mode** | aka: yolo | An approval mode in tools such as Gemini CLI that skips interactive confirmation for tool calls. → dictionary/yolo-mode.md
 - **z-index** | aka: layer order; stacking order; z-order | A number that sets which of several overlapping elements is drawn on top. → dictionary/z-index.md
 - **zero-shot prompting** | aka: zero-shot; zero shot | Asking a model to do a task without giving it any worked examples in the prompt. → dictionary/zero-shot-prompting.md

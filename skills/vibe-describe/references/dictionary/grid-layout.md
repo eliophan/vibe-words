@@ -17,6 +17,9 @@ vague_phrases:
   - "put them in one row"
 ai_mistake: "Without a grid, an AI sets widths in pixels for each block. Cards end up with slightly different widths and gaps, and the page breaks at unusual screen sizes."
 related: ["alignment-layout", "negative-space", "proximity-design"]
+confused_with:
+  - slug: flexbox
+    difference: "CSS Grid is two-dimensional and controls rows and columns together; Flexbox is one-dimensional and lays out items along one row or one column at a time."
 sources:
   - title: "Wikipedia: Grid (graphic design)"
     url: "https://en.wikipedia.org/wiki/Grid_(graphic_design)"
@@ -24,7 +27,7 @@ sources:
   - title: "MDN Web Docs: CSS grid layout"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout"
     supports: "grid layout divides a page into regions and rows and columns"
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## Explanation

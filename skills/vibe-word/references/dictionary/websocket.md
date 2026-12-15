@@ -10,6 +10,9 @@ example_prompt: "Use WebSocket in chat-client.ts to receive chat events and send
 vague_phrases: ["keep a live link open both ways", "let the server send chat updates as soon as they happen"]
 ai_mistake: "It uses a short polling interval, adding repeated requests when there are no new messages."
 related: ["rest-api", "stream-io"]
+confused_with:
+  - slug: server-sent-events
+    difference: "WebSocket provides a two-way connection where both client and server send messages freely; Server-Sent Events is a one-way HTTP stream from server to client."
 sources:
   - title: "RFC 6455, The WebSocket Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc6455"
@@ -17,7 +20,7 @@ sources:
   - title: "Linux manual, socket"
     url: "https://man7.org/linux/man-pages/man2/socket.2.html"
     supports: "A socket as an endpoint for communication."
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## Explanation
