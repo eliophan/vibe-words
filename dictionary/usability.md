@@ -17,7 +17,7 @@ sources:
   - title: "Nielsen Norman Group: Usability 101"
     url: "https://www.nngroup.com/articles/usability-101-introduction-to-usability/"
     supports: "defines usability as how easily people can complete tasks with a design and explains improving it by observing representative users doing realistic tasks"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

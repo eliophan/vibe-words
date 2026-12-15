@@ -17,7 +17,7 @@ sources:
   - title: "Figma Help: Guide to auto layout in Figma"
     url: "https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout"
     supports: "explains that auto layout arranges elements automatically using direction, spacing, padding, and alignment so designs adapt when content changes"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

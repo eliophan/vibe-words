@@ -20,7 +20,7 @@ sources:
   - title: "Nielsen Norman Group: The Definition of User Experience (UX)"
     url: "https://www.nngroup.com/articles/definition-user-experience/"
     supports: "defines user experience as encompassing all aspects of the end-user's interaction with a company, its services, and its products"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +31,7 @@ UX stands for "user experience"—the complete experience a person has when usin
 A visually polished interface can still frustrate people if it hides key actions, loses their work on an error, or forces ten clicks for a simple job. Thinking in terms of UX keeps teams focused on the user's real goal across every step, not just individual components.
 
 ## Where the name comes from
-"UX" is an abbreviation for "user experience" (using "X" for the sound of "ex-"). Nielsen Norman Group—co-founded by Don Norman and Jakob Nielsen—defines the term broadly across all user interactions; the cited definition page does not document the exact coining date.
+"UX" is a short form of "user experience". The cited definition page, written by Don Norman and Jakob Nielsen, defines the term broadly across every part of a user's interaction. It does not document who coined the term or the short form.
 
 ## When prompting AI
 Describe the user's goal, friction points, and failure paths—such as "keep form inputs if the request fails" or "let users undo a delete for 5 seconds." Naming the workflow problem pushes the AI to improve behavior instead of just tweaking CSS.

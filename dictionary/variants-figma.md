@@ -18,7 +18,7 @@ sources:
   - title: "Figma Help: Create and use variants"
     url: "https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants"
     supports: "defines variants as a way to group similar components with slight differences—like button states, sizes, and modes—into one container with properties and values"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

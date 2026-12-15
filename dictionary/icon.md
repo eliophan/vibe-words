@@ -17,7 +17,7 @@ sources:
   - title: "Nielsen Norman Group: Icon Usability"
     url: "https://www.nngroup.com/articles/icon-usability/"
     supports: "defines icons as visual representations of an object, action, or idea in a GUI and explains why text labels reduce ambiguity"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

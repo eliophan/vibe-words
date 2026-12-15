@@ -6,7 +6,7 @@ fields: ["frontend-ui"]
 topics: ["css", "styling", "visual-design"]
 level: beginner
 short_definition: "The curvature applied to round the corners of an element's outer box, from sharp 90-degree edges to pills or circles."
-example_prompt: "Standardize border radius across src/components/Card.tsx and its inner images: use 12px on the outer card and 8px on the nested thumbnail so concentric corners look even."
+example_prompt: "Standardize border radius across src/components/Card.tsx and its inner images: the card has 4px padding around the nested thumbnail, so use 12px on the card and 8px on the thumbnail to keep the corners concentric."
 vague_phrases:
   - "round the corners of the box"
   - "make the button edges curved like a pill"
@@ -17,7 +17,7 @@ sources:
   - title: "MDN: border-radius CSS property"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius"
     supports: "defines border-radius as the CSS shorthand property that rounds the corners of an element's outer border edge using one or two radii"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

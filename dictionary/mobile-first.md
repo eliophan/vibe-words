@@ -17,7 +17,7 @@ sources:
   - title: "MDN Glossary: Mobile first"
     url: "https://developer.mozilla.org/en-US/docs/Glossary/Mobile_First"
     supports: "defines mobile first as a progressive-enhancement approach that prioritizes designing and developing for small screens before enriching for larger screens"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -25,7 +25,7 @@ updated: 2026-12-15
 Mobile-first means designing and writing your base styles for narrow phone screens first, then adding layout upgrades with `min-width` breakpoints for tablets and desktops. It is like packing a carry-on bag before deciding what extras fit in a suitcase: you keep only what truly matters first, then use extra room thoughtfully. Frameworks like Tailwind CSS follow this model by default, where unprefixed classes apply to mobile and `md:` or `lg:` override them on wider viewports.
 
 ## Why it exists
-Shrinking a dense desktop layout down to a phone forces awkward compromises, overflowing tables, and tiny tap targets because secondary clutter was built in from the start. Starting with the tightest screen forces clear content priority and guarantees a solid baseline on every device.
+Shrinking a dense desktop layout down to a phone forces awkward compromises, overflowing tables, and tiny tap targets because secondary clutter was built in from the start. Starting with the tightest screen forces a clear content order and gives every device a working baseline before extras are added.
 
 ## Where the name comes from
 The phrase is literal: design for "mobile" screens "first," then scale up. MDN describes it as a form of progressive enhancement; the cited glossary entry does not document who coined the phrase.

@@ -20,7 +20,7 @@ sources:
   - title: "Nielsen Norman Group: Breadcrumbs"
     url: "https://www.nngroup.com/articles/breadcrumbs/"
     supports: "explains that breadcrumbs support wayfinding by listing ancestor links from the home page to the current page"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

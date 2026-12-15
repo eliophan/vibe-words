@@ -18,7 +18,7 @@ sources:
   - title: "Wikipedia: Theme (computing)"
     url: "https://en.wikipedia.org/wiki/Theme_(computing)"
     supports: "defines a computing theme as a preset package of graphical appearance details—such as colors and shapes for controls—used to customize software look and feel"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

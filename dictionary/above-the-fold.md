@@ -16,11 +16,11 @@ related: ["landing-page", "call-to-action", "value-proposition", "information-hi
 sources:
   - title: "Wikipedia: Above the fold"
     url: "https://en.wikipedia.org/wiki/Above_the_fold"
-    supports: "explains the term's origin in the upper half of a folded newspaper front page and its use for the initially visible top section of a website"
+    supports: "explains the term's origin in the upper half of a folded newspaper front page and its use in web development for the part of a page visible without scrolling"
   - title: "Nielsen Norman Group: Scrolling and Attention"
     url: "https://www.nngroup.com/articles/scrolling-and-attention/"
-    supports: "shows through eyetracking research that while users do scroll, content above the fold still receives the most attention"
-status: draft
+    supports: "eyetracking data showing users scroll but still spend the largest share of viewing time (about 57%) above the fold"
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +31,7 @@ Above the fold means everything a visitor sees on a web page right when it opens
 Visitors judge a page in seconds. If the initial viewport is filled with empty decorative space or vague banners, people cannot immediately tell what the product does or what action to take next, and many bounce before scrolling.
 
 ## Where the name comes from
-Wikipedia notes that the phrase comes from broadsheet newspapers displayed folded in half so only the upper half of the front page—above the physical crease—is visible to passersby. Web design borrowed the phrase for the initial viewport height.
+Wikipedia explains that newspapers are often displayed folded, so only the upper half of the front page is visible. Stories placed above that crease are the ones passers-by see. Wikipedia also notes that web development uses the phrase for the part of a page visible without scrolling.
 
 ## When prompting AI
 Name the exact elements that must fit above the fold (usually the headline, subheadline, primary CTA, and key visual) and specify target viewport heights like `1440x900` and `390x844`. Remind the AI to leave a visual cue that more content continues below so the page does not look like a dead end.

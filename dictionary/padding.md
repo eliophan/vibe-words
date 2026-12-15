@@ -23,7 +23,7 @@ sources:
   - title: "MDN: The box model"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model"
     supports: "explains the CSS box model where every element is a box with content, padding, border, and margin"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +34,7 @@ Padding is the space between an element's content (such as text or an icon) and 
 When text or icons touch a container's border, interfaces feel cramped and harder to scan or tap. Separating inner cushioning from outer spacing lets you control an element's comfort and hit area without accidentally shifting surrounding elements.
 
 ## Where the name comes from
-"Padding" comes from everyday English for soft material placed inside a container or garment to cushion its contents. MDN uses the CSS property name `padding`; the cited sources do not document when the word entered CSS.
+In everyday English, padding is soft material placed inside something to cushion what it holds. The CSS name matches that meaning. MDN documents the `padding` property, but the cited sources do not document how CSS chose the word.
 
 ## When prompting AI
 Name exact sides and values—such as `padding: 12px 16px` or `px-4 py-3`—and say whether you want inner breathing room (padding) or outer separation (margin). Adding padding is also the cleanest way to enlarge small touch targets without resizing the icon itself.

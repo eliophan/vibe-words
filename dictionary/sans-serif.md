@@ -19,8 +19,8 @@ confused_with:
 sources:
   - title: "Wikipedia: Sans-serif"
     url: "https://en.wikipedia.org/wiki/Sans-serif"
-    supports: "defines a sans-serif letterform as one without extending serif strokes at the end of strokes, typically with less stroke width variation and a modern, minimal feel"
-status: draft
+    supports: "defines a sans-serif letterform as one without extending serif strokes at the end of strokes, typically with less stroke width variation, and explains the name: French sans (without) plus serif"
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +31,7 @@ A sans-serif typeface has clean, plain stroke endings with no small decorative f
 Interfaces pack small labels, numbers, and controls into tight spaces where delicate decorative strokes can blur or feel cluttered. Clean, uniform letterforms keep buttons, tables, and dense dashboards legible at small sizes and convey a modern, neutral tone.
 
 ## Where the name comes from
-"Sans" is the French word for "without," so "sans-serif" literally means "without serifs." Wikipedia defines the classification as letterforms without extending serif strokes; the cited intro does not document who first coined the French-English compound.
+Wikipedia says "sans" is the French word for "without", so "sans-serif" means "without serifs". It says "serif" itself is of uncertain origin, possibly from the Dutch word *schreef*, meaning a line or pen stroke. The cited page does not document who first used the compound.
 
 ## When prompting AI
 Name both your primary sans-serif typeface and the generic `sans-serif` fallback in `font-family` (for example, `'Inter', system-ui, sans-serif`), and specify weights and line heights so headings and small UI labels stay distinct.

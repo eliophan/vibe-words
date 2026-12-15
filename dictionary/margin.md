@@ -23,7 +23,7 @@ sources:
   - title: "MDN: The box model"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model"
     supports: "explains the CSS box model where every element is a box with content, padding, border, and margin"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -34,7 +34,7 @@ Margin is the invisible space outside an element's border that keeps it separate
 Elements placed edge-to-edge blur together, making it hard to tell which labels, cards, or sections belong together. Outer spacing creates clear visual grouping and rhythm between components without changing each component's internal size.
 
 ## Where the name comes from
-"Margin" comes from the blank edge around text on a printed page. MDN documents the CSS `margin` property as part of the box model; the cited sources do not document the word's earlier history.
+In everyday English, a margin is the blank edge around text on a printed page. The CSS name matches that meaning. MDN documents the `margin` property as part of the box model, but the cited sources do not document how CSS chose the word.
 
 ## When prompting AI
 Specify which sides need outer space (`margin-top`, `margin-bottom`, or `mx-auto` for centering), and consider asking for parent `gap` on flex or grid containers when you want even spacing between repeated siblings without stray edge margins.

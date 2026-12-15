@@ -21,7 +21,7 @@ sources:
   - title: "Nielsen Norman Group: Tabs, Used Right"
     url: "https://www.nngroup.com/articles/tabs-used-right/"
     supports: "explains that UI tabs organize content navigation and evolved from the classic physical file-folder metaphor"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

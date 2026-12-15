@@ -16,8 +16,8 @@ related: ["breadcrumb", "landing-page", "information-hierarchy"]
 sources:
   - title: "MDN: <footer> HTML footer element"
     url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/footer"
-    supports: "defines the <footer> HTML element as representing a footer for its nearest section or document, typically holding author info, copyright data, or related links"
-status: draft
+    supports: "defines the <footer> HTML element as a footer for its nearest sectioning content or sectioning root, typically holding author info, copyright data, or related links"
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +28,7 @@ A footer is the closing band at the bottom of a web page—or at the bottom of a
 Top navigation bars have very little room and must stay focused on primary tasks, yet users still expect a predictable place to find legal pages, support links, and site-wide links when they reach the end of a page.
 
 ## Where the name comes from
-"Footer" comes from print typography and page layout, referring to the "foot" (bottom) of a page. MDN documents the HTML `<footer>` element; the cited reference page does not document the print origin.
+The word joins "foot", the bottom of something, with "-er". It names the part at the foot of a page or section. MDN documents the HTML `<footer>` element, but the cited page does not document the history of the word.
 
 ## When prompting AI
-Ask for a semantic `<footer>` landmark, list the exact link groups to include, and specify `min-h-screen flex flex-col` (or grid) on the page shell so the footer stays pushed to the bottom even on short pages with little content.
+Ask for a semantic `<footer>` landmark, list the exact link groups to include, and put `min-h-screen flex flex-col` on the page shell and `flex-1` on the main content, so the footer stays at the bottom even on short pages.

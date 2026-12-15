@@ -17,7 +17,7 @@ sources:
   - title: "Tailwind CSS Docs: Styling with utility classes"
     url: "https://tailwindcss.com/docs/styling-with-utility-classes"
     supports: "explains styling components by combining single-purpose presentational utility classes directly in markup"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

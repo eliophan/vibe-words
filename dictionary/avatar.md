@@ -17,7 +17,7 @@ sources:
   - title: "Wikipedia: Avatar (computing)"
     url: "https://en.wikipedia.org/wiki/Avatar_(computing)"
     supports: "defines an avatar in computing as a graphical representation of a user, character, or persona, including 2D profile pictures in online communities and 3D models in virtual worlds"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 

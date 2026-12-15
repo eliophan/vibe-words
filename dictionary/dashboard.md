@@ -17,7 +17,7 @@ sources:
   - title: "Wikipedia: Dashboard (computing)"
     url: "https://en.wikipedia.org/wiki/Dashboard_(computing)"
     supports: "defines a computing dashboard as a GUI providing at-a-glance views of data relevant to an objective or process, and traces the name to the automobile instrument panel"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +28,7 @@ A dashboard is an overview screen that displays the most important numbers, tren
 Decision-makers and operators cannot run separate queries or open six different tools every time they want to check if things are healthy. Consolidating key indicators into one scannable view turns scattered data into immediate situational awareness.
 
 ## Where the name comes from
-Wikipedia notes that the computing term comes from the automobile dashboard—the instrument panel where drivers monitor major functions at a glance. The cited article traces early digital predecessors to 1980s Executive Information Systems and notes wider adoption in the late 1990s.
+Wikipedia says the computing term comes from the automobile dashboard, the instrument panel where drivers check major functions at a glance. It traces early predecessors to Executive Information Systems in the 1980s, and notes that Microsoft promoted "digital dashboards" in the late 1990s.
 
 ## When prompting AI
 List the exact 3 to 5 metrics that matter most, the date range or filter controls, and the drill-down action when a user clicks a card or chart. Ask for `tabular-nums` on numbers, loading skeletons, and a clear empty state when no data matches the filter.

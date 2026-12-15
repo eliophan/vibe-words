@@ -20,7 +20,7 @@ sources:
   - title: "Nielsen Norman Group: Accordions for Complex Website Content"
     url: "https://www.nngroup.com/articles/accordions-complex-content/"
     supports: "describes an accordion menu as a vertically stacked list of clickable headers for progressive disclosure, noting the tradeoff of extra interaction cost"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -31,7 +31,7 @@ An accordion is a vertical stack of clickable headings where each heading expand
 Pages like FAQs, product specifications, and settings panels hold far more detail than any single reader needs at once. Collapsing each section under a clear heading shortens the page and lets people scan the overview before opening only the answers they care about.
 
 ## Where the name comes from
-The control is named after the musical accordion, whose pleated folds expand and collapse in the same visual motion. Wikipedia and Nielsen Norman Group use the term for the vertically stacked GUI pattern; the cited pages do not document who first named the widget.
+The word seems to borrow the image of the musical accordion, whose pleated folds open and close. Wikipedia and Nielsen Norman Group use the term for the vertically stacked GUI pattern, but neither page documents who first named the widget or why.
 
 ## When prompting AI
 Specify whether multiple items can stay open at once or only one, which item starts expanded, and require native `<button>` triggers with `aria-expanded` and `aria-controls`. Remind the AI not to hide content that every user needs to read in order, since extra clicks add friction.

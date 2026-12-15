@@ -18,7 +18,7 @@ sources:
   - title: "Bootstrap 5.3 Docs: Badges"
     url: "https://getbootstrap.com/docs/5.3/components/badge/"
     supports: "describes badges as small count and labeling components used with headings, links, or buttons, and notes accessibility context for screen readers"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -29,7 +29,7 @@ A badge is a small pill or dot placed next to a heading, row, or icon to show a 
 Users scanning a table, inbox, or menu need to spot urgent items and states in a split second without reading every word of every row. Compact status labels and counters compress that state into a scannable visual cue.
 
 ## Where the name comes from
-"Badge" comes from the physical pin or emblem worn on a uniform or lanyard to signal role or status. Bootstrap's documentation uses the term for small count and labeling UI components; the cited source does not document when the word entered UI design.
+In everyday English, a badge is a pin or emblem worn to show a role or status. The UI sense looks like a borrowing of that idea. Bootstrap's documentation uses the term for small count and labeling components, but the history of the UI name is not documented in the cited source.
 
 ## When prompting AI
 Specify the exact states or counts the badge represents, its color mapping, and a cap for large numbers (such as `99+`). Ask the AI to include visually hidden screen-reader text like "4 unread notifications" so a bare number makes sense out loud.

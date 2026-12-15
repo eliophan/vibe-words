@@ -14,10 +14,10 @@ vague_phrases:
 ai_mistake: "An AI turns on fast auto-rotation without pause controls, hides the next/previous arrows on mobile, or shifts page layout when slides have different heights."
 related: ["layout-shift", "touch-target", "above-the-fold"]
 sources:
-  - title: "Nielsen Norman Group: Carousel Usability"
+  - title: "Nielsen Norman Group: Carousel Usability: Effective UI for Content Overload"
     url: "https://www.nngroup.com/articles/designing-effective-carousels/"
-    supports: "explains that carousels display multiple pieces of content in a single shared space, notes that users often scroll past them, and stresses clear navigation controls"
-status: draft
+    supports: "explains that carousels let multiple pieces of content occupy a single space, notes that users often scroll past them and miss later frames, and stresses clear navigation controls"
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +28,7 @@ A carousel displays a sequence of slides—such as product photos, testimonials,
 Product galleries and landing pages often have more visual items than can fit side by side on a single screen without creating a very tall page. Putting them in a horizontal track keeps the vertical layout compact while still making extra items reachable.
 
 ## Where the name comes from
-The word borrows the image of a rotating carousel (merry-go-round) or a circular slide-projector tray that cycles items past one viewing spot. Nielsen Norman Group uses the term for the UI pattern; the cited article does not document who first used it for web interfaces.
+In everyday English, a carousel is a merry-go-round that brings each seat past the same spot in turn. The UI name appears to borrow that image. Nielsen Norman Group uses the term for the UI pattern, but the cited article does not document who first used it for web interfaces.
 
 ## When prompting AI
 Tell the AI whether to disable auto-play (usually best for usability), include visible previous/next buttons and dot indicators, support touch swipe and keyboard arrows, and lock a consistent aspect ratio so slides never cause layout shift.

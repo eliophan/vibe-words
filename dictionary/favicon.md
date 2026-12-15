@@ -16,8 +16,8 @@ related: ["icon", "landing-page", "seo"]
 sources:
   - title: "MDN Glossary: Favicon"
     url: "https://developer.mozilla.org/en-US/docs/Glossary/Favicon"
-    supports: "defines favicon ('favorite icon') as a tiny website icon shown in browser tabs and bookmarks, commonly 16x16 pixels, to aid recognition and brand consistency"
-status: draft
+    supports: "defines favicon ('favorite icon') as a tiny website icon shown in places like page tabs and the bookmarks menu, usually 16x16 pixels, used for recognition and brand consistency"
+status: reviewed
 updated: 2026-12-15
 ---
 
@@ -28,7 +28,7 @@ A favicon is the tiny square graphic that represents a website in browser tabs, 
 When many tabs are open, page titles shrink to a few letters or disappear completely. A distinct small mark gives users an instant visual anchor to return to the right site and confirms they are on the expected domain.
 
 ## Where the name comes from
-MDN notes that "favicon" is short for "favorite icon," from the icon displayed beside saved favorites and bookmarks in web browsers. The cited glossary entry does not document who first coined the contraction or the exact year.
+MDN notes that "favicon" is short for "favorite icon". "Favorites" is an older browser name for bookmarks. The cited glossary entry does not document who coined the contraction or when.
 
 ## When prompting AI
 Ask for an SVG favicon (which scales sharply on high-DPI screens) plus a PNG or ICO fallback and an Apple touch icon if needed, wired with `<link rel="icon">` in `<head>`. Tell the AI to keep the graphic simple enough to stay readable at 16x16 pixels.

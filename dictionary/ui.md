@@ -20,7 +20,7 @@ sources:
   - title: "MDN Glossary: UI"
     url: "https://developer.mozilla.org/en-US/docs/Glossary/UI"
     supports: "defines UI (User Interface) as anything that facilitates interaction between a user and a machine, such as a webpage, input form, command-line prompt, or app front end"
-status: draft
+status: reviewed
 updated: 2026-12-15
 ---
 
