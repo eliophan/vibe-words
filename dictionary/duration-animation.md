@@ -12,6 +12,7 @@ vague_phrases:
   - "the animation is too slow"
   - "it feels laggy"
   - "it is too fast to see"
+  - "make it feel snappy"
 ai_mistake: "An AI uses one duration (often 0.3s or 1s) for every animation. Small things feel slow and big transitions feel rushed."
 related: ["easing", "stagger"]
 sources:

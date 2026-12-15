@@ -11,6 +11,7 @@ vague_phrases:
   - "make the animation feel smoother"
   - "it moves like a robot"
   - "make it feel natural"
+  - "make it smooth"
 ai_mistake: "An AI uses linear easing for a card sliding in, so it moves at a steady rate and then stops abruptly."
 related: ["duration-animation", "spring-animation"]
 sources:

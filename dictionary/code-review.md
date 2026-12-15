@@ -9,6 +9,7 @@ example_prompt: "Code review the diff in src/cart.ts against main and cite file 
 vague_phrases:
   - "have someone look over my changes"
   - "check whether this patch is safe to land"
+  - "review my code"
 ai_mistake: "The AI summarizes what the patch adds and overlooks that empty carts can now reach the payment path."
 related: [pull-request, ci-cd]
 sources:

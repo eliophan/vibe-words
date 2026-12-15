@@ -9,8 +9,12 @@ example_prompt: "Add cursor pagination to GET /orders with a 50-item limit and a
 vague_phrases:
   - "return results in chunks"
   - "give me 50 rows at a time"
+  - "paginate the list"
 ai_mistake: "An AI may fetch every row from the database before slicing the list in memory."
 related: ["n-plus-one-query", "latency"]
+confused_with:
+  - slug: infinite-scroll
+    difference: "Pagination splits results into pages the caller requests one at a time, while infinite scroll keeps adding items to one page as the user scrolls."
 sources:
   - title: "GitHub REST API documentation, Using pagination"
     url: "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api"

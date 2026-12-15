@@ -11,8 +11,13 @@ vague_phrases:
   - give me the short version
   - summarize this long text
   - just the key takeaway
+  - "summarize it"
+  - "make it more concise"
 ai_mistake: Without being asked for a TL;DR, an AI often writes several paragraphs of background before getting to the actual answer or root cause.
 related: [eli5, ptal]
+confused_with:
+  - slug: executive-summary
+    difference: A TL;DR is a one- or two-sentence summary line on any long message, while an executive summary is a short section that condenses a report for decision-makers.
 english_example: "TL;DR: the outage was caused by an expired TLS certificate, and we rotated it at 14:20."
 sources:
   - title: "Wiktionary: tl;dr"

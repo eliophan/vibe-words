@@ -7,7 +7,10 @@ topics: [data-preparation]
 level: beginner
 short_definition: "A text format for table rows in which commas separate fields."
 example_prompt: "Read orders.csv as CSV with a header. Preserve leading zeros in order IDs and parse quoted commas correctly."
-vague_phrases: ["open the spreadsheet export","load the comma file"]
+vague_phrases:
+  - "open the spreadsheet export"
+  - "load the comma file"
+  - "let me export and import the data"
 ai_mistake: "The model splits quoted names at commas or treats identifiers as numbers and drops leading zeros."
 sources:
   - title: "RFC 4180, Common Format and MIME Type for CSV Files"

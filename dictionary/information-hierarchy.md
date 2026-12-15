@@ -1,6 +1,7 @@
 ---
 term: "information hierarchy"
 slug: information-hierarchy
+aliases: ["visual hierarchy"]
 fields: ["frontend-ui"]
 topics: ["layout", "visual-design"]
 level: beginner
@@ -10,6 +11,7 @@ vague_phrases:
   - "the page looks busy and I do not know where to look"
   - "make the important part stand out"
   - "everything looks the same"
+  - "the page looks cluttered"
 ai_mistake: "Asked to \"make it pop\", an AI makes many things bigger or bolder at once. When everything is loud, nothing stands out and the hierarchy is lost."
 related: ["visual-weight", "proximity-design", "type-scale"]
 sources:

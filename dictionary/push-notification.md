@@ -6,7 +6,10 @@ topics: ["mobile", "notifications"]
 level: intermediate
 short_definition: "A message sent from a remote service through a platform delivery service to a device, where it may appear as an alert."
 example_prompt: "Send a push notification for a dispatched order. On tap, open the matching order screen with the app closed or running. Verify users who decline alerts still see shipment status in the app."
-vague_phrases: ["tell the user when their order ships", "show a phone alert when the app is closed"]
+vague_phrases:
+  - "tell the user when their order ships"
+  - "show a phone alert when the app is closed"
+  - "send them a reminder"
 ai_mistake: "An AI adds an in-app banner driven by polling, so users see no alert after leaving the app."
 related: ["runtime-permission", "deep-link"]
 sources:

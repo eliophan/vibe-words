@@ -28,7 +28,7 @@ updated: 2026-12-15
 
 ## Explanation
 A plain chatbot answers one message at a time.
-An agent is given a goal, then decides the steps, uses tools, looks at the results and continues until it thinks the goal is met.
+An agent is given a goal, then decides the steps, uses tools, looks at the results and continues until it thinks the goal is met. The adjective "agentic" describes this kind of goal-directed behavior.
 Think of the difference between asking a friend for directions and hiring a driver who takes you there.
 
 ## Why it exists

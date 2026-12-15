@@ -7,7 +7,10 @@ topics: [framing]
 level: beginner
 short_definition: "The width of an image or video relative to its height."
 example_prompt: "Generate the promo image in a 4:5 aspect ratio and keep the whole product visible."
-vague_phrases: ["make it tall for the feed","make it fit a portrait post"]
+vague_phrases:
+  - "make it tall for the feed"
+  - "make it fit a portrait post"
+  - "the image looks stretched"
 ai_mistake: "The model picks a wide canvas or crops the product when the image is resized."
 sources:
   - title: "Google Cloud Imagen prompt and image attribute guide"

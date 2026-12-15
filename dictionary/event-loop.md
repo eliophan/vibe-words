@@ -6,7 +6,11 @@ topics: ["async-javascript", "concurrency", "runtimes"]
 level: "intermediate"
 short_definition: "A runtime mechanism that repeatedly checks for ready work and runs it on its thread."
 example_prompt: "Explain why this synchronous file read in server.ts stalls the Node.js event loop, then switch it to the async API."
-vague_phrases: ["what runs the next callback", "why one slow handler freezes all requests"]
+vague_phrases:
+  - "what runs the next callback"
+  - "why one slow handler freezes all requests"
+  - "the page freezes"
+  - "the page is unresponsive"
 ai_mistake: "It changes a CPU-heavy handler to an async function but leaves the calculation on the same thread, so other callbacks still wait."
 related: ["asynchronous", "microtask", "non-blocking-io", "worker-thread"]
 sources:

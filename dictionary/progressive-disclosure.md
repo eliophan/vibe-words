@@ -10,6 +10,7 @@ vague_phrases:
   - "too many options at once"
   - "the form is overwhelming"
   - "hide the advanced settings"
+  - "declutter this screen"
 ai_mistake: "An AI puts every setting on one screen to be complete, or hides important options in a menu no one finds. Either way the user loses."
 related: ["information-hierarchy", "empty-state"]
 sources:

@@ -1,7 +1,7 @@
 ---
 term: few-shot prompting
 slug: few-shot-prompting
-aliases: [few-shot, in-context examples, n-shot prompting]
+aliases: [few-shot, in-context examples, n-shot prompting, example input/output, input-output example]
 fields: [ai-agents, vibe-coding]
 topics: [prompting, llm-basics]
 level: beginner
@@ -11,11 +11,15 @@ vague_phrases:
   - show the AI an example of what I want
   - make it copy this format
   - give it a sample first
+  - show what goes in and what comes out
+  - "here is an example of what I want"
 ai_mistake: Without examples, an AI picks its own format, so each answer looks different. With bad examples, it copies their mistakes exactly.
 related: [prompt-llm, chain-of-thought, fine-tuning, context-window]
 confused_with:
   - slug: fine-tuning
     difference: Few-shot prompting puts examples in one prompt and changes nothing in the model, while fine-tuning trains the model on many examples.
+  - slug: zero-shot-prompting
+    difference: Few-shot includes a few worked examples in the prompt. Zero-shot uses a prompt without worked examples.
 english_example: "Two few-shot examples were enough to make it output valid JSON."
 sources:
   - title: "Brown et al.: Language Models are Few-Shot Learners (arXiv:2005.14165)"

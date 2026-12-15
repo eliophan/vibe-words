@@ -8,7 +8,11 @@ related: [reproduce, root-cause]
 level: beginner
 short_definition: "A list of active function calls around an error, often with filenames and line numbers."
 example_prompt: "Use the stack trace below to find the first frame in our code. Explain the call chain before changing any files."
-vague_phrases: ["tell me where this error came from","read these lines under the exception"]
+vague_phrases:
+  - "tell me where this error came from"
+  - "read these lines under the exception"
+  - "it throws an error"
+  - "the app crashes"
 ai_mistake: "The agent fixes the top framework frame even though app code passed the bad argument."
 sources:
   - title: "MDN, Error.stack"

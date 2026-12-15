@@ -4,11 +4,17 @@ slug: out-of-scope
 aliases: [out-of-scope]
 fields: [vibe-coding]
 topics: [coding-workflow, scope]
-related: [scope-creep, minimal-change]
+related: [scope-creep, minimal-change, non-goal]
+confused_with:
+  - slug: non-goal
+    difference: Out of scope describes any work excluded from a task or project, while a non-goal is an explicit exclusion recorded in a design document or plan.
 level: beginner
 short_definition: "Work excluded from the current task."
 example_prompt: "Fix the filter reset. The table layout and API are out of scope. Tell me if either is required to fix the issue."
-vague_phrases: ["leave the rest alone","only fix this screen"]
+vague_phrases:
+  - "leave the rest alone"
+  - "only fix this screen"
+  - "keep everything else as is"
 ai_mistake: "The AI rewrites the table or changes the API while fixing the reset."
 sources:
   - title: "Atlassian, Project scope"

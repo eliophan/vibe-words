@@ -12,6 +12,9 @@ vague_phrases:
   - "make the cards line up in columns"
   - "make it responsive"
   - "a consistent page structure"
+  - "put them side by side"
+  - "put these in columns"
+  - "put them in one row"
 ai_mistake: "Without a grid, an AI sets widths in pixels for each block. Cards end up with slightly different widths and gaps, and the page breaks at unusual screen sizes."
 related: ["alignment-layout", "negative-space", "proximity-design"]
 sources:

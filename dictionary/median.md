@@ -7,7 +7,10 @@ topics: [summary-statistics]
 level: beginner
 short_definition: "The middle value of ordered observations, or the mean of the two middle values when the count is even."
 example_prompt: "Report the median order value by region, using observed values only. Show each region’s row count."
-vague_phrases: ["show the middle order value","show a typical sale without big orders dominating"]
+vague_phrases:
+  - "show the middle order value"
+  - "show a typical sale without big orders dominating"
+  - "what's the average"
 ai_mistake: "The model reports the mean, which can be pulled upward by a few very large orders."
 sources:
   - title: "NIST Engineering Statistics Handbook, Measures of Location"

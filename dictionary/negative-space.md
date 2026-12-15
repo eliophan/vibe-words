@@ -11,6 +11,7 @@ vague_phrases:
   - "it feels crowded"
   - "add some breathing room"
   - "make it look cleaner"
+  - "make it feel more airy"
 ai_mistake: "To fill a layout, an AI shrinks gaps and adds more content. The result is crowded and every element competes for attention."
 related: ["proximity-design", "grid-layout", "information-hierarchy"]
 sources:

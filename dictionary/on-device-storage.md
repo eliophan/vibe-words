@@ -6,7 +6,10 @@ topics: ["mobile", "persistence"]
 level: beginner
 short_definition: "Saving app data on the user's device so it can be read again according to the storage type's lifetime."
 example_prompt: "Use on-device storage for unsent notes in an app-private database. Verify a saved draft survives force-closing and reopening the app in airplane mode."
-vague_phrases: ["keep this after I close the app", "save these drafts on the phone"]
+vague_phrases:
+  - "keep this after I close the app"
+  - "save these drafts on the phone"
+  - "it doesn't persist after reload"
 ai_mistake: "An AI puts drafts in component state or a cache directory, so process termination or cache cleanup can remove the user's work."
 related: ["offline-first"]
 sources:

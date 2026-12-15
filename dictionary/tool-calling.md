@@ -31,7 +31,7 @@ updated: 2026-12-15
 ## Explanation
 You give the model a list of tools, each with a name, a description and the inputs it needs.
 When the model decides it needs one, it does not run it. It replies with the tool name and the inputs.
-Your code runs the tool and sends the result back, and the model continues.
+That individual request is a tool call. For a tool your app provides, your code runs it and sends the result back to the model.
 Think of a customer who fills in a request form, and a clerk who goes and gets the item.
 
 ## Why it exists

@@ -12,6 +12,10 @@ vague_phrases:
   - "the items look messy"
   - "things do not line up"
   - "make it look neat"
+  - "center it"
+  - "left-align it"
+  - "it's misaligned"
+  - "align it with the title"
 ai_mistake: "An AI centres everything, including long paragraphs and forms. Centred text has a ragged left edge, so the eye cannot find the start of each line."
 related: ["grid-layout", "proximity-design", "optical-center"]
 sources:

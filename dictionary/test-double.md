@@ -13,6 +13,13 @@ vague_phrases:
   - check whether this function was called
 ai_mistake: Asked to "mock everything", an AI often replaces internal helpers along with external APIs, so the test only proves the mocks return what the test told them to return.
 related: [unit-test, integration-test, fixture, assertion]
+confused_with:
+  - slug: mock-test
+    difference: Test double is the umbrella term for any test stand-in, while a mock is specifically a double pre-programmed with call expectations.
+  - slug: stub-test
+    difference: Test double is the umbrella term for any test stand-in, while a stub is specifically a double that returns canned answers.
+  - slug: spy-test
+    difference: Test double is the umbrella term for any test stand-in, while a spy is specifically a double that records how it was called.
 english_example: "Use a stub to return a fixed exchange rate, and a spy to check that the audit logger was called."
 sources:
   - title: "Martin Fowler: Test Double"

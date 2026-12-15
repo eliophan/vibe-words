@@ -11,6 +11,7 @@ vague_phrases:
   - make it simpler
   - it's too complicated
   - don't overthink it
+  - "simplify it"
 ai_mistake: Asked to solve a small problem, an AI often reaches for a library, a class hierarchy or a clever one-liner when a plain loop would be easier to read.
 related: [yagni, dry, abstraction]
 confused_with:

@@ -11,6 +11,7 @@ vague_phrases:
   - explain this simply
   - break this down without jargon
   - explain it like I am a beginner
+  - "summarize it for a beginner"
 ai_mistake: Asked only to "explain X", an AI often replies with dense textbook definitions packed with five more technical terms you also have to look up.
 related: [tldr, til, rubber-duck-debugging]
 english_example: "Can someone ELI5 why we need a reverse proxy in front of Node.js?"
