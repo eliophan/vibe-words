@@ -11,13 +11,16 @@ vague_phrases: ["make the splash take longer on screen", "let me see each part o
 ai_mistake: "The model keeps the splash brief and adds a long pause afterward."
 related: [frame-rate, time-lapse]
 sources:
+  - title: "Slow motion"
+    url: "https://en.wikipedia.org/wiki/Slow_motion"
+    supports: "Effect in which time and motion appear slowed down compared to real time"
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#temporal-elements"
     supports: "Slow motion as a pacing choice"
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Slow motion used on one action beat"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

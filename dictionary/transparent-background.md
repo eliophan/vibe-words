@@ -14,7 +14,7 @@ sources:
   - title: "OpenAI image generation guide"
     url: "https://developers.openai.com/api/docs/guides/image-generation"
     supports: "Transparent output and supported PNG or WebP formats"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

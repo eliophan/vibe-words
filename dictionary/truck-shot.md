@@ -17,7 +17,7 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-movements"
     supports: "Sideways camera travel, often parallel to a subject"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

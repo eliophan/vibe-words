@@ -14,7 +14,7 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#lens-and-optical-effects"
     supports: "A focus shift between depths during one continuous shot"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

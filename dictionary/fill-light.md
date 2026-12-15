@@ -17,7 +17,7 @@ sources:
   - title: "Key light"
     url: "https://en.wikipedia.org/wiki/Key_light"
     supports: "Use of fill light to soften shadows from the key"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

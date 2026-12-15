@@ -17,7 +17,7 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Fine grain in an example prompt"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

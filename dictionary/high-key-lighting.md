@@ -17,10 +17,7 @@ sources:
   - title: "High-key lighting"
     url: "https://en.wikipedia.org/wiki/High-key_lighting"
     supports: "Low contrast between brighter and darker areas"
-  - title: "OpenAI Sora 2 prompting guide"
-    url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
-    supports: "Diffuse lighting produces an even look"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

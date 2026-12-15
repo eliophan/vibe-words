@@ -17,10 +17,7 @@ sources:
   - title: "Low-key lighting"
     url: "https://en.wikipedia.org/wiki/Low-key_lighting"
     supports: "Strong contrast created by lighting some parts and shading others"
-  - title: "OpenAI Sora 2 prompting guide"
-    url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
-    supports: "One strong source creates sharp contrast"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

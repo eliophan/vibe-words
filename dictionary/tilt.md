@@ -1,6 +1,7 @@
 ---
 term: "tilt"
 slug: tilt
+sense: "camera movement"
 aliases: ["camera tilt"]
 fields: [ai-image-video]
 topics: [video-direction]
@@ -14,7 +15,7 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-movements"
     supports: "Up or down rotation from a fixed camera position"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

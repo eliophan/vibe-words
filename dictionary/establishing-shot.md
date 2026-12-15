@@ -17,7 +17,7 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Framing that establishes location and context at the start of a sequence"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

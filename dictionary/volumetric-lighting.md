@@ -11,13 +11,16 @@ vague_phrases: ["show the actual ray through the dusty air", "make the beam visi
 ai_mistake: "The model paints a bright patch on the floor but leaves the path to the window invisible."
 related: [lighting, lens-flare]
 sources:
+  - title: "Volumetric lighting"
+    url: "https://en.wikipedia.org/wiki/Volumetric_lighting"
+    supports: "Visible light beams passing through a volume of air with fog, dust, or smoke"
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#lighting"
     supports: "Volumetric lighting makes rays visible"
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Volumetric light as a visual cue in prompts"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

@@ -11,6 +11,9 @@ vague_phrases: ["make it look like warm light just before sunset", "give it earl
 ai_mistake: "The model gives the path a warm tint but leaves the shadows directly underneath objects."
 related: [backlighting, soft-light]
 sources:
+  - title: "Golden hour (photography)"
+    url: "https://en.wikipedia.org/wiki/Golden_hour_(photography)"
+    supports: "Period shortly after sunrise or before sunset when low sunlight is redder and softer"
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#lighting"
     supports: "Golden hour as a time-of-day and lighting cue"
@@ -20,7 +23,7 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Golden-hour example with late sunlight"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

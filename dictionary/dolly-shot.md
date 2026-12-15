@@ -20,7 +20,7 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "A dolly-in and a push-in with parallax in sample prompts"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

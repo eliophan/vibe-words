@@ -20,7 +20,7 @@ sources:
   - title: "Shot (filmmaking)"
     url: "https://en.wikipedia.org/wiki/Shot_(filmmaking)"
     supports: "Shot scales, including long and wide framing"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

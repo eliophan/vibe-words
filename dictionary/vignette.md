@@ -1,6 +1,7 @@
 ---
 term: "vignette"
 slug: vignette
+sense: "photography and video"
 aliases: ["vignetting"]
 fields: [ai-image-video]
 topics: [image-direction]
@@ -17,7 +18,7 @@ sources:
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Soft vignette used as a visual cue"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

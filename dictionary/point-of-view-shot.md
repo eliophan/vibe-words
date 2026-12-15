@@ -14,7 +14,7 @@ sources:
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles"
     supports: "Framing from a character's visual perspective"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

@@ -11,13 +11,16 @@ vague_phrases: ["give the spinning parts a little streak", "make the movement sh
 ai_mistake: "The model softens the whole bicycle like a missed focus, including its stationary frame."
 related: [slow-motion, whip-pan]
 sources:
+  - title: "Motion blur"
+    url: "https://en.wikipedia.org/wiki/Motion_blur"
+    supports: "Apparent streaking of moving objects caused by movement during a single exposure"
   - title: "Google Cloud Imagen prompt and image attribute guide"
     url: "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide#photography-modifiers"
     supports: "Motion blur as a photography modifier and an example from a moving car"
   - title: "OpenAI Sora 2 prompting guide"
     url: "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"
     supports: "Motion blur as a style cue"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

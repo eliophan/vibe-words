@@ -11,10 +11,13 @@ vague_phrases: ["show the whole afternoon in a few seconds", "make the clouds mo
 ai_mistake: "The clip changes the lighting once and misses the gradual path of the shadow."
 related: [slow-motion, frame-rate]
 sources:
+  - title: "Time-lapse photography"
+    url: "https://en.wikipedia.org/wiki/Time-lapse_photography"
+    supports: "Capturing frames at spaced intervals and playing them back faster so time appears compressed"
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#temporal-elements"
     supports: "Time-lapse pacing and a city changing from day to night"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 
@@ -28,7 +31,7 @@ Slow changes are hard to notice in normal playback. Sampling the view at interva
 
 ## Where the name comes from
 
-Time is what passes between images. Lapse means an interval or passage. The source does not date the term.
+Time is what passes between images. Lapse means an interval or passage. The sources do not date the term.
 
 ## When prompting AI
 

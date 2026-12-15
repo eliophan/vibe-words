@@ -23,7 +23,7 @@ sources:
   - title: "Google Cloud Imagen prompt and image attribute guide"
     url: "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide#photography-modifiers"
     supports: "Bokeh as a photography modifier"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 

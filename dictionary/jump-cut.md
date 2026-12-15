@@ -14,10 +14,13 @@ confused_with:
   - slug: match-cut
     difference: "A jump cut makes a skip within a continuous scene visible. A match cut connects similar elements across the cut."
 sources:
+  - title: "Jump cut"
+    url: "https://en.wikipedia.org/wiki/Jump_cut"
+    supports: "Abrupt edit within a continuous shot that removes footage and creates a visible jump in time"
   - title: "Google Cloud Veo video generation prompt guide"
     url: "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#cinematic-terms"
     supports: "Instant outfit changes with the subject and background in the same position"
-status: draft
+status: reviewed
 updated: 2026-12-16
 ---
 
@@ -31,7 +34,7 @@ Two very similar shots lead viewers to expect continuous action. Skipping a span
 
 ## Where the name comes from
 
-Jump describes the apparent skip in action or time. Cut names the switch. The source does not date the phrase.
+Jump describes the apparent skip in action or time. Cut names the switch. The sources do not date the phrase.
 
 ## When prompting AI
 
