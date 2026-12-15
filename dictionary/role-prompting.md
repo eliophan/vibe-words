@@ -1,7 +1,7 @@
 ---
 term: "role prompting"
 slug: role-prompting
-aliases: ["role prompt", "persona prompting", "assigning a role"]
+aliases: ["role prompt", "persona prompt", "persona prompting", "assigning a role"]
 fields: ["ai-agents", "vibe-coding", "ai-writing-marketing"]
 topics: ["prompting", "llm-basics"]
 level: beginner
@@ -10,12 +10,16 @@ example_prompt: "Role prompt: act as a senior security reviewer. Review src/auth
 vague_phrases:
   - "make the AI act like an expert"
   - "talk like a teacher"
+  - "answer as an accessibility reviewer"
 ai_mistake: "Without a role, an AI gives a general answer that covers everything lightly and misses the focus of a specific reviewer."
 related: ["system-prompt", "prompt-llm", "target-audience-persona"]
 sources:
   - title: "Claude Docs, System prompts (Give Claude a role)"
     url: "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#give-claude-a-role"
     supports: "Recommends setting a role in the system prompt to focus Claude's behavior and tone."
+  - title: "Google, Prompt design strategies"
+    url: "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+    supports: "Recommends placing role definitions (persona) in system instructions or the start of a prompt, with role examples."
 status: reviewed
 updated: 2026-12-15
 ---
