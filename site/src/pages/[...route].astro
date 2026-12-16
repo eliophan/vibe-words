@@ -20,6 +20,9 @@ const route = Astro.params.route ?? "overview"
 const { title, description, canonical, term } = Astro.props as RouteInfo
 const url = new URL(routeHref(canonical), Astro.site)
 const fullTitle = documentTitle(title)
+// A word page shares a card with that word; every other page shares the site card.
+const image = new URL(term ? `/og/words/${term.slug}.png` : "/og/home.png", Astro.site)
+const imageAlt = term ? `vibe-words: the word ${term.name}, highlighted.` : "vibe-words: the precise English words for building with AI."
 // A word page describes one schema.org DefinedTerm in the vibe-words dictionary. "<" is escaped so the JSON cannot close the script tag.
 const structuredData = term && JSON.stringify({
   "@context": "https://schema.org",
@@ -45,12 +48,13 @@ const structuredData = term && JSON.stringify({
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
-    <meta property="og:image" content={new URL("/og.png", Astro.site)} />
+    <meta property="og:image" content={image} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="vibe-words: “don't double charge if they click again” crossed out, then the word idempotent highlighted." />
+    <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content={new URL("/og.png", Astro.site)} />
+    <meta name="twitter:image" content={image} />
+    <meta name="twitter:image:alt" content={imageAlt} />
     <meta name="twitter:creator" content="@eliophan" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     {structuredData && <script type="application/ld+json" set:html={structuredData} />}

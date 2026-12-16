@@ -12,7 +12,7 @@ export const routeHref = (route: string) => {
 
 export const routeFromPath = (path: string) => path.slice(BASE.length).replace(/^\/+|\/+$/g, "") || "overview"
 
-export const SITE_DESCRIPTION = "An English dictionary and seven skills for building software with AI coding agents."
+export const SITE_DESCRIPTION = "A free dictionary of precise English words for building software with AI coding agents, plus seven skills that fix prompts, explain answers, and write briefs."
 
 const PAGES: Record<string, [title: string, description: string]> = {
   overview: ["", SITE_DESCRIPTION],
@@ -25,19 +25,21 @@ const PAGES: Record<string, [title: string, description: string]> = {
 }
 
 // `term` is set on word pages, for their structured data.
-export type RouteInfo = { route: string; title: string; description: string; canonical: string; term?: { name: string; aliases: string[] } }
+export type RouteInfo = { route: string; title: string; description: string; canonical: string; term?: { name: string; slug: string; aliases: string[] } }
 
 // Every route the site serves. A word on several lists has one canonical page, under All words.
 export function routesOf(catalog: Catalog): RouteInfo[] {
   const routes: RouteInfo[] = Object.entries(PAGES).map(([route, [title, description]]) => ({ route, title, description, canonical: route }))
   const add = (route: string, title: string, description: string, canonical = route, term?: RouteInfo["term"]) => routes.push({ route, title, description, canonical, term })
-  for (const skill of catalog.skills) add(`skills/${skill.name}`, `/${skill.name}`, skill.tagline)
+  for (const skill of catalog.skills) add(`skills/${skill.name}`, `/${skill.name}`, skill.description)
   for (const c of catalog.collections) add(`collections/${c.slug}`, c.title, c.summary)
   add("vocabulary/all", "All words", "Every word in the vibe-words dictionary, with a plain definition.")
   // Word titles name what people search for ("idempotent meaning") and what the page gives them.
   const wordTitle = (term: string) => `${term}: meaning and example prompt`
+  // The definition comes first, since search results cut long descriptions; the second sentence says what else the page has.
+  const wordDescription = (definition: string) => `${definition.replace(/\.?$/, ".")} Includes an example prompt and the mistake AI makes without this word.`
   const addWord = (route: string, term: { term: string; definition: string; aliases: string[]; slug: string }) =>
-    add(route, wordTitle(term.term), term.definition, `vocabulary/all/${term.slug}`, { name: term.term, aliases: term.aliases })
+    add(route, wordTitle(term.term), wordDescription(term.definition), `vocabulary/all/${term.slug}`, { name: term.term, slug: term.slug, aliases: term.aliases })
   const seen = new Set<string>()
   for (const track of catalog.tracks) {
     add(`vocabulary/${track.id}`, `${track.label} words`, track.description)
