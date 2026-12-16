@@ -24,26 +24,29 @@ const PAGES: Record<string, [title: string, description: string]> = {
   collections: ["Collections", "Curated sets of words grouped by goal or topic, in the order to learn them."],
 }
 
-export type RouteInfo = { route: string; title: string; description: string; canonical: string }
+// `term` is set on word pages, for their structured data.
+export type RouteInfo = { route: string; title: string; description: string; canonical: string; term?: { name: string; aliases: string[] } }
 
 // Every route the site serves. A word on several lists has one canonical page, under All words.
 export function routesOf(catalog: Catalog): RouteInfo[] {
   const routes: RouteInfo[] = Object.entries(PAGES).map(([route, [title, description]]) => ({ route, title, description, canonical: route }))
-  const add = (route: string, title: string, description: string, canonical = route) => routes.push({ route, title, description, canonical })
+  const add = (route: string, title: string, description: string, canonical = route, term?: RouteInfo["term"]) => routes.push({ route, title, description, canonical, term })
   for (const skill of catalog.skills) add(`skills/${skill.name}`, `/${skill.name}`, skill.tagline)
   for (const c of catalog.collections) add(`collections/${c.slug}`, c.title, c.summary)
   add("vocabulary/all", "All words", "Every word in the vibe-words dictionary, with a plain definition.")
   // Word titles name what people search for ("idempotent meaning") and what the page gives them.
   const wordTitle = (term: string) => `${term}: meaning and example prompt`
+  const addWord = (route: string, term: { term: string; definition: string; aliases: string[]; slug: string }) =>
+    add(route, wordTitle(term.term), term.definition, `vocabulary/all/${term.slug}`, { name: term.term, aliases: term.aliases })
   const seen = new Set<string>()
   for (const track of catalog.tracks) {
     add(`vocabulary/${track.id}`, `${track.label} words`, track.description)
     for (const term of track.steps.flatMap(step => step.terms)) {
-      add(`vocabulary/${track.id}/${term.slug}`, wordTitle(term.term), term.definition, `vocabulary/all/${term.slug}`)
-      if (!seen.has(term.slug)) { seen.add(term.slug); add(`vocabulary/all/${term.slug}`, wordTitle(term.term), term.definition) }
+      addWord(`vocabulary/${track.id}/${term.slug}`, term)
+      if (!seen.has(term.slug)) { seen.add(term.slug); addWord(`vocabulary/all/${term.slug}`, term) }
     }
   }
-  for (const term of catalog.reference) add(`vocabulary/all/${term.slug}`, wordTitle(term.term), term.definition)
+  for (const term of catalog.reference) addWord(`vocabulary/all/${term.slug}`, term)
   return routes
 }
 

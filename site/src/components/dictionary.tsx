@@ -35,6 +35,7 @@ function ToTop() {
 }
 import type { Catalog } from "@/lib/catalog"
 import catalogData from "virtual:catalog"
+import { computeRoute, pageview } from "@vercel/analytics"
 import { documentTitle, routeFromPath, routeHref, routesOf } from "@/lib/routes"
 import { linker } from "@/components/essay"
 import { allWords, referenceWords, REFERENCE, trackWords } from "@/lib/words"
@@ -107,6 +108,15 @@ export default function Dictionary({ initialRoute }: { initialRoute: string }) {
   }, [])
 
   useEffect(() => { document.title = documentTitle(TITLES.get(route) ?? "") }, [route])
+
+  // The Analytics component in the page head counts the first load; pages opened inside the app are counted here.
+  const countedRoute = useRef(initialRoute)
+  useEffect(() => {
+    if (route === countedRoute.current) return
+    countedRoute.current = route
+    // Same route grouping as the Analytics component uses for the first load.
+    pageview({ route: computeRoute(location.pathname, route === "overview" ? {} : { route }), path: location.pathname })
+  }, [route])
 
   useEffect(() => {
     if (targetHash.current) {

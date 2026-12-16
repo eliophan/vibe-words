@@ -3,6 +3,7 @@ import "../styles/global.css"
 import Dictionary from "../components/dictionary"
 import catalog from "virtual:catalog"
 import { documentTitle, routeHref, routesOf, type RouteInfo } from "../lib/routes"
+import Analytics from "@vercel/analytics/astro"
 // Preloaded so the first paint already uses these fonts and text does not move when they arrive.
 import inter from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url"
 import newsreader from "@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2?url"
@@ -16,9 +17,19 @@ export function getStaticPaths() {
 }
 
 const route = Astro.params.route ?? "overview"
-const { title, description, canonical } = Astro.props as RouteInfo
+const { title, description, canonical, term } = Astro.props as RouteInfo
 const url = new URL(routeHref(canonical), Astro.site)
 const fullTitle = documentTitle(title)
+// A word page describes one schema.org DefinedTerm in the vibe-words dictionary. "<" is escaped so the JSON cannot close the script tag.
+const structuredData = term && JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  name: term.name,
+  ...(term.aliases.length ? { alternateName: term.aliases } : {}),
+  description,
+  url: url.href,
+  inDefinedTermSet: { "@type": "DefinedTermSet", name: "vibe-words", url: new URL(routeHref("vocabulary/all"), Astro.site).href },
+}).replace(/</g, "\\u003c")
 ---
 
 <!doctype html>
@@ -42,6 +53,8 @@ const fullTitle = documentTitle(title)
     <meta name="twitter:image" content={new URL("/og.png", Astro.site)} />
     <meta name="twitter:creator" content="@eliophan" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {structuredData && <script type="application/ld+json" set:html={structuredData} />}
+    <Analytics />
     {fonts.map(href => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
     <script is:inline>
       // Links from before every page had its own path used "#route". Send them to the path.
