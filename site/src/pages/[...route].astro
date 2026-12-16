@@ -4,6 +4,7 @@ import Dictionary from "../components/dictionary"
 import catalog from "virtual:catalog"
 import { documentTitle, routeHref, routesOf, type RouteInfo } from "../lib/routes"
 import Analytics from "@vercel/analytics/astro"
+import { ANNOUNCEMENT_KEY, announcement } from "../lib/announcement"
 // Preloaded so the first paint already uses these fonts and text does not move when they arrive.
 import inter from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url"
 import newsreader from "@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2?url"
@@ -72,6 +73,12 @@ const structuredData = term && JSON.stringify({
         ?? (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
       document.documentElement.classList.toggle("dark", theme === "dark");
       document.documentElement.style.colorScheme = theme;
+    </script>
+    <script is:inline define:vars={{ announcementId: announcement.id, announcementKey: ANNOUNCEMENT_KEY }}>
+      // Hide a dismissed announcement before the first paint, so the page does not jump.
+      try {
+        if (localStorage.getItem(announcementKey) === announcementId) document.documentElement.dataset.announcement = "dismissed";
+      } catch {}
     </script>
   </head>
   <body>

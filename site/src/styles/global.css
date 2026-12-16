@@ -141,7 +141,7 @@
   --snippet: #f7f7f6;
   --docs-rule: #ebebea;
   --docs-sidebar-width: 218px;
-  --docs-announcement-height: 0px;
+  --docs-announcement-height: 38px;
   --docs-toolbar-height: 60px;
   --docs-header-height: calc(var(--docs-announcement-height) + var(--docs-toolbar-height));
   --docs-mono: "Geist Mono Variable", ui-monospace, monospace;
@@ -326,6 +326,55 @@
 
 .toolbar .mobile-toggle { display: none; }
 
+/* The announcement strip scrolls away with the page; the toolbar under it stays. */
+.announcement {
+  height: var(--docs-announcement-height);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  padding-inline: 44px;
+  border-bottom: 1px solid var(--docs-rule);
+  background: color-mix(in srgb, var(--foreground) 4%, var(--background));
+  color: color-mix(in srgb, var(--foreground) 74%, var(--background));
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+html[data-announcement="dismissed"] { --docs-announcement-height: 0px; }
+html[data-announcement="dismissed"] .announcement { display: none; }
+.announcement-tag { color: color-mix(in srgb, var(--foreground) 50%, var(--background)); font: 11px var(--docs-mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.announcement em { color: var(--foreground); font: italic 500 15px/1 "Newsreader Variable", Georgia, serif; }
+.announcement a { color: var(--foreground); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, var(--foreground) 50%, var(--background)); }
+.announcement-short { display: none; }
+.announcement-close {
+  position: absolute;
+  inset-inline-end: 8px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  color: var(--muted-foreground);
+}
+.announcement-close svg { width: 14px; height: 14px; }
+.announcement :is(a, button):focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+
+.toolbar .github-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  flex: none;
+  border: 1px solid var(--docs-rule);
+  background: var(--background);
+  box-shadow: 0 1px 2px #0001;
+  color: var(--foreground);
+  transition: background-color 150ms ease;
+}
+.toolbar .github-mobile { display: none; }
+
 .toolbar .theme-switch,
 .toolbar .search-trigger {
   background: var(--background);
@@ -341,6 +390,7 @@
 @media (hover: hover) and (pointer: fine) {
   .toolbar .header-control:hover { background: var(--muted); color: var(--foreground); }
   .header-setup:hover { background: color-mix(in srgb, var(--foreground) 84%, var(--background)); }
+  .announcement-close:hover { background: var(--muted); color: var(--foreground); }
 }
 
 .search-trigger {
@@ -660,7 +710,10 @@ html[data-route-pending] #main { visibility: hidden; }
 }
 
 @media (max-width: 700px) {
-  :root { --docs-announcement-height: 0px; }
+  .announcement { justify-content: flex-start; padding-inline: 12px 44px; }
+  .announcement-long { display: none; }
+  .announcement-short { display: inline; }
+  .toolbar .github-mobile { display: inline-flex; margin-inline-start: auto; width: 44px; border: 0; box-shadow: none; background: none; }
   .docs-shell { grid-template-columns: minmax(0, 1fr); }
   .desktop-sidebar, .toolbar-actions { display: none; }
   .toolbar .mobile-toggle { display: inline-flex; }
