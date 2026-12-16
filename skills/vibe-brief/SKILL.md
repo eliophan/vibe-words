@@ -14,7 +14,7 @@ Help the user decide what they are building before an agent builds it. The outpu
 1. Read the idea. If you can see the project, read its README and project instructions so the brief fits what already exists. Do not change files.
 2. Find what is missing to build it correctly: who it is for, what "done" looks like, the edge cases that matter, and what must not change.
 3. Ask up to 4 short clarifying questions in one message, most important first. Offer a likely default for each, so the user can just say "yes". Stop and wait for the answers. Skip this step only if the idea already answers them.
-4. Search `references/index.md` for the terms you plan to use (grep, case-insensitive; the file is too large to read whole) and open their entries, such as specification, acceptance criteria, out of scope, edge case, happy path, and definition of done. Follow each entry's "When prompting AI" section.
+4. Search `references/index.md` for the terms or vague phrases (`said:`) you plan to use (grep, case-insensitive; the file is too large to read whole). When `../vibe-word/references/dictionary/` is installed alongside this skill, open the matched entries—such as specification, acceptance criteria, out of scope, edge case, happy path, and definition of done—and follow each entry's "When prompting AI" section.
 5. Write the brief. Every line must come from the user's idea or answers. Put anything you assumed under Assumptions, not inside the steps.
 
 ## The brief

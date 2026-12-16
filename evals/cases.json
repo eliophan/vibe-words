@@ -17,5 +17,30 @@
   {"id": "hi-other-site-request", "skill": "vibe-word", "lang": "hi-Latn", "input": "koi dusri website user ke login cookie se meri site par request bhej de, isko kya kehte hain", "expect": ["csrf", "cross-site request forgery"]},
   {"id": "vi-ai-calls-functions", "skill": "vibe-word", "lang": "vi", "input": "khi model tự gọi hàm hoặc API bên ngoài để lấy dữ liệu thì gọi là gì", "expect": ["tool calling", "function calling", "tool use"]},
   {"id": "en-arguing-colors", "skill": "vibe-word", "lang": "en", "input": "the team spent an hour arguing about the button color and five minutes on the database design", "expect": ["bikeshed"]},
-  {"id": "vi-not-in-dictionary", "skill": "vibe-word", "lang": "vi", "input": "tại sao 0.1 + 0.2 trong JavaScript không bằng 0.3", "expect": ["floating point", "floating-point"]}
+  {"id": "vi-not-in-dictionary", "skill": "vibe-word", "lang": "vi", "input": "tại sao 0.1 + 0.2 trong JavaScript không bằng 0.3", "expect": ["floating point", "floating-point"]},
+  {"id": "vi-brief-export", "skill": "vibe-brief", "lang": "vi", "input": "tôi muốn thêm nút xuất danh sách đơn hàng ra file CSV trên trang admin", "expect": ["acceptance criteria", "out of scope"]},
+  {"id": "vi-bug-save-form", "skill": "vibe-bug-report", "lang": "vi", "input": "trang hồ sơ bấm lưu bị đóng form và mất tên vừa gõ khi API lỗi 500, AI cứ sửa lung tung", "expect": ["reproduce", "expected"]},
+  {"id": "vi-describe-busy", "skill": "vibe-describe", "lang": "vi", "input": "màn hình dashboard nhìn rối và rẻ tiền quá, nút nào cũng nổi bật như nhau", "expect": ["visual hierarchy", "whitespace", "contrast"]},
+  {"id": "vi-explain-hydrate", "skill": "vibe-explain", "lang": "vi", "input": "The SSR markup caused a hydration mismatch because Date.now() rendered differently on the server and client, triggering a layout shift.", "expect": ["hydration", "layout shift"]},
+  {
+    "id": "coach-vi-git-and-bugs",
+    "skill": "vibe-coach",
+    "lang": "vi",
+    "turns": [
+      {"input": "gộp nhánh feature vào main mà không tạo merge commit giúp tôi", "expectTip": true, "expectTerms": ["fast-forward", "rebase"]},
+      {"input": "Run npm test and show me the diff.", "expectTip": false},
+      {"input": "fix lỗi này, trang chủ bị nhảy lung tung khi ảnh load xong", "expectTip": true, "expectTerms": ["layout shift", "cls"]},
+      {"input": "trang chi tiết sản phẩm cũng bị nhảy khi ảnh load", "expectTip": false}
+    ]
+  },
+  {
+    "id": "coach-en-flaky-and-clear",
+    "skill": "vibe-coach",
+    "lang": "en",
+    "turns": [
+      {"input": "Our CI test randomly passes and fails without any code changes.", "expectTip": true, "expectTerms": ["flaky"]},
+      {"input": "Okay, add a regression test for the empty-state handler.", "expectTip": false},
+      {"input": "The search box fires a request on every single keystroke.", "expectTip": true, "expectTerms": ["debounce"]}
+    ]
+  }
 ]

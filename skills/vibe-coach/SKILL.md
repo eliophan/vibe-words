@@ -19,7 +19,7 @@ Coach while the user works. The work always comes first; the tip is a small extr
 After you finish answering each user message:
 
 1. Look at the user's own words in that message. Ignore code, logs, and text they pasted.
-2. If a phrase in their words is vague, think of the precise English term for it, then search `references/index.md` for that term (grep, case-insensitive). Never read the file whole: this runs after every answer. The user may write in any language.
+2. If a phrase in their words is vague, grep `references/index.md` (case-insensitive) for either the English term you have in mind or the key words of their vague phrase (the `said:` column lists common vague phrases). Never read the file whole: this runs after every answer. If the user wrote in another language, translate the vague phrase into English key words before grepping.
 3. If the search finds the term, add one tip at the very end. If nothing matches well, add nothing. Most messages need no tip.
 4. Never add more than one tip per answer, never repeat a tip already given in this conversation, and never let a tip change or delay the answer itself.
 
@@ -30,3 +30,7 @@ One or two lines, in the user's language, after a separator:
 > Tip: "the page jumps when images load" → **layout shift**. Next time: "Fix the layout shift on the product page by reserving space for images."
 
 The term stays in English. The example sentence is in English and uses the user's own situation.
+
+## Keeping tips active on long turns
+
+In tool-heavy sessions, a model can forget a post-answer step. In agents that support hooks (such as Claude Code), users can add a `UserPromptSubmit` or `Stop` hook that echoes a one-line reminder to run the `vibe-coach` check on the user's latest message before finishing. Only configure a hook if the user asks.

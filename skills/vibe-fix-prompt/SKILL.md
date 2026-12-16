@@ -13,8 +13,8 @@ Turn the user's prompt into one an AI will act on correctly, and teach the words
 0. Note the language the user wrote in. Every sentence you write for the user (table reasons, term notes, questions) is in that language. Only the improved prompt and the terms themselves stay in English. An English explanation to a Vietnamese or Chinese prompt is a failed answer.
 1. Read the user's prompt and any context they gave (framework, files, error messages).
 2. Find what is vague or missing: the goal, the scope (which files, which part), constraints, and how to check the result is right.
-3. For each vague phrase, think of the precise English terms it could mean, then search `references/index.md` for them (grep, case-insensitive; the file is too large to read whole). To match the user's own wording, search `references/dictionary/` for it: entries list the vague phrases people use. The user may write in any language, so match by meaning.
-4. For each term you plan to use, open its entry in `references/dictionary/` and follow its "When prompting AI" section.
+3. For each vague phrase, grep `references/index.md` (case-insensitive; the file is too large to read whole) for the English terms it could mean or for key words from the vague phrase itself (`said:` lists common vague phrases). The user may write in any language, so translate the intent into English key words before searching.
+4. When `../vibe-word/references/dictionary/` is installed alongside this skill, open each matched entry and follow its "When prompting AI" section.
 5. Write the improved prompt in English.
    - Keep the user's intent. Do not add requirements they did not ask for.
    - Keep unconfirmed behavior outside the copyable prompt. For example, a request to debounce search leaves navigation, cancellation, and component lifecycle policy open. Use a neutral placeholder for missing project facts.

@@ -11,7 +11,7 @@ Find the right English term for what the user asked about and explain it so a le
 ## Steps
 
 0. Note the language the user wrote in, or the one they asked for. Every sentence you write is in that language. Only the term itself and the example prompt stay in English.
-1. Think of the English terms the input could name. Search `references/index.md` for them (grep, case-insensitive; the file is too large to read whole). Each line holds a term (with its sense when one word has several meanings), aliases, a short definition, and the entry's file. If the input only describes the idea, also search `references/dictionary/` for its key words: entries list the vague phrases people use.
+1. Think of the English terms the input could name, or the key words of the vague phrase it describes. Search `references/index.md` for them (grep, case-insensitive; the file is too large to read whole). Each line holds a term (with its sense when one word has several meanings), aliases (`aka:`), common vague phrases (`said:`), a short definition, and the entry's file. If the index still does not turn up a match, grep `references/dictionary/` for key words.
 2. Pick the match. The input may be in any language and may only describe the idea.
    - One clear match: use it.
    - Several plausible matches: pick the most likely, and list up to 4 others in one line at the end.

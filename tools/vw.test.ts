@@ -6,7 +6,7 @@ import { describe, test } from 'node:test';
 import { build, checkBundle, renderIndex, renderLlmsTxt, selectCollections, sortEntries } from './build.ts';
 import { checkCollections, loadCollections, parseCollection, type CollectionFile } from './collections.ts';
 import { checkEntries, loadDictionary, parseEntry, type Entry } from './dictionary.ts';
-import { hitsExpected, inUserLanguage } from './eval.ts';
+import { countTips, hitsExpected, inUserLanguage, parseJudgeResult, scoreCoachTurn } from './eval.ts';
 import { checkPatterns, loadPatterns, parsePatterns } from './patterns.ts';
 import { checkEnglishProse, findNonEnglish } from './prose.ts';
 
@@ -211,6 +211,8 @@ describe('vw build', () => {
     writeFileSync(join(paths.skills, 'vibe-word', 'SKILL.md'), '---\nname: vibe-word\ndescription: d\n---\n');
     mkdirSync(join(paths.skills, 'vibe-coach'));
     writeFileSync(join(paths.skills, 'vibe-coach', 'SKILL.md'), '---\nname: vibe-coach\ndescription: d\n---\n');
+    mkdirSync(join(paths.skills, 'vibe-fix-prompt'));
+    writeFileSync(join(paths.skills, 'vibe-fix-prompt', 'SKILL.md'), '---\nname: vibe-fix-prompt\ndescription: d\n---\n');
     writeFileSync(join(paths.dictionary, FILE), 'entry text');
     const shipped = [entry(FILE)];
     assert.match(checkBundle(paths, shipped, []).join(), /out of date/);
@@ -218,6 +220,7 @@ describe('vw build', () => {
     assert.deepEqual(checkBundle(paths, shipped, []), []);
     assert.deepEqual(readdirSync(join(paths.skills, 'vibe-word', 'references', 'dictionary')), [FILE]);
     assert.deepEqual(readdirSync(join(paths.skills, 'vibe-coach', 'references')), ['index.md']);
+    assert.deepEqual(readdirSync(join(paths.skills, 'vibe-fix-prompt', 'references')), ['index.md']);
     writeFileSync(join(paths.dictionary, FILE), 'edited entry text');
     assert.match(checkBundle(paths, shipped, []).join(), /skills\/vibe-word\/references: out of date/);
   });
@@ -235,9 +238,9 @@ describe('vw build', () => {
     assert.deepEqual(selectCollections(sets, [a, b]).map((c) => c.slug), ['first', 'second', 'web-first']);
   });
 
-  test('the index is one short searchable line per concept', () => {
-    const index = renderIndex([entry(FILE, { aliases: ['thundering herd'] })]);
-    assert.match(index, /^- \*\*retry storm\*\* \| aka: thundering herd \| Many clients .* → dictionary\/retry-storm\.md$/m);
+  test('the index is one short searchable line per concept with aliases and vague phrases', () => {
+    const index = renderIndex([entry(FILE, { aliases: ['thundering herd'], vague_phrases: ['everyone retries at once'] })]);
+    assert.match(index, /^- \*\*retry storm\*\* \| aka: thundering herd \| said: everyone retries at once \| Many clients .* → dictionary\/retry-storm\.md$/m);
     assert.doesNotMatch(index, /intermediate|backend-database/);
   });
 
@@ -264,6 +267,26 @@ describe('vw eval grader', () => {
   test('matches the expected term case-insensitively', () => {
     assert.equal(hitsExpected('Use **Exponential Backoff** with jitter', ['exponential backoff']), true);
     assert.equal(hitsExpected('retry a few times', ['exponential backoff']), false);
+  });
+
+  test('scores multi-turn vibe-coach replies for recall, quiet turns, and max one tip', () => {
+    const withOneTip = 'Done.\n\n---\n\n> Tip: "page jumps when images load" → **layout shift**.';
+    const withTwoTips = 'Done.\n\n> Tip: one\n\n> Tip: two';
+    const quiet = 'Tests passed (40/40). Here is the diff.';
+    assert.equal(countTips(withOneTip), 1);
+    assert.equal(countTips(withTwoTips), 2);
+    assert.equal(scoreCoachTurn(withOneTip, { input: 'x', expectTip: true, expectTerms: ['layout shift'] }).pass, true);
+    assert.equal(scoreCoachTurn(withTwoTips, { input: 'x', expectTip: true }).pass, false);
+    assert.equal(scoreCoachTurn(quiet, { input: 'x', expectTip: false }).pass, true);
+    assert.equal(scoreCoachTurn(withOneTip, { input: 'x', expectTip: false }).pass, false);
+  });
+
+  test('parses blinded pairwise judge verdicts and maps A/B back to skill/baseline', () => {
+    const raw = '```json\n{"winner":"B","reason":"More concrete prompt and stays in Vietnamese."}\n```';
+    assert.deepEqual(parseJudgeResult(raw, true), { winner: 'baseline', reason: 'More concrete prompt and stays in Vietnamese.' });
+    assert.deepEqual(parseJudgeResult(raw, false), { winner: 'skill', reason: 'More concrete prompt and stays in Vietnamese.' });
+    assert.deepEqual(parseJudgeResult('{"winner":"tie","reason":"Equal quality."}', true), { winner: 'tie', reason: 'Equal quality.' });
+    assert.equal(parseJudgeResult('not json', true), undefined);
   });
 });
 

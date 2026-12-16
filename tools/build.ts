@@ -12,8 +12,9 @@ export type BuildPaths = { root: string; dictionary: string; collections: string
 
 const CONTENT_LICENSE = 'Dictionary text: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from https://github.com/eliophan/vibe-words';
 
-// Skills that only search index.md and never open an entry. They ship without references/dictionary/.
-const INDEX_ONLY = new Set(['vibe-coach']);
+// Only vibe-word ships the full dictionary and learning paths. Every other skill ships index.md and reads
+// full entries from ../vibe-word/references/dictionary/ when installed alongside vibe-word.
+const FULL_DICTIONARY = new Set(['vibe-word']);
 
 const trackOrder = (c: Collection) => (c.path ? TRACKS.indexOf(c.path.track) : TRACKS.length);
 
@@ -34,21 +35,22 @@ export function selectCollections(collections: CollectionFile[], entries: Entry[
 
 const label = (c: Entry['concept']) => (c.sense ? `${c.term} (${c.sense})` : c.term);
 
-// The index is searched, not read: one short line per concept, so a grep for a term or alias returns its file.
+// The index is searched, not read: one short line per concept, so a grep for a term, alias, or vague phrase returns its file.
 export function renderIndex(entries: Entry[]): string {
   const lines = [
     '# vibe-words index',
     '',
-    `${entries.length} concepts, one line each: term, aliases, short definition, file.`,
+    `${entries.length} concepts, one line each: term, aliases, vague phrases (said), short definition, file.`,
     CONTENT_LICENSE,
-    'Search this file for the English terms you have in mind (for example with grep, case-insensitive). Reading it whole wastes context.',
-    'When references/dictionary/ is present, search it to match vague phrases people use.',
+    'Search this file for English terms, aliases, or vague phrases (for example with grep, case-insensitive). Reading it whole wastes context.',
+    'Full entries live in references/dictionary/ (inside vibe-word) or ../vibe-word/references/dictionary/ from sibling skills.',
     'When several lines share a term, they are different meanings. Pick by context, or ask the user which one they mean.',
     '',
   ];
   for (const { file, concept: c } of entries) {
     const aka = c.aliases.length ? ` | aka: ${c.aliases.join('; ')}` : '';
-    lines.push(`- **${label(c)}**${aka} | ${c.short_definition} → dictionary/${file}`);
+    const said = c.vague_phrases.length ? ` | said: ${c.vague_phrases.join('; ')}` : '';
+    lines.push(`- **${label(c)}**${aka}${said} | ${c.short_definition} → dictionary/${file}`);
   }
   return `${lines.join('\n')}\n`;
 }
@@ -125,7 +127,7 @@ export function build(paths: BuildPaths, entries: Entry[], collectionFiles: Coll
     rmSync(refs, { recursive: true, force: true });
     mkdirSync(refs, { recursive: true });
     writeFileSync(join(refs, 'index.md'), index);
-    if (INDEX_ONLY.has(name)) continue;
+    if (!FULL_DICTIONARY.has(name)) continue;
     writeFileSync(join(refs, 'learning-paths.md'), learningPaths);
     mkdirSync(join(refs, 'dictionary'));
     for (const { file } of selected) cpSync(join(paths.dictionary, file), join(refs, 'dictionary', file));
@@ -158,7 +160,7 @@ export function checkBundle(paths: BuildPaths, entries: Entry[], collectionFiles
     const stale = () => problems.push(`skills/${name}/references: out of date. Run npm run build and commit the result.`);
     const shipped = existsSync(join(refs, 'dictionary')) ? readdirSync(join(refs, 'dictionary')) : [];
     if (read(join(refs, 'index.md')) !== index) stale();
-    else if (INDEX_ONLY.has(name)) { if (shipped.length || existsSync(join(refs, 'learning-paths.md'))) stale(); }
+    else if (!FULL_DICTIONARY.has(name)) { if (shipped.length || existsSync(join(refs, 'learning-paths.md'))) stale(); }
     else if (read(join(refs, 'learning-paths.md')) !== learningPaths || shipped.length !== wanted.size || shipped.some((file) => wanted.get(file) !== readFileSync(join(refs, 'dictionary', file), 'utf8'))) stale();
   }
   return problems;

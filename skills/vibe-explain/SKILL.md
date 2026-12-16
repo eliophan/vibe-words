@@ -13,7 +13,7 @@ Make an answer the user already has understandable, and turn its jargon into wor
 0. Note the language the user wrote in, or the one they asked for. Every sentence you write is in that language. Technical terms stay in English.
 1. Take the text to explain: the text the user pasted, or otherwise the last AI answer in this conversation. If there is neither, ask the user to paste it.
 2. Find what the answer actually says: what happened, what was changed or proposed, and what the user is expected to do next. Keep every fact. Do not add new claims, and do not correct the answer unless it contradicts itself; if it does, say so plainly.
-3. Search `references/index.md` for the technical terms in the text (grep, case-insensitive; the file is too large to read whole). Open the entries for the 3 to 6 terms that matter most for understanding this answer.
+3. Search `references/index.md` for the technical terms in the text (grep, case-insensitive; the file is too large to read whole). When `../vibe-word/references/dictionary/` is installed alongside this skill, open the entries for the 3 to 6 terms that matter most for understanding this answer.
 4. Write the layout below.
 
 If a term is not in the index, you may still explain it in one line, marked "not in vibe-words yet". Never invent a source or a link.

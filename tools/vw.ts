@@ -103,7 +103,7 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
     },
   },
   eval: {
-    help: 'Run evals/cases.json through `claude -p` with and without the skills. --model <name>, --only <id,id>.',
+    help: 'Run evals/cases.json through `claude -p` with and without the skills. --model <name>, --judge <name>, --only <id,id>.',
     async run(args) {
       const { entries, collections } = loadOrFail();
       build(localPaths, entries, collections);
@@ -111,7 +111,7 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
       const only = flag('--only')?.split(',');
       const cases = (JSON.parse(readFileSync(join(root, 'evals', 'cases.json'), 'utf8')) as EvalCase[]).filter((c) => !only || only.includes(c.id));
       const outDir = join(root, 'evals', 'runs', new Date().toISOString().replace(/[:.]/g, '-'));
-      const result = await runEval(cases, join(local, 'skills'), outDir, flag('--model'));
+      const result = await runEval(cases, join(local, 'skills'), outDir, { model: flag('--model'), judge: flag('--judge') });
       console.log(`\n${result.summary}\nDetails: ${outDir}`);
     },
   },
