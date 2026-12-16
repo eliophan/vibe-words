@@ -33,16 +33,18 @@ export function routesOf(catalog: Catalog): RouteInfo[] {
   for (const skill of catalog.skills) add(`skills/${skill.name}`, `/${skill.name}`, skill.tagline)
   for (const c of catalog.collections) add(`collections/${c.slug}`, c.title, c.summary)
   add("vocabulary/all", "All words", "Every word in the vibe-words dictionary, with a plain definition.")
+  // Word titles name what people search for ("idempotent meaning") and what the page gives them.
+  const wordTitle = (term: string) => `${term}: meaning and example prompt`
   const seen = new Set<string>()
   for (const track of catalog.tracks) {
     add(`vocabulary/${track.id}`, `${track.label} words`, track.description)
     for (const term of track.steps.flatMap(step => step.terms)) {
-      add(`vocabulary/${track.id}/${term.slug}`, term.term, term.definition, `vocabulary/all/${term.slug}`)
-      if (!seen.has(term.slug)) { seen.add(term.slug); add(`vocabulary/all/${term.slug}`, term.term, term.definition) }
+      add(`vocabulary/${track.id}/${term.slug}`, wordTitle(term.term), term.definition, `vocabulary/all/${term.slug}`)
+      if (!seen.has(term.slug)) { seen.add(term.slug); add(`vocabulary/all/${term.slug}`, wordTitle(term.term), term.definition) }
     }
   }
-  for (const term of catalog.reference) add(`vocabulary/all/${term.slug}`, term.term, term.definition)
+  for (const term of catalog.reference) add(`vocabulary/all/${term.slug}`, wordTitle(term.term), term.definition)
   return routes
 }
 
-export const documentTitle = (title: string) => (title ? `${title} · vibe-words` : "vibe-words")
+export const documentTitle = (title: string) => (title ? `${title} · vibe-words` : "vibe-words: precise English words for building with AI")
