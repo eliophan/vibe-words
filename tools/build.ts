@@ -4,7 +4,7 @@ import type { CollectionFile } from './collections.ts';
 import type { Entry } from './dictionary.ts';
 import { COLLECTION_SIZE, FIELDS, TRACKS, type Collection } from './schema.ts';
 
-const REPO_URL = 'https://github.com/eliophan/vibe-words/blob/main';
+const SITE_URL = 'https://vibe-words.com';
 
 // `dist` unset means a release build: each skill's references/ is written into the skill folder itself and committed,
 // so `npx skills add eliophan/vibe-words` installs skills that already carry the dictionary.
@@ -72,17 +72,17 @@ export function renderLlmsTxt(entries: Entry[], collections: Collection[]): stri
     '',
     '> An open dictionary of the precise English words people need when working with AI. Each entry explains the term plainly, why it exists, where the name comes from, and how naming it changes what an AI does.',
     '',
-    'Full dictionary in one file: llms-full.txt',
+    `Full dictionary in one file: ${SITE_URL}/llms-full.txt`,
   ];
   for (const field of FIELDS) {
     const list = entries.filter((e) => e.concept.fields.includes(field));
     if (!list.length) continue;
     lines.push('', `## ${field}`, '');
-    for (const { file, concept: c } of list) lines.push(`- [${label(c)}](${REPO_URL}/dictionary/${file}): ${c.short_definition}`);
+    for (const { concept: c } of list) lines.push(`- [${label(c)}](${SITE_URL}/vocabulary/all/${c.slug}): ${c.short_definition}`);
   }
   if (collections.length) {
     lines.push('', '## Collections', '');
-    for (const c of collections) lines.push(`- [${c.title}](${REPO_URL}/collections/${c.slug}.md) (track ${c.path?.track}): ${c.summary}`);
+    for (const c of collections) lines.push(`- [${c.title}](${SITE_URL}/collections/${c.slug}) (track ${c.path?.track}): ${c.summary}`);
   }
   return `${lines.join('\n')}\n`;
 }

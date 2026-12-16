@@ -1,10 +1,8 @@
 import type { Navigate } from "@/components/dictionary"
-import { CopyBlock, Emphasize, Reveal, linker } from "@/components/essay"
+import { CopyBlock, linker } from "@/components/essay"
 
 const INSTALL = "npx skills@latest add eliophan/vibe-words"
 const BUILD = "git clone https://github.com/eliophan/vibe-words\nmkdir -p /path/to/your-project/.claude/skills\ncp -R vibe-words/skills/* /path/to/your-project/.claude/skills/"
-// A hand-written example, not recorded output. Each skill appears once, in the order you would use them.
-const CHAIN = "/vibe-brief a way to save a draft of a post, then stop so I can answer your questions. Once I approve the brief, run /vibe-fix-prompt on the first step and make the change. If something breaks, write a /vibe-bug-report before trying a fix. Use /vibe-explain on any answer I don't follow"
 
 const STEPS = [
   { skill: "vibe-brief", title: "Plan the feature.", when: "Before any code, it asks a few questions and writes the goal, steps, and what is out of scope." },
@@ -20,9 +18,11 @@ const ANYTIME = [
   { skill: "vibe-coach", when: "adds one short tip when you used a vague phrase, until you turn it off." },
 ]
 
+// One personal, zero-placeholder prompt anyone can paste into their agent right away.
+const TRY_IT = "Based on this conversation and what you know about me, use vibe-words to pick the terms I would actually use most—especially things I tend to describe vaguely—and group them by topic. For each one, show what I might say -> the exact word, and one sentence on when to use it."
+
 export function QuickStart({ onNavigate }: { onNavigate: Navigate }) {
   const link = linker(onNavigate)
-  let n = 0
   return (
     <article className="es quick-start">
       <header>
@@ -31,16 +31,19 @@ export function QuickStart({ onNavigate }: { onNavigate: Navigate }) {
         <CopyBlock command text={INSTALL} />
       </header>
 
-      <section aria-labelledby="qs-chain">
-        <h2 id="qs-chain">One prompt, four steps</h2>
-        <p>On a real task, in a project you build with an AI agent, you can run the skills one by one or chain them in one prompt like this:</p>
-        <Reveal label="one prompt, four skills">
-          <div className="es-prose-mono"><p><Emphasize text={CHAIN} spans={STEPS.map(s => `/${s.skill}`)} next={() => n++} /></p></div>
-        </Reveal>
+      <section aria-labelledby="qs-try">
+        <h2 id="qs-try">Try it right now</h2>
+        <p>Paste this into your agent right after installing—nothing to fill in.</p>
+        <CopyBlock text={TRY_IT} />
+      </section>
+
+      <section aria-labelledby="qs-skills">
+        <h2 id="qs-skills">The seven skills</h2>
+        <p>Four follow a task from start to finish:</p>
         {STEPS.map(step => (
           <p key={step.skill}><a className="es-cmd" {...link(`skills/${step.skill}`)}>/{step.skill}</a> <strong>{step.title}</strong> {step.when}</p>
         ))}
-        <p>Any time:</p>
+        <p>Three help any time:</p>
         {ANYTIME.map(item => (
           <p key={item.skill}><a className="es-cmd" {...link(`skills/${item.skill}`)}>/{item.skill}</a> {item.when}</p>
         ))}
@@ -59,6 +62,7 @@ export function QuickStart({ onNavigate }: { onNavigate: Navigate }) {
       </section>
 
       <nav className="es-end" aria-label="Where to go next">
+        <p><span aria-hidden="true">→</span> <a {...link("sentences")}>Prompt sentences</a></p>
         <p><span aria-hidden="true">→</span> <a {...link("vocabulary/core")}>Core words</a></p>
         <p><span aria-hidden="true">→</span> <a {...link("vocabulary/all")}>All words</a></p>
         <p><span aria-hidden="true">→</span> <a {...link("skills/vibe-brief")}>/vibe-brief</a></p>

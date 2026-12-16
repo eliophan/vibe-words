@@ -244,10 +244,11 @@ describe('vw build', () => {
     assert.doesNotMatch(index, /intermediate|backend-database/);
   });
 
-  test('llms.txt lists a multi-field entry under each of its fields', () => {
-    const txt = renderLlmsTxt([entry(FILE, { fields: ['backend-database', 'deploy-ops'] })], []);
-    assert.match(txt, /## backend-database\n\n- \[retry storm\]/);
-    assert.match(txt, /## deploy-ops\n\n- \[retry storm\]/);
+  test('llms.txt lists a multi-field entry under each of its fields with site URLs', () => {
+    const txt = renderLlmsTxt([entry(FILE, { fields: ['backend-database', 'deploy-ops'] })], [pathSet({ slug: 'core-first' }).collection]);
+    assert.match(txt, /## backend-database\n\n- \[retry storm\]\(https:\/\/vibe-words\.com\/vocabulary\/all\/retry-storm\)/);
+    assert.match(txt, /## deploy-ops\n\n- \[retry storm\]\(https:\/\/vibe-words\.com\/vocabulary\/all\/retry-storm\)/);
+    assert.match(txt, /## Collections\n\n- \[.*\]\(https:\/\/vibe-words\.com\/collections\/core-first\)/);
   });
 
   test('collections drop terms that have no entry, and drop collections left too small', () => {
