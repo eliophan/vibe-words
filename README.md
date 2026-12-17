@@ -10,7 +10,7 @@ Read it at [vibe-words.com](https://vibe-words.com).
 npx skills@latest add eliophan/vibe-words
 ```
 
-Add `--skill vibe-word` (or another name) to install one skill. `vibe-word` carries the full dictionary; the other skills carry the searchable `index.md` (with aliases and common vague phrases) and read full entries from `vibe-word` when installed together.
+Add `--skill vibe-word` (or another name) to install one skill. `vibe-word` carries the full dictionary; `vibe-learn` also carries `learning-paths.md`; the other skills carry the searchable `index.md` (with aliases and common vague phrases) and read full entries from `vibe-word` when installed together.
 
 | Skill | Use it to |
 | --- | --- |
@@ -21,6 +21,7 @@ Add `--skill vibe-word` (or another name) to install one skill. `vibe-word` carr
 | `vibe-brief` | Turn a feature idea into a short brief before any code is written. |
 | `vibe-bug-report` | Write a bug report an AI can fix from instead of guessing. |
 | `vibe-coach` | Get at most one wording tip per answer while you work. |
+| `vibe-learn` | Study the words as short lessons with practice and a quiz, or get a roadmap toward a field or a job. |
 
 Start with Core if you want to get better at directing a coding agent: set up a task, give it context and acceptance criteria, then check the diff and test results. The field tracks add vocabulary for the kind of project you're building. See [learner setup](docs/setup.md).
 
@@ -30,7 +31,7 @@ Start with Core if you want to get better at directing a coding agent: set up a 
 - `collections/<slug>.md` holds curated learning sets: an ordered list of terms with a short intro.
 - `patterns/prompt-patterns.md` holds the prompt sentences shown on the site.
 - `skills/<name>/SKILL.md` holds the authored skills.
-- `skills/<name>/references/` holds the generated index and dictionary bundle, created by `npm run build` and committed. Skills search `references/index.md` instead of reading it whole. `vibe-word` ships the full `dictionary/` and `learning-paths.md`; the other skills ship `index.md` alone and read full entries from `../vibe-word/references/dictionary/`.
+- `skills/<name>/references/` holds the generated index and dictionary bundle, created by `npm run build` and committed. Skills search `references/index.md` instead of reading it whole. `vibe-word` ships the full `dictionary/` and `learning-paths.md`, `vibe-learn` ships `learning-paths.md`, and the other skills ship `index.md` alone and read full entries from `../vibe-word/references/dictionary/`.
 - `site/` holds the Astro website. It reads `dictionary/` directly and also serves `llms.txt` and `llms-full.txt` for tools without skills.
 - `evals/cases.json` holds test prompts in several languages.
 - `tools/` holds the `vw` command line, written in TypeScript and run directly by Node.
@@ -47,7 +48,7 @@ Use Node 22.18 or later (see `.nvmrc`). Run `npm ci` first.
 | `npm run sources` | Open every source URL and report dead links. |
 | `npm run stats` | Show the learning path per track and how many entries are on no path. |
 | `npm run build` | Write every entry into each skill's `references/`. Run it after changing an entry, and commit the result. |
-| `npm run try` | Install all seven skills into `.claude/skills/` inside this repo, for testing changes. |
+| `npm run try` | Install all eight skills into `.claude/skills/` inside this repo, for testing changes. |
 | `npm run eval` | Run every case in `evals/cases.json` through `claude -p`, once with the skills and once without. Results go to `evals/runs/`. Add `-- --model haiku` or `-- --only id1,id2`. |
 
 `check` and `sources` accept `-- --files slug1,slug2` to report only on those entries and collections, which lets several writers work in parallel.

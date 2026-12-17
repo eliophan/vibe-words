@@ -12,9 +12,10 @@ export type BuildPaths = { root: string; dictionary: string; collections: string
 
 const CONTENT_LICENSE = 'Dictionary text: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from https://github.com/eliophan/vibe-words';
 
-// Only vibe-word ships the full dictionary and learning paths. Every other skill ships index.md and reads
-// full entries from ../vibe-word/references/dictionary/ when installed alongside vibe-word.
+// Every skill ships index.md. vibe-word also ships the full dictionary, and the skills that teach in path order ship
+// learning-paths.md. The others read full entries from ../vibe-word/references/dictionary/ when installed alongside it.
 const FULL_DICTIONARY = new Set(['vibe-word']);
+const LEARNING_PATHS = new Set(['vibe-word', 'vibe-learn']);
 
 const trackOrder = (c: Collection) => (c.path ? TRACKS.indexOf(c.path.track) : TRACKS.length);
 
@@ -127,8 +128,8 @@ export function build(paths: BuildPaths, entries: Entry[], collectionFiles: Coll
     rmSync(refs, { recursive: true, force: true });
     mkdirSync(refs, { recursive: true });
     writeFileSync(join(refs, 'index.md'), index);
+    if (LEARNING_PATHS.has(name)) writeFileSync(join(refs, 'learning-paths.md'), learningPaths);
     if (!FULL_DICTIONARY.has(name)) continue;
-    writeFileSync(join(refs, 'learning-paths.md'), learningPaths);
     mkdirSync(join(refs, 'dictionary'));
     for (const { file } of selected) cpSync(join(paths.dictionary, file), join(refs, 'dictionary', file));
   }
@@ -159,9 +160,11 @@ export function checkBundle(paths: BuildPaths, entries: Entry[], collectionFiles
     const refs = join(paths.skills, name, 'references');
     const stale = () => problems.push(`skills/${name}/references: out of date. Run npm run build and commit the result.`);
     const shipped = existsSync(join(refs, 'dictionary')) ? readdirSync(join(refs, 'dictionary')) : [];
+    const shippedPaths = read(join(refs, 'learning-paths.md'));
     if (read(join(refs, 'index.md')) !== index) stale();
-    else if (!FULL_DICTIONARY.has(name)) { if (shipped.length || existsSync(join(refs, 'learning-paths.md'))) stale(); }
-    else if (read(join(refs, 'learning-paths.md')) !== learningPaths || shipped.length !== wanted.size || shipped.some((file) => wanted.get(file) !== readFileSync(join(refs, 'dictionary', file), 'utf8'))) stale();
+    else if (LEARNING_PATHS.has(name) ? shippedPaths !== learningPaths : shippedPaths !== undefined) stale();
+    else if (!FULL_DICTIONARY.has(name)) { if (shipped.length) stale(); }
+    else if (shipped.length !== wanted.size || shipped.some((file) => wanted.get(file) !== readFileSync(join(refs, 'dictionary', file), 'utf8'))) stale();
   }
   return problems;
 }

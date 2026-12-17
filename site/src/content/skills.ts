@@ -166,4 +166,28 @@ export const SKILLS: SkillCopy[] = [
       { name: "vibe-fix-prompt", why: "Rewrite a whole prompt" },
     ],
   },
+  {
+    name: "vibe-learn",
+    title: "Learn",
+    tagline: "Study the words in short lessons, or get a roadmap.",
+    description: "Study the words in short lessons. /vibe-learn teaches a word, a topic, or the next set on your track, quizzes you, and plans a roadmap toward a field or a job.",
+    covers: [
+      "Builds a lesson of 3 to 7 words: meaning, the vague way people say it, and an example prompt",
+      "Ends each lesson with a practice prompt from your own work and three check questions",
+      "Plans a roadmap from core to your field, with one small real project per step",
+      "Reads a job post you paste and places its words on the roadmap",
+      "Quizzes you on words you learned, and can save your progress in your project",
+    ],
+    whenToUse: "When you want to study rather than finish a task: learn a topic, follow a track, prepare for a job, or check what you remember.",
+    examples: [
+      "next",
+      "I want to get a job as a frontend developer, I have 5 hours a week",
+      "teach me the words for databases",
+      "quiz me",
+    ],
+    pairsWith: [
+      { name: "vibe-word", why: "Look up one word fast" },
+      { name: "vibe-coach", why: "Practice while you work" },
+    ],
+  },
 ]

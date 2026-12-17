@@ -7,7 +7,7 @@ import { promisify } from 'node:util';
 
 const run = promisify(execFile);
 
-export type SingleTurnSkill = 'vibe-word' | 'vibe-fix-prompt' | 'vibe-brief' | 'vibe-bug-report' | 'vibe-describe' | 'vibe-explain';
+export type SingleTurnSkill = 'vibe-word' | 'vibe-fix-prompt' | 'vibe-brief' | 'vibe-bug-report' | 'vibe-describe' | 'vibe-explain' | 'vibe-learn';
 
 export type SingleTurnCase = {
   id: string;
@@ -45,6 +45,7 @@ const BASELINE_PROMPT: Record<SingleTurnSkill, (input: string) => string> = {
   'vibe-bug-report': (input) => `Turn this into a clear bug report for a coding agent: ${input}`,
   'vibe-describe': (input) => `Turn this UI feedback into specific, actionable design changes for a coding agent: ${input}`,
   'vibe-explain': (input) => `Explain this technical answer in plain words and list the key terms worth learning: ${input}`,
+  'vibe-learn': (input) => `Teach me the technical English words I need for this, as a short lesson or a learning roadmap: ${input}`,
 };
 
 export function hitsExpected(output: string, expect: string[]): boolean {

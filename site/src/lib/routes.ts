@@ -12,7 +12,7 @@ export const routeHref = (route: string) => {
 
 export const routeFromPath = (path: string) => path.slice(BASE.length).replace(/^\/+|\/+$/g, "") || "overview"
 
-export const SITE_DESCRIPTION = "A free dictionary of precise English words for building software with AI coding agents, plus seven skills that fix prompts, explain answers, and write briefs."
+export const SITE_DESCRIPTION = "A free dictionary of precise English words for building software with AI coding agents, plus eight skills that fix prompts, explain answers, write briefs, and teach the words."
 
 const PAGES: Record<string, [title: string, description: string]> = {
   overview: ["", SITE_DESCRIPTION],

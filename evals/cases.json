@@ -21,6 +21,8 @@
   {"id": "vi-brief-export", "skill": "vibe-brief", "lang": "vi", "input": "tôi muốn thêm nút xuất danh sách đơn hàng ra file CSV trên trang admin", "expect": ["acceptance criteria", "out of scope"]},
   {"id": "vi-bug-save-form", "skill": "vibe-bug-report", "lang": "vi", "input": "trang hồ sơ bấm lưu bị đóng form và mất tên vừa gõ khi API lỗi 500, AI cứ sửa lung tung", "expect": ["reproduce", "expected"]},
   {"id": "vi-describe-busy", "skill": "vibe-describe", "lang": "vi", "input": "màn hình dashboard nhìn rối và rẻ tiền quá, nút nào cũng nổi bật như nhau", "expect": ["visual hierarchy", "whitespace", "contrast"]},
+  {"id": "vi-learn-frontend-job", "skill": "vibe-learn", "lang": "vi", "input": "tôi muốn học để xin việc frontend developer, mỗi tuần có 5 giờ", "expect": ["acceptance criteria", "context window", "semantic html"]},
+  {"id": "en-learn-databases", "skill": "vibe-learn", "lang": "en", "input": "teach me the words for databases", "expect": ["primary key", "foreign key", "migration"]},
   {"id": "vi-explain-hydrate", "skill": "vibe-explain", "lang": "vi", "input": "The SSR markup caused a hydration mismatch because Date.now() rendered differently on the server and client, triggering a layout shift.", "expect": ["hydration", "layout shift"]},
   {
     "id": "coach-vi-git-and-bugs",

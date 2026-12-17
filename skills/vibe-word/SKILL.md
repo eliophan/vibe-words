@@ -20,7 +20,7 @@ Find the right English term for what the user asked about and explain it so a le
 3. Open the matched entry at `references/dictionary/<file>` and read it fully.
 4. Write the answer in the layout below.
 
-If no search finds it, say "not in vibe-words yet" in the user's language, then explain from general knowledge, clearly marked as not from the dictionary. Never invent a source or a link.
+If no search finds it, say "not in vibe-words yet" in the user's language, then explain from general knowledge, clearly marked as not from the dictionary. Add this link so the user can suggest the word: `https://github.com/eliophan/vibe-words/issues/new?title=Suggest%20a%20word%3A%20<word>`. Never invent any other source or link.
 
 ## Language
 
@@ -42,7 +42,7 @@ Use these parts, in this order, with labels in the user's language:
 7. Common AI mistake: from `ai_mistake`.
 8. Do not confuse with: each `confused_with` term and its difference, if any.
 9. Related: the `related` terms.
-10. Learn next: search `references/learning-paths.md` for the term. If a set has it, name the set and the term that comes after it there.
+10. Learn next: search `references/learning-paths.md` for the term. If a set has it, name the set and the term that comes after it there, and say that `/vibe-learn` teaches the whole set as a lesson.
 11. Source: the first source title and URL.
 
 Keep it short. A learner should finish reading in under a minute.

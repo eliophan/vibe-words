@@ -35,6 +35,7 @@ const SKILL_LINES: Record<string, string> = {
   "vibe-brief": "asks a few questions, then writes a brief with the goal, steps, acceptance criteria, and what is out of scope.",
   "vibe-bug-report": "collects what happened, what you expected, the steps, and the logs, and writes one report the agent can fix from.",
   "vibe-coach": "stays on for the conversation and adds at most one short tip when you used a vague phrase.",
+  "vibe-learn": "teaches the words as short lessons with practice and a quiz, and plans a roadmap toward a field or a job.",
 }
 
 export function Overview({ tracks, skills, total, onNavigate }: Props) {
@@ -61,7 +62,7 @@ export function Overview({ tracks, skills, total, onNavigate }: Props) {
     <article className="overview es">
       <header className="es-hero">
         <h1>vibe-words</h1>
-        <p>An English dictionary and seven skills for building software with AI coding agents. Learn the words for describing a problem, asking for a change, and checking the result.</p>
+        <p>An English dictionary and eight skills for building software with AI coding agents. Learn the words for describing a problem, asking for a change, and checking the result.</p>
         <CopyBlock command text="npx skills@latest add eliophan/vibe-words" />
         <p className="es-note">Adds /vibe-fix-prompt, /vibe-word, /vibe-explain, /vibe-describe, /vibe-brief, /vibe-bug-report, and /vibe-coach to your coding agent.</p>
         {words.length > 0 && <WordWall sample={sample} label={`${total} words · ${byTrack.length} tracks`} link={word => link(wordRoute(word))}

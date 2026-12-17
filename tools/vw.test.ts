@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdirSync, mkdtempSync, readdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, test } from 'node:test';
@@ -223,6 +223,21 @@ describe('vw build', () => {
     assert.deepEqual(readdirSync(join(paths.skills, 'vibe-fix-prompt', 'references')), ['index.md']);
     writeFileSync(join(paths.dictionary, FILE), 'edited entry text');
     assert.match(checkBundle(paths, shipped, []).join(), /skills\/vibe-word\/references: out of date/);
+  });
+
+  test('vibe-learn ships the learning paths and the index, without the full dictionary', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'vw-learn-'));
+    const paths = { root: dir, dictionary: join(dir, 'dictionary'), collections: join(dir, 'collections'), skills: join(dir, 'skills') };
+    mkdirSync(paths.dictionary);
+    mkdirSync(join(paths.skills, 'vibe-learn'), { recursive: true });
+    writeFileSync(join(paths.skills, 'vibe-learn', 'SKILL.md'), '---\nname: vibe-learn\ndescription: d\n---\n');
+    writeFileSync(join(paths.dictionary, FILE), 'entry text');
+    const shipped = [entry(FILE)];
+    build(paths, shipped, []);
+    assert.deepEqual(readdirSync(join(paths.skills, 'vibe-learn', 'references')).sort(), ['index.md', 'learning-paths.md']);
+    assert.deepEqual(checkBundle(paths, shipped, []), []);
+    rmSync(join(paths.skills, 'vibe-learn', 'references', 'learning-paths.md'));
+    assert.match(checkBundle(paths, shipped, []).join(), /skills\/vibe-learn\/references: out of date/);
   });
 
   test('entries on no learning path ship too', () => {

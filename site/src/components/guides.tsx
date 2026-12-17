@@ -18,6 +18,9 @@ const ANYTIME = [
   { skill: "vibe-coach", when: "adds one short tip when you used a vague phrase, until you turn it off." },
 ]
 
+// The skill you open to study, not to finish a task.
+const STUDY = { skill: "vibe-learn", when: "teaches the words as short lessons with a practice prompt and a quiz, or plans a roadmap toward a field or a job." }
+
 // One personal, zero-placeholder prompt anyone can paste into their agent right away.
 const TRY_IT = "Based on this conversation and what you know about me, use vibe-words to pick the terms I would actually use most—especially things I tend to describe vaguely—and group them by topic. For each one, show what I might say -> the exact word, and one sentence on when to use it."
 
@@ -27,7 +30,7 @@ export function QuickStart({ onNavigate }: { onNavigate: Navigate }) {
     <article className="es quick-start">
       <header>
         <h1>Quick start</h1>
-        <p className="es-lead">Seven skills for building with an AI coding agent: plan the feature, sharpen each request, report what breaks, and understand the answers. Three more help any time.</p>
+        <p className="es-lead">Eight skills for building with an AI coding agent: plan the feature, sharpen each request, report what breaks, and understand the answers. Three more help any time, and one teaches you.</p>
         <CopyBlock command text={INSTALL} />
       </header>
 
@@ -38,7 +41,7 @@ export function QuickStart({ onNavigate }: { onNavigate: Navigate }) {
       </section>
 
       <section aria-labelledby="qs-skills">
-        <h2 id="qs-skills">The seven skills</h2>
+        <h2 id="qs-skills">The eight skills</h2>
         <p>Four follow a task from start to finish:</p>
         {STEPS.map(step => (
           <p key={step.skill}><a className="es-cmd" {...link(`skills/${step.skill}`)}>/{step.skill}</a> <strong>{step.title}</strong> {step.when}</p>
@@ -47,6 +50,8 @@ export function QuickStart({ onNavigate }: { onNavigate: Navigate }) {
         {ANYTIME.map(item => (
           <p key={item.skill}><a className="es-cmd" {...link(`skills/${item.skill}`)}>/{item.skill}</a> {item.when}</p>
         ))}
+        <p>One is for studying:</p>
+        <p><a className="es-cmd" {...link(`skills/${STUDY.skill}`)}>/{STUDY.skill}</a> {STUDY.when}</p>
       </section>
 
       <section aria-labelledby="qs-source">
