@@ -4,7 +4,7 @@ slug: handle-async-work
 summary: Words for code that waits, overlaps, or runs at the same time.
 level: intermediate
 terms: [asynchronous, async-await, promise-all, race-condition, debounce, throttle-events, optimistic-update]
-path: { track: web, step: 3 }
+path: { track: web, step: 5 }
 updated: 2026-12-15
 ---
 

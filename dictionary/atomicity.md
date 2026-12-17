@@ -15,6 +15,8 @@ related: ["transaction", "acid"]
 confused_with:
   - slug: transaction
     difference: Atomicity is the all-or-nothing property of an operation, while a transaction is the database mechanism that groups operations to provide it.
+  - slug: atomic-commit
+    difference: Atomicity is the database guarantee that a transaction's changes apply all together or not at all; an atomic commit is a habit of keeping each Git commit to one logical change.
 sources:
   - title: "PostgreSQL, Transactions"
     url: "https://www.postgresql.org/docs/current/tutorial-transactions.html"

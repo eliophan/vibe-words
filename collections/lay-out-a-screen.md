@@ -4,7 +4,7 @@ slug: lay-out-a-screen
 summary: Design words that tell an AI how a screen should look.
 level: beginner
 terms: [information-hierarchy, visual-weight, negative-space, alignment-layout, type-scale, kerning, line-length]
-path: { track: web, step: 1 }
+path: { track: web, step: 2 }
 updated: 2026-12-15
 ---
 

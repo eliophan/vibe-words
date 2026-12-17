@@ -4,6 +4,7 @@ slug: how-web-pages-render
 summary: Browser tree, CSS layout, accessibility, and rendering modes from static HTML to client hydration.
 level: beginner
 terms: [dom, semantic-html, aria, box-model, flexbox, stacking-context, csr, ssr, hydration, ssg]
+path: { track: web, step: 1 }
 updated: 2026-12-16
 ---
 

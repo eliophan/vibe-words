@@ -4,6 +4,7 @@ slug: http-and-api-building-blocks
 summary: Core request, response, routing, schema, streaming, and database terms behind modern web APIs.
 level: beginner
 terms: [http-method, http-status-code, http-header, query-parameter, path-parameter, graphql, openapi, server-sent-events, sql, ttl]
+path: { track: web, step: 4 }
 updated: 2026-12-16
 ---
 
