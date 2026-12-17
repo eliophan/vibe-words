@@ -1,6 +1,6 @@
 node_modules/
 .cache/
-.claude/skills/
+.claude/skills/vibe-*/
 .audit/
 evals/runs/
 site/.astro/
@@ -8,3 +8,4 @@ site/dist/
 dist/
 fallback/
 .vercel
+.claude/skills/.vibe-words-installed.json

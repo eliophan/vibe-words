@@ -1,4 +1,4 @@
-import { cpSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build, checkBundle, checkSkills, type BuildPaths } from './build.ts';
@@ -122,11 +122,16 @@ const commands: Record<string, { help: string; run: (args: string[]) => void | P
       const { skills } = build(localPaths, entries, collections);
       const target = join(root, '.claude', 'skills');
       mkdirSync(target, { recursive: true });
+      // Remember what try installed, so a renamed or deleted skill does not linger beside other skill folders.
+      const manifest = join(target, '.vibe-words-installed.json');
+      const before: string[] = existsSync(manifest) ? JSON.parse(readFileSync(manifest, 'utf8')) : [];
+      for (const name of before.filter((n) => !skills.includes(n))) rmSync(join(target, name), { recursive: true, force: true });
       for (const name of skills) {
         const destination = join(target, name);
         rmSync(destination, { recursive: true, force: true });
         cpSync(join(local, 'skills', name), destination, { recursive: true });
       }
+      writeFileSync(manifest, `${JSON.stringify(skills)}\n`);
       console.log('installed into .claude/skills/. Open Claude Code in this repo to use the skills.');
     },
   },

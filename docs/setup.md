@@ -1,6 +1,6 @@
 # Start a coding task with vibe-words
 
-Install the skills with `npx skills@latest add eliophan/vibe-words`. To try changes from this repository in Claude Code, run `npm ci`, then `npm run try`. That command refreshes the seven vibe-words skills in this repo's local `.claude/skills/` and keeps other skill folders.
+Install the skills with `npx skills@latest add eliophan/vibe-words`. To try changes from this repository in Claude Code, run `npm ci`, then `npm run try`. That command refreshes the eight vibe-words skills in this repo's local `.claude/skills/`, removes skills it installed earlier that no longer exist, and keeps other skill folders.
 
 | Use | When |
 | --- | --- |
@@ -11,6 +11,7 @@ Install the skills with `npx skills@latest add eliophan/vibe-words`. To try chan
 | `/vibe-word` | You want the precise English term for a behavior or problem. |
 | `/vibe-describe` | A screen looks off and you cannot say why. |
 | `/vibe-coach` | You want one short wording tip after answers while you work. `/vibe-coach off` stops it. |
+| `/vibe-learn` | You want to study: a short lesson on a word or topic, a quiz on words you learned, or a roadmap toward a field or a job. |
 
 ## Try one task
 
