@@ -1,4 +1,4 @@
-// Share cards (1200x630 PNG) rendered at build time with satori, in the site's dark theme.
+// Share cards (1200x630 PNG) rendered at build time with satori.
 // X crops the card to 2:1 and lays the page title over its lower-left corner, so the bottom band stays empty.
 import { readFileSync } from "node:fs"
 import { createRequire } from "node:module"
@@ -26,21 +26,21 @@ const h = (type: string, style: Record<string, unknown>, ...children: (Node | st
   props: { style: { display: "flex", ...style }, children: children.length === 1 ? children[0] : children },
 })
 
-const logo = () =>
+const logo = (textColor: string = C.foreground) =>
   h("div", { alignItems: "center", gap: 18 },
     h("div", { position: "relative", width: 52, height: 52, borderRadius: 11, background: C.foreground, justifyContent: "center" },
       h("div", { position: "absolute", left: 10, top: 24, width: 32, height: 14, borderRadius: 2, background: C.logoMark }),
       h("div", { position: "absolute", top: 2, fontFamily: "Newsreader", fontStyle: "italic", fontWeight: 600, fontSize: 44, color: C.background }, "w")),
-    h("div", { fontFamily: "Newsreader", fontSize: 44, color: C.foreground, letterSpacing: "-0.02em" }, "vibe-words"))
+    h("div", { fontFamily: "Newsreader", fontSize: 44, color: textColor, letterSpacing: "-0.02em" }, "vibe-words"))
 
 // The site's highlighter: an amber band behind the lower part of the text.
-const highlight = (text: string, size: number) =>
+const highlight = (text: string, size: number, color: string = C.mark) =>
   h("div", { position: "relative", paddingLeft: size * 0.06, paddingRight: size * 0.06 },
-    h("div", { position: "absolute", left: 0, right: 0, bottom: size * 0.08, height: size * 0.62, background: C.mark }),
+    h("div", { position: "absolute", left: 0, right: 0, bottom: size * 0.08, height: size * 0.62, background: color }),
     h("div", { position: "relative", whiteSpace: "nowrap" }, text))
 
-const struck = (text: string, size: number) =>
-  h("div", { fontFamily: "Geist Mono", fontSize: size, color: C.faint, textDecoration: "line-through" }, `“${text}”`)
+const struck = (text: string, size: number, color: string = C.faint) =>
+  h("div", { fontFamily: "Geist Mono", fontSize: size, color, textDecoration: "line-through" }, `“${text}”`)
 
 // Logo at the top, content resting on the empty bottom band (150px) that X's title overlay covers.
 const frame = (content: Node) =>
@@ -77,17 +77,16 @@ export function wordCard(word: string, vague: string | undefined) {
 }
 
 export function homeCard() {
-  return png(frame(
-    h("div", { flexDirection: "column" },
-      h("div", { flexDirection: "column", fontFamily: "Newsreader", fontSize: 84, color: C.foreground, letterSpacing: "-0.02em", lineHeight: 1.12 },
-        // Flex drops spaces at text edges, so the words around the highlight are spaced with a gap.
-        h("div", {}, "A Dictionary"),
-        h("div", { gap: 20 }, "for", highlight("Better", 84), "AI Prompts")),
-      // The font subsets have no arrow glyph, so the swap reads left to right: struck phrase, then the word.
-      h("div", { marginTop: 30, alignItems: "flex-end", gap: 18 },
-        h("div", { fontFamily: "Geist Mono", fontSize: 28, color: C.faint, textDecoration: "line-through", paddingBottom: 6 }, "“don't double charge if they click again”"),
-        h("div", { fontFamily: "Newsreader", fontSize: 44, color: C.foreground }, highlight("idempotent", 44)))),
-  ))
+  return png(
+    h("div", { position: "relative", width: W, height: H, background: "#fff8e6" },
+      h("div", { position: "absolute", top: 60, left: SIDE, right: SIDE, justifyContent: "space-between", alignItems: "center" },
+        logo(C.background),
+        h("div", { fontFamily: "Inter", fontSize: 29, color: C.background }, "A dictionary for better AI prompts")),
+      h("div", { position: "absolute", left: SIDE, right: SIDE, bottom: 150, flexDirection: "column", alignItems: "flex-start", gap: 12 },
+        struck("add some breathing room", 42, "#5e4d41"),
+        h("div", { fontFamily: "Newsreader", fontStyle: "italic", fontWeight: 600, fontSize: 144, lineHeight: 1.12, letterSpacing: "-0.02em", color: C.background },
+          highlight("negative space", 144, C.logoMark)))),
+  )
 }
 
 // Shorter phrases read better at card size.
