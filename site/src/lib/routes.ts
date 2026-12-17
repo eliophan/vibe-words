@@ -12,7 +12,7 @@ export const routeHref = (route: string) => {
 
 export const routeFromPath = (path: string) => path.slice(BASE.length).replace(/^\/+|\/+$/g, "") || "overview"
 
-export const SITE_DESCRIPTION = "A free dictionary of precise English words for building software with AI coding agents, plus eight skills that fix prompts, explain answers, write briefs, and teach the words."
+export const SITE_DESCRIPTION = "Find the right English terms for your work and see how to use them in AI prompts."
 
 const PAGES: Record<string, [title: string, description: string]> = {
   overview: ["", SITE_DESCRIPTION],
@@ -52,4 +52,4 @@ export function routesOf(catalog: Catalog): RouteInfo[] {
   return routes
 }
 
-export const documentTitle = (title: string) => (title ? `${title} · vibe-words` : "vibe-words: precise English words for building with AI")
+export const documentTitle = (title: string) => (title ? `${title} · vibe-words` : "vibe-words — A Dictionary for Better AI Prompts")

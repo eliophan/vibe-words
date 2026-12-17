@@ -81,8 +81,8 @@ export function homeCard() {
     h("div", { flexDirection: "column" },
       h("div", { flexDirection: "column", fontFamily: "Newsreader", fontSize: 84, color: C.foreground, letterSpacing: "-0.02em", lineHeight: 1.12 },
         // Flex drops spaces at text edges, so the words around the highlight are spaced with a gap.
-        h("div", { gap: 20 }, "The", highlight("precise", 84), "English words"),
-        h("div", {}, "for building with AI.")),
+        h("div", {}, "A Dictionary"),
+        h("div", { gap: 20 }, "for", highlight("Better", 84), "AI Prompts")),
       // The font subsets have no arrow glyph, so the swap reads left to right: struck phrase, then the word.
       h("div", { marginTop: 30, alignItems: "flex-end", gap: 18 },
         h("div", { fontFamily: "Geist Mono", fontSize: 28, color: C.faint, textDecoration: "line-through", paddingBottom: 6 }, "“don't double charge if they click again”"),

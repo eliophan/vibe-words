@@ -23,7 +23,7 @@ const url = new URL(routeHref(canonical), Astro.site)
 const fullTitle = documentTitle(title)
 // A word page shares a card with that word; every other page shares the site card.
 const image = new URL(term ? `/og/words/${term.slug}.png` : "/og/home.png", Astro.site)
-const imageAlt = term ? `vibe-words: the word ${term.name}, highlighted.` : "vibe-words: the precise English words for building with AI."
+const imageAlt = term ? `vibe-words: the word ${term.name}, highlighted.` : "vibe-words — A Dictionary for Better AI Prompts. Example: don't double charge if they click again → idempotent."
 // A word page describes one schema.org DefinedTerm in the vibe-words dictionary. "<" is escaped so the JSON cannot close the script tag.
 const structuredData = term && JSON.stringify({
   "@context": "https://schema.org",

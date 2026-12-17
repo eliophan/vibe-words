@@ -62,7 +62,7 @@ export function Overview({ tracks, skills, total, onNavigate }: Props) {
     <article className="overview es">
       <header className="es-hero">
         <h1>vibe-words</h1>
-        <p>An English dictionary and eight skills for building software with AI coding agents. Learn the words for describing a problem, asking for a change, and checking the result.</p>
+        <p>An English dictionary and eight skills for writing better AI prompts. Find the right terms for your work, from software and design to writing and data analysis.</p>
         <CopyBlock command text="npx skills@latest add eliophan/vibe-words" />
         <p className="es-note">Adds /vibe-fix-prompt, /vibe-word, /vibe-explain, /vibe-describe, /vibe-brief, /vibe-bug-report, and /vibe-coach to your coding agent.</p>
         {words.length > 0 && <WordWall sample={sample} label={`${total} words · ${byTrack.length} tracks`} link={word => link(wordRoute(word))}
